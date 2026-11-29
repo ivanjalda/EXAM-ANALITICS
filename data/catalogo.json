@@ -25,6 +25,12 @@
    "ico": "🎓"
   },
   {
+   "id": "fp",
+   "es": "FP y pruebas libres",
+   "en": "Vocational & equivalency",
+   "ico": "🛠️"
+  },
+  {
    "id": "idiomas",
    "es": "Idiomas",
    "en": "Languages",
@@ -61,7 +67,10 @@
     "medicina",
     "psiquiatria"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://fse.sanidad.gob.es/fseweb/",
+   "practica": "https://fse.sanidad.gob.es/fseweb/",
+   "info": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm"
   },
   {
    "id": "pir",
@@ -79,7 +88,10 @@
    "carreras": [
     "psicologia"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://fse.sanidad.gob.es/fseweb/",
+   "practica": "https://fse.sanidad.gob.es/fseweb/",
+   "info": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm"
   },
   {
    "id": "eir",
@@ -97,7 +109,10 @@
    "carreras": [
     "enfermeria"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://fse.sanidad.gob.es/fseweb/",
+   "practica": "https://fse.sanidad.gob.es/fseweb/",
+   "info": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm"
   },
   {
    "id": "fir",
@@ -115,7 +130,10 @@
    "carreras": [
     "farmacia"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://fse.sanidad.gob.es/fseweb/",
+   "practica": "https://fse.sanidad.gob.es/fseweb/",
+   "info": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm"
   },
   {
    "id": "bir-qir",
@@ -131,7 +149,10 @@
    "formato_es": "Test de respuesta múltiple + baremo",
    "formato_en": "Multiple-choice test + record",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://fse.sanidad.gob.es/fseweb/",
+   "practica": "https://fse.sanidad.gob.es/fseweb/",
+   "info": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm"
   },
   {
    "id": "policia-nacional",
@@ -147,7 +168,9 @@
    "formato_es": "Conocimientos, pruebas físicas, psicotécnicos, entrevista y médico",
    "formato_en": "Knowledge test, fitness, psychometrics, interview and medical",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/oposiciones/policia-nacional/escala-basica/solicitudes/",
+   "info": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/oposiciones/policia-nacional/escala-basica/pruebas-de-seleccion/"
   },
   {
    "id": "guardia-civil",
@@ -163,7 +186,10 @@
    "formato_es": "Conocimientos, ortografía, idioma, psicotécnicos, físicas y médico",
    "formato_en": "Knowledge, spelling, language, psychometrics, fitness and medical",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://web.guardiacivil.es/",
+   "practica": "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2026/PLANTILLAS-INGRESO_CABOS_-Y_GUARDIAS.-2026-2.pdf",
+   "info": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/procesos-selectivos/escala-de-cabos-y-guardias-de-la-guardia-civil/"
   },
   {
    "id": "auxiliar-estado",
@@ -179,7 +205,9 @@
    "formato_es": "Test de teoría y ofimática",
    "formato_en": "Theory and office-software test",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://ips.redsara.es/",
+   "info": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-general-auxiliar-de-la-administracion-del-estado"
   },
   {
    "id": "administrativo-estado",
@@ -195,7 +223,9 @@
    "formato_es": "Test y supuesto práctico",
    "formato_en": "Test and practical case",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://ips.redsara.es/",
+   "info": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado"
   },
   {
    "id": "justicia",
@@ -213,7 +243,9 @@
    "carreras": [
     "derecho"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://ips.redsara.es/",
+   "info": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-convocatorias-perfiles/tramitacion-procesal"
   },
   {
    "id": "abogacia",
@@ -231,7 +263,10 @@
    "carreras": [
     "derecho"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-profesion-abogados",
+   "practica": "https://www.mjusticia.gob.es/es/Ciudadano/EmpleoPublico/Documents/Acceso_Abogacia_y_Procura/PLANTILLA%20DEFINITIVA%202025.1%20-%20CASTELLANO.pdf",
+   "info": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-profesion-abogados"
   },
   {
    "id": "maestros",
@@ -249,7 +284,9 @@
    "carreras": [
     "magisterio"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.educacionfpydeportes.gob.es/contenidos/profesorado/no-universitarios/oposiciones-y-ofertas-trabajo/oposiciones/funcionarios-docentes.html",
+   "info": "https://www.educacionfpydeportes.gob.es/contenidos/profesorado/no-universitarios/oposiciones-y-ofertas-trabajo/oposiciones/funcionarios-docentes.html"
   },
   {
    "id": "hacienda",
@@ -267,7 +304,9 @@
    "carreras": [
     "ade"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://sede.agenciatributaria.gob.es/",
+   "info": "https://sede.agenciatributaria.gob.es/"
   },
   {
    "id": "dgt-b",
@@ -283,7 +322,10 @@
    "formato_es": "Test teórico y prueba práctica",
    "formato_en": "Theory test and practical test",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.dgt.es/.galleries/enlaces/sede/permisos/solicitud-examen.html",
+   "practica": "https://www.dgt.es/.galleries/enlaces/sede/permisos/test-examen.html",
+   "info": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/obtener-un-nuevo-permiso-de-conducir/"
   },
   {
    "id": "pau",
@@ -299,7 +341,9 @@
    "formato_es": "Exámenes escritos por materias",
    "formato_en": "Written exams by subject",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/Paginas/2024/pau-prueba-acceso-universidad.aspx",
+   "info": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/Paginas/2024/pau-prueba-acceso-universidad.aspx"
   },
   {
    "id": "mayores-25",
@@ -315,7 +359,10 @@
    "formato_es": "Fase general y fase específica",
    "formato_en": "General and specific stages",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso25/curso-25/informacion-matricula.html",
+   "practica": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso25/prueba-25/examenes.html",
+   "info": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso25/contenido-prueba.html"
   },
   {
    "id": "dele",
@@ -331,7 +378,9 @@
    "formato_es": "Comprensión y expresión oral y escrita",
    "formato_en": "Reading, listening, writing and speaking",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://tienda.cervantes.org/",
+   "info": "https://cervantes.org/es/examenes/dele"
   },
   {
    "id": "cambridge",
@@ -347,7 +396,10 @@
    "formato_es": "Reading, Writing, Listening y Speaking",
    "formato_en": "Reading, Writing, Listening and Speaking",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.cambridgeenglish.org/es/find-a-centre/find-an-exam-centre/",
+   "practica": "https://www.cambridgeenglish.org/es/exams-and-tests/first/preparation/",
+   "info": "https://www.cambridgeenglish.org/es/exams-and-tests/first/"
   },
   {
    "id": "eoi",
@@ -363,7 +415,9 @@
    "formato_es": "Cinco destrezas",
    "formato_en": "Five skills",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.educacionfpydeportes.gob.es/",
+   "info": "https://www.educacionfpydeportes.gob.es/"
   },
   {
    "id": "aptis",
@@ -379,7 +433,9 @@
    "formato_es": "Examen por ordenador",
    "formato_en": "Computer-based",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.britishcouncil.es/en/exam/aptis/dates-fees-locations",
+   "info": "https://www.britishcouncil.es/en/exam/aptis/esol"
   },
   {
    "id": "ielts",
@@ -395,7 +451,10 @@
    "formato_es": "Listening, Reading, Writing y Speaking",
    "formato_en": "Listening, Reading, Writing and Speaking",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://ielts.org/take-a-test/booking-your-test",
+   "practica": "https://ielts.org/take-a-test/preparation-resources",
+   "info": "https://ielts.org/"
   },
   {
    "id": "toefl",
@@ -411,7 +470,10 @@
    "formato_es": "Examen por ordenador",
    "formato_en": "Computer-based",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.ets.org/oets-toefl/register",
+   "practica": "https://www.ets.org/content/ets-org/language-master/en/home/toefl/test-takers/ibt/prepare/sample-test-jan-2026-1",
+   "info": "https://www.ets.org/toefl.html"
   },
   {
    "id": "homologacion",
@@ -427,7 +489,9 @@
    "formato_es": "Trámite administrativo y, a veces, prueba",
    "formato_en": "Administrative procedure, sometimes a test",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://universidades.sede.gob.es/procedimientos/index/categoria/1355",
+   "info": "https://www.ciencia.gob.es/Universidades/validate/homologacion.html"
   },
   {
    "id": "usmle",
@@ -446,7 +510,10 @@
     "medicina",
     "psiquiatria"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.usmle.org/apply-exams",
+   "practica": "https://www.usmle.org/prepare-your-exam",
+   "info": "https://www.usmle.org/"
   },
   {
    "id": "comlex",
@@ -464,7 +531,10 @@
    "carreras": [
     "medicina"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.nbome.org/assessments/comlex-usa/bulletin-of-information/registration-scheduling/",
+   "practica": "https://www.nbome.org/assessments/comlex-usa/practice-resources/",
+   "info": "https://www.nbome.org/assessments/comlex-usa/"
   },
   {
    "id": "mcat",
@@ -483,7 +553,10 @@
     "medicina",
     "psiquiatria"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://students-residents.aamc.org/register-mcat-exam/register-mcat-exam",
+   "practica": "https://students-residents.aamc.org/prepare-mcat-exam/prepare-mcat-exam",
+   "info": "https://students-residents.aamc.org/taking-mcat-exam/taking-mcat-exam"
   },
   {
    "id": "nclex",
@@ -501,7 +574,10 @@
    "carreras": [
     "enfermeria"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.nclex.com/register.page",
+   "practica": "https://www.nclex.com/prepare.page",
+   "info": "https://www.nclex.com/"
   },
   {
    "id": "eppp",
@@ -519,7 +595,10 @@
    "carreras": [
     "psicologia"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://asppb.net/news/new-eppp-candidate-registration-portal/",
+   "practica": "https://asppb.net/home/eppp-asppb-examination-professional-psychology/preparing-eppp-licensure-requirement/",
+   "info": "https://www.asppb.net/page/EPPP"
   },
   {
    "id": "abpn",
@@ -537,7 +616,9 @@
    "carreras": [
     "psiquiatria"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://apps.abpn.org/physicianportal",
+   "info": "https://abpn.org/become-certified-2/"
   },
   {
    "id": "nce",
@@ -555,7 +636,10 @@
    "carreras": [
     "psicologia"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.nbcc.org/licensure/registration",
+   "practica": "https://www.nbcc.org/examinations/preparation",
+   "info": "https://www.nbcc.org/exams/nce"
   },
   {
    "id": "naplex",
@@ -573,7 +657,9 @@
    "carreras": [
     "farmacia"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://dashboard.nabp.pharmacy/",
+   "info": "https://nabp.pharmacy/programs/examinations/naplex/"
   },
   {
    "id": "pance",
@@ -589,7 +675,9 @@
    "formato_es": "Test por ordenador",
    "formato_en": "Computer-based",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://portal.nccpa.net/signin",
+   "info": "https://www.nccpa.net/become-certified/"
   },
   {
    "id": "sat",
@@ -605,7 +693,10 @@
    "formato_es": "Digital: lectura, escritura y matemáticas",
    "formato_en": "Digital: reading, writing and math",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://satsuite.collegeboard.org/sat/registration",
+   "practica": "https://satsuite.collegeboard.org/sat/practice-preparation",
+   "info": "https://satsuite.collegeboard.org/sat"
   },
   {
    "id": "act",
@@ -621,7 +712,10 @@
    "formato_es": "Inglés, matemáticas, lectura y ciencias",
    "formato_en": "English, math, reading and science",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://my.act.org",
+   "practica": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html",
+   "info": "https://www.act.org/"
   },
   {
    "id": "gre",
@@ -639,7 +733,10 @@
    "carreras": [
     "psicologia"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.ets.org/gre/test-takers/schedule.html",
+   "practica": "https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html",
+   "info": "https://www.ets.org/gre.html"
   },
   {
    "id": "gmat",
@@ -657,7 +754,10 @@
    "carreras": [
     "ade"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.mba.com/exams/gmat-exam/register",
+   "practica": "https://www.mba.com/exams/gmat-exam/prep-for-the-exam",
+   "info": "https://www.mba.com/exams/gmat-exam"
   },
   {
    "id": "lsat",
@@ -675,7 +775,10 @@
    "carreras": [
     "derecho"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.lsac.org/lsat/register-lsat",
+   "practica": "https://app.lawhub.org/library",
+   "info": "https://www.lsac.org/lsat"
   },
   {
    "id": "ube",
@@ -693,7 +796,10 @@
    "carreras": [
     "derecho"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.ncbex.org/exams/ube/registering-ube",
+   "practica": "https://www.ncbex.org/study-aids",
+   "info": "https://www.ncbex.org/exams/ube"
   },
   {
    "id": "cpa",
@@ -711,7 +817,9 @@
    "carreras": [
     "ade"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://dashboard.nasba.org/",
+   "info": "https://nasba.org/exams/cpaexam/"
   },
   {
    "id": "fe-pe",
@@ -729,7 +837,9 @@
    "carreras": [
     "ingenieria"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://account.ncees.org/login",
+   "info": "https://ncees.org/exams/"
   },
   {
    "id": "praxis",
@@ -747,7 +857,10 @@
    "carreras": [
     "magisterio"
    ],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://praxis.ets.org/test-taker/register-process.html",
+   "practica": "https://praxis.ets.org/praxis-free-resources",
+   "info": "https://praxis.ets.org/"
   },
   {
    "id": "ged",
@@ -763,7 +876,9 @@
    "formato_es": "Cuatro materias",
    "formato_en": "Four subjects",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://ged.com/",
+   "info": "https://ged.com/"
   },
   {
    "id": "civics",
@@ -779,7 +894,10 @@
    "formato_es": "Preguntas orales de civismo e inglés",
    "formato_en": "Oral civics and English",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": false,
+   "inscripcion": "https://www.uscis.gov/n-400",
+   "practica": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
+   "info": "https://www.uscis.gov/citizenship"
   },
   {
    "id": "series7",
@@ -797,6 +915,1280 @@
    "carreras": [
     "ade"
    ],
+   "enlace_revisar": false,
+   "inscripcion": "https://www.finra.org/registration-exams-ce/qualification-exams",
+   "info": "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
+  },
+  {
+   "id": "mossos-esquadra",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Mossos d'Esquadra (escala básica)",
+   "en": "Mossos d'Esquadra police (basic rank)",
+   "org": "Departament d'Interior, Generalitat de Catalunya",
+   "url": "https://interior.gencat.cat/",
+   "inscripcion": "https://interior.gencat.cat/",
+   "practica": "https://dsp.interior.gencat.cat/handle/20.500.14007/3377",
+   "nivel": "Bachillerato o Técnico (FP grado medio) o equivalente, nacionalidad española, permiso B y nivel C1 de catalán (o prueba)",
+   "periodo_es": "Convocatorias habituales cada uno o dos años; consulta las fechas en la convocatoria vigente",
+   "periodo_en": "Calls usually every one or two years; check dates in the current call",
+   "formato_es": "Pruebas de conocimientos y aptitudes tipo test, pruebas físicas, psicotécnicas, entrevista y reconocimiento médico",
+   "formato_en": "Knowledge and aptitude multiple-choice tests, physical tests, psychometric tests, interview and medical exam",
+   "carreras": [
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ertzaintza",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Ertzaintza (agente escala básica)",
+   "en": "Ertzaintza Basque police (officer)",
+   "org": "Academia Vasca de Policía y Emergencias, Gobierno Vasco",
+   "url": "https://www.euskadi.eus/web01-acadopeh/es",
+   "inscripcion": "https://www.euskadi.eus/web01-acadopeh/es",
+   "nivel": "Bachillerato o Técnico (FP) o equivalente y permisos de conducir que fije la convocatoria",
+   "periodo_es": "Convocatorias periódicas publicadas en el BOPV; fechas en cada convocatoria",
+   "periodo_en": "Periodic calls published in the Basque official gazette (BOPV); dates in each call",
+   "formato_es": "Prueba de conocimientos, pruebas físicas, psicotécnicas, entrevista y reconocimiento médico; el euskera puntúa según convocatoria",
+   "formato_en": "Knowledge test, physical tests, psychometric tests, interview and medical exam; Basque language scores per the call",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "policia-local",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Policía Local",
+   "en": "Local Police",
+   "org": "Ayuntamientos (convocatorias municipales)",
+   "url": "https://administracion.gob.es/pag_Home/empleoBecas/Ofertas-empleo-publico/empleo.html",
+   "inscripcion": "https://administracion.gob.es/pag_Home/empleoBecas/Ofertas-empleo-publico/empleo.html",
+   "nivel": "Normalmente Bachillerato o Técnico (FP), permisos de conducir y requisitos que fija cada ayuntamiento y comunidad autónoma",
+   "periodo_es": "Cada ayuntamiento convoca por su cuenta durante todo el año",
+   "periodo_en": "Each town council publishes its own calls throughout the year",
+   "formato_es": "Habitualmente test de conocimientos, pruebas físicas, psicotécnicas, reconocimiento médico y curso en academia autonómica",
+   "formato_en": "Usually knowledge test, physical tests, psychometric tests, medical exam and regional academy course",
+   "carreras": [
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "bomberos",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Bombero/a",
+   "en": "Firefighter",
+   "org": "Ayuntamientos, diputaciones, consorcios y comunidades autónomas",
+   "url": "https://administracion.gob.es/pag_Home/empleoBecas/Ofertas-empleo-publico/empleo.html",
+   "inscripcion": "https://administracion.gob.es/pag_Home/empleoBecas/Ofertas-empleo-publico/empleo.html",
+   "nivel": "Según convocatoria: habitualmente Bachillerato o Técnico (FP) y permiso de conducir C",
+   "periodo_es": "Convocatorias locales y autonómicas a lo largo del año, sin calendario fijo",
+   "periodo_en": "Local and regional calls throughout the year, no fixed calendar",
+   "formato_es": "Habitualmente pruebas físicas, test teórico, supuestos prácticos, psicotécnico y reconocimiento médico",
+   "formato_en": "Usually physical tests, theory test, practical cases, psychometric test and medical exam",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ayudante-penitenciarias",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "en": "Prison Officers Corps",
+   "org": "Secretaría General de Instituciones Penitenciarias, Ministerio del Interior",
+   "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/oposiciones/cuerpos-de-instituciones-penitenciarias/cuerpo-de-ayudantes-de-instituciones-penitenciarias/proceso-de-seleccion-y-valoracion/",
+   "inscripcion": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/cuerpo-de-ayudantes-de-instituciones-penitenciarias/",
+   "nivel": "Título de Bachiller o Técnico (FP grado medio) o equivalente",
+   "periodo_es": "Convocatoria habitual anual publicada en el BOE",
+   "periodo_en": "Usually an annual call published in the BOE",
+   "formato_es": "Ejercicios teóricos tipo test y supuestos prácticos, más reconocimiento médico; detalle en la convocatoria",
+   "formato_en": "Multiple-choice theory exercises and practical cases, plus medical exam; details in the call",
+   "carreras": [
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "tecnico-hacienda",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Cuerpo Técnico de Hacienda",
+   "en": "Tax Technicians Corps (Técnico de Hacienda)",
+   "org": "Agencia Estatal de Administración Tributaria (AEAT)",
+   "url": "https://sede.agenciatributaria.gob.es/",
+   "inscripcion": "https://sede.agenciatributaria.gob.es/",
+   "nivel": "Grado universitario, diplomatura o equivalente",
+   "periodo_es": "Convocatoria habitual anual publicada en el BOE",
+   "periodo_en": "Usually an annual call published in the BOE",
+   "formato_es": "Varios ejercicios escritos (teoría y supuestos prácticos de contabilidad, derecho tributario y materias del programa)",
+   "formato_en": "Several written exercises (theory and practical cases in accounting, tax law and syllabus topics)",
+   "carreras": [
+    "ade",
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "inspector-hacienda",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Cuerpo Superior de Inspectores de Hacienda del Estado",
+   "en": "State Tax Inspectors Corps",
+   "org": "Agencia Estatal de Administración Tributaria (AEAT)",
+   "url": "https://sede.agenciatributaria.gob.es/",
+   "inscripcion": "https://sede.agenciatributaria.gob.es/",
+   "nivel": "Grado universitario de nivel máster o licenciatura, o equivalente",
+   "periodo_es": "Convocatoria habitual anual publicada en el BOE",
+   "periodo_en": "Usually an annual call published in the BOE",
+   "formato_es": "Ejercicios escritos y orales de derecho, economía, contabilidad y tributación, con supuestos prácticos",
+   "formato_en": "Written and oral exercises on law, economics, accounting and taxation, with practical cases",
+   "carreras": [
+    "ade",
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "gestion-age",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Cuerpo de Gestión de la Administración Civil del Estado",
+   "en": "State Civil Administration Management Corps",
+   "org": "Instituto Nacional de Administración Pública (INAP)",
+   "url": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-gestion-de-la-administracion-civil-del-estado",
+   "inscripcion": "https://ips.redsara.es/",
+   "nivel": "Grado universitario, diplomatura o equivalente",
+   "periodo_es": "Convocatoria habitual anual junto a los cuerpos generales de la AGE",
+   "periodo_en": "Usually an annual call together with the general State corps",
+   "formato_es": "Cuestionario tipo test y ejercicio de supuestos prácticos",
+   "formato_en": "Multiple-choice questionnaire and practical-case exercise",
+   "carreras": [
+    "derecho",
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "carrera-judicial-fiscal",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Carrera Judicial y Fiscal (jueces y fiscales)",
+   "en": "Judges and Public Prosecutors entrance exam",
+   "org": "Comisión de Selección (CGPJ y Ministerio de Justicia)",
+   "url": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-libre/acceso-carrera-judicial-fiscal-2026",
+   "inscripcion": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-libre/acceso-carrera-judicial-fiscal-2026",
+   "nivel": "Grado o licenciatura en Derecho y nacionalidad española",
+   "periodo_es": "Convocatoria habitual anual publicada en el BOE",
+   "periodo_en": "Usually an annual call published in the BOE",
+   "formato_es": "Test de conocimientos jurídicos y dos ejercicios orales sobre el programa",
+   "formato_en": "Legal knowledge multiple-choice test and two oral exams on the syllabus",
+   "carreras": [
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "notarias",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Oposiciones a Notarías",
+   "en": "Notary entrance exam",
+   "org": "Dirección General de Seguridad Jurídica y Fe Pública, Ministerio de Justicia",
+   "url": "https://www.mjusticia.gob.es/es/entidad/profesionales/notarios-notarias",
+   "inscripcion": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-libre",
+   "nivel": "Grado o licenciatura en Derecho",
+   "periodo_es": "Convocatorias periódicas publicadas en el BOE, sin periodicidad fija",
+   "periodo_en": "Periodic calls published in the BOE, no fixed frequency",
+   "formato_es": "Ejercicios orales y escritos sobre derecho civil, mercantil, notarial y otras materias del programa",
+   "formato_en": "Oral and written exercises on civil, commercial, notarial law and other syllabus topics",
+   "carreras": [
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "registros",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Oposiciones a Registros (Registradores de la Propiedad, Mercantiles y de Bienes Muebles)",
+   "en": "Land and Commercial Registrars entrance exam",
+   "org": "Dirección General de Seguridad Jurídica y Fe Pública, Ministerio de Justicia",
+   "url": "https://www.mjusticia.gob.es/es/entidad/profesionales/registradores-propiedad-mercantiles-profesionales",
+   "inscripcion": "https://www.mjusticia.gob.es/es/ciudadania/empleo-publico/acceso-libre",
+   "nivel": "Grado o licenciatura en Derecho",
+   "periodo_es": "Convocatorias periódicas publicadas en el BOE, sin periodicidad fija",
+   "periodo_en": "Periodic calls published in the BOE, no fixed frequency",
+   "formato_es": "Ejercicios orales y escritos sobre derecho civil, hipotecario, mercantil y otras materias del programa",
+   "formato_en": "Oral and written exercises on civil, mortgage, commercial law and other syllabus topics",
+   "carreras": [
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "profesores-secundaria",
+   "pais": "ES",
+   "cat": "oposiciones",
+   "nombre": "Profesores de Enseñanza Secundaria",
+   "en": "Secondary School Teachers",
+   "org": "Consejerías de Educación de las comunidades autónomas y Ministerio de Educación (Ceuta y Melilla)",
+   "url": "https://www.educacionfpydeportes.gob.es/contenidos/profesorado/no-universitarios/oposiciones-y-ofertas-trabajo/oposiciones/funcionarios-docentes.html",
+   "inscripcion": "https://www.educacionfpydeportes.gob.es/contenidos/profesorado/no-universitarios/oposiciones-y-ofertas-trabajo/oposiciones/funcionarios-docentes.html",
+   "nivel": "Grado o equivalente y Máster de Formación del Profesorado (o equivalente)",
+   "periodo_es": "Convocatorias habituales en primavera, con exámenes en verano; cada comunidad decide sus especialidades",
+   "periodo_en": "Calls usually in spring with exams in summer; each region chooses its subjects",
+   "formato_es": "Prueba de conocimientos de la especialidad (tema y parte práctica) y presentación de programación y unidad didáctica; después concurso de méritos",
+   "formato_en": "Subject knowledge test (topic and practical part) and presentation of a teaching programme and unit; then merit assessment",
+   "carreras": [
+    "magisterio"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ope-sanidad",
+   "pais": "ES",
+   "cat": "sanidad",
+   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
+   "en": "Public health services job exams (Orderly, Nursing Assistant, Nurse)",
+   "org": "Servicios de salud de las comunidades autónomas e INGESA",
+   "url": "https://administracion.gob.es/pag_Home/empleoBecas/Ofertas-empleo-publico/empleo.html",
+   "inscripcion": "https://administracion.gob.es/pag_Home/empleoBecas/Ofertas-empleo-publico/empleo.html",
+   "nivel": "Celador: certificado de escolaridad o ESO; TCAE: título de Técnico en Cuidados Auxiliares de Enfermería; Enfermería: grado en Enfermería",
+   "periodo_es": "Cada servicio de salud publica su oferta de empleo; convocatorias habituales cada uno o dos años",
+   "periodo_en": "Each health service publishes its own job offer; calls usually every one or two years",
+   "formato_es": "Habitualmente examen tipo test (teoría y supuestos) y concurso de méritos",
+   "formato_en": "Usually multiple-choice exam (theory and cases) and merit assessment",
+   "carreras": [
+    "enfermeria"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "acceso-grado-medio",
+   "pais": "ES",
+   "cat": "fp",
+   "nombre": "Prueba de acceso a ciclos formativos de Grado Medio",
+   "en": "Entrance exam for intermediate vocational training (Grado Medio)",
+   "org": "Administraciones educativas de las comunidades autónomas",
+   "url": "https://www.todofp.es/",
+   "inscripcion": "https://www.todofp.es/",
+   "nivel": "Sin título de ESO; edad mínima que fija la normativa (habitualmente 17 años en el año de la prueba)",
+   "periodo_es": "Convocatoria habitual anual, normalmente en primavera o inicio de verano según comunidad",
+   "periodo_en": "Usually once a year, normally in spring or early summer depending on the region",
+   "formato_es": "Ejercicios escritos por ámbitos (comunicación, social y científico-tecnológico)",
+   "formato_en": "Written exercises by areas (communication, social and science-technology)",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "acceso-grado-superior",
+   "pais": "ES",
+   "cat": "fp",
+   "nombre": "Prueba de acceso a ciclos formativos de Grado Superior",
+   "en": "Entrance exam for higher vocational training (Grado Superior)",
+   "org": "Administraciones educativas de las comunidades autónomas",
+   "url": "https://www.todofp.es/",
+   "inscripcion": "https://www.todofp.es/",
+   "nivel": "Sin título de Bachiller ni otra vía de acceso; edad mínima que fija la normativa (habitualmente 19 años en el año de la prueba)",
+   "periodo_es": "Convocatoria habitual anual, normalmente en primavera o inicio de verano según comunidad",
+   "periodo_en": "Usually once a year, normally in spring or early summer depending on the region",
+   "formato_es": "Parte común (lengua, matemáticas, inglés) y parte específica según la familia profesional",
+   "formato_en": "Common part (Spanish, maths, English) and specific part by vocational field",
+   "carreras": [
+    "ingenieria",
+    "informatica"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "pruebas-libres-eso",
+   "pais": "ES",
+   "cat": "acceso",
+   "nombre": "Pruebas libres para el título de Graduado en ESO (mayores de 18)",
+   "en": "Free exams for the Secondary School (ESO) certificate (18+)",
+   "org": "Administraciones educativas de las comunidades autónomas",
+   "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/gestion-titulos/estudios-no-universitarios/titulos-espanoles/pruebas-libres.html",
+   "inscripcion": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/gestion-titulos/estudios-no-universitarios/titulos-espanoles/pruebas-libres.html",
+   "nivel": "Tener 18 años o más",
+   "periodo_es": "Habitualmente una o dos convocatorias al año según comunidad",
+   "periodo_en": "Usually one or two sessions a year depending on the region",
+   "formato_es": "Ejercicios escritos por ámbitos de conocimiento",
+   "formato_en": "Written exercises by knowledge areas",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "pruebas-libres-bachillerato",
+   "pais": "ES",
+   "cat": "acceso",
+   "nombre": "Pruebas libres para el título de Bachiller (mayores de 20)",
+   "en": "Free exams for the Bachillerato certificate (20+)",
+   "org": "Administraciones educativas de las comunidades autónomas",
+   "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/gestion-titulos/estudios-no-universitarios/titulos-espanoles/pruebas-libres.html",
+   "inscripcion": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/gestion-titulos/estudios-no-universitarios/titulos-espanoles/pruebas-libres.html",
+   "nivel": "Tener 20 años o más",
+   "periodo_es": "Habitualmente una convocatoria al año en las comunidades que la ofrecen",
+   "periodo_en": "Usually once a year in the regions that offer it",
+   "formato_es": "Exámenes escritos de las materias del Bachillerato",
+   "formato_en": "Written exams on Bachillerato subjects",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "mayores-40",
+   "pais": "ES",
+   "cat": "acceso",
+   "nombre": "Acceso a la universidad para mayores de 40 años (experiencia profesional)",
+   "en": "University access for over-40s (work experience)",
+   "org": "Universidades (ej. UNED)",
+   "url": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso40/procedimiento0.html",
+   "inscripcion": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso40/procedimiento0.html",
+   "nivel": "Tener 40 años o más y experiencia laboral relacionada con los estudios; sin otra vía de acceso",
+   "periodo_es": "Plazo habitual de solicitud una vez al año, fijado por cada universidad",
+   "periodo_en": "Usually one application window a year, set by each university",
+   "formato_es": "Valoración de la experiencia profesional y, en su caso, entrevista personal",
+   "formato_en": "Assessment of work experience and, where applicable, a personal interview",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "mayores-45",
+   "pais": "ES",
+   "cat": "acceso",
+   "nombre": "Prueba de acceso a la universidad para mayores de 45 años",
+   "en": "University entrance exam for over-45s",
+   "org": "Universidades (ej. UNED)",
+   "url": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso45/prueba-45/informacion-matricula.html",
+   "inscripcion": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso45/prueba-45/informacion-matricula.html",
+   "nivel": "Tener 45 años o más y no tener otra vía de acceso",
+   "periodo_es": "Prueba habitual una vez al año, normalmente en primavera",
+   "periodo_en": "Usually once a year, normally in spring",
+   "formato_es": "Comentario de texto, lengua castellana y entrevista personal",
+   "formato_en": "Text commentary, Spanish language and personal interview",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "homologacion-no-universitaria",
+   "pais": "ES",
+   "cat": "homologacion",
+   "nombre": "Homologación y convalidación de títulos extranjeros no universitarios",
+   "en": "Recognition of foreign non-university qualifications",
+   "org": "Ministerio de Educación, Formación Profesional y Deportes",
+   "url": "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion.html",
+   "inscripcion": "https://www.educacionfpydeportes.gob.es/mc/convalidacion-homologacion.html",
+   "nivel": "Título extranjero oficial de enseñanza no universitaria (por ejemplo, de secundaria o FP)",
+   "periodo_es": "Solicitud abierta todo el año",
+   "periodo_en": "Applications open all year",
+   "formato_es": "Trámite administrativo con documentación; puede requerir pruebas o formación complementaria",
+   "formato_en": "Administrative procedure with documents; may require exams or extra training",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "certacles",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "en": "CertAcles university language certificate",
+   "org": "ACLES (Asociación de Centros de Lenguas en la Enseñanza Superior) y universidades",
+   "url": "https://www.acles.es/",
+   "inscripcion": "https://www.acles.es/",
+   "practica": "https://www.acles.es/uploads/archivos/examenes/certacles-modelo-acreditacion-examenes-acles.pdf",
+   "nivel": "Abierto; niveles A2 a C2 según idioma y centro",
+   "periodo_es": "Varias convocatorias al año en los centros de idiomas universitarios",
+   "periodo_en": "Several sessions a year at university language centres",
+   "formato_es": "Comprensión lectora y auditiva, expresión escrita y oral",
+   "formato_en": "Reading, listening, writing and speaking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "trinity-ise",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "Trinity ISE (Integrated Skills in English)",
+   "en": "Trinity ISE (Integrated Skills in English)",
+   "org": "Trinity College London",
+   "url": "https://trinitycollege.com/ise",
+   "inscripcion": "https://trinitycollege.com/ise",
+   "practica": "https://trinitycollege.com/qualifications/english-language/ISE/ISE-specifications",
+   "nivel": "Abierto; niveles ISE Foundation (A2) a ISE IV (C2)",
+   "periodo_es": "Varias convocatorias al año en centros registrados",
+   "periodo_en": "Several sessions a year at registered centres",
+   "formato_es": "Módulo de lectura y escritura y módulo de expresión oral y comprensión auditiva",
+   "formato_en": "Reading & Writing module and Speaking & Listening module",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "oxford-test",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "Oxford Test of English",
+   "en": "Oxford Test of English",
+   "org": "Oxford University Press",
+   "url": "https://www.oup.es/",
+   "inscripcion": "https://www.oup.es/",
+   "nivel": "Abierto; certifica niveles A2, B1 y B2",
+   "periodo_es": "Fechas frecuentes durante todo el año en centros autorizados",
+   "periodo_en": "Frequent dates all year at approved centres",
+   "formato_es": "Examen por ordenador y adaptativo con cuatro módulos (lectura, comprensión auditiva, escritura y expresión oral)",
+   "formato_en": "Computer-based adaptive test with four modules (reading, listening, writing, speaking)",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "goethe",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "Goethe-Zertifikat (alemán)",
+   "en": "Goethe-Zertifikat (German)",
+   "org": "Goethe-Institut",
+   "url": "https://www.goethe.de/ins/es/es/sta/mad/prf.html",
+   "inscripcion": "https://www.goethe.de/ins/es/es/sta/mad/prf.html",
+   "nivel": "Abierto; niveles A1 a C2",
+   "periodo_es": "Varias convocatorias al año en los Goethe-Institut de Madrid y Barcelona y centros asociados",
+   "periodo_en": "Several sessions a year at Goethe-Institut Madrid and Barcelona and partner centres",
+   "formato_es": "Lectura, comprensión auditiva, escritura y expresión oral",
+   "formato_en": "Reading, listening, writing and speaking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "delf-dalf",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "DELF / DALF (francés)",
+   "en": "DELF / DALF (French)",
+   "org": "France Éducation international (Ministerio de Educación de Francia); en España, Institut français y centros autorizados",
+   "url": "https://france-education-international.fr/es/diplome/delf-tout-public",
+   "inscripcion": "https://www.institutfrancais.es/",
+   "nivel": "Abierto; DELF A1 a B2 y DALF C1 y C2",
+   "periodo_es": "Varias convocatorias al año según centro",
+   "periodo_en": "Several sessions a year depending on the centre",
+   "formato_es": "Comprensión oral y escrita, producción escrita y oral",
+   "formato_en": "Listening, reading, writing and speaking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "celi",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "CELI (italiano)",
+   "en": "CELI (Italian)",
+   "org": "Università per Stranieri di Perugia",
+   "url": "https://www.unistrapg.it/",
+   "inscripcion": "https://www.unistrapg.it/",
+   "nivel": "Abierto; niveles A1 a C2",
+   "periodo_es": "Varias convocatorias al año en centros examinadores",
+   "periodo_en": "Several sessions a year at exam centres",
+   "formato_es": "Comprensión de lectura y auditiva, producción escrita y oral",
+   "formato_en": "Reading, listening, writing and speaking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "cils",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "CILS (italiano)",
+   "en": "CILS (Italian)",
+   "org": "Università per Stranieri di Siena",
+   "url": "https://www.unistrasi.it/",
+   "inscripcion": "https://www.unistrasi.it/",
+   "nivel": "Abierto; niveles A1 a C2",
+   "periodo_es": "Varias convocatorias al año en centros examinadores",
+   "periodo_en": "Several sessions a year at exam centres",
+   "formato_es": "Comprensión auditiva y de lectura, análisis de estructuras, producción escrita y oral",
+   "formato_en": "Listening, reading, language structures, writing and speaking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "siele",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "SIELE (español)",
+   "en": "SIELE (Spanish)",
+   "org": "Instituto Cervantes, UNAM, Universidad de Salamanca y Universidad de Buenos Aires",
+   "url": "https://cervantes.org/es/examenes/siele",
+   "inscripcion": "https://cervantes.org/es/examenes/siele",
+   "nivel": "Abierto; resultado referido a los niveles A1 a C1",
+   "periodo_es": "Fechas frecuentes durante todo el año en centros autorizados",
+   "periodo_en": "Frequent dates all year at approved centres",
+   "formato_es": "Examen por ordenador: comprensión de lectura y auditiva, expresión e interacción escritas y orales",
+   "formato_en": "Computer-based: reading, listening, writing and speaking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "hsk",
+   "pais": "ES",
+   "cat": "idiomas",
+   "nombre": "HSK (chino)",
+   "en": "HSK (Chinese)",
+   "org": "Institutos Confucio (ej. Instituto Confucio de la Universitat de València)",
+   "url": "https://www.uv.es/uvweb/instituto-confucio-uv/es/examenes-oficiales/normas-examen/normas-examen-1285925433947.html",
+   "inscripcion": "https://www.uv.es/uvweb/confucius-institute-uv/en/official-examinations/how-do-i-register-an-exam-/how-do-i-register-an-exam-1285924334110.html",
+   "nivel": "Abierto; varios niveles",
+   "periodo_es": "Varias convocatorias al año en los Institutos Confucio",
+   "periodo_en": "Several sessions a year at Confucius Institutes",
+   "formato_es": "Comprensión auditiva y de lectura y, en niveles superiores, escritura; el HSKK evalúa la expresión oral",
+   "formato_en": "Listening and reading, plus writing at higher levels; HSKK tests speaking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "permiso-a",
+   "pais": "ES",
+   "cat": "profesional",
+   "nombre": "Permiso de conducir A (A1, A2 y A)",
+   "en": "Motorcycle driving licence (A1, A2, A)",
+   "org": "Dirección General de Tráfico (DGT)",
+   "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir/",
+   "inscripcion": "https://www.dgt.es/.galleries/enlaces/sede/permisos/solicitud-examen.html",
+   "practica": "https://www.dgt.es/.galleries/enlaces/sede/permisos/test-examen.html",
+   "nivel": "Edad mínima según clase (A1 desde 16, A2 desde 18, A desde 20 con 2 años de A2) e informe de aptitud psicofísica",
+   "periodo_es": "Exámenes durante todo el año con cita en la Jefatura de Tráfico",
+   "periodo_en": "Exams all year by appointment at the Traffic office",
+   "formato_es": "Examen teórico tipo test y pruebas prácticas en circuito cerrado y en vías abiertas",
+   "formato_en": "Multiple-choice theory test and practical tests on closed circuit and public roads",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "permiso-c",
+   "pais": "ES",
+   "cat": "profesional",
+   "nombre": "Permiso de conducir C (camión)",
+   "en": "Truck driving licence (C)",
+   "org": "Dirección General de Tráfico (DGT)",
+   "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir/",
+   "inscripcion": "https://www.dgt.es/.galleries/enlaces/sede/permisos/solicitud-examen.html",
+   "practica": "https://www.dgt.es/.galleries/enlaces/sede/permisos/test-examen.html",
+   "nivel": "Tener 21 años (18 con CAP), permiso B en vigor e informe de aptitud psicofísica",
+   "periodo_es": "Exámenes durante todo el año con cita en la Jefatura de Tráfico",
+   "periodo_en": "Exams all year by appointment at the Traffic office",
+   "formato_es": "Examen teórico específico tipo test y pruebas prácticas de maniobras y circulación",
+   "formato_en": "Specific multiple-choice theory test and practical manoeuvre and road tests",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "cap-conductores",
+   "pais": "ES",
+   "cat": "profesional",
+   "nombre": "CAP - Certificado de Aptitud Profesional para conductores profesionales",
+   "en": "CAP - Driver Certificate of Professional Competence",
+   "org": "Comunidades autónomas (normativa estatal: Real Decreto 284/2021)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-6624",
+   "inscripcion": "https://administracion.gob.es/",
+   "nivel": "Haber realizado el curso de cualificación inicial en un centro autorizado",
+   "periodo_es": "Convocatorias periódicas a lo largo del año según cada comunidad autónoma",
+   "periodo_en": "Periodic sessions throughout the year in each region",
+   "formato_es": "Examen tipo test sobre los contenidos del curso de cualificación inicial",
+   "formato_en": "Multiple-choice exam on the initial qualification course",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "per-nautica",
+   "pais": "ES",
+   "cat": "profesional",
+   "nombre": "Patrón de Embarcaciones de Recreo (PER)",
+   "en": "Recreational Boat Skipper licence (PER)",
+   "org": "Comunidades autónomas con competencia y Ministerio de Transportes (normativa: Real Decreto 875/2014)",
+   "url": "https://www.boe.es/eli/es/rd/2014/10/10/875/con",
+   "inscripcion": "https://www.transportes.gob.es/",
+   "nivel": "Tener 18 años (16 con autorización); además prácticas de seguridad, navegación y radio",
+   "periodo_es": "Varias convocatorias al año según cada comunidad autónoma",
+   "periodo_en": "Several sessions a year depending on the region",
+   "formato_es": "Examen teórico tipo test y prácticas obligatorias de seguridad y navegación y de radiocomunicaciones",
+   "formato_en": "Multiple-choice theory exam plus compulsory safety, navigation and radio practicals",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "gestor-administrativo",
+   "pais": "ES",
+   "cat": "profesional",
+   "nombre": "Prueba de aptitud para Gestor Administrativo",
+   "en": "Administrative Agent (Gestor Administrativo) aptitude exam",
+   "org": "Consejo General de los Colegios Oficiales de Gestores Administrativos de España",
+   "url": "https://www.consejogestores.org/",
+   "inscripcion": "https://www.consejogestores.org/",
+   "nivel": "Título universitario de grado o equivalente",
+   "periodo_es": "Convocatorias publicadas en el BOE, sin periodicidad fija",
+   "periodo_en": "Calls published in the BOE, no fixed frequency",
+   "formato_es": "Ejercicios escritos sobre materias jurídicas, económicas y administrativas del programa",
+   "formato_en": "Written exercises on legal, economic and administrative syllabus topics",
+   "carreras": [
+    "derecho",
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ccse",
+   "pais": "ES",
+   "cat": "homologacion",
+   "nombre": "Prueba CCSE de nacionalidad (y DELE A2 del Instituto Cervantes)",
+   "en": "CCSE citizenship test (and DELE A2) for Spanish nationality",
+   "org": "Instituto Cervantes",
+   "url": "https://cervantes.org/es/examenes/ccse",
+   "inscripcion": "https://tienda.cervantes.org/",
+   "practica": "https://cervantes.org/sites/public/produccion/files/2026-10/manual-preparacion-prueba-ccse-2026.pdf",
+   "nivel": "Extranjeros que solicitan la nacionalidad española por residencia; DELE A2 o superior para quienes no son de países hispanohablantes",
+   "periodo_es": "CCSE: convocatorias habituales cada mes; DELE A2: varias convocatorias al año",
+   "periodo_en": "CCSE: sessions usually every month; DELE A2: several sessions a year",
+   "formato_es": "CCSE: test de preguntas sobre la Constitución y la realidad social y cultural de España (preguntas del manual oficial); DELE A2: examen de idioma de cuatro destrezas",
+   "formato_en": "CCSE: multiple-choice test on the Constitution and Spanish society and culture (questions from the official manual); DELE A2: four-skill language exam",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "psat-nmsqt",
+   "pais": "US",
+   "cat": "acceso",
+   "nombre": "PSAT/NMSQT",
+   "en": "PSAT/NMSQT",
+   "org": "College Board / National Merit Scholarship Corporation",
+   "url": "https://satsuite.collegeboard.org/psat-nmsqt",
+   "inscripcion": "https://satsuite.collegeboard.org/psat-nmsqt",
+   "nivel": "Alumnos de secundaria (normalmente 10.º-11.º grado); inscripción a través del instituto",
+   "periodo_es": "Normalmente en octubre, en fechas fijadas por cada instituto",
+   "periodo_en": "Usually in October, on dates set by each school",
+   "formato_es": "Examen digital en la app Bluebook: Lectura y Escritura y Matemáticas",
+   "formato_en": "Digital test in the Bluebook app: Reading and Writing, and Math",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ap-exams",
+   "pais": "US",
+   "cat": "acceso",
+   "nombre": "Exámenes AP (Advanced Placement)",
+   "en": "AP Exams",
+   "org": "College Board",
+   "url": "https://apstudents.collegeboard.org/",
+   "inscripcion": "https://apstudents.collegeboard.org/",
+   "nivel": "Alumnos de secundaria, normalmente tras cursar la asignatura AP; inscripción a través del centro",
+   "periodo_es": "Habitualmente durante las dos primeras semanas de mayo; inscripción en otoño",
+   "periodo_en": "Usually during the first two weeks of May; registration in the fall",
+   "formato_es": "Un examen por asignatura (unas 40); preguntas de opción múltiple y de respuesta libre; nota de 1 a 5",
+   "formato_en": "One exam per subject (about 40); multiple-choice and free-response questions; scored 1 to 5",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "clep",
+   "pais": "US",
+   "cat": "acceso",
+   "nombre": "CLEP (créditos universitarios por examen)",
+   "en": "CLEP (College-Level Examination Program)",
+   "org": "College Board",
+   "url": "https://clep.collegeboard.org/",
+   "inscripcion": "https://clep.collegeboard.org/",
+   "nivel": "Abierto a cualquier persona; cada universidad decide si concede créditos",
+   "periodo_es": "Todo el año en centros de examen o en línea con vigilancia remota",
+   "periodo_en": "Year-round at test centers or online with remote proctoring",
+   "formato_es": "34 exámenes por materia, por ordenador, mayoritariamente de opción múltiple",
+   "formato_en": "34 subject exams, computer-based, mostly multiple choice",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "hiset",
+   "pais": "US",
+   "cat": "acceso",
+   "nombre": "HiSET (equivalencia de secundaria)",
+   "en": "HiSET High School Equivalency Test",
+   "org": "PSI Services (programa HiSET)",
+   "url": "https://hiset.org/",
+   "inscripcion": "https://hiset.org/take-your-test/",
+   "nivel": "Adultos sin título de secundaria; requisitos de edad y residencia según el estado",
+   "periodo_es": "Todo el año, en centro o desde casa según el estado",
+   "periodo_en": "Year-round, at a test center or at home depending on the state",
+   "formato_es": "5 pruebas: Lengua (Lectura y Escritura), Matemáticas, Ciencias y Estudios Sociales",
+   "formato_en": "5 subtests: Language Arts (Reading and Writing), Math, Science and Social Studies",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ati-teas",
+   "pais": "US",
+   "cat": "acceso",
+   "nombre": "ATI TEAS (acceso a escuelas de enfermería)",
+   "en": "ATI TEAS (Test of Essential Academic Skills)",
+   "org": "ATI Nursing Education",
+   "url": "https://www.atitesting.com/teas",
+   "inscripcion": "https://www.atitesting.com/teas/register",
+   "nivel": "Aspirantes a programas de enfermería y ciencias de la salud que lo exijan",
+   "periodo_es": "Todo el año, en universidades, centros PSI o en línea",
+   "periodo_en": "Year-round, at colleges, PSI centers or online",
+   "formato_es": "Opción múltiple: Lectura, Matemáticas, Ciencias e Inglés y uso del lenguaje",
+   "formato_en": "Multiple choice: Reading, Math, Science, and English and Language Usage",
+   "carreras": [
+    "enfermeria"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "dat",
+   "pais": "US",
+   "cat": "acceso",
+   "nombre": "DAT (acceso a Odontología)",
+   "en": "Dental Admission Test (DAT)",
+   "org": "American Dental Association (ADA)",
+   "url": "https://www.ada.org/DAT",
+   "inscripcion": "https://www.ada.org/en/education-careers/dental-admission-test/dat-application",
+   "nivel": "Haber completado al menos un año de ciencias universitarias (biología, química general y orgánica)",
+   "periodo_es": "Todo el año en centros Prometric",
+   "periodo_en": "Year-round at Prometric test centers",
+   "formato_es": "Por ordenador: Ciencias Naturales, Habilidad Perceptiva, Comprensión Lectora y Razonamiento Cuantitativo",
+   "formato_en": "Computer-based: Survey of Natural Sciences, Perceptual Ability, Reading Comprehension and Quantitative Reasoning",
+   "carreras": [
+    "medicina"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "gre-subject",
+   "pais": "US",
+   "cat": "acceso",
+   "nombre": "GRE Subject Tests (Matemáticas, Física, Psicología)",
+   "en": "GRE Subject Tests",
+   "org": "ETS",
+   "url": "https://www.ets.org/gre/test-takers/subject-tests/about.html",
+   "inscripcion": "https://www.ets.org/gre/test-takers/subject-tests.html",
+   "nivel": "Graduados o estudiantes universitarios que solicitan posgrados que lo piden",
+   "periodo_es": "Varias ventanas al año; en años anteriores, septiembre, octubre y abril",
+   "periodo_en": "Several windows a year; in past years, September, October and April",
+   "formato_es": "Prueba por ordenador de opción múltiple sobre una disciplina: Matemáticas, Física o Psicología",
+   "formato_en": "Computer-delivered multiple-choice test in one field: Mathematics, Physics or Psychology",
+   "carreras": [
+    "psicologia"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "duolingo-english-test",
+   "pais": "US",
+   "cat": "idiomas",
+   "nombre": "Duolingo English Test",
+   "en": "Duolingo English Test",
+   "org": "Duolingo",
+   "url": "https://englishtest.duolingo.com/",
+   "inscripcion": "https://englishtest.duolingo.com/",
+   "nivel": "Abierto a cualquier persona; aceptado por muchas universidades de EE. UU.",
+   "periodo_es": "Todo el año, en línea desde casa",
+   "periodo_en": "Year-round, online from home",
+   "formato_es": "Examen adaptativo en línea de unos 60 minutos: comprensión, expresión oral y escrita",
+   "formato_en": "Adaptive online test of about 60 minutes covering reading, listening, speaking and writing",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "inbde",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "INBDE (licencia de Odontología)",
+   "en": "Integrated National Board Dental Examination (INBDE)",
+   "org": "Joint Commission on National Dental Examinations (JCNDE)",
+   "url": "https://jcnde.ada.org/inbde",
+   "inscripcion": "https://www.ada.org/en/education-careers/admission-tests-and-dental-exams",
+   "nivel": "Estudiantes o graduados de programas de Odontología acreditados",
+   "periodo_es": "Todo el año en centros Prometric",
+   "periodo_en": "Year-round at Prometric test centers",
+   "formato_es": "Examen por ordenador de opción múltiple que integra ciencias básicas y clínicas, en dos días",
+   "formato_en": "Two-day computer-based multiple-choice exam integrating biomedical and clinical sciences",
+   "carreras": [
+    "medicina"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "navle",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "NAVLE (licencia de Veterinaria)",
+   "en": "North American Veterinary Licensing Examination (NAVLE)",
+   "org": "International Council for Veterinary Assessment (ICVA)",
+   "url": "https://www.icva.net/navle",
+   "inscripcion": "https://www.icva.net/navle",
+   "nivel": "Estudiantes de último año o graduados de Veterinaria",
+   "periodo_es": "Ventanas de otoño (noviembre-diciembre) y primavera (abril), según años anteriores",
+   "periodo_en": "Fall (November-December) and spring (April) windows, based on past years",
+   "formato_es": "Examen por ordenador de opción múltiple sobre práctica clínica veterinaria",
+   "formato_en": "Computer-based multiple-choice exam on clinical veterinary practice",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "npte",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "NPTE (licencia de Fisioterapia)",
+   "en": "National Physical Therapy Examination (NPTE)",
+   "org": "Federation of State Boards of Physical Therapy (FSBPT)",
+   "url": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Physical-Therapy-Examination",
+   "inscripcion": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Exam-NPTE/Registration-Process",
+   "nivel": "Graduados de programas de Fisioterapia acreditados y aprobación del estado",
+   "periodo_es": "Varias fechas fijas al año (fisioterapeutas y asistentes)",
+   "periodo_en": "Several fixed dates per year (PT and PTA exams)",
+   "formato_es": "Examen por ordenador de opción múltiple en centros Prometric",
+   "formato_en": "Computer-based multiple-choice exam at Prometric centers",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "nbcot",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "Examen NBCOT (Terapia Ocupacional, OTR/COTA)",
+   "en": "NBCOT Certification Exam (OTR/COTA)",
+   "org": "National Board for Certification in Occupational Therapy (NBCOT)",
+   "url": "https://www.nbcot.org/",
+   "inscripcion": "https://www.nbcot.org/",
+   "nivel": "Graduados de programas de Terapia Ocupacional acreditados",
+   "periodo_es": "Todo el año en centros Prometric",
+   "periodo_en": "Year-round at Prometric test centers",
+   "formato_es": "Por ordenador: preguntas de opción múltiple y de escenarios clínicos",
+   "formato_en": "Computer-based: multiple-choice and clinical scenario items",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "aswb",
+   "pais": "US",
+   "cat": "psicologia",
+   "nombre": "Examen ASWB (licencia de Trabajo Social)",
+   "en": "ASWB Social Work Licensing Exam",
+   "org": "Association of Social Work Boards (ASWB)",
+   "url": "https://www.aswb.org/exam/",
+   "inscripcion": "https://www.aswb.org/exam/",
+   "nivel": "Título en Trabajo Social (BSW/MSW según nivel) y aprobación de la junta estatal",
+   "periodo_es": "Todo el año en centros Pearson VUE o en línea según la junta",
+   "periodo_en": "Year-round at Pearson VUE centers or online depending on the board",
+   "formato_es": "Examen por ordenador de opción múltiple; niveles Bachelors, Masters, Advanced Generalist y Clinical",
+   "formato_en": "Computer-based multiple-choice exam; Bachelors, Masters, Advanced Generalist and Clinical levels",
+   "carreras": [
+    "psicologia"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "cdr-rd",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "Examen de Dietista Registrado (RD/RDN)",
+   "en": "Registration Examination for Dietitians (RD/RDN)",
+   "org": "Commission on Dietetic Registration (CDR)",
+   "url": "https://www.cdrnet.org/RDN",
+   "inscripcion": "https://www.cdrnet.org/RDN",
+   "nivel": "Título de posgrado y programa de prácticas supervisadas acreditado por ACEND",
+   "periodo_es": "Todo el año en centros Pearson VUE tras la autorización de CDR",
+   "periodo_en": "Year-round at Pearson VUE centers after CDR authorization",
+   "formato_es": "Examen adaptativo por ordenador de opción múltiple",
+   "formato_en": "Computer-adaptive multiple-choice exam",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "nremt",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "NREMT (certificación de EMT y paramédico)",
+   "en": "National Registry EMT/Paramedic Exam (NREMT)",
+   "org": "National Registry of Emergency Medical Technicians",
+   "url": "https://www.nremt.org/",
+   "inscripcion": "https://www.nremt.org/",
+   "nivel": "Haber completado un curso de EMT o paramédico aprobado por el estado",
+   "periodo_es": "Todo el año en centros Pearson VUE (examen cognitivo)",
+   "periodo_en": "Year-round at Pearson VUE centers (cognitive exam)",
+   "formato_es": "Examen cognitivo adaptativo por ordenador más evaluación práctica de habilidades",
+   "formato_en": "Computer-adaptive cognitive exam plus a hands-on skills assessment",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ptce",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "PTCE (técnico de farmacia)",
+   "en": "Pharmacy Technician Certification Exam (PTCE)",
+   "org": "Pharmacy Technician Certification Board (PTCB)",
+   "url": "https://www.ptcb.org/",
+   "inscripcion": "https://www.ptcb.org/",
+   "nivel": "Programa de formación reconocido por PTCB o experiencia laboral equivalente",
+   "periodo_es": "Todo el año en centros Pearson VUE o en línea",
+   "periodo_en": "Year-round at Pearson VUE centers or online",
+   "formato_es": "Examen por ordenador de opción múltiple sobre medicamentos, seguridad y normativa",
+   "formato_en": "Computer-based multiple-choice exam on medications, safety and regulations",
+   "carreras": [
+    "farmacia"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "mpje",
+   "pais": "US",
+   "cat": "sanidad",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "en": "Multistate Pharmacy Jurisprudence Examination (MPJE)",
+   "org": "National Association of Boards of Pharmacy (NABP)",
+   "url": "https://nabp.pharmacy/programs/examinations/mpje/",
+   "inscripcion": "https://dashboard.nabp.pharmacy/",
+   "nivel": "Graduados de Farmacia que solicitan licencia en un estado que lo exige",
+   "periodo_es": "Todo el año en centros Pearson VUE",
+   "periodo_en": "Year-round at Pearson VUE centers",
+   "formato_es": "Examen por ordenador sobre la legislación farmacéutica federal y del estado elegido",
+   "formato_en": "Computer-based exam on federal and state-specific pharmacy law",
+   "carreras": [
+    "farmacia"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ncmhce",
+   "pais": "US",
+   "cat": "psicologia",
+   "nombre": "NCMHCE (licencia de consejero clínico en salud mental)",
+   "en": "National Clinical Mental Health Counseling Examination (NCMHCE)",
+   "org": "National Board for Certified Counselors (NBCC)",
+   "url": "https://www.nbcc.org/examinations/ncmhce",
+   "inscripcion": "https://www.nbcc.org/licensure/registration",
+   "nivel": "Máster en orientación/consejería y aprobación de la junta estatal",
+   "periodo_es": "Todo el año en centros Pearson VUE o en línea",
+   "periodo_en": "Year-round at Pearson VUE centers or online",
+   "formato_es": "Casos clínicos simulados con preguntas de opción múltiple",
+   "formato_en": "Simulated clinical cases with multiple-choice questions",
+   "carreras": [
+    "psicologia"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "bcba",
+   "pais": "US",
+   "cat": "psicologia",
+   "nombre": "Examen BCBA (analista de conducta certificado)",
+   "en": "BCBA Certification Exam",
+   "org": "Behavior Analyst Certification Board (BACB)",
+   "url": "https://www.bacb.com/bcba/",
+   "inscripcion": "https://portal.bacb.com/",
+   "nivel": "Máster, formación específica en análisis de conducta y práctica supervisada",
+   "periodo_es": "Todo el año en centros Pearson VUE tras la aprobación de BACB",
+   "periodo_en": "Year-round at Pearson VUE centers after BACB approval",
+   "formato_es": "Examen por ordenador de opción múltiple",
+   "formato_en": "Computer-based multiple-choice exam",
+   "carreras": [
+    "psicologia"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "ncarb-are",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "ARE (licencia de Arquitectura)",
+   "en": "Architect Registration Examination (ARE)",
+   "org": "National Council of Architectural Registration Boards (NCARB)",
+   "url": "https://www.ncarb.org/pass-the-are",
+   "inscripcion": "https://www.ncarb.org/",
+   "nivel": "Formación y experiencia según la junta del estado; registro en NCARB",
+   "periodo_es": "Todo el año en centros Prometric o en línea",
+   "periodo_en": "Year-round at Prometric centers or online",
+   "formato_es": "6 divisiones independientes por ordenador (opción múltiple y casos prácticos)",
+   "formato_en": "6 separate computer-based divisions (multiple choice and case studies)",
+   "carreras": [
+    "ingenieria"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "cfa",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "CFA (analista financiero)",
+   "en": "CFA Program Exams",
+   "org": "CFA Institute",
+   "url": "https://www.cfainstitute.org/programs/cfa-program",
+   "inscripcion": "https://www.cfainstitute.org/",
+   "nivel": "Título universitario (o último curso) o experiencia profesional equivalente",
+   "periodo_es": "Varias ventanas al año para cada nivel",
+   "periodo_en": "Several windows a year for each level",
+   "formato_es": "Tres niveles por ordenador: opción múltiple, casos y respuestas desarrolladas",
+   "formato_en": "Three computer-based levels: multiple choice, item sets and constructed response",
+   "carreras": [
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "pmp",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "PMP (dirección de proyectos)",
+   "en": "Project Management Professional (PMP)",
+   "org": "Project Management Institute (PMI)",
+   "url": "https://www.pmi.org/certifications/project-management-pmp",
+   "inscripcion": "https://www.pmi.org/certifications/project-management-pmp",
+   "nivel": "Experiencia en dirección de proyectos y 35 horas de formación",
+   "periodo_es": "Todo el año en centros Pearson VUE o en línea",
+   "periodo_en": "Year-round at Pearson VUE centers or online",
+   "formato_es": "Examen por ordenador con preguntas de opción múltiple y otros formatos",
+   "formato_en": "Computer-based exam with multiple-choice and other item types",
+   "carreras": [
+    "ade",
+    "ingenieria",
+    "informatica"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "cma",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "CMA (contable de gestión certificado)",
+   "en": "Certified Management Accountant (CMA)",
+   "org": "Institute of Management Accountants (IMA)",
+   "url": "https://www.imanet.org/",
+   "inscripcion": "https://www.imanet.org/",
+   "nivel": "Título universitario y experiencia profesional en contabilidad o finanzas",
+   "periodo_es": "Ventanas de examen a lo largo del año en centros Prometric",
+   "periodo_en": "Testing windows throughout the year at Prometric centers",
+   "formato_es": "Dos partes por ordenador: opción múltiple y ensayos",
+   "formato_en": "Two computer-based parts: multiple choice and essays",
+   "carreras": [
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "sie",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "SIE (fundamentos de la industria de valores)",
+   "en": "Securities Industry Essentials (SIE) Exam",
+   "org": "FINRA",
+   "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie",
+   "inscripcion": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie",
+   "practica": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie-practice-test",
+   "nivel": "Abierto a cualquier persona de 18 años o más, sin patrocinio de una empresa",
+   "periodo_es": "Todo el año en centros Prometric o en línea",
+   "periodo_en": "Year-round at Prometric centers or online",
+   "formato_es": "Examen por ordenador de opción múltiple",
+   "formato_en": "Computer-based multiple-choice exam",
+   "carreras": [
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "series-63",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "Series 63 (agente de valores estatal)",
+   "en": "Series 63 Uniform Securities Agent State Law Exam",
+   "org": "NASAA (administrado por FINRA)",
+   "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series63",
+   "inscripcion": "https://www.finra.org/registration-exams-ce/qualification-exams/series63",
+   "nivel": "Normalmente requerido por los estados para agentes de valores",
+   "periodo_es": "Todo el año en centros Prometric",
+   "periodo_en": "Year-round at Prometric centers",
+   "formato_es": "Examen por ordenador de opción múltiple sobre legislación estatal de valores",
+   "formato_en": "Computer-based multiple-choice exam on state securities law",
+   "carreras": [
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "series-65",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "Series 65 (asesor de inversiones)",
+   "en": "Series 65 Uniform Investment Adviser Law Exam",
+   "org": "NASAA (administrado por FINRA)",
+   "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series65",
+   "inscripcion": "https://www.finra.org/registration-exams-ce/qualification-exams/series65",
+   "nivel": "Sin patrocinio obligatorio; exigido por los estados a asesores de inversión",
+   "periodo_es": "Todo el año en centros Prometric",
+   "periodo_en": "Year-round at Prometric centers",
+   "formato_es": "Examen por ordenador de opción múltiple",
+   "formato_en": "Computer-based multiple-choice exam",
+   "carreras": [
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "series-66",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "Series 66 (agente y asesor combinado)",
+   "en": "Series 66 Uniform Combined State Law Exam",
+   "org": "NASAA (administrado por FINRA)",
+   "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series66",
+   "inscripcion": "https://www.finra.org/registration-exams-ce/qualification-exams/series66",
+   "nivel": "Normalmente junto con la Series 7",
+   "periodo_es": "Todo el año en centros Prometric",
+   "periodo_en": "Year-round at Prometric centers",
+   "formato_es": "Examen por ordenador de opción múltiple",
+   "formato_en": "Computer-based multiple-choice exam",
+   "carreras": [
+    "ade"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "real-estate-license",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "Examen de licencia inmobiliaria (por estado)",
+   "en": "Real Estate License Exam (state-based)",
+   "org": "Comisiones inmobiliarias estatales (ARELLO)",
+   "url": "https://www.arello.org/",
+   "inscripcion": "https://www.arello.org/",
+   "nivel": "Formación previa obligatoria según el estado y edad mínima",
+   "periodo_es": "Todo el año; cada estado fija su proveedor y calendario",
+   "periodo_en": "Year-round; each state sets its provider and schedule",
+   "formato_es": "Examen de opción múltiple con parte nacional y parte estatal",
+   "formato_en": "Multiple-choice exam with national and state portions",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "cdl",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "Licencia de conducir comercial (CDL)",
+   "en": "Commercial Driver's License (CDL) Tests",
+   "org": "Federal Motor Carrier Safety Administration (FMCSA) y agencias estatales de tráfico",
+   "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license",
+   "inscripcion": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license",
+   "nivel": "Edad mínima (21 años para transporte interestatal), permiso de aprendiz y formación inicial obligatoria",
+   "periodo_es": "Todo el año en la agencia de tráfico del estado",
+   "periodo_en": "Year-round at the state driver licensing agency",
+   "formato_es": "Examen teórico y prueba práctica de conducción e inspección del vehículo",
+   "formato_en": "Knowledge tests plus a skills test (vehicle inspection and driving)",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "faa-private-pilot",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "Examen teórico de piloto privado (FAA)",
+   "en": "FAA Private Pilot Knowledge Test",
+   "org": "Federal Aviation Administration (FAA)",
+   "url": "https://www.faa.gov/training_testing/testing",
+   "inscripcion": "https://www.faa.gov/training_testing/testing",
+   "practica": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/par_questions.pdf",
+   "nivel": "Aval de un instructor o curso de vuelo autorizado; edad mínima según normativa",
+   "periodo_es": "Todo el año en centros de examen autorizados por la FAA",
+   "periodo_en": "Year-round at FAA-approved testing centers",
+   "formato_es": "Examen por ordenador de opción múltiple, seguido de examen práctico con examinador",
+   "formato_en": "Computer-based multiple-choice test, followed by a practical test with an examiner",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "patent-bar",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "Examen de registro de patentes (Patent Bar)",
+   "en": "USPTO Registration Examination (Patent Bar)",
+   "org": "United States Patent and Trademark Office (USPTO)",
+   "url": "https://www.uspto.gov/learning-and-resources/patent-and-trademark-practitioners/becoming-patent-practitioner/registration",
+   "inscripcion": "https://www.uspto.gov/learning-and-resources/patent-and-trademark-practitioners/becoming-patent-practitioner",
+   "nivel": "Formación científica o técnica reconocida por la USPTO",
+   "periodo_es": "Todo el año en centros Prometric tras la aprobación de la solicitud",
+   "periodo_en": "Year-round at Prometric centers after application approval",
+   "formato_es": "Examen por ordenador de opción múltiple sobre legislación y procedimiento de patentes",
+   "formato_en": "Computer-based multiple-choice exam on patent law and procedure",
+   "carreras": [
+    "derecho",
+    "ingenieria"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "mpre",
+   "pais": "US",
+   "cat": "profesional",
+   "nombre": "MPRE (ética profesional para abogados)",
+   "en": "Multistate Professional Responsibility Examination (MPRE)",
+   "org": "National Conference of Bar Examiners (NCBE)",
+   "url": "https://www.ncbex.org/exams/mpre",
+   "inscripcion": "https://www.ncbex.org/exams/mpre",
+   "practica": "https://www.ncbex.org/study-aids",
+   "nivel": "Estudiantes o graduados de Derecho; exigido por casi todas las jurisdicciones",
+   "periodo_es": "Normalmente tres veces al año (marzo, agosto y noviembre, según años anteriores)",
+   "periodo_en": "Usually three times a year (March, August and November, based on past years)",
+   "formato_es": "Examen por ordenador de opción múltiple sobre ética profesional",
+   "formato_en": "Computer-based multiple-choice exam on professional responsibility",
+   "carreras": [
+    "derecho"
+   ],
+   "enlace_revisar": false
+  },
+  {
+   "id": "usps-vea",
+   "pais": "US",
+   "cat": "oposiciones",
+   "nombre": "Examen de acceso a Correos de EE. UU. (USPS)",
+   "en": "USPS Virtual Entry Assessment (474-477)",
+   "org": "United States Postal Service (USPS)",
+   "url": "https://about.usps.com/careers/how-to-apply/exams.htm",
+   "inscripcion": "https://about.usps.com/careers/how-to-apply/exams.htm",
+   "nivel": "Solicitar una vacante de USPS; el examen se envía tras la solicitud",
+   "periodo_es": "Todo el año, vinculado a cada oferta de empleo",
+   "periodo_en": "Year-round, tied to each job posting",
+   "formato_es": "Evaluación en línea sin vigilancia: comportamiento laboral, escenarios y atención al detalle",
+   "formato_en": "Unproctored online assessment: work scenarios, tell-us-your-story and checking",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "asvab",
+   "pais": "US",
+   "cat": "oposiciones",
+   "nombre": "ASVAB (acceso a las Fuerzas Armadas)",
+   "en": "Armed Services Vocational Aptitude Battery (ASVAB)",
+   "org": "U.S. Department of Defense",
+   "url": "https://www.officialasvab.com/",
+   "inscripcion": "https://www.officialasvab.com/recruiters/cat-asvab/",
+   "practica": "https://www.officialasvab.com/applicants/sample-questions/",
+   "nivel": "Aspirantes al ejército; se realiza a través de un reclutador",
+   "periodo_es": "Todo el año en centros MEPS o puntos de examen militares",
+   "periodo_en": "Year-round at MEPS or military testing sites",
+   "formato_es": "Batería por ordenador (CAT-ASVAB) de varias pruebas de aptitud",
+   "formato_en": "Computer-adaptive battery (CAT-ASVAB) of several aptitude subtests",
+   "carreras": [],
+   "enlace_revisar": false
+  },
+  {
+   "id": "fsot",
+   "pais": "US",
+   "cat": "oposiciones",
+   "nombre": "Examen de Funcionario del Servicio Exterior (FSOT)",
+   "en": "Foreign Service Officer Test (FSOT)",
+   "org": "U.S. Department of State",
+   "url": "https://careers.state.gov/work/foreign-service-officer",
+   "inscripcion": "https://www.pearsonvue.com/us/en/fsot.html",
+   "nivel": "Ciudadanía estadounidense y requisitos de edad del Departamento de Estado",
+   "periodo_es": "Varias ventanas al año; el examen se renovó en 2026",
+   "periodo_en": "Several windows a year; the test was redesigned in 2026",
+   "formato_es": "Examen por ordenador en centros Pearson VUE, seguido de otras fases de selección",
+   "formato_en": "Computer-based test at Pearson VUE centers, followed by further selection steps",
+   "carreras": [],
    "enlace_revisar": false
   }
  ],
@@ -880,6 +2272,222 @@
    "area": "profesional",
    "ruta_es": "Grado, FP de Grado Superior o certificaciones profesionales (Google, Microsoft, AWS, Cisco) que suman rápido al currículum.",
    "ruta_en": "Degree, vocational training or professional certificates (Google, Microsoft, AWS, Cisco) that boost a CV fast."
+  },
+  {
+   "id": "odontologia",
+   "es": "Odontología",
+   "en": "Dentistry",
+   "area": "sanidad",
+   "ruta_es": "España: Grado en Odontología (5 años) y colegiación en el Colegio de Dentistas para ejercer. EE. UU.: grado universitario previo (4 años) + DDS/DMD (4 años, tras el examen DAT), examen INBDE, examen clínico y licencia del estado.",
+   "ruta_en": "Spain: Bachelor's in Dentistry (5 years) plus registration with the Dental Association to practise. US: bachelor's (4 years) + DDS/DMD (4 years, after the DAT), INBDE exam, clinical exam and state licence."
+  },
+  {
+   "id": "fisioterapia",
+   "es": "Fisioterapia",
+   "en": "Physical Therapy",
+   "area": "sanidad",
+   "ruta_es": "España: Grado en Fisioterapia (4 años) y colegiación obligatoria. EE. UU.: grado universitario + Doctor of Physical Therapy (DPT, unos 3 años), examen NPTE y licencia del estado.",
+   "ruta_en": "Spain: Bachelor's in Physiotherapy (4 years) and mandatory registration with the professional college. US: bachelor's + Doctor of Physical Therapy (DPT, about 3 years), NPTE exam and state licence."
+  },
+  {
+   "id": "veterinaria",
+   "es": "Veterinaria",
+   "en": "Veterinary Medicine",
+   "area": "sanidad",
+   "ruta_es": "España: Grado en Veterinaria (5 años) y colegiación en el Colegio de Veterinarios. EE. UU.: grado universitario + Doctor of Veterinary Medicine (DVM, 4 años), examen NAVLE y licencia del estado.",
+   "ruta_en": "Spain: Bachelor's in Veterinary Medicine (5 years) and registration with the Veterinary College. US: bachelor's + Doctor of Veterinary Medicine (DVM, 4 years), NAVLE exam and state licence."
+  },
+  {
+   "id": "nutricion-dietetica",
+   "es": "Nutrición Humana y Dietética",
+   "en": "Nutrition and Dietetics",
+   "area": "sanidad",
+   "ruta_es": "España: Grado en Nutrición Humana y Dietética (4 años); colegiación según comunidad autónoma. EE. UU.: programa acreditado por ACEND con prácticas supervisadas, máster (obligatorio desde 2024) y examen de la CDR para ser RDN, más licencia en muchos estados.",
+   "ruta_en": "Spain: Bachelor's in Human Nutrition and Dietetics (4 years); professional registration depends on the region. US: ACEND-accredited programme with supervised practice, master's degree (required since 2024) and the CDR exam to become an RDN, plus a licence in many states."
+  },
+  {
+   "id": "terapia-ocupacional",
+   "es": "Terapia Ocupacional",
+   "en": "Occupational Therapy",
+   "area": "sanidad",
+   "ruta_es": "España: Grado en Terapia Ocupacional (4 años) y colegiación. EE. UU.: grado universitario + máster (MOT/MSOT) o doctorado (OTD) acreditado por ACOTE, examen NBCOT y licencia del estado.",
+   "ruta_en": "Spain: Bachelor's in Occupational Therapy (4 years) and professional registration. US: bachelor's + ACOTE-accredited master's (MOT/MSOT) or doctorate (OTD), NBCOT exam and state licence."
+  },
+  {
+   "id": "logopedia",
+   "es": "Logopedia",
+   "en": "Speech-Language Pathology",
+   "area": "sanidad",
+   "ruta_es": "España: Grado en Logopedia (4 años) y colegiación. EE. UU.: grado universitario + máster en Speech-Language Pathology (unos 2 años), examen Praxis de SLP, año clínico (CCC-SLP de ASHA) y licencia del estado.",
+   "ruta_en": "Spain: Bachelor's in Speech Therapy (4 years) and professional registration. US: bachelor's + master's in Speech-Language Pathology (about 2 years), Praxis SLP exam, clinical fellowship (ASHA CCC-SLP) and state licence."
+  },
+  {
+   "id": "trabajo-social",
+   "es": "Trabajo Social",
+   "en": "Social Work",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Trabajo Social (4 años) y colegiación obligatoria para ejercer. EE. UU.: BSW (4 años) y/o MSW (1-2 años), exámenes ASWB y licencia del estado (LSW, LMSW, LCSW).",
+   "ruta_en": "Spain: Bachelor's in Social Work (4 years) and mandatory professional registration. US: BSW (4 years) and/or MSW (1-2 years), ASWB exams and state licence (LSW, LMSW, LCSW)."
+  },
+  {
+   "id": "criminologia",
+   "es": "Criminología",
+   "en": "Criminology",
+   "area": "oposiciones",
+   "ruta_es": "España: Grado en Criminología (4 años); útil para oposiciones a Policía Nacional, Guardia Civil y policías autonómicas o locales. EE. UU.: Bachelor's en Criminology o Criminal Justice (4 años); para ser policía, academia y certificación POST del estado.",
+   "ruta_en": "Spain: Bachelor's in Criminology (4 years); useful for National Police, Guardia Civil and regional or local police exams. US: bachelor's in Criminology or Criminal Justice (4 years); police work requires academy training and state POST certification."
+  },
+  {
+   "id": "arquitectura",
+   "es": "Arquitectura",
+   "en": "Architecture",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Fundamentos de la Arquitectura (5 años) + Máster en Arquitectura habilitante para ejercer como arquitecto, y colegiación. EE. UU.: B.Arch o M.Arch acreditado por NAAB, prácticas AXP y examen ARE de NCARB para la licencia del estado.",
+   "ruta_en": "Spain: Bachelor's in Fundamentals of Architecture (5 years) + qualifying Master's in Architecture to practise, plus registration. US: NAAB-accredited B.Arch or M.Arch, AXP experience and the NCARB ARE exam for a state licence."
+  },
+  {
+   "id": "periodismo",
+   "es": "Periodismo",
+   "en": "Journalism",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Periodismo (4 años); no hace falta colegiación. EE. UU.: Bachelor's en Journalism o Communications (4 años); sin licencia, cuentan las prácticas y el portafolio.",
+   "ruta_en": "Spain: Bachelor's in Journalism (4 years); no registration required. US: bachelor's in Journalism or Communications (4 years); no licence, internships and portfolio matter."
+  },
+  {
+   "id": "economia",
+   "es": "Economía",
+   "en": "Economics",
+   "area": "ade",
+   "ruta_es": "España: Grado en Economía (4 años); colegiación voluntaria en el Colegio de Economistas. EE. UU.: Bachelor's en Economics (4 años); para análisis financiero, certificaciones como CFA.",
+   "ruta_en": "Spain: Bachelor's in Economics (4 years); voluntary membership of the Economists' College. US: bachelor's in Economics (4 years); for financial analysis, credentials such as the CFA."
+  },
+  {
+   "id": "marketing",
+   "es": "Marketing e Investigación de Mercados",
+   "en": "Marketing",
+   "area": "ade",
+   "ruta_es": "España: Grado en Marketing (4 años) o ADE con mención; sin colegiación. EE. UU.: Bachelor's en Marketing o Business (4 años); certificaciones de Google, HubSpot o Meta ayudan en el CV.",
+   "ruta_en": "Spain: Bachelor's in Marketing (4 years) or Business with a marketing track; no registration. US: bachelor's in Marketing or Business (4 years); Google, HubSpot or Meta certificates help the CV."
+  },
+  {
+   "id": "biologia",
+   "es": "Biología",
+   "en": "Biology",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Biología (4 años); para trabajar en hospitales, examen BIR; docencia con Máster de Profesorado. EE. UU.: Bachelor's en Biology (4 años); base habitual para medicina (MCAT), investigación o docencia (Praxis).",
+   "ruta_en": "Spain: Bachelor's in Biology (4 years); hospital specialisation via the BIR exam; teaching requires the Teacher Training Master's. US: bachelor's in Biology (4 years); common route to medicine (MCAT), research or teaching (Praxis)."
+  },
+  {
+   "id": "biotecnologia",
+   "es": "Biotecnología",
+   "en": "Biotechnology",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Biotecnología (4 años); salidas en laboratorio, industria e I+D, con máster opcional. EE. UU.: Bachelor's en Biotechnology o Molecular Biology (4 años); sin licencia, cuentan prácticas de laboratorio.",
+   "ruta_en": "Spain: Bachelor's in Biotechnology (4 years); lab, industry and R&D careers, optional master's. US: bachelor's in Biotechnology or Molecular Biology (4 years); no licence, lab experience matters."
+  },
+  {
+   "id": "ingenieria-industrial",
+   "es": "Ingeniería Industrial",
+   "en": "Industrial / Mechanical Engineering",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Ingeniería en Tecnologías Industriales (4 años, ingeniero técnico) + Máster en Ingeniería Industrial habilitante para ser Ingeniero Industrial. EE. UU.: Bachelor's acreditado por ABET (4 años), examen FE, experiencia y examen PE de NCEES para la licencia.",
+   "ruta_en": "Spain: Bachelor's in Industrial Technologies Engineering (4 years) + qualifying Master's in Industrial Engineering. US: ABET-accredited bachelor's (4 years), FE exam, work experience and the NCEES PE exam for a licence."
+  },
+  {
+   "id": "ingenieria-civil",
+   "es": "Ingeniería Civil",
+   "en": "Civil Engineering",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Ingeniería Civil (4 años, Ingeniero Técnico de Obras Públicas) + Máster habilitante de Ingeniero de Caminos, Canales y Puertos. EE. UU.: Bachelor's acreditado por ABET, examen FE, experiencia y examen PE para la licencia.",
+   "ruta_en": "Spain: Bachelor's in Civil Engineering (4 years, Technical Public Works Engineer) + qualifying Master's in Civil Engineering (Caminos, Canales y Puertos). US: ABET-accredited bachelor's, FE exam, experience and PE exam for a licence."
+  },
+  {
+   "id": "ciencia-de-datos",
+   "es": "Ciencia de Datos",
+   "en": "Data Science",
+   "area": "informatica",
+   "ruta_es": "España: Grado en Ciencia e Ingeniería de Datos (4 años) o Matemáticas/Informática + máster; sin colegiación. EE. UU.: Bachelor's en Data Science, Statistics o Computer Science (4 años); sin licencia, cuentan proyectos y certificados.",
+   "ruta_en": "Spain: Bachelor's in Data Science and Engineering (4 years) or Maths/CS + master's; no registration. US: bachelor's in Data Science, Statistics or Computer Science (4 years); no licence, projects and certificates matter."
+  },
+  {
+   "id": "educacion-infantil",
+   "es": "Maestro en Educación Infantil",
+   "en": "Early Childhood Education",
+   "area": "oposiciones",
+   "ruta_es": "España: Grado en Educación Infantil (4 años); en la pública, oposiciones al Cuerpo de Maestros. EE. UU.: Bachelor's en Early Childhood Education (4 años), exámenes Praxis u otros del estado y certificación docente estatal.",
+   "ruta_en": "Spain: Bachelor's in Early Childhood Education (4 years); public schools require the teacher civil-service exams. US: bachelor's in Early Childhood Education (4 years), Praxis or state exams and state teaching certification."
+  },
+  {
+   "id": "educacion-social",
+   "es": "Educación Social",
+   "en": "Social Education",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Educación Social (4 años); colegiación en el Colegio de Educadoras y Educadores Sociales de cada comunidad. EE. UU.: no hay título igual; rutas cercanas son Human Services, Social Work (BSW) o Youth Work.",
+   "ruta_en": "Spain: Bachelor's in Social Education (4 years); registration with the regional college of social educators. US: no exact equivalent; similar routes are Human Services, Social Work (BSW) or Youth Work."
+  },
+  {
+   "id": "turismo",
+   "es": "Turismo",
+   "en": "Tourism and Hospitality",
+   "area": "ade",
+   "ruta_es": "España: Grado en Turismo (4 años); idiomas muy valorados. EE. UU.: Bachelor's en Hospitality and Tourism Management (4 años); sin licencia.",
+   "ruta_en": "Spain: Bachelor's in Tourism (4 years); languages highly valued. US: bachelor's in Hospitality and Tourism Management (4 years); no licence."
+  },
+  {
+   "id": "relaciones-internacionales",
+   "es": "Relaciones Internacionales",
+   "en": "International Relations",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Relaciones Internacionales (4 años); para diplomático, oposición a la Carrera Diplomática. EE. UU.: Bachelor's en International Relations (4 años); para el Servicio Exterior, examen FSOT del Departamento de Estado.",
+   "ruta_en": "Spain: Bachelor's in International Relations (4 years); diplomats sit the Diplomatic Career civil-service exam. US: bachelor's in International Relations (4 years); Foreign Service requires the State Department's FSOT."
+  },
+  {
+   "id": "bellas-artes-diseno",
+   "es": "Bellas Artes y Diseño",
+   "en": "Fine Arts and Design",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Bellas Artes o Diseño (4 años) o Enseñanzas Artísticas Superiores de Diseño (4 años, con prueba de acceso específica). EE. UU.: BFA en Fine Arts o Design (4 años); se entra con portafolio.",
+   "ruta_en": "Spain: Bachelor's in Fine Arts or Design (4 years) or Higher Artistic Studies in Design (4 years, with a specific entrance test). US: BFA in Fine Arts or Design (4 years); admission by portfolio."
+  },
+  {
+   "id": "quimica",
+   "es": "Química",
+   "en": "Chemistry",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Química (4 años); en hospitales, examen QIR; colegiación en el Colegio de Químicos. EE. UU.: Bachelor's en Chemistry (4 años, mejor si está aprobado por la ACS); sin licencia general.",
+   "ruta_en": "Spain: Bachelor's in Chemistry (4 years); hospital specialisation via the QIR exam; registration with the College of Chemists. US: bachelor's in Chemistry (4 years, ideally ACS-approved); no general licence."
+  },
+  {
+   "id": "matematicas",
+   "es": "Matemáticas",
+   "en": "Mathematics",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Matemáticas (4 años); docencia con Máster de Profesorado; actuario con máster específico. EE. UU.: Bachelor's en Mathematics (4 años); actuario con exámenes de la SOA o CAS; docencia con Praxis.",
+   "ruta_en": "Spain: Bachelor's in Mathematics (4 years); teaching requires the Teacher Training Master's; actuaries need a specific master's. US: bachelor's in Mathematics (4 years); actuaries pass SOA or CAS exams; teaching via Praxis."
+  },
+  {
+   "id": "fisica",
+   "es": "Física",
+   "en": "Physics",
+   "area": "profesional",
+   "ruta_es": "España: Grado en Física (4 años); en hospitales, examen RFIR (Radiofísica Hospitalaria). EE. UU.: Bachelor's en Physics (4 años); física médica con máster CAMPEP y certificación ABR.",
+   "ruta_en": "Spain: Bachelor's in Physics (4 years); hospital medical physics via the RFIR exam. US: bachelor's in Physics (4 years); medical physics via a CAMPEP master's and ABR certification."
+  },
+  {
+   "id": "tcae-fp",
+   "es": "Técnico en Cuidados Auxiliares de Enfermería (FP Grado Medio)",
+   "en": "Nursing Assistant (Vocational)",
+   "area": "sanidad",
+   "ruta_es": "España: ciclo de FP de Grado Medio con prácticas en centros sanitarios; acceso con la ESO o prueba de acceso. EE. UU.: programa de Certified Nursing Assistant (CNA) aprobado por el estado y examen de competencia del estado.",
+   "ruta_en": "Spain: intermediate vocational programme (FP Grado Medio) with placements in health centres; entry with ESO or an access test. US: state-approved Certified Nursing Assistant (CNA) programme and state competency exam."
+  },
+  {
+   "id": "tseducacion-infantil-fp",
+   "es": "Técnico Superior en Educación Infantil (FP Grado Superior)",
+   "en": "Early Childhood Education Technician (Vocational)",
+   "area": "profesional",
+   "ruta_es": "España: ciclo de FP de Grado Superior (2 cursos) para trabajar en escuelas infantiles de 0 a 3 años; acceso con Bachillerato, Grado Medio o prueba. EE. UU.: credencial CDA (Child Development Associate) o Associate degree en Early Childhood Education.",
+   "ruta_en": "Spain: higher vocational programme (FP Grado Superior, 2 years) to work in nurseries for ages 0-3; entry with Bachillerato, an intermediate FP or a test. US: CDA (Child Development Associate) credential or an associate degree in Early Childhood Education."
   }
  ],
  "cursos": [
@@ -1112,6 +2720,799 @@
    "cert": true,
    "es": "Curso oficial de español en línea.",
    "en": "Official online Spanish course."
+  },
+  {
+   "n": "Google – Cursos y herramientas gratis",
+   "url": "https://grow.google/intl/es/courses-and-tools/",
+   "gratis": "si",
+   "area": "todas",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Cursos gratis de Google sobre marketing digital, IA y productividad.",
+   "en": "Free Google courses on digital marketing, AI and productivity."
+  },
+  {
+   "n": "IBM SkillsBuild",
+   "url": "https://skillsbuild.org/",
+   "gratis": "si",
+   "area": "informatica",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Cursos gratis de IA, datos y ciberseguridad con insignias de IBM.",
+   "en": "Free AI, data and cybersecurity courses with IBM badges."
+  },
+  {
+   "n": "HubSpot Academy",
+   "url": "https://academy.hubspot.com/",
+   "gratis": "si",
+   "area": "ade",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Certificaciones gratis de marketing, ventas y atención al cliente.",
+   "en": "Free marketing, sales and customer service certifications."
+  },
+  {
+   "n": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn",
+   "gratis": "si",
+   "area": "informatica",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Microcursos gratis de Python, SQL y machine learning con certificado.",
+   "en": "Free micro-courses on Python, SQL and machine learning with certificates."
+  },
+  {
+   "n": "Elements of AI (Universidad de Helsinki)",
+   "url": "https://www.elementsofai.com/",
+   "gratis": "si",
+   "area": "informatica",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Curso gratis de introducción a la inteligencia artificial.",
+   "en": "Free introductory course on artificial intelligence."
+  },
+  {
+   "n": "Stanford Online – Free courses",
+   "url": "https://online.stanford.edu/free-courses",
+   "gratis": "si",
+   "area": "todas",
+   "idioma": "EN",
+   "cert": false,
+   "es": "Cursos gratis de la Universidad de Stanford.",
+   "en": "Free courses from Stanford University."
+  },
+  {
+   "n": "Open Yale Courses",
+   "url": "https://oyc.yale.edu/",
+   "gratis": "si",
+   "area": "todas",
+   "idioma": "EN",
+   "cert": false,
+   "es": "Clases completas gratis de Yale grabadas en vídeo.",
+   "en": "Free full video lectures from Yale."
+  },
+  {
+   "n": "The Odin Project",
+   "url": "https://www.theodinproject.com/",
+   "gratis": "si",
+   "area": "informatica",
+   "idioma": "EN",
+   "cert": false,
+   "es": "Ruta gratis y completa para aprender desarrollo web.",
+   "en": "Free, complete curriculum to learn web development."
+  },
+  {
+   "n": "OpenStax (Rice University)",
+   "url": "https://openstax.org/",
+   "gratis": "si",
+   "area": "acceso",
+   "idioma": "EN",
+   "cert": false,
+   "es": "Libros de texto universitarios gratis y revisados.",
+   "en": "Free, peer-reviewed college textbooks."
+  },
+  {
+   "n": "Fundación Telefónica – Conecta Empleo",
+   "url": "https://conectaempleo-formacion.fundaciontelefonica.com/",
+   "gratis": "si",
+   "area": "informatica",
+   "idioma": "ES",
+   "cert": true,
+   "es": "Cursos online gratis de perfiles digitales con certificado.",
+   "en": "Free online courses for digital jobs with certificate."
+  },
+  {
+   "n": "SEPE – Servicio Público de Empleo Estatal",
+   "url": "https://www.sepe.es/",
+   "gratis": "si",
+   "area": "todas",
+   "idioma": "ES",
+   "cert": true,
+   "es": "Formación para el empleo gratuita para personas desempleadas y ocupadas.",
+   "en": "Free job training for unemployed and employed people in Spain."
+  },
+  {
+   "n": "INCIBE – Instituto Nacional de Ciberseguridad",
+   "url": "https://www.incibe.es/",
+   "gratis": "si",
+   "area": "informatica",
+   "idioma": "ES",
+   "cert": true,
+   "es": "Cursos y MOOC gratis de ciberseguridad.",
+   "en": "Free cybersecurity courses and MOOCs."
+  },
+  {
+   "n": "AbiertaUGR – MOOC de la Universidad de Granada",
+   "url": "https://www.ugr.es/info/perfiles/estudiantes/oferta-formativa/abiertaugr",
+   "gratis": "si",
+   "area": "todas",
+   "idioma": "ES",
+   "cert": true,
+   "es": "Cursos MOOC gratis de la Universidad de Granada.",
+   "en": "Free MOOCs from the University of Granada."
+  },
+  {
+   "n": "UPC – Cursos MOOC",
+   "url": "https://www.upc.edu/es/otra-oferta-formativa/mooc",
+   "gratis": "si",
+   "area": "informatica",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "MOOC gratis de la Universitat Politècnica de Catalunya.",
+   "en": "Free MOOCs from the Polytechnic University of Catalonia."
+  },
+  {
+   "n": "CDC TRAIN",
+   "url": "https://www.train.org/cdctrain/",
+   "gratis": "si",
+   "area": "sanidad",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Formación gratis de salud pública de los CDC de EE. UU.",
+   "en": "Free public-health training from the US CDC."
+  },
+  {
+   "n": "Goethe-Institut – Deutsch für dich",
+   "url": "https://www.goethe.de/prj/dfd/en/home.cfm",
+   "gratis": "si",
+   "area": "idiomas",
+   "idioma": "ES/EN",
+   "cert": false,
+   "es": "Comunidad gratis del Goethe-Institut para practicar alemán.",
+   "en": "Goethe-Institut's free community to practise German."
+  },
+  {
+   "n": "TV5MONDE – Apprendre le français",
+   "url": "https://apprendre.tv5monde.com/",
+   "gratis": "si",
+   "area": "idiomas",
+   "idioma": "ES/EN",
+   "cert": false,
+   "es": "Ejercicios gratis de francés con vídeos de TV5MONDE.",
+   "en": "Free French exercises with TV5MONDE videos."
+  },
+  {
+   "n": "Google Career Certificates",
+   "url": "https://grow.google/certificates/",
+   "gratis": "mixto",
+   "area": "informatica",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Certificados profesionales de Google en datos, TI, UX y más.",
+   "en": "Google professional certificates in data, IT, UX and more."
+  },
+  {
+   "n": "Meta Blueprint",
+   "url": "https://www.facebook.com/business/learn",
+   "gratis": "mixto",
+   "area": "ade",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Cursos gratis de publicidad en Facebook e Instagram; examen de certificación de pago.",
+   "en": "Free Facebook and Instagram ads courses; paid certification exams."
+  },
+  {
+   "n": "Salesforce Trailhead",
+   "url": "https://trailhead.salesforce.com/",
+   "gratis": "mixto",
+   "area": "informatica",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Aprendizaje gratis con insignias; certificaciones oficiales de pago.",
+   "en": "Free learning with badges; paid official certifications."
+  },
+  {
+   "n": "Alison",
+   "url": "https://alison.com/",
+   "gratis": "mixto",
+   "area": "todas",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Cursos gratis; el certificado se paga aparte.",
+   "en": "Free courses; certificates are paid separately."
+  },
+  {
+   "n": "FutureLearn",
+   "url": "https://www.futurelearn.com/",
+   "gratis": "mixto",
+   "area": "todas",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Cursos de universidades con acceso limitado gratis y certificados de pago.",
+   "en": "University courses with limited free access and paid certificates."
+  },
+  {
+   "n": "Duolingo",
+   "url": "https://www.duolingo.com/",
+   "gratis": "mixto",
+   "area": "idiomas",
+   "idioma": "ES/EN",
+   "cert": false,
+   "es": "App de idiomas gratis con plan de pago opcional.",
+   "en": "Free language app with an optional paid plan."
+  },
+  {
+   "n": "Codecademy",
+   "url": "https://www.codecademy.com/",
+   "gratis": "mixto",
+   "area": "informatica",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Aprende a programar con cursos básicos gratis y plan Pro de pago.",
+   "en": "Learn to code with free basics and a paid Pro plan."
+  },
+  {
+   "n": "DataCamp",
+   "url": "https://www.datacamp.com/",
+   "gratis": "mixto",
+   "area": "informatica",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Cursos de datos y Python; primeros capítulos gratis.",
+   "en": "Data and Python courses; first chapters free."
+  },
+  {
+   "n": "The Science of Well-Being (Yale, Coursera)",
+   "url": "https://www.coursera.org/learn/the-science-of-well-being",
+   "gratis": "mixto",
+   "area": "psicologia",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Curso de Yale sobre felicidad y bienestar; gratis en modo oyente.",
+   "en": "Yale course on happiness and well-being; free to audit."
+  },
+  {
+   "n": "Introduction to Psychology (Yale, Coursera)",
+   "url": "https://www.coursera.org/learn/introduction-psychology",
+   "gratis": "mixto",
+   "area": "psicologia",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Introducción a la psicología de Yale; gratis en modo oyente.",
+   "en": "Yale's introduction to psychology; free to audit."
+  },
+  {
+   "n": "Psychological First Aid (Johns Hopkins, Coursera)",
+   "url": "https://www.coursera.org/learn/psychological-first-aid",
+   "gratis": "mixto",
+   "area": "psicologia",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Primeros auxilios psicológicos de Johns Hopkins; gratis en modo oyente.",
+   "en": "Johns Hopkins psychological first aid; free to audit."
+  },
+  {
+   "n": "Mental Health First Aid (EE. UU.)",
+   "url": "https://www.mentalhealthfirstaid.org/",
+   "gratis": "pago",
+   "area": "psicologia",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Curso certificado de primeros auxilios en salud mental.",
+   "en": "Certified mental health first aid course."
+  },
+  {
+   "n": "QPR Institute – Prevención del suicidio",
+   "url": "https://www.qprinstitute.com/",
+   "gratis": "pago",
+   "area": "psicologia",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Formación QPR para detectar riesgo de suicidio y derivar ayuda.",
+   "en": "QPR gatekeeper training to spot suicide risk and refer for help."
+  },
+  {
+   "n": "American Red Cross – Take a Class",
+   "url": "https://www.redcross.org/take-a-class",
+   "gratis": "pago",
+   "area": "sanidad",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Cursos certificados de primeros auxilios, RCP y desfibrilador.",
+   "en": "Certified first aid, CPR and AED classes."
+  },
+  {
+   "n": "American Heart Association – CPR & ECC",
+   "url": "https://cpr.heart.org/",
+   "gratis": "pago",
+   "area": "sanidad",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Cursos oficiales de RCP: BLS, ACLS y PALS.",
+   "en": "Official CPR courses: BLS, ACLS and PALS."
+  },
+  {
+   "n": "Instituto Cervantes – Exámenes DELE y SIELE",
+   "url": "https://examenes.cervantes.es/",
+   "gratis": "pago",
+   "area": "idiomas",
+   "idioma": "ES/EN",
+   "cert": true,
+   "es": "Diplomas oficiales de español como lengua extranjera.",
+   "en": "Official diplomas of Spanish as a foreign language."
+  },
+  {
+   "n": "Babbel",
+   "url": "https://www.babbel.com/",
+   "gratis": "pago",
+   "area": "idiomas",
+   "idioma": "ES/EN",
+   "cert": false,
+   "es": "App de idiomas por suscripción con lecciones cortas.",
+   "en": "Subscription language app with short lessons."
+  },
+  {
+   "n": "The Open University",
+   "url": "https://www.open.ac.uk/",
+   "gratis": "pago",
+   "area": "todas",
+   "idioma": "EN",
+   "cert": true,
+   "es": "Universidad británica a distancia con títulos y cursos cortos.",
+   "en": "UK distance university with degrees and short courses."
+  }
+ ],
+ "universidades": [
+  {
+   "id": "qedu",
+   "pais": "ES",
+   "tipo": "buscador",
+   "n": "QEDU – Qué estudiar y dónde en la universidad",
+   "es": "Buscador oficial del Ministerio de grados y másteres con datos de empleo y notas.",
+   "en": "Ministry's official search engine for degrees and master's with job and admission data.",
+   "url": "https://www.ciencia.gob.es/qedu.html"
+  },
+  {
+   "id": "ruct",
+   "pais": "ES",
+   "tipo": "buscador",
+   "n": "RUCT – Registro de Universidades, Centros y Títulos",
+   "es": "Registro oficial para comprobar que un título universitario es oficial en España.",
+   "en": "Official registry to check that a university degree is officially recognised in Spain.",
+   "url": "https://www.ciencia.gob.es/Universidades/RUCT.html"
+  },
+  {
+   "id": "pau-moncloa",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "PAU – Prueba de Acceso a la Universidad (Gobierno de España)",
+   "es": "Explicación oficial del Gobierno sobre la PAU y sus novedades.",
+   "en": "Government's official explainer of Spain's university entrance exam (PAU).",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/educacion-fp-deportes/paginas/2024/pau-prueba-acceso-universidad.aspx"
+  },
+  {
+   "id": "preinscripcion-madrid",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "Comunidad de Madrid – Preinscripción universitaria",
+   "es": "Solicitud única de plaza en las universidades públicas madrileñas.",
+   "en": "Single application for a place at Madrid's public universities.",
+   "url": "https://www.comunidad.madrid/educacion/solicitud-plaza-universitaria-preinscripcion"
+  },
+  {
+   "id": "accesuniversitat",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "Accesuniversitat (Generalitat de Catalunya)",
+   "es": "Portal oficial de PAU y preinscripción universitaria en Cataluña.",
+   "en": "Official portal for entrance exams and pre-registration in Catalonia.",
+   "url": "https://accesuniversitat.gencat.cat/"
+  },
+  {
+   "id": "distrito-unico-andaluz",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "Distrito Único Andaluz (Junta de Andalucía)",
+   "es": "Preinscripción conjunta en las universidades públicas andaluzas.",
+   "en": "Joint pre-registration for Andalusia's public universities.",
+   "url": "https://lajunta.es/portaldua"
+  },
+  {
+   "id": "preinscripcion-valencia",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "Preinscripción universitaria – Comunitat Valenciana (Universitat de València)",
+   "es": "Información oficial de la preinscripción común del sistema universitario valenciano.",
+   "en": "Official info on the common pre-registration of Valencian public universities.",
+   "url": "https://www.uv.es/uvweb/delegacion-incorporacion-UV/es/admision-grados/preinscripcion/introduccion-1285870581745.html"
+  },
+  {
+   "id": "ciug",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "CiUG – Comisión Interuniversitaria de Galicia",
+   "es": "PAU y preinscripción en las universidades públicas gallegas.",
+   "en": "Entrance exam and pre-registration for Galicia's public universities.",
+   "url": "https://www.ciug.gal/"
+  },
+  {
+   "id": "ehu-acceso",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "UPV/EHU – Preinscripción y admisión (País Vasco)",
+   "es": "Preinscripción oficial en los grados de la universidad pública vasca.",
+   "en": "Official pre-registration for degrees at the Basque public university.",
+   "url": "https://www.ehu.eus/es/web/graduak/preinscripcion-y-admision/preinscripcion"
+  },
+  {
+   "id": "jcyl-universidad",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "Junta de Castilla y León – Universidades",
+   "es": "Portal oficial de PAU y preinscripción en Castilla y León.",
+   "en": "Official portal for entrance exams and pre-registration in Castilla y León.",
+   "url": "https://www.educa.jcyl.es/universidad/es"
+  },
+  {
+   "id": "ull-admision",
+   "pais": "ES",
+   "tipo": "portal",
+   "n": "Universidad de La Laguna – Admisión y becas (Canarias)",
+   "es": "Preinscripción y admisión oficial en grados de la ULL.",
+   "en": "Official pre-registration and admission for ULL degrees in the Canary Islands.",
+   "url": "https://www.ull.es/admision-becas/"
+  },
+  {
+   "id": "becas-mec",
+   "pais": "ES",
+   "tipo": "ayudas",
+   "n": "Becas del Ministerio de Educación (Beca general)",
+   "es": "Ficha oficial de la beca general para estudios postobligatorios.",
+   "en": "Official page of Spain's general grant for post-compulsory studies.",
+   "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/general/05/050130/ficha/050130-2026.html"
+  },
+  {
+   "id": "uned",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "UNED – Universidad Nacional de Educación a Distancia",
+   "es": "Universidad pública a distancia: grados, acceso para mayores de 25 y más.",
+   "en": "Spain's public distance university: degrees, over-25 access and more.",
+   "url": "https://www.uned.es/"
+  },
+  {
+   "id": "ucm",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad Complutense de Madrid",
+   "es": "Universidad pública en Madrid: grados, admisión y becas.",
+   "en": "Public university in Madrid: degrees, admission and grants.",
+   "url": "https://www.ucm.es/"
+  },
+  {
+   "id": "ub",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universitat de Barcelona",
+   "es": "Universidad pública en Barcelona: grados, admisión y becas.",
+   "en": "Public university in Barcelona: degrees, admission and grants.",
+   "url": "https://www.ub.edu/"
+  },
+  {
+   "id": "uam",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad Autónoma de Madrid",
+   "es": "Universidad pública en Madrid: grados, admisión y becas.",
+   "en": "Public university in Madrid: degrees, admission and grants.",
+   "url": "https://www.uam.es/"
+  },
+  {
+   "id": "uab",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universitat Autònoma de Barcelona",
+   "es": "Universidad pública en Barcelona (Bellaterra): grados, admisión y becas.",
+   "en": "Public university in Barcelona (Bellaterra): degrees, admission and grants.",
+   "url": "https://www.uab.cat/"
+  },
+  {
+   "id": "uv",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universitat de València",
+   "es": "Universidad pública en Valencia: grados, admisión y becas.",
+   "en": "Public university in Valencia: degrees, admission and grants.",
+   "url": "https://www.uv.es/"
+  },
+  {
+   "id": "us",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad de Sevilla",
+   "es": "Universidad pública en Sevilla: grados, admisión y becas.",
+   "en": "Public university in Seville: degrees, admission and grants.",
+   "url": "https://www.us.es/"
+  },
+  {
+   "id": "ugr",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad de Granada",
+   "es": "Universidad pública en Granada: grados, admisión y becas.",
+   "en": "Public university in Granada: degrees, admission and grants.",
+   "url": "https://www.ugr.es/"
+  },
+  {
+   "id": "usal",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad de Salamanca",
+   "es": "Universidad pública en Salamanca: grados, admisión y becas.",
+   "en": "Public university in Salamanca: degrees, admission and grants.",
+   "url": "https://www.usal.es/"
+  },
+  {
+   "id": "upm",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad Politécnica de Madrid",
+   "es": "Universidad pública en Madrid (ingeniería y arquitectura): grados, admisión y becas.",
+   "en": "Public university in Madrid (engineering and architecture): degrees, admission and grants.",
+   "url": "https://www.upm.es/"
+  },
+  {
+   "id": "upc",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universitat Politècnica de Catalunya",
+   "es": "Universidad pública en Barcelona (ingeniería y arquitectura): grados, admisión y becas.",
+   "en": "Public university in Barcelona (engineering and architecture): degrees, admission and grants.",
+   "url": "https://www.upc.edu/"
+  },
+  {
+   "id": "usc",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidade de Santiago de Compostela",
+   "es": "Universidad pública en Santiago de Compostela y Lugo: grados, admisión y becas.",
+   "en": "Public university in Santiago de Compostela and Lugo: degrees, admission and grants.",
+   "url": "https://www.usc.gal/"
+  },
+  {
+   "id": "unizar",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad de Zaragoza",
+   "es": "Universidad pública en Aragón: grados, admisión y becas.",
+   "en": "Public university in Aragon: degrees, admission and grants.",
+   "url": "https://www.unizar.es/"
+  },
+  {
+   "id": "um",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad de Murcia",
+   "es": "Universidad pública en Murcia: grados, admisión y becas.",
+   "en": "Public university in Murcia: degrees, admission and grants.",
+   "url": "https://www.um.es/"
+  },
+  {
+   "id": "uc3m",
+   "pais": "ES",
+   "tipo": "universidad",
+   "n": "Universidad Carlos III de Madrid",
+   "es": "Universidad pública en Madrid (Getafe, Leganés, Colmenarejo): grados, admisión y becas.",
+   "en": "Public university in Madrid (Getafe, Leganés, Colmenarejo): degrees, admission and grants.",
+   "url": "https://www.uc3m.es/"
+  },
+  {
+   "id": "common-app",
+   "pais": "US",
+   "tipo": "portal",
+   "n": "Common App",
+   "es": "Solicitud única para más de mil universidades de EE. UU.",
+   "en": "Single application accepted by over a thousand US colleges.",
+   "url": "https://www.commonapp.org/"
+  },
+  {
+   "id": "coalition-scoir",
+   "pais": "US",
+   "tipo": "portal",
+   "n": "Coalition for College (Apply Coalition with Scoir)",
+   "es": "Solicitud alternativa a Common App, gestionada con Scoir.",
+   "en": "Alternative application to Common App, run on Scoir.",
+   "url": "https://coalitionforcollegeaccess.org/apply-coalition"
+  },
+  {
+   "id": "fafsa",
+   "pais": "US",
+   "tipo": "ayudas",
+   "n": "FAFSA – Federal Student Aid (studentaid.gov)",
+   "es": "Solicitud oficial de ayudas federales para estudiar en EE. UU.",
+   "en": "Official application for US federal student aid.",
+   "url": "https://studentaid.gov/"
+  },
+  {
+   "id": "college-scorecard",
+   "pais": "US",
+   "tipo": "buscador",
+   "n": "College Scorecard (U.S. Department of Education)",
+   "es": "Compara costes, graduación y salarios de universidades.",
+   "en": "Compare costs, graduation rates and earnings of colleges.",
+   "url": "https://collegescorecard.ed.gov/"
+  },
+  {
+   "id": "college-navigator",
+   "pais": "US",
+   "tipo": "buscador",
+   "n": "College Navigator (NCES)",
+   "es": "Buscador oficial de universidades con datos federales.",
+   "en": "Official college search tool with federal data.",
+   "url": "https://nces.ed.gov/collegenavigator/"
+  },
+  {
+   "id": "bigfuture",
+   "pais": "US",
+   "tipo": "buscador",
+   "n": "BigFuture (College Board)",
+   "es": "Buscador de universidades, carreras y becas del College Board (SAT).",
+   "en": "College Board's (SAT) search for colleges, majors and scholarships.",
+   "url": "https://bigfuture.collegeboard.org/"
+  },
+  {
+   "id": "aacc",
+   "pais": "US",
+   "tipo": "portal",
+   "n": "AACC – American Association of Community Colleges",
+   "es": "Información oficial sobre los community colleges de EE. UU.",
+   "en": "Official information about US community colleges.",
+   "url": "https://www.aacc.nche.edu/"
+  },
+  {
+   "id": "educationusa",
+   "pais": "US",
+   "tipo": "portal",
+   "n": "EducationUSA (U.S. Department of State)",
+   "es": "Orientación gratuita oficial para estudiantes internacionales.",
+   "en": "Free official advising for international students.",
+   "url": "https://educationusa.state.gov/"
+  },
+  {
+   "id": "fulbright-es",
+   "pais": "US",
+   "tipo": "ayudas",
+   "n": "Comisión Fulbright España",
+   "es": "Becas oficiales para estudiar en EE. UU. desde España.",
+   "en": "Official grants for students from Spain to study in the US.",
+   "url": "https://www.fulbright.es/"
+  },
+  {
+   "id": "harvard",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "Harvard College – Admissions",
+   "es": "Universidad privada en Massachusetts.",
+   "en": "Private university in Massachusetts.",
+   "url": "https://college.harvard.edu/admissions"
+  },
+  {
+   "id": "stanford",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "Stanford University – Undergraduate Admission",
+   "es": "Universidad privada en California.",
+   "en": "Private university in California.",
+   "url": "https://admission.stanford.edu/"
+  },
+  {
+   "id": "mit",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "MIT Admissions",
+   "es": "Universidad privada de ciencia e ingeniería en Massachusetts.",
+   "en": "Private science and engineering university in Massachusetts.",
+   "url": "https://mitadmissions.org/"
+  },
+  {
+   "id": "yale",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "Yale College – Undergraduate Admissions",
+   "es": "Universidad privada en Connecticut.",
+   "en": "Private university in Connecticut.",
+   "url": "https://admissions.yale.edu/"
+  },
+  {
+   "id": "cornell",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "Cornell University – Admissions",
+   "es": "Universidad privada en Nueva York.",
+   "en": "Private university in New York.",
+   "url": "https://admissions.cornell.edu/"
+  },
+  {
+   "id": "ucla",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "UCLA – Undergraduate Admission",
+   "es": "Universidad pública de California en Los Ángeles.",
+   "en": "Public University of California campus in Los Angeles.",
+   "url": "https://admission.ucla.edu/"
+  },
+  {
+   "id": "berkeley",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "UC Berkeley – Admissions",
+   "es": "Universidad pública de California en Berkeley.",
+   "en": "Public University of California campus in Berkeley.",
+   "url": "https://admissions.berkeley.edu/"
+  },
+  {
+   "id": "umich",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "University of Michigan – Admissions",
+   "es": "Universidad pública insignia de Michigan.",
+   "en": "Michigan's public flagship university.",
+   "url": "https://admissions.umich.edu/"
+  },
+  {
+   "id": "utexas",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "The University of Texas at Austin – Admissions",
+   "es": "Universidad pública insignia de Texas.",
+   "en": "Texas's public flagship university.",
+   "url": "https://admissions.utexas.edu/"
+  },
+  {
+   "id": "ufl",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "University of Florida – Admissions",
+   "es": "Universidad pública insignia de Florida.",
+   "en": "Florida's public flagship university.",
+   "url": "https://admissions.ufl.edu/"
+  },
+  {
+   "id": "wisc",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "University of Wisconsin–Madison – Admissions",
+   "es": "Universidad pública insignia de Wisconsin.",
+   "en": "Wisconsin's public flagship university.",
+   "url": "https://admissions.wisc.edu/"
+  },
+  {
+   "id": "illinois",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "University of Illinois Urbana-Champaign – Admissions",
+   "es": "Universidad pública insignia de Illinois.",
+   "en": "Illinois's public flagship university.",
+   "url": "https://admissions.illinois.edu/"
+  },
+  {
+   "id": "asu",
+   "pais": "US",
+   "tipo": "universidad",
+   "n": "Arizona State University – Admission",
+   "es": "Universidad pública de Arizona con mucha oferta online.",
+   "en": "Arizona public university with a large online offer.",
+   "url": "https://admission.asu.edu/"
   }
  ]
 }
