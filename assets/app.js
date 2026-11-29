@@ -444,6 +444,7 @@ function render() {
   const h = (location.hash.replace(/^#\/?/, "").split("?")[0] || "inicio").split("/");
   const ruta = h[0];
   document.documentElement.lang = L;
+  ticker();
   $("#menu").innerHTML = MENU.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("") + `<details class="mas"><summary class="${MAS.includes(ruta) ? "on" : ""}">${t("m_mas")}</summary><div class="drop">${MAS.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("")}</div></details>`;
   $("#menu").querySelectorAll(".drop a").forEach(a => a.onclick = () => a.closest("details").removeAttribute("open"));
   $("#lang").textContent = en() ? "ES" : "EN";
@@ -532,8 +533,6 @@ async function init() {
   catalogo.cursos = (catalogo.cursos || []).filter(c => c.activo !== false);
   Object.assign(D, { config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones, guias, mantenimiento, mejoras, crecimiento, convocatorias, extra });
   const ex = EX();
-  const tk = ex.map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join("");
-  $("#ticker").innerHTML = tk + tk; requestAnimationFrame(() => { const w = $("#ticker").scrollWidth / 2; $("#ticker").style.setProperty("--dur", Math.max(60, Math.round(w / 45)) + "s"); });
   const r = config.redes || {};
   $("#redes").innerHTML = Object.keys(r).filter(k => r[k]).map(k => `<a href="${esc(r[k])}" target="_blank" rel="noopener">${k[0].toUpperCase() + k.slice(1)}</a>`).join("");
   if (config.cloudflare_token) { const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", JSON.stringify({ token: config.cloudflare_token })); document.body.appendChild(s); }
@@ -543,6 +542,14 @@ async function init() {
   window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
   $("#modal").onclick = ev => { if (ev.target.id === "modal") $("#modal").classList.remove("open"); };
 }
-function init2() { const tk = EX().map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join(""); $("#ticker").innerHTML = tk + tk; requestAnimationFrame(() => { const w = $("#ticker").scrollWidth / 2; $("#ticker").style.setProperty("--dur", Math.max(60, Math.round(w / 45)) + "s"); }); render(); }
+let TICK_KEY = "";
+function ticker() {
+  const key = PAIS + "|" + L; if (key === TICK_KEY) return; TICK_KEY = key;
+  const lista = EXP();
+  const tk = lista.map(e => `<b>${esc(e.id.toUpperCase())}</b> <span style="color:#cbd5e1">(${esc(paisNom(e.pais))})</span> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join("");
+  const el = $("#ticker"); el.innerHTML = tk + tk;
+  requestAnimationFrame(() => { const w = el.scrollWidth / 2; el.style.setProperty("--dur", Math.max(60, Math.round(w / 45)) + "s"); });
+}
+function init2() { TICK_KEY = ""; render(); }
 init();
 })();
