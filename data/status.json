@@ -1,0 +1,93 @@
+{
+ "actualizado": "2026-11-29 01:33 UTC",
+ "motores": [
+  {
+   "id": 1,
+   "es": "Revisor de calidad",
+   "en": "Quality checker",
+   "estado": "ok",
+   "detalle": "Catálogo sin errores",
+   "detalle_en": "Catalog clean",
+   "cifra": 0,
+   "hora": "2026-11-29 01:33 UTC"
+  },
+  {
+   "id": 2,
+   "es": "Catálogo de exámenes oficiales",
+   "en": "Official exam catalog",
+   "estado": "ok",
+   "detalle": "44 exámenes (21 España, 23 EE. UU.)",
+   "detalle_en": "44 exams (21 Spain, 23 USA)",
+   "cifra": 44,
+   "hora": "2026-11-29 01:33 UTC"
+  },
+  {
+   "id": 3,
+   "es": "Verificador de enlaces oficiales",
+   "en": "Official link checker",
+   "estado": "espera",
+   "detalle": "Sin conexión en esta pasada",
+   "detalle_en": "Offline this run",
+   "cifra": null,
+   "hora": "2026-11-29 01:33 UTC"
+  },
+  {
+   "id": 4,
+   "es": "Motor estadístico de preguntas",
+   "en": "Question statistics engine",
+   "estado": "espera",
+   "detalle": "Listo; esperando cuadernillos oficiales en data/preguntas",
+   "detalle_en": "Ready; waiting for official papers in data/preguntas",
+   "cifra": 0,
+   "hora": "2026-11-29 01:33 UTC"
+  },
+  {
+   "id": 5,
+   "es": "Calendario oficial",
+   "en": "Official calendar",
+   "estado": "espera",
+   "detalle": "Mostrando periodos habituales; sin fechas nuevas publicadas",
+   "detalle_en": "Showing usual periods; no new dates published",
+   "cifra": 0,
+   "hora": "2026-11-29 01:33 UTC"
+  },
+  {
+   "id": 6,
+   "es": "Publicación diaria (Pinterest y Telegram)",
+   "en": "Daily publishing (Pinterest & Telegram)",
+   "estado": "ok",
+   "detalle": "Hoy: CPA Exam – Contador público",
+   "detalle_en": "Today: CPA Exam",
+   "cifra": 1,
+   "hora": "2026-11-29 01:33 UTC"
+  },
+  {
+   "id": 7,
+   "es": "Google y Bing (sitemap e IndexNow)",
+   "en": "Google & Bing (sitemap & IndexNow)",
+   "estado": "espera",
+   "detalle": "Sitemap actualizado",
+   "detalle_en": "Sitemap updated",
+   "cifra": null,
+   "hora": "2026-11-29 01:33 UTC"
+  },
+  {
+   "id": 8,
+   "es": "Avisos por Telegram (Premium)",
+   "en": "Telegram alerts (Premium)",
+   "estado": "espera",
+   "detalle": "Se activa al conectar el canal de Telegram",
+   "detalle_en": "Starts once the Telegram channel is connected",
+   "cifra": null,
+   "hora": "2026-11-29 01:33 UTC"
+  }
+ ],
+ "avisos": [],
+ "contenido": {
+  "examenes": 44,
+  "carreras": 10,
+  "cursos": 23,
+  "cursos_gratis": 13,
+  "categorias": 7
+ }
+}
