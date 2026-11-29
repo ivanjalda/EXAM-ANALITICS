@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Exam Analytics - avisos diarios por Telegram (espanol e ingles). Solo libreria estandar.
+"""Study Analytic - avisos diarios por Telegram (espanol e ingles). Solo libreria estandar.
 Secretos de GitHub: TELEGRAM_TOKEN, TELEGRAM_CHAT_ES y TELEGRAM_CHAT_EN.
 Si faltan, no envia nada y no falla."""
 import datetime as dt
@@ -31,7 +31,7 @@ def e(s):
 def mensaje(lang, pub, fechas, web):
     en = lang == "en"
     ex, cu, ca = pub.get("examen") or {}, pub.get("curso") or {}, pub.get("carrera") or {}
-    l = ["🎓 <b>EXAM ANALYTICS · %s</b>" % ("Daily brief" if en else "Resumen del día"), ""]
+    l = ["🎓 <b>STUDY ANALYTIC · %s</b>" % ("Daily brief" if en else "Resumen del día"), ""]
     if ex:
         l += ["📌 <b>%s</b>" % ("Official exam of the day" if en else "Examen oficial del día"),
               "<b>%s</b> · %s" % (e(ex["en"] if en else ex["nombre"]), e(ex["org"])),

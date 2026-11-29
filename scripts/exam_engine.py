@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Exam Analytics - motor principal (solo libreria estandar de Python).
+"""Study Analytic - motor principal (solo libreria estandar de Python).
 
 Cada dia, en GitHub Actions:
  1. Revisa el catalogo (examenes, carreras, cursos) y avisa de datos incompletos.
@@ -26,7 +26,7 @@ DATA = os.path.join(RAIZ, "data")
 AHORA = dt.datetime.now(dt.timezone.utc)
 HOY = AHORA.strftime("%Y-%m-%d")
 SIN_RED = bool(os.environ.get("SIN_RED"))
-UA = "Mozilla/5.0 (compatible; ExamAnalyticsBot/1.0)"
+UA = "Mozilla/5.0 (compatible; StudyAnalyticBot/1.0)"
 
 
 def leer(nombre, defecto):
@@ -234,7 +234,7 @@ def feed(hist):
         e, c, k = h.get("examen"), h.get("curso"), h.get("carrera")
         if e:
             items.append(item_rss("Examen oficial del día: %s" % e["nombre"],
-                                  "%s · %s · %s. Fechas, requisitos y temas más preguntados en Exam Analytics." % (e["org"], e["periodo_es"], e.get("formato_es", "")),
+                                  "%s · %s · %s. Fechas, requisitos y temas más preguntados en Study Analytic." % (e["org"], e["periodo_es"], e.get("formato_es", "")),
                                   WEB + "#/examen/" + e["id"], WEB + "img/pin-%s.png" % e["cat"], h["fecha"], "ex-%s-%s" % (h["fecha"], e["id"])))
         if c:
             items.append(item_rss("Curso para tu currículum: %s" % c["n"],
@@ -246,7 +246,7 @@ def feed(hist):
     for g in leer("guias.json", [])[:15]:
         items.append(item_rss(g["titulo"], g["resumen"], WEB + g["url"], WEB + "img/pin-%s.png" % g.get("pin", "cursos"),
                               g["fecha"], "gu-%s" % g["id"]))
-    rss = ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Exam Analytics</title>"
+    rss = ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Study Analytic</title>"
            "<link>%s</link><description>Exámenes oficiales de España y EE. UU., carreras y cursos para llenar tu currículum.</description>"
            "<language>es</language>%s</channel></rss>\n") % (html.escape(WEB), "".join(items))
     escribir("feed.xml", rss)

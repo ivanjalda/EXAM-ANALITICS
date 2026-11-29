@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Exam Analytics - MOTOR DE MEJORA DIARIA (solo libreria estandar).
+"""Study Analytic - MOTOR DE MEJORA DIARIA (solo libreria estandar).
 
 Cada dia hace crecer la web sin inventar nada (todo sale del catalogo verificado):
  1. Paginas propias para Google de cada examen y de cada carrera (examenes/<id>.html, carreras/<id>.html).
@@ -52,23 +52,23 @@ def pagina(ruta, titulo, descripcion, cuerpo, imagen="img/og-image.png", tipo="W
     nivel = "../" * ruta.count("/")
     ld = {"@context": "https://schema.org", "@type": tipo, "headline" if tipo == "Article" else "name": titulo,
           "description": descripcion, "url": WEB + ruta, "inLanguage": "es", "image": WEB + imagen,
-          "dateModified": HOY, "publisher": {"@type": "Organization", "name": "Exam Analytics", "logo": {"@type": "ImageObject", "url": WEB + "img/logo-512.png"}}}
+          "dateModified": HOY, "publisher": {"@type": "Organization", "name": "Study Analytic", "logo": {"@type": "ImageObject", "url": WEB + "img/logo-512.png"}}}
     if tipo == "Article":
         ld["datePublished"] = HOY
-        ld["author"] = {"@type": "Organization", "name": "Exam Analytics"}
+        ld["author"] = {"@type": "Organization", "name": "Study Analytic"}
     return """<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{t} · Exam Analytics</title><meta name="description" content="{d}"><link rel="canonical" href="{w}{r}">
+<title>{t} · Study Analytic</title><meta name="description" content="{d}"><link rel="canonical" href="{w}{r}">
 <link rel="icon" href="{n}favicon.ico"><link rel="stylesheet" href="{n}assets/style.css">
 <meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:image" content="{w}{img}"><meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld}</script>
 <style>.art{{max-width:none}}.art h2{{margin-top:28px}}.art p,.art li{{color:#cbd5e1;font-size:16px}}.cta{{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}}</style></head>
-<body><header class="top"><div class="wrap bar"><a class="brand" href="{n}#/inicio"><img src="{n}img/logo.svg" alt="Exam Analytics" width="36" height="36"><span>EXAM ANALYTICS<small>SMART PREP HUB</small></span></a>
+<body><header class="top"><div class="wrap bar"><a class="brand" href="{n}#/inicio"><img src="{n}img/logo.svg" alt="Study Analytic" width="36" height="36"><span>STUDY ANALYTIC<small>SMART PREP HUB</small></span></a>
 <nav class="menu"><a href="{n}#/examenes">Exámenes</a><a href="{n}#/guias">Guías</a><a href="{n}#/carreras">Carreras</a><a href="{n}#/cursos">Cursos</a><a href="{n}#/planes">Planes</a></nav><a class="btn sm pri" href="{n}#/mi-espacio">Mi espacio</a></div></header>
 <main class="wrap"><article class="panel art">{c}
 <div class="panel" style="margin-top:26px;border-color:var(--gold)"><b>⭐ Premium · {precio}/mes</b><p>Avisos por Telegram de plazos y fechas, resumen diario y plan de estudio por los temas que más caen.</p><div class="cta"><a class="btn gold" href="{n}#/planes">Quiero Premium</a><a class="btn" href="{n}#/mi-espacio">Crear mi espacio gratis</a></div></div>
 <p style="font-size:13px;color:var(--mut)">Información orientativa basada en fuentes oficiales. Confirma siempre fechas y requisitos en la web oficial del organismo. Actualizado: {hoy}.</p></article></main>
-<footer><div class="wrap">© {anio} Community16 LLC · Exam Analytics · <a href="{n}legal.html">Legal</a></div></footer></body></html>
+<footer><div class="wrap">© {anio} Community16 LLC · Study Analytic · <a href="{n}legal.html">Legal</a></div></footer></body></html>
 """.format(t=e(titulo), d=e(descripcion), w=e(WEB), r=e(ruta), n=nivel, img=e(imagen), ld=json.dumps(ld, ensure_ascii=False),
            c=cuerpo, precio=e(CFG.get("premium_precio") or "5 €"), hoy=HOY, anio=HOY[:4])
 

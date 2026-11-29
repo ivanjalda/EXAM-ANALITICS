@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Exam Analytics - MOTOR DE MANTENIMIENTO (se revisa y se arregla solo). Solo libreria estandar.
+"""Study Analytic - MOTOR DE MANTENIMIENTO (se revisa y se arregla solo). Solo libreria estandar.
 
 Cada 6 horas:
  1. Archivos imprescindibles: si falta alguno, lo recupera de la ultima version buena guardada en git.
@@ -31,7 +31,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 AHORA = ee.AHORA
 reparaciones, chequeos = [], {}
-IMPRESCINDIBLES = ["index.html", "legal.html", "assets/app.js", "assets/style.css", "img/logo.svg", "img/logo-512.png",
+IMPRESCINDIBLES = ["CNAME", "index.html", "legal.html", "assets/app.js", "assets/style.css", "img/logo.svg", "img/logo-512.png",
                    "img/og-image.png", "favicon.ico", "manifest.json", "robots.txt", "data/catalogo.json", "data/config.json",
                    "scripts/exam_engine.py", "scripts/telegram_notifier.py", "scripts/mejora.py", "scripts/descubridor.py"]
 
@@ -201,7 +201,7 @@ def xmls():
 def api(metodo, ruta, cuerpo=None):
     req = urllib.request.Request("https://api.github.com" + ruta, method=metodo,
                                  data=json.dumps(cuerpo).encode() if cuerpo is not None else None,
-                                 headers={"Authorization": "Bearer " + TOKEN, "Accept": "application/vnd.github+json", "User-Agent": "ExamAnalytics"})
+                                 headers={"Authorization": "Bearer " + TOKEN, "Accept": "application/vnd.github+json", "User-Agent": "StudyAnalytic"})
     with urllib.request.urlopen(req, timeout=30) as r:
         t = r.read()
         return json.loads(t) if t else {}
@@ -213,7 +213,7 @@ def web_publicada():
         chequeos["web"] = "sin comprobar"
         return
     fallos = []
-    for ruta, marca in (("", "Exam Analytics"), ("data/catalogo.json", "examenes"), ("assets/app.js", "Exam Analytics")):
+    for ruta, marca in (("", "Study Analytic"), ("data/catalogo.json", "examenes"), ("assets/app.js", "Study Analytic")):
         try:
             req = urllib.request.Request(web + ruta, headers={"User-Agent": ee.UA, "Cache-Control": "no-cache"})
             with urllib.request.urlopen(req, timeout=25) as r:

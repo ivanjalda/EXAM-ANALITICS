@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Exam Analytics - DESCUBRIDOR DIARIO (parte del motor de mejora). Solo libreria estandar.
+"""Study Analytic - DESCUBRIDOR DIARIO (parte del motor de mejora). Solo libreria estandar.
 
 1. Convocatorias oficiales: lee cada dia el sumario del BOE (datos abiertos oficiales, seccion II.B
    "Oposiciones y concursos") y guarda cada convocatoria con su enlace oficial, asociada al examen que corresponda.
@@ -23,7 +23,7 @@ from html.parser import HTMLParser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import exam_engine as ee  # noqa: E402
 
-UA = "Mozilla/5.0 (compatible; ExamAnalyticsBot/1.0; +https://ivanjalda.github.io/EXAM-ANALITICS/)"
+UA = "Mozilla/5.0 (compatible; StudyAnalyticBot/1.0; +https://studyanalytic.com/)"
 HOY = ee.AHORA.date()
 
 
