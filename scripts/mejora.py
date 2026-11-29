@@ -121,6 +121,11 @@ def ficha_examen(x, enl, fr):
             "".join("<li><b>%s</b> · %s%% de las preguntas</li>" % (e(r["tema"]), r["porcentaje"]) for r in fr["ranking"][:fr["pareto_temas"]])))
     else:
         cuerpo.append("<h2>📊 Temas que más se preguntan</h2><p>Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.</p>")
+    rs = resumenes_de(x["id"])
+    if rs:
+        cuerpo.append("<h2>📑 Resúmenes por asignatura (exámenes de otros años)</h2><ul>%s</ul>" % "".join(
+            "<li><a href='../resumenes/%s.html'><b>%s</b></a> · %d exámenes · tema top: %s (%s%%)</li>" % (
+                a["id"], e(a["asignatura_es"]), a["n_conv"], e(a["top"][0]["es"] if a["top"] else ""), a["top"][0]["pct"] if a["top"] else 0) for a in rs))
     cuerpo.append(bloque_extra(x))
     cuerpo.append("<h2>✅ Cómo prepararlo con eficiencia</h2><ol><li>Descarga las bases de la última convocatoria en la web oficial.</li><li>Ordena el temario por frecuencia: empieza por los temas que más caen.</li><li>Haz simulacros con exámenes de años anteriores y mide tu nota.</li><li>Apunta la fecha en <a href='../#/mi-espacio'>Mi espacio</a> y activa los avisos.</li></ol>")
     if carr:
@@ -131,6 +136,31 @@ def ficha_examen(x, enl, fr):
     titulo = "%s: requisitos, fechas y temas más preguntados" % x["nombre"]
     desc = "%s (%s): requisitos, cuándo es, formato, temas que más caen y enlace oficial. %s." % (x["nombre"], x["org"], pais(x["pais"]))
     return pagina("examenes/%s.html" % x["id"], titulo, desc[:300], "".join(cuerpo), "img/pin-%s.png" % x["cat"])
+
+
+def resumenes_de(examen_id=None):
+    xs = ee.leer("resumenes/index.json", {}).get("asignaturas", [])
+    return [a for a in xs if examen_id is None or a.get("examen") == examen_id]
+
+
+def pagina_resumen(a):
+    d = ee.leer("resumenes/%s.json" % a["id"], {})
+    filas = "".join("<tr><td>%d</td><td><b>%s</b></td><td>%s%%</td><td>%s</td><td>%s</td></tr>" % (
+        i + 1, e(t.get("tema_es", "")), t.get("porcentaje", 0), t.get("preguntas", ""), e(t.get("ultima", "")))
+        for i, t in enumerate(d.get("temas", [])))
+    cuerpo = ("<div class='kicker'>%s · %s</div><h1>%s: temas que más caen y resumen</h1>"
+              "<p class='lead'>Hemos analizado <b>%d exámenes oficiales</b> (%s) de %s. Aquí tienes cómo es el examen y el porcentaje de exámenes en los que aparece cada tema.</p>"
+              "<h2>📋 Cómo es el examen</h2><p>%s</p><h2>📊 Temas que más caen</h2><table class='t'><tr><th>#</th><th>Tema</th><th>Aparece en</th><th>Preguntas</th><th>Última vez</th></tr>%s</table>"
+              "<h2>⚠️ Trampas típicas</h2><ul>%s</ul>"
+              "<div class='cta'><a class='btn pri' href='../#/resumen/%s'>📑 Ver resumen completo, técnica y plan de 30 días</a><a class='btn' href='../#/resumenes'>Todas las asignaturas</a></div>"
+              "<h2>English summary</h2><p><b>%s</b> · %s · %d past exams analysed. Top topic: %s.</p>") % (
+        e(d.get("institucion", "")), e(d.get("prueba_es", "")), e(d.get("asignatura_es", "")), a["n_conv"], e(a["rango"]),
+        e(d.get("asignatura_es", "")), e(d.get("estructura_es", "")), filas, "".join("<li>%s</li>" % e(x) for x in d.get("trampas_es", [])),
+        a["id"], e(d.get("asignatura_en", "")), e(d.get("prueba_en", "")), a["n_conv"], e((d.get("temas") or [{}])[0].get("tema_en", "")))
+    titulo = "%s %s: temas que más caen (%s)" % (d.get("asignatura_es", ""), d.get("institucion", ""), a["rango"])
+    desc = "Resumen de %s (%s): %d exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio." % (
+        d.get("asignatura_es", ""), d.get("prueba_es", ""), a["n_conv"])
+    return pagina("resumenes/%s.html" % a["id"], titulo, desc[:300], cuerpo, tipo="Article")
 
 
 def ficha_carrera(k):
@@ -305,6 +335,10 @@ def main():
     for k in CARRERAS:
         r = "carreras/%s.html" % k["id"]
         nuevas += escribir(r, ficha_carrera(k))
+        rutas.append(r)
+    for a in resumenes_de():
+        r = "resumenes/%s.html" % a["id"]
+        nuevas += escribir(r, pagina_resumen(a))
         rutas.append(r)
     if CAT.get("universidades"):
         nuevas += escribir("universidades.html", pagina_universidades())

@@ -33,7 +33,7 @@ AHORA = ee.AHORA
 reparaciones, chequeos = [], {}
 IMPRESCINDIBLES = ["CNAME", "index.html", "legal.html", "assets/app.js", "assets/style.css", "img/logo.svg", "img/logo-512.png",
                    "img/og-image.png", "favicon.ico", "manifest.json", "robots.txt", "data/catalogo.json", "data/config.json",
-                   "scripts/exam_engine.py", "scripts/telegram_notifier.py", "scripts/mejora.py", "scripts/descubridor.py"]
+                   "scripts/exam_engine.py", "scripts/telegram_notifier.py", "scripts/mejora.py", "scripts/descubridor.py", "scripts/resumidor.py"]
 
 
 def rep(texto):

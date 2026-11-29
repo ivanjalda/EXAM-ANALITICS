@@ -175,7 +175,8 @@ def estadisticas():
             del x["puntuacion"]
             if acum < 80:
                 pareto = i + 1
-        salida[d.get("examen") or os.path.basename(ruta)[:-5]] = {
+        salida[d.get("id") or d.get("examen") or os.path.basename(ruta)[:-5]] = {
+            "nombre": d.get("nombre", ""), "examen": d.get("examen", ""),
             "fuente": d.get("fuente", ""), "convocatorias": anios, "preguntas": total,
             "temas": len(lista), "pareto_temas": min(pareto + 1, len(lista)), "ranking": lista}
     guardar("frecuencias.json", {"actualizado": HOY, "examenes": salida})
@@ -339,7 +340,7 @@ def main():
                             "cursos_gratis": sum(1 for c in CAT.get("cursos", []) if c["gratis"] == "si"),
                             "categorias": len(CAT.get("categorias", [])), "universidades": len(CAT.get("universidades", []))}}
     previo = leer("status.json", {})
-    otros = [m for m in previo.get("motores", []) if m.get("es") in ("Motor de mejora diaria", "Motor de mantenimiento")]
+    otros = [m for m in previo.get("motores", []) if m.get("es") in ("Motor de mejora diaria", "Motor de mantenimiento", "Motor resumidor con IA")]
     for m in otros:
         m["id"] = len(status["motores"]) + 1
         status["motores"].append(m)
