@@ -14,7 +14,7 @@ const D = { config: {}, catalogo: { categorias: [], examenes: [], carreras: [], 
 
 /* ------------------------------------------------------------ textos */
 const T = {
- es: {m_inicio:"Inicio",m_examenes:"Exámenes",m_estadisticas:"Temas top",m_calendario:"Calendario",m_carreras:"Carreras",m_cursos:"Cursos",m_curriculum:"Currículum rápido",m_planes:"Planes",m_espacio:"Mi espacio",m_guias:"Guías",m_convocatorias:"Convocatorias",cv2_t:"Convocatorias oficiales",cv2_sub:"Oposiciones y concursos publicados en el Boletín Oficial del Estado, actualizados cada día de forma automática.",cv2_buscar:"Buscar en convocatorias: enfermería, policía, profesor…",cv2_solo:"Solo las de exámenes de nuestra web",cv2_ver:"Ver en el BOE",cv2_ult:"Últimas convocatorias oficiales",cv2_vacio:"El motor descarga las convocatorias del BOE cada día. Aparecerán aquí en la próxima actualización.",tp_estatal:"Estado",tp_autonomica:"Comunidades",tp_local:"Ayuntamientos",tp_universidades:"Universidades",mas_enl:"Más enlaces oficiales",te_inscripcion:"✍ Inscripción y solicitudes",te_temario:"📚 Temario, bases y contenido",te_anteriores:"📝 Exámenes anteriores y práctica",te_fechas:"🗓 Fechas y plazos",te_requisitos:"✅ Requisitos",te_resultados:"🏁 Resultados y listados",te_preparacion:"🎯 Guías de preparación",crec_enl:"enlaces oficiales descubiertos",crec_conv:"convocatorias del BOE",m_universidades:"Universidades",insc:"Inscripción oficial",info:"Información oficial",practica:"Exámenes anteriores y práctica",links_t:"Enlaces oficiales",uni_t:"Universidades y acceso",uni_sub:"Cómo entrar en la universidad en España y en EE. UU.: pruebas, preinscripción, becas y universidades.",uni_portal:"Preinscripción y admisión",uni_buscador:"Buscadores oficiales de grados",uni_ayudas:"Becas y ayudas",uni_univ:"Universidades",uni_ex:"Pruebas de acceso",pais_todos:"🌍 Ambos",area_t:"Área",gu_t:"Guías de estudio",gu_sub:"Una guía nueva cada día: exámenes, carreras y cursos con certificado.",gu_leer:"Leer guía",pag_full:"Página completa",mant_t:"Mantenimiento automático",mant_rep:"Reparaciones automáticas recientes",mant_ok:"Sin reparaciones necesarias: todo funciona.",crec_t:"Crecimiento diario",crec_pag:"páginas en Google",crec_gu:"guías publicadas",crec_cal:"calidad media",mej_t:"Próximas mejoras (por prioridad)",ultima:"Última revisión",
+ es: {m_inicio:"Inicio",m_examenes:"Exámenes",m_estadisticas:"Temas top",m_calendario:"Calendario",m_carreras:"Carreras",m_cursos:"Cursos",m_curriculum:"Currículum rápido",m_planes:"Planes",m_espacio:"Mi espacio",m_guias:"Guías",m_acceso:"Acceso universidad",m_ciudadania:"Ciudadanía",m_mas:"Más ▾",ac_t:"Pruebas de acceso a la universidad",ac_sub:"Todas las pruebas de acceso ordenadas por país, tipo e institución, con su inscripción, convocatoria y exámenes anteriores oficiales.",ci_t:"Exámenes de ciudadanía y nacionalidad",ci_sub:"Pruebas oficiales para obtener la nacionalidad en cada país, con su web oficial, inscripción y material de estudio.",conv_of:"Convocatoria oficial",idi_t:"Todo sobre idiomas en nuestra web especializada",idi_sub:"Cursos, exámenes oficiales y práctica de 15 idiomas en un solo sitio.",idi_btn:"Ir a la web de idiomas",otros:"Otros",m_convocatorias:"Convocatorias",cv2_t:"Convocatorias oficiales",cv2_sub:"Oposiciones y concursos publicados en el Boletín Oficial del Estado, actualizados cada día de forma automática.",cv2_buscar:"Buscar en convocatorias: enfermería, policía, profesor…",cv2_solo:"Solo las de exámenes de nuestra web",cv2_ver:"Ver en el BOE",cv2_ult:"Últimas convocatorias oficiales",cv2_vacio:"El motor descarga las convocatorias del BOE cada día. Aparecerán aquí en la próxima actualización.",tp_estatal:"Estado",tp_autonomica:"Comunidades",tp_local:"Ayuntamientos",tp_universidades:"Universidades",mas_enl:"Más enlaces oficiales",te_inscripcion:"✍ Inscripción y solicitudes",te_temario:"📚 Temario, bases y contenido",te_anteriores:"📝 Exámenes anteriores y práctica",te_fechas:"🗓 Fechas y plazos",te_requisitos:"✅ Requisitos",te_resultados:"🏁 Resultados y listados",te_preparacion:"🎯 Guías de preparación",crec_enl:"enlaces oficiales descubiertos",crec_conv:"convocatorias del BOE",m_universidades:"Universidades",insc:"Inscripción oficial",info:"Información oficial",practica:"Exámenes anteriores y práctica",links_t:"Enlaces oficiales",uni_t:"Universidades y acceso",uni_sub:"Cómo entrar en la universidad en España y en EE. UU.: pruebas, preinscripción, becas y universidades.",uni_portal:"Preinscripción y admisión",uni_buscador:"Buscadores oficiales de grados",uni_ayudas:"Becas y ayudas",uni_univ:"Universidades",uni_ex:"Pruebas de acceso",pais_todos:"🌍 Ambos",area_t:"Área",gu_t:"Guías de estudio",gu_sub:"Una guía nueva cada día: exámenes, carreras y cursos con certificado.",gu_leer:"Leer guía",pag_full:"Página completa",mant_t:"Mantenimiento automático",mant_rep:"Reparaciones automáticas recientes",mant_ok:"Sin reparaciones necesarias: todo funciona.",crec_t:"Crecimiento diario",crec_pag:"páginas en Google",crec_gu:"guías publicadas",crec_cal:"calidad media",mej_t:"Próximas mejoras (por prioridad)",ultima:"Última revisión",
   explorar:"Explorar",cuenta:"Tu cuenta",privacidad:"Privacidad",terminos:"Términos de uso",cookies:"Cookies",aviso:"Aviso legal",asistente:"Asistente",bot_sub:"Exámenes, carreras y cursos al momento",
   pie:"Plataforma de análisis de exámenes oficiales de España y EE. UU. Datos de fuentes oficiales; cuando un dato no está verificado, lo indicamos.",
   hero_k:"Análisis de exámenes oficiales · España y EE. UU.",hero_t:"Estudia lo que <em>más cae</em>. Llena tu currículum <em>rápido</em>.",
@@ -66,7 +66,7 @@ const T = {
   bot_mis:"En Mi espacio puedes añadir tus exámenes con fecha, estado y nota, guardar favoritos y escribir apuntes.",
   bot_enc:"Esto es lo que he encontrado:",ir_a:"Abrir",
   nf:"Página no encontrada",volver:"Volver al inicio",dato_verif:"Dato de fuente oficial",sin_verif:"Periodo habitual: confirma en la web oficial"},
- en: {m_inicio:"Home",m_examenes:"Exams",m_estadisticas:"Top topics",m_calendario:"Calendar",m_carreras:"Careers",m_cursos:"Courses",m_curriculum:"Fast CV",m_planes:"Plans",m_espacio:"My space",m_guias:"Guides",m_convocatorias:"Official calls",cv2_t:"Official exam calls (Spain)",cv2_sub:"Civil service exams and competitions published in Spain\u2019s Official State Gazette (BOE), updated automatically every day.",cv2_buscar:"Search calls: nursing, police, teacher…",cv2_solo:"Only calls for exams on our site",cv2_ver:"View in the BOE",cv2_ult:"Latest official calls",cv2_vacio:"The engine downloads the BOE calls every day. They will appear here after the next update.",tp_estatal:"State",tp_autonomica:"Regions",tp_local:"Local councils",tp_universidades:"Universities",mas_enl:"More official links",te_inscripcion:"✍ Registration & applications",te_temario:"📚 Syllabus & content",te_anteriores:"📝 Past exams & practice",te_fechas:"🗓 Dates & deadlines",te_requisitos:"✅ Requirements",te_resultados:"🏁 Results & lists",te_preparacion:"🎯 Preparation guides",crec_enl:"official links discovered",crec_conv:"official calls (BOE)",m_universidades:"Universities",insc:"Official registration",info:"Official information",practica:"Past exams & practice",links_t:"Official links",uni_t:"Universities & admissions",uni_sub:"How to get into university in Spain and the USA: tests, applications, financial aid and universities.",uni_portal:"Applications & admissions",uni_buscador:"Official degree search",uni_ayudas:"Scholarships & financial aid",uni_univ:"Universities",uni_ex:"Admission tests",pais_todos:"🌍 Both",area_t:"Area",gu_t:"Study guides",gu_sub:"A new guide every day: exams, careers and certified courses.",gu_leer:"Read guide",pag_full:"Full page",mant_t:"Automatic maintenance",mant_rep:"Recent automatic fixes",mant_ok:"No fixes needed: everything works.",crec_t:"Daily growth",crec_pag:"pages on Google",crec_gu:"guides published",crec_cal:"average quality",mej_t:"Next improvements (by priority)",ultima:"Last check",
+ en: {m_inicio:"Home",m_examenes:"Exams",m_estadisticas:"Top topics",m_calendario:"Calendar",m_carreras:"Careers",m_cursos:"Courses",m_curriculum:"Fast CV",m_planes:"Plans",m_espacio:"My space",m_guias:"Guides",m_acceso:"Admissions tests",m_ciudadania:"Citizenship",m_mas:"More ▾",ac_t:"University admission tests",ac_sub:"Every admission test sorted by country, type and institution, with official registration, call and past exams.",ci_t:"Citizenship and naturalization tests",ci_sub:"Official tests to obtain citizenship in each country, with official website, booking and study material.",conv_of:"Official call",idi_t:"Everything about languages on our dedicated website",idi_sub:"Courses, official exams and practice for 15 languages in one place.",idi_btn:"Go to the languages website",otros:"Other",m_convocatorias:"Official calls",cv2_t:"Official exam calls (Spain)",cv2_sub:"Civil service exams and competitions published in Spain\u2019s Official State Gazette (BOE), updated automatically every day.",cv2_buscar:"Search calls: nursing, police, teacher…",cv2_solo:"Only calls for exams on our site",cv2_ver:"View in the BOE",cv2_ult:"Latest official calls",cv2_vacio:"The engine downloads the BOE calls every day. They will appear here after the next update.",tp_estatal:"State",tp_autonomica:"Regions",tp_local:"Local councils",tp_universidades:"Universities",mas_enl:"More official links",te_inscripcion:"✍ Registration & applications",te_temario:"📚 Syllabus & content",te_anteriores:"📝 Past exams & practice",te_fechas:"🗓 Dates & deadlines",te_requisitos:"✅ Requirements",te_resultados:"🏁 Results & lists",te_preparacion:"🎯 Preparation guides",crec_enl:"official links discovered",crec_conv:"official calls (BOE)",m_universidades:"Universities",insc:"Official registration",info:"Official information",practica:"Past exams & practice",links_t:"Official links",uni_t:"Universities & admissions",uni_sub:"How to get into university in Spain and the USA: tests, applications, financial aid and universities.",uni_portal:"Applications & admissions",uni_buscador:"Official degree search",uni_ayudas:"Scholarships & financial aid",uni_univ:"Universities",uni_ex:"Admission tests",pais_todos:"🌍 Both",area_t:"Area",gu_t:"Study guides",gu_sub:"A new guide every day: exams, careers and certified courses.",gu_leer:"Read guide",pag_full:"Full page",mant_t:"Automatic maintenance",mant_rep:"Recent automatic fixes",mant_ok:"No fixes needed: everything works.",crec_t:"Daily growth",crec_pag:"pages on Google",crec_gu:"guides published",crec_cal:"average quality",mej_t:"Next improvements (by priority)",ultima:"Last check",
   explorar:"Explore",cuenta:"Your account",privacidad:"Privacy",terminos:"Terms of use",cookies:"Cookies",aviso:"Legal notice",asistente:"Assistant",bot_sub:"Exams, careers and courses instantly",
   pie:"Analytics platform for official exams in Spain and the USA. Data from official sources; anything not verified is clearly marked.",
   hero_k:"Official exam analytics · Spain & USA",hero_t:"Study what <em>comes up most</em>. Build your CV <em>fast</em>.",
@@ -145,7 +145,10 @@ const EXP = () => EX().filter(e => !PAIS || e.pais === PAIS);
 const exById = id => EX().find(e => e.id === id);
 const catById = id => (D.catalogo.categorias || []).find(c => c.id === id) || { es: id, en: id, ico: "•" };
 const exName = e => (en() ? e.en : e.nombre);
-const flag = p => p === "ES" ? `<span class="tag es">🇪🇸 ${t("pais_es")}</span>` : `<span class="tag us">🇺🇸 ${t("pais_us")}</span>`;
+const PAISES_BASE = { ES: { es: "España", en: "Spain", bandera: "🇪🇸" }, US: { es: "EE. UU.", en: "USA", bandera: "🇺🇸" } };
+const paisInfo = c => (D.catalogo.paises || {})[c] || PAISES_BASE[c] || { es: c, en: c, bandera: "🏳️" };
+const paisNom = c => { const x = paisInfo(c); return x.bandera + " " + (en() ? x.en : x.es); };
+const flag = p => `<span class="tag ${p === "ES" ? "es" : p === "US" ? "us" : ""}">${paisNom(p)}</span>`;
 const gratisTag = g => g === "si" ? `<span class="tag free">${t("gratis")}</span>` : g === "pago" ? `<span class="tag pay">${t("pago")}</span>` : `<span class="tag free">${t("mixto")}</span>`;
 function qs() { const h = location.hash.split("?")[1] || ""; const o = {}; h.split("&").forEach(p => { if (p) { const [k, v] = p.split("="); o[decodeURIComponent(k)] = decodeURIComponent(v || ""); } }); return o; }
 
@@ -154,7 +157,7 @@ function exCard(e) {
   return `<article class="card">${favBtn("ex", e.id)}
    <div class="meta">${flag(e.pais)}<span class="tag">${c.ico} ${esc(en() ? c.en : c.es)}</span></div>
    <h3><a href="#/examen/${e.id}">${esc(exName(e))}</a></h3>
-   <p>${esc(e.org)}</p><p>🗓 ${esc(en() ? e.periodo_en : e.periodo_es)}</p>
+   <p>${esc(e.institucion && e.institucion !== e.org ? e.institucion + " · " + e.org : e.org)}</p><p>🗓 ${esc(en() ? e.periodo_en : e.periodo_es)}</p>
    <div style="margin-top:auto;display:flex;gap:6px;flex-wrap:wrap"><a class="btn sm" href="#/examen/${e.id}">${t("ver")} →</a>${e.inscripcion ? `<a class="btn sm pri" href="${esc(e.inscripcion)}" target="_blank" rel="noopener">✍ ${t("insc")}</a>` : ""}</div></article>`;
 }
 function cursoCard(c) {
@@ -215,9 +218,9 @@ V.examenes = () => {
     words.every(w => norm([e.id, e.nombre, e.en, e.org, e.nivel, catById(e.cat).es, catById(e.cat).en].join(" ")).includes(w)));
   return `<div class="layout"><aside class="side panel"><h3 style="margin:0">${t("filtros")}</h3>
    <div class="f"><label>${t("texto")}</label><input id="fx-q" value="${esc(txt)}" placeholder="MIR, USMLE…"></div>
-   <div class="f"><label>${t("pais")}</label><select id="fx-p"><option value="">${t("ambos")}</option><option value="ES" ${pais === "ES" ? "selected" : ""}>🇪🇸 ${t("pais_es")}</option><option value="US" ${pais === "US" ? "selected" : ""}>🇺🇸 ${t("pais_us")}</option></select></div>
+   <div class="f"><label>${t("pais")}</label><select id="fx-p"><option value="">${en() ? "🌍 All countries" : "🌍 Todos los países"}</option>${[...new Set(EX().map(e => e.pais))].map(c => `<option value="${c}" ${pais === c ? "selected" : ""}>${esc(paisNom(c))}</option>`).join("")}</select></div>
    <div class="f"><label>${t("categoria")}</label><select id="fx-c"><option value="">${t("todas")}</option>${cats.map(c => `<option value="${c.id}" ${cat === c.id ? "selected" : ""}>${c.ico} ${esc(en() ? c.en : c.es)}</option>`).join("")}</select></div>
-  </aside><section><h2 style="margin:0 0 4px">${t("m_examenes")}</h2><p class="sub" style="color:var(--mut)">${lista.length} ${t("resultados")}</p>
+  </aside><section>${cat === "idiomas" ? bannerIdiomas() : ""}<h2 style="margin:0 0 4px">${t("m_examenes")}</h2><p class="sub" style="color:var(--mut)">${lista.length} ${t("resultados")}</p>
    <div class="grid g3">${lista.map(exCard).join("") || `<div class="empty">${t("bot_nada")}</div>`}</div></section></div>`;
 };
 
@@ -241,7 +244,7 @@ V.examen = id => {
    <h1 style="font-size:clamp(26px,3vw,40px)">${esc(exName(e))}</h1>
    <table class="t"><tr><td>${t("org")}</td><td><b>${esc(e.org)}</b></td></tr><tr><td>${t("nivel")}</td><td>${esc(e.nivel)}</td></tr>
    <tr><td>${t("periodo")}</td><td>${esc(en() ? e.periodo_en : e.periodo_es)} <span class="tag warn">${t("sin_verif")}</span></td></tr><tr><td>${t("formato")}</td><td>${esc(en() ? e.formato_en : e.formato_es)}</td></tr></table>
-   <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="${esc(e.info || e.url)}" target="_blank" rel="noopener">ℹ ${t("info")} ↗</a>${e.inscripcion ? `<a class="btn pri" href="${esc(e.inscripcion)}" target="_blank" rel="noopener">✍ ${t("insc")} ↗</a>` : ""}${e.practica ? `<a class="btn" href="${esc(e.practica)}" target="_blank" rel="noopener">📝 ${t("practica")} ↗</a>` : ""}<button class="btn" data-mis="${e.id}">➕ ${t("mis_add")}</button><a class="btn" href="examenes/${e.id}.html">📄 ${t("pag_full")}</a><a class="btn gold" href="#/planes">🔔 Telegram</a></p></div>
+   <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="${esc(e.info || e.url)}" target="_blank" rel="noopener">ℹ ${t("info")} ↗</a>${e.inscripcion ? `<a class="btn pri" href="${esc(e.inscripcion)}" target="_blank" rel="noopener">✍ ${t("insc")} ↗</a>` : ""}${e.convocatoria ? `<a class="btn" href="${esc(e.convocatoria)}" target="_blank" rel="noopener">📢 ${t("conv_of")} ↗</a>` : ""}${e.practica ? `<a class="btn" href="${esc(e.practica)}" target="_blank" rel="noopener">📝 ${t("practica")} ↗</a>` : ""}<button class="btn" data-mis="${e.id}">➕ ${t("mis_add")}</button><a class="btn" href="examenes/${e.id}.html">📄 ${t("pag_full")}</a><a class="btn gold" href="#/planes">🔔 Telegram</a></p></div>
    <div class="panel"><h3 style="margin-top:0">🗓 ${t("cal_conf")}</h3>${fechas.length ? fechas.map(f => `<p><b>${esc(f.fecha)}</b> · ${esc(f.tipo || "")} · <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${t("oficial")}</a></p>`).join("") : `<p class="sub" style="color:var(--mut)">${esc(en() ? e.periodo_en : e.periodo_es)}</p>`}
     ${cars.length ? `<h3>🧭 ${t("m_carreras")}</h3>${cars.map(k => `<p><b>${esc(en() ? k.en : k.es)}</b><br><small style="color:var(--mut)">${esc(en() ? k.ruta_en : k.ruta_es)}</small></p>`).join("")}` : ""}</div></section>
   ${extraHTML(e)}
@@ -294,6 +297,19 @@ V.calendario = () => {
 
 V.guias = () => { const g = D.guias || [];
   return `<h1>📘 ${t("gu_t")}</h1><p class="sub" style="color:var(--mut)">${t("gu_sub")}</p>${g.length ? `<div class="grid g3">${g.map(x => `<article class="card"><div class="meta"><span class="tag">${esc(x.fecha)}</span></div><h3><a href="${esc(x.url)}">${esc(x.titulo)}</a></h3><p>${esc(x.resumen)}</p><div style="margin-top:auto"><a class="btn sm" href="${esc(x.url)}">${t("gu_leer")} →</a></div></article>`).join("")}</div>` : `<div class="empty">${t("gu_sub")}</div>`}`; };
+function agrupado(lista, titulo, sub, icono) {
+  const paises = [...new Set(lista.map(e => e.pais))];
+  return `<h1>${icono} ${titulo}</h1><p class="sub" style="color:var(--mut)">${sub}</p>
+   <div class="tabs">${paises.map(p => `<a class="chip" href="javascript:void(0)" onclick="document.getElementById('p-${p}').scrollIntoView({behavior:'smooth'})">${esc(paisNom(p))} (${lista.filter(e => e.pais === p).length})</a>`).join("")}</div>
+   ${paises.map(p => { const xs = lista.filter(e => e.pais === p); const grupos = [...new Set(xs.map(e => e.grupo || t("otros")))];
+     return `<section class="sec panel" id="p-${p}"><h2 style="margin-top:0">${esc(paisNom(p))}</h2>${grupos.map(g => `<div class="grupo"><h3>${esc(g)}</h3><div class="grid g3">${xs.filter(e => (e.grupo || t("otros")) === g).map(exCard).join("")}</div></div>`).join("")}</section>`; }).join("")}`;
+}
+V.acceso = () => agrupado(EXP().filter(e => e.cat === "acceso" || e.cat === "fp").map(e => Object.assign({ grupo: e.cat === "fp" ? "Acceso a FP" : (e.pais === "US" ? "Admisión en EE. UU." : "Pruebas oficiales de acceso") }, e)), t("ac_t"), t("ac_sub"), "🎓");
+V.ciudadania = () => agrupado(EXP().filter(e => e.cat === "ciudadania"), t("ci_t"), t("ci_sub"), "🛂");
+function bannerIdiomas() {
+  const u = D.config.web_idiomas; if (!u) return "";
+  return `<section class="sec panel banner-idiomas"><div style="font-size:34px">🌍</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("idi_t")}</b><br><span style="color:var(--mut)">${t("idi_sub")}</span></div><a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener">${t("idi_btn")} ↗</a></section>`;
+}
 V.universidades = () => {
   const U = (D.catalogo.universidades || []).filter(x => !PAIS || x.pais === PAIS);
   const grupo = (pais, tipo, tit) => { const xs = U.filter(x => x.pais === pais && x.tipo === tipo); return xs.length ? `<h3>${tit}</h3><div class="grid g3">${xs.map(x => `<article class="card"><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.n)} ↗</a></h3><p>${esc(en() ? x.en : x.es)}</p></article>`).join("")}</div>` : ""; };
@@ -314,7 +330,7 @@ V.cursos = () => {
   return `<h1>📚 ${t("cur_t")}</h1><p class="sub" style="color:var(--mut)">${t("cur_sub")}</p>
    <div class="tabs"><a class="chip ${!g ? "on" : ""}" href="${u("", ar)}">${t("todas")}</a><a class="chip ${g === "si" ? "on" : ""}" href="${u("si", ar)}">${t("gratis")}</a><a class="chip ${g === "pago" ? "on" : ""}" href="${u("pago", ar)}">${t("pago")}</a></div>
    <div class="tabs"><span style="color:var(--mut);align-self:center">${t("area_t")}:</span><a class="chip ${!ar ? "on" : ""}" href="${u(g, "")}">${t("todas")}</a>${areas.filter(a => a !== "todas").map(a => `<a class="chip ${ar === a ? "on" : ""}" href="${u(g, a)}">${esc((AN[a] || [a, a])[en() ? 1 : 0])}</a>`).join("")}</div>
-   <div class="grid g4">${lista.map(cursoCard).join("")}</div>`;
+   ${ar === "idiomas" ? bannerIdiomas() : ""}<div class="grid g4">${lista.map(cursoCard).join("")}</div>`;
 };
 
 const RUTAS = [
@@ -336,7 +352,6 @@ V.planes = () => `<section style="text-align:center"><h1>${t("pl_t")}</h1><p cla
   <div class="panel plan"><h2>${t("pl_free")}</h2><div class="price">0 €</div><ul>${t("pl_free_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="#/mi-espacio">${t("pl_btn_free")}</a></div>
   <div class="panel plan best"><div class="kicker">⭐ Premium</div><h2>${t("pl_prem")}</h2><div class="price" style="color:var(--gold)">${D.config.premium_precio ? esc(D.config.premium_precio) + `<small style="font-size:14px">${t("mes")}</small>` : "⭐"}</div><ul>${t("pl_prem_l").map(x => `<li>${x}</li>`).join("")}</ul>
    ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}</div>
-  <div class="panel plan"><h2>${t("pl_cen")}</h2><div class="price">B2B</div><ul>${t("pl_cen_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="mailto:${esc(D.config.correo)}?subject=Exam%20Analytics%20-%20Academias">${t("pl_btn_cen")}</a></div>
  </div>`;
 
 /* ------------------------------------------------------------ Mi espacio */
@@ -423,14 +438,17 @@ function panelHTML() {
 V.nf = () => `<div class="panel" style="text-align:center"><h1>${t("nf")}</h1><a class="btn pri" href="#/inicio">${t("volver")}</a></div>`;
 
 /* ------------------------------------------------------------ router */
-const MENU = ["inicio", "examenes", "convocatorias", "universidades", "carreras", "cursos", "guias", "estadisticas", "calendario", "curriculum", "planes"];
+const MENU = ["inicio", "examenes", "acceso", "ciudadania", "convocatorias", "universidades", "carreras", "cursos", "planes"];
+const MAS = ["guias", "estadisticas", "calendario", "curriculum"];
 function render() {
   const h = (location.hash.replace(/^#\/?/, "").split("?")[0] || "inicio").split("/");
   const ruta = h[0];
   document.documentElement.lang = L;
-  $("#menu").innerHTML = MENU.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("");
+  $("#menu").innerHTML = MENU.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("") + `<details class="mas"><summary class="${MAS.includes(ruta) ? "on" : ""}">${t("m_mas")}</summary><div class="drop">${MAS.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("")}</div></details>`;
+  $("#menu").querySelectorAll(".drop a").forEach(a => a.onclick = () => a.closest("details").removeAttribute("open"));
   $("#lang").textContent = en() ? "ES" : "EN";
-  $("#pais").textContent = PAIS === "ES" ? "🇪🇸 ES" : PAIS === "US" ? "🇺🇸 US" : t("pais_todos");
+  const codigos = [...new Set(EX().map(e => e.pais))].sort((a, b) => (a === "ES" ? -2 : a === "US" ? -1 : 0) - (b === "ES" ? -2 : b === "US" ? -1 : 0) || paisNom(a).slice(3).localeCompare(paisNom(b).slice(3)));
+  $("#pais").innerHTML = `<option value="">${en() ? "🌍 All countries" : "🌍 Todos los países"}</option>` + codigos.map(c => `<option value="${c}" ${PAIS === c ? "selected" : ""}>${esc(paisNom(c))} (${EX().filter(e => e.pais === c).length})</option>`).join("");
   const p = P.cur(); $("#cuenta-btn").textContent = p ? (P.isOwner() ? "👑 " : "👤 ") + p.nombre.split(" ")[0] : t("m_espacio");
   document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t(el.dataset.t); });
   $("#pie-txt").textContent = t("pie");
@@ -515,16 +533,16 @@ async function init() {
   Object.assign(D, { config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones, guias, mantenimiento, mejoras, crecimiento, convocatorias, extra });
   const ex = EX();
   const tk = ex.map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join("");
-  $("#ticker").innerHTML = tk + tk;
+  $("#ticker").innerHTML = tk + tk; requestAnimationFrame(() => { const w = $("#ticker").scrollWidth / 2; $("#ticker").style.setProperty("--dur", Math.max(60, Math.round(w / 45)) + "s"); });
   const r = config.redes || {};
   $("#redes").innerHTML = Object.keys(r).filter(k => r[k]).map(k => `<a href="${esc(r[k])}" target="_blank" rel="noopener">${k[0].toUpperCase() + k.slice(1)}</a>`).join("");
   if (config.cloudflare_token) { const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", JSON.stringify({ token: config.cloudflare_token })); document.body.appendChild(s); }
-  $("#pais").onclick = () => { PAIS = PAIS === "" ? "ES" : PAIS === "ES" ? "US" : ""; store.set("ea_pais", PAIS); if (location.hash.startsWith("#/examenes")) history.replaceState(null, "", "#/examenes"); render(); };
+  $("#pais").onchange = ev => { PAIS = ev.target.value; store.set("ea_pais", PAIS); if (location.hash.startsWith("#/examenes")) history.replaceState(null, "", "#/examenes"); render(); };
   $("#lang").onclick = () => { L = en() ? "es" : "en"; store.set("ea_lang", L); $("#bot-msgs").innerHTML = ""; init2(); };
   botInit(); init2();
   window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
   $("#modal").onclick = ev => { if (ev.target.id === "modal") $("#modal").classList.remove("open"); };
 }
-function init2() { const tk = EX().map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join(""); $("#ticker").innerHTML = tk + tk; render(); }
+function init2() { const tk = EX().map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join(""); $("#ticker").innerHTML = tk + tk; requestAnimationFrame(() => { const w = $("#ticker").scrollWidth / 2; $("#ticker").style.setProperty("--dur", Math.max(60, Math.round(w / 45)) + "s"); }); render(); }
 init();
 })();
