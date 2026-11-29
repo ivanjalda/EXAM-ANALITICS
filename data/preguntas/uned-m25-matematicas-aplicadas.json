@@ -1,0 +1,888 @@
+{
+ "id": "uned-m25-matematicas-aplicadas",
+ "examen": "mayores-uned",
+ "nombre": "Matemáticas aplicadas a las Ciencias Sociales",
+ "fuente": "",
+ "convocatorias": [
+  {
+   "anio": 2018,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Sistemas de numeración: cambio de base",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    }
+   ]
+  },
+  {
+   "anio": 2019,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Sistemas de numeración: cambio de base",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    }
+   ]
+  },
+  {
+   "anio": 2020,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Sistemas de numeración: cambio de base",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Porcentajes y variaciones porcentuales",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 11,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 12,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 13,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 14,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Sistemas de numeración: cambio de base",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 11,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 12,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 13,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 14,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    }
+   ]
+  },
+  {
+   "anio": 2021,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Porcentajes y variaciones porcentuales",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    }
+   ]
+  },
+  {
+   "anio": 2022,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Porcentajes y variaciones porcentuales",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    }
+   ]
+  },
+  {
+   "anio": 2023,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Porcentajes y variaciones porcentuales",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Sistemas de numeración: cambio de base",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    }
+   ]
+  },
+  {
+   "anio": 2024,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Sistemas de numeración: cambio de base",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Porcentajes y variaciones porcentuales",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    }
+   ]
+  },
+  {
+   "anio": 2025,
+   "preguntas": [
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Junio"
+    },
+    {
+     "n": 3,
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "subtema": "Junio"
+    },
+    {
+     "n": 4,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Junio"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Junio"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Junio"
+    },
+    {
+     "n": 7,
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "subtema": "Junio"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Junio"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Junio"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Junio"
+    },
+    {
+     "n": 1,
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 2,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 3,
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 4,
+     "tema": "Porcentajes y variaciones porcentuales",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 5,
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 6,
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 7,
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 8,
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 9,
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "subtema": "Septiembre"
+    },
+    {
+     "n": 10,
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "subtema": "Septiembre"
+    }
+   ]
+  }
+ ]
+}
