@@ -47,7 +47,7 @@ const T = {
   pl_prem:"Premium",pl_prem_l:["Todo lo del plan Gratis","Avisos por Telegram: plazos, fechas y novedades","Resumen diario personalizado de tus exámenes","Plan de estudio por temas que más caen","Soporte prioritario"],
   pl_cen:"Academias y centros",pl_cen_l:["Presencia destacada en tu categoría","Enlace a tus cursos","Estadísticas de interés"],
   pl_btn_free:"Crear mi espacio gratis",pl_btn_prem:"Quiero Premium",pl_btn_cen:"Contactar",mes:"/mes",
-  prem_m:"¡Gracias! Te avisamos en cuanto Premium esté disponible para tu cuenta.",prem_mail:"Escribir al equipo",
+  prem_ok:"¡Ya eres Premium! Gracias por confiar en Exam Analytics. Los avisos por Telegram y tu resumen diario se activan en tu cuenta.",prem_m:"¡Gracias! Te avisamos en cuanto Premium esté disponible para tu cuenta.",prem_mail:"Escribir al equipo",
   es_t:"Mi espacio",es_new:"Crea tu perfil",es_new_p:"Tu espacio personal: favoritos, tus exámenes con fechas y notas, y tus apuntes.",
   nombre:"Nombre",email:"Correo",objetivo:"Objetivo principal",idioma:"Idioma",crear:"Crear mi espacio",
   t_resumen:"Resumen",t_favs:"Favoritos",t_mis:"Mis exámenes",t_notas:"Mis notas",t_ajustes:"Ajustes",t_panel:"Panel de control",
@@ -99,7 +99,7 @@ const T = {
   pl_prem:"Premium",pl_prem_l:["Everything in Free","Telegram alerts: deadlines, dates and news","Personal daily brief of your exams","Study plan by most-asked topics","Priority support"],
   pl_cen:"Academies & schools",pl_cen_l:["Featured listing in your category","Link to your courses","Interest statistics"],
   pl_btn_free:"Create my free space",pl_btn_prem:"I want Premium",pl_btn_cen:"Contact us",mes:"/month",
-  prem_m:"Thank you! We will let you know as soon as Premium is available for your account.",prem_mail:"Email the team",
+  prem_ok:"You are Premium now! Thank you for trusting Exam Analytics. Telegram alerts and your daily brief are enabled for your account.",prem_m:"Thank you! We will let you know as soon as Premium is available for your account.",prem_mail:"Email the team",
   es_t:"My space",es_new:"Create your profile",es_new_p:"Your personal space: favourites, your exams with dates and scores, and your notes.",
   nombre:"Name",email:"Email",objetivo:"Main goal",idioma:"Language",crear:"Create my space",
   t_resumen:"Overview",t_favs:"Favourites",t_mis:"My exams",t_notas:"My notes",t_ajustes:"Settings",t_panel:"Control panel",
@@ -168,6 +168,11 @@ function carreraCard(k) {
    ${exs.length ? `<div class="meta">${exs.map(e => `<a class="tag" href="#/examen/${e.id}">${esc(e.id.toUpperCase())}</a>`).join("")}</div>` : ""}</article>`;
 }
 
+function pagoURL() {
+  const p = P.cur(); let u = D.config.premium_pago || "#/planes";
+  if (p && u.startsWith("https://")) u += "?prefilled_email=" + encodeURIComponent(p.email) + "&client_reference_id=" + encodeURIComponent(p.id) + "&locale=" + (en() ? "en" : "es");
+  return u;
+}
 /* ------------------------------------------------------------ vistas */
 const V = {};
 V.inicio = () => {
@@ -187,6 +192,7 @@ V.inicio = () => {
    ${pub.examen ? `<div><div class="kicker" style="margin-bottom:6px">${t("ex_dia")}</div>${exCard(pub.examen)}</div>` : ""}
    ${pub.curso ? `<div><div class="kicker" style="margin-bottom:6px">${t("cu_dia")}</div>${cursoCard(pub.curso)}</div>` : ""}
    ${pub.carrera ? `<div><div class="kicker" style="margin-bottom:6px">${t("ca_dia")}</div>${carreraCard(pub.carrera)}</div>` : ""}</div></section>` : ""}
+  ${D.config.premium_pago ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--gold)"><div style="font-size:30px">⭐</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pl_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</b><br><span style="color:var(--mut)">${t("pl_prem_l").slice(1).join(" · ")}</span></div><a class="btn gold" href="#/planes">${t("pl_btn_prem")}</a></section>` : ""}
   <section class="sec"><h2>${t("cats")}</h2><p class="sub">${t("cats_sub")}</p><div class="grid g4">
    ${cats.map(c => { const n = ex.filter(e => e.cat === c.id).length; return `<a class="card cat" href="#/examenes?cat=${c.id}" style="text-decoration:none;color:inherit"><span class="ico">${c.ico}</span><h3>${esc(en() ? c.en : c.es)}</h3><b>${n}</b><p>${ex.filter(e => e.cat === c.id && e.pais === "ES").length} 🇪🇸 · ${ex.filter(e => e.cat === c.id && e.pais === "US").length} 🇺🇸</p></a>`; }).join("")}
    <a class="card cat" href="#/cursos" style="text-decoration:none;color:inherit"><span class="ico">📚</span><h3>${t("m_cursos")}</h3><b>${cur.length}</b><p>${t("cur_sub")}</p></a></div></section>
@@ -286,12 +292,13 @@ V.planes = () => `<section style="text-align:center"><h1>${t("pl_t")}</h1><p cla
  <div class="plans">
   <div class="panel plan"><h2>${t("pl_free")}</h2><div class="price">0 €</div><ul>${t("pl_free_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="#/mi-espacio">${t("pl_btn_free")}</a></div>
   <div class="panel plan best"><div class="kicker">⭐ Premium</div><h2>${t("pl_prem")}</h2><div class="price" style="color:var(--gold)">${D.config.premium_precio ? esc(D.config.premium_precio) + `<small style="font-size:14px">${t("mes")}</small>` : "⭐"}</div><ul>${t("pl_prem_l").map(x => `<li>${x}</li>`).join("")}</ul>
-   ${D.config.premium_pago ? `<a class="btn gold" href="${esc(D.config.premium_pago)}" target="_blank" rel="noopener">${t("pl_btn_prem")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}</div>
+   ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}</div>
   <div class="panel plan"><h2>${t("pl_cen")}</h2><div class="price">B2B</div><ul>${t("pl_cen_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="mailto:${esc(D.config.correo)}?subject=Exam%20Analytics%20-%20Academias">${t("pl_btn_cen")}</a></div>
  </div>`;
 
 /* ------------------------------------------------------------ Mi espacio */
 V["mi-espacio"] = () => {
+  if (qs().premium === "ok" && P.cur()) { P.update(x => { x.plan = "premium"; x.premium_desde = new Date().toISOString(); }); history.replaceState(null, "", "#/mi-espacio"); }
   const p = P.cur();
   if (!p) {
     const a = P.all();
@@ -314,7 +321,7 @@ V["mi-espacio"] = () => {
      <div class="kpi"><b>${(p.mis || []).filter(m => m.estado === "e_apr").length}</b><span>${t("e_apr")}</span></div><div class="kpi"><b>${p.plan === "premium" ? "⭐" : "0 €"}</b><span>${t("plan")}: ${p.plan === "premium" ? t("pl_prem") : t("pl_free")}</span></div></div>
      ${obj ? `<div class="sec"><h3>🎯 ${t("objetivo")}</h3>${exCard(obj)}</div>` : ""}
      ${prox ? `<div class="sec note info">🗓 ${esc(prox.fecha)} · ${esc(exById(prox.examen) ? exName(exById(prox.examen)) : prox.examen)}</div>` : ""}
-     ${p.plan !== "premium" ? `<div class="sec panel"><h3 style="margin-top:0">⭐ ${t("pl_prem")}</h3><ul>${t("pl_prem_l").slice(1).map(x => `<li>${x}</li>`).join("")}</ul><a class="btn gold" href="#/planes">${t("pl_btn_prem")}</a></div>` : ""}`;
+     ${p.plan !== "premium" ? `<div class="sec panel"><h3 style="margin-top:0">⭐ ${t("pl_prem")}</h3><ul>${t("pl_prem_l").slice(1).map(x => `<li>${x}</li>`).join("")}</ul><a class="btn gold" href="${esc(pagoURL())}">${t("pl_btn_prem")}${D.config.premium_precio ? " · " + esc(D.config.premium_precio) + t("mes") : ""}</a></div>` : `<div class="sec note info">⭐ ${t("prem_ok")}${D.config.telegram_es ? `<br><a href="${esc(en() && D.config.telegram_en ? D.config.telegram_en : D.config.telegram_es)}" target="_blank" rel="noopener">Telegram ↗</a>` : ""}</div>`}`;
   } else if (tab === "favs") {
     const ex = p.favs.filter(f => f.startsWith("ex:")).map(f => exById(f.slice(3))).filter(Boolean);
     const cu = p.favs.filter(f => f.startsWith("cu:")).map(f => (D.catalogo.cursos || []).find(c => c.n === f.slice(3))).filter(Boolean);
