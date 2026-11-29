@@ -290,8 +290,8 @@ def main():
     ex = CAT.get("examenes", [])
     es = sum(1 for e in ex if e["pais"] == "ES")
     motor("Catálogo de exámenes oficiales", "Official exam catalog", "ok",
-          "%d exámenes (%d España, %d EE. UU.)" % (len(ex), es, len(ex) - es),
-          "%d exams (%d Spain, %d USA)" % (len(ex), es, len(ex) - es), len(ex))
+          "%d exámenes de %d países (%d España, %d EE. UU.)" % (len(ex), len({e["pais"] for e in ex}), es, sum(1 for e in ex if e["pais"] == "US")),
+          "%d exams from %d countries (%d Spain, %d USA)" % (len(ex), len({e["pais"] for e in ex}), es, sum(1 for e in ex if e["pais"] == "US")), len(ex))
 
     enl, rotos = verificar_enlaces()
     if rotos is None:
