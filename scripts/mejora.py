@@ -84,8 +84,12 @@ def ficha_examen(x, enl, fr):
     cuerpo = ["<div class='kicker'>%s · %s</div><h1>%s</h1>" % (pais(x["pais"]), e(c["es"]), e(x["nombre"])),
               "<p class='lead'>%s es un examen oficial convocado por <b>%s</b>. Aquí tienes requisitos, cuándo suele celebrarse, formato y los temas que más se preguntan.</p>" % (e(x["nombre"]), e(x["org"])),
               "<table class='t'><tr><td>Organismo</td><td><b>%s</b></td></tr><tr><td>Requisito</td><td>%s</td></tr><tr><td>Cuándo</td><td>%s <span class='tag warn'>periodo habitual</span></td></tr><tr><td>Formato</td><td>%s</td></tr><tr><td>Web oficial</td><td><a href='%s' target='_blank' rel='noopener'>%s</a>%s</td></tr></table>" % (
-                  e(x["org"]), e(x.get("nivel", "")), e(x["periodo_es"]), e(x.get("formato_es", "")), e(x["url"]), e(x["url"]),
-                  " <span class='tag ok'>✓ comprobado %s</span>" % e(lk["revisado"]) if lk.get("ok") else "")]
+                  e(x["org"]), e(x.get("nivel", "")), e(x["periodo_es"]), e(x.get("formato_es", "")), e(x.get("info") or x["url"]), e(x.get("info") or x["url"]),
+                  " <span class='tag ok'>✓ comprobado %s</span>" % e(lk["revisado"]) if lk.get("ok") else ""),
+              "<div class='cta'>%s%s%s</div>" % (
+                  "<a class='btn pri' href='%s' target='_blank' rel='noopener'>✍ Inscripción oficial</a>" % e(x["inscripcion"]) if x.get("inscripcion") else "",
+                  "<a class='btn' href='%s' target='_blank' rel='noopener'>📝 Exámenes anteriores y práctica oficial</a>" % e(x["practica"]) if x.get("practica") else "",
+                  "<a class='btn' href='../#/examen/%s'>➕ Guardar en Mi espacio</a>" % x["id"])]
     if fr:
         cuerpo.append("<h2>📊 Temas que más se preguntan</h2><p>Con <b>%d temas</b> se cubre el 80 %% de las %d preguntas analizadas (convocatorias %s).</p><ol>%s</ol>" % (
             fr["pareto_temas"], fr["preguntas"], ", ".join(map(str, fr["convocatorias"])),
@@ -114,6 +118,23 @@ def ficha_carrera(k):
     cuerpo += "<h2>English</h2><p><b>%s</b>: %s</p>" % (e(k["en"]), e(k["ruta_en"]))
     return pagina("carreras/%s.html" % k["id"], "Cómo llegar a ser %s en España y EE. UU." % k["es"],
                   "Camino paso a paso para ser %s en España y EE. UU.: estudios, exámenes oficiales y cursos." % k["es"], cuerpo, "img/pin-carreras.png")
+
+
+def pagina_universidades():
+    U = CAT.get("universidades", [])
+    nombres = {"portal": "Preinscripción y admisión", "buscador": "Buscadores oficiales de grados", "ayudas": "Becas y ayudas", "universidad": "Universidades"}
+    cuerpo = "<div class='kicker'>Universidades · España y EE. UU.</div><h1>Cómo entrar en la universidad en España y en EE. UU.</h1><p class='lead'>Pruebas de acceso, preinscripción, becas y enlaces oficiales de admisión de las principales universidades.</p>"
+    for p, tit in (("ES", "🇪🇸 España"), ("US", "🇺🇸 Estados Unidos")):
+        cuerpo += "<h2>%s</h2>" % tit
+        ex = [x for x in EX if x["pais"] == p and x["cat"] == "acceso"]
+        if ex:
+            cuerpo += "<h3>Pruebas de acceso</h3><ul>%s</ul>" % "".join("<li><a href='examenes/%s.html'><b>%s</b></a> · %s</li>" % (x["id"], e(x["nombre"]), e(x["periodo_es"])) for x in ex)
+        for tipo, nom in nombres.items():
+            xs = [u for u in U if u["pais"] == p and u["tipo"] == tipo]
+            if xs:
+                cuerpo += "<h3>%s</h3><ul>%s</ul>" % (nom, "".join("<li><a href='%s' target='_blank' rel='noopener'><b>%s</b></a> · %s</li>" % (e(u["url"]), e(u["n"]), e(u["es"])) for u in xs))
+    return pagina("universidades.html", "Acceso a la universidad en España y EE. UU.: pruebas, preinscripción y becas",
+                  "Guía oficial para entrar en la universidad en España (PAU, preinscripción, becas) y en EE. UU. (SAT, ACT, Common App, FAFSA).", cuerpo, "img/pin-acceso.png")
 
 
 # ------------------------------------------------------------------ guias diarias
@@ -246,6 +267,9 @@ def main():
         r = "carreras/%s.html" % k["id"]
         nuevas += escribir(r, ficha_carrera(k))
         rutas.append(r)
+    if CAT.get("universidades"):
+        nuevas += escribir("universidades.html", pagina_universidades())
+        rutas.append("universidades.html")
     guias, nueva = guia_del_dia()
     rutas += [g["url"] for g in guias]
     ee.guardar("paginas.json", rutas)

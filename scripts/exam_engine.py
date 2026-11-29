@@ -103,11 +103,15 @@ def probar(url):
 
 def verificar_enlaces():
     previo = leer("enlaces.json", {})
-    urls = sorted({e["url"] for e in CAT.get("examenes", [])} | {c["url"] for c in CAT.get("cursos", [])})
+    urls = set()
+    for e in CAT.get("examenes", []):
+        urls |= {e.get(k) for k in ("url", "inscripcion", "practica", "info") if e.get(k)}
+    urls |= {c["url"] for c in CAT.get("cursos", []) + CAT.get("universidades", []) if c.get("url")}
+    urls = sorted(urls)
     if SIN_RED:
         return previo, None
     out = {}
-    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+    with cf.ThreadPoolExecutor(max_workers=16) as ex:
         for url, (ok, code) in zip(urls, ex.map(probar, urls)):
             antes = previo.get(url, {})
             out[url] = {"ok": ok, "codigo": code, "revisado": HOY,
@@ -333,7 +337,7 @@ def main():
     status = {"actualizado": AHORA.strftime("%Y-%m-%d %H:%M UTC"), "motores": motores, "avisos": avisos[:50],
               "contenido": {"examenes": len(ex), "carreras": len(CAT.get("carreras", [])), "cursos": len(CAT.get("cursos", [])),
                             "cursos_gratis": sum(1 for c in CAT.get("cursos", []) if c["gratis"] == "si"),
-                            "categorias": len(CAT.get("categorias", []))}}
+                            "categorias": len(CAT.get("categorias", [])), "universidades": len(CAT.get("universidades", []))}}
     previo = leer("status.json", {})
     otros = [m for m in previo.get("motores", []) if m.get("es") in ("Motor de mejora diaria", "Motor de mantenimiento")]
     for m in otros:
