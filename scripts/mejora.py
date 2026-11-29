@@ -18,6 +18,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import exam_engine as ee  # noqa: E402
+import descubridor  # noqa: E402
 
 RAIZ, DATA, HOY = ee.RAIZ, ee.DATA, ee.HOY
 CAT, CFG, WEB = ee.CAT, ee.CFG, ee.WEB
@@ -76,6 +77,28 @@ def pais(p):
     return "🇪🇸 España" if p == "ES" else "🇺🇸 EE. UU."
 
 
+TIPOS_N = {"inscripcion": "✍ Inscripción y solicitudes", "temario": "📚 Temario, bases y contenido", "anteriores": "📝 Exámenes anteriores y práctica",
+           "fechas": "🗓 Fechas y plazos", "requisitos": "✅ Requisitos", "resultados": "🏁 Resultados y listados", "preparacion": "🎯 Guías de preparación"}
+
+
+def bloque_extra(x):
+    extra = EXTRA.get(x["id"], {}).get("enlaces", [])
+    conv = [c for c in CONV if x["id"] in c.get("examenes", [])][:8]
+    h = ""
+    if extra:
+        h += "<h2>🔗 Más enlaces oficiales</h2><div class='grid g2'>"
+        for t, nom in TIPOS_N.items():
+            xs = [l for l in extra if l["tipo"] == t]
+            if xs:
+                h += "<div><h3>%s</h3><ul>%s</ul></div>" % (nom, "".join("<li><a href='%s' target='_blank' rel='noopener'>%s</a>%s</li>" % (e(l["url"]), e(l["t"]), " <span class='tag'>PDF</span>" if l.get("pdf") else "") for l in xs))
+        h += "</div>"
+    if conv:
+        h += "<h2>📰 Convocatorias recientes en el BOE</h2><ul>%s</ul>" % "".join(
+            "<li><b>%s</b> · %s<br><a href='%s' target='_blank' rel='noopener'>Ver en el BOE</a>%s</li>" % (
+                e(c["fecha"]), e(c["titulo"][:220]), e(c["html"] or c["pdf"]), (" · <a href='%s' target='_blank' rel='noopener'>PDF</a>" % e(c["pdf"])) if c.get("pdf") else "") for c in conv)
+    return h
+
+
 def ficha_examen(x, enl, fr):
     c = CATS.get(x["cat"], {"es": x["cat"]})
     carr = [k for k in CARRERAS if k["id"] in x.get("carreras", [])]
@@ -96,6 +119,7 @@ def ficha_examen(x, enl, fr):
             "".join("<li><b>%s</b> · %s%% de las preguntas</li>" % (e(r["tema"]), r["porcentaje"]) for r in fr["ranking"][:fr["pareto_temas"]])))
     else:
         cuerpo.append("<h2>📊 Temas que más se preguntan</h2><p>Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.</p>")
+    cuerpo.append(bloque_extra(x))
     cuerpo.append("<h2>✅ Cómo prepararlo con eficiencia</h2><ol><li>Descarga las bases de la última convocatoria en la web oficial.</li><li>Ordena el temario por frecuencia: empieza por los temas que más caen.</li><li>Haz simulacros con exámenes de años anteriores y mide tu nota.</li><li>Apunta la fecha en <a href='../#/mi-espacio'>Mi espacio</a> y activa los avisos.</li></ol>")
     if carr:
         cuerpo.append("<h2>🧭 Carreras relacionadas</h2>" + "".join("<p><a href='../carreras/%s.html'><b>%s</b></a><br>%s</p>" % (k["id"], e(k["es"]), e(k["ruta_es"])) for k in carr))
@@ -234,8 +258,10 @@ def calidad(enl, fr, fechas):
             puntos += 20
         else:
             faltan.append("revisar enlace oficial")
+        if EXTRA.get(x["id"], {}).get("enlaces"):
+            puntos += 5
         if x["id"] in fr:
-            puntos += 25
+            puntos += 20
         else:
             faltan.append("cargar cuadernillos oficiales para el ranking de temas")
         if x["id"] in con_fecha:
@@ -252,7 +278,18 @@ def calidad(enl, fr, fechas):
 
 
 # ------------------------------------------------------------------ principal
+EXTRA, CONV = {}, []
+
+
 def main():
+    global EXTRA, CONV
+    try:
+        desc = descubridor.main()
+    except Exception as ex:
+        print("Aviso descubridor: %s" % ex)
+        desc = {}
+    EXTRA = ee.leer("enlaces_extra.json", {})
+    CONV = ee.leer("convocatorias.json", [])
     enl = ee.leer("enlaces.json", {})
     fr = ee.leer("frecuencias.json", {}).get("examenes", {})
     fechas = ee.leer("proximas.json", {}).get("fechas", [])
@@ -284,13 +321,13 @@ def main():
 
     hist = [h for h in ee.leer("crecimiento.json", []) if h.get("fecha") != HOY]
     hist.append({"fecha": HOY, "paginas": len(rutas) + 2, "guias": len(guias), "examenes": len(EX), "carreras": len(CARRERAS),
-                 "cursos": len(CURSOS), "calidad": media, "enlaces_ok": sum(1 for v in enl.values() if v.get("ok"))})
+                 "cursos": len(CURSOS), "calidad": media, "enlaces_extra": sum(len(v.get("enlaces", [])) for v in EXTRA.values()), "convocatorias": len(CONV), "enlaces_ok": sum(1 for v in enl.values() if v.get("ok"))})
     ee.guardar("crecimiento.json", hist[-365:])
 
     st = ee.leer("status.json", {"motores": [], "avisos": []})
     st["motores"] = [m for m in st.get("motores", []) if m.get("es") != "Motor de mejora diaria"]
     st["motores"].append({"id": len(st["motores"]) + 1, "es": "Motor de mejora diaria", "en": "Daily growth engine", "estado": "ok",
-                          "detalle": "%d páginas para Google · %d guías%s · calidad media %s/100" % (len(rutas) + 2, len(guias), (" · nueva hoy: " + nueva["titulo"]) if nueva else "", media),
+                          "detalle": "%d páginas para Google · %d guías · %d enlaces oficiales descubiertos · %d convocatorias del BOE%s · calidad media %s/100" % (len(rutas) + 2, len(guias), sum(len(v.get("enlaces", [])) for v in EXTRA.values()), len(CONV), (" · hoy: " + nueva["titulo"]) if nueva else "", media),
                           "detalle_en": "%d SEO pages · %d guides · average quality %s/100" % (len(rutas) + 2, len(guias), media),
                           "cifra": len(rutas), "hora": ee.AHORA.strftime("%Y-%m-%d %H:%M UTC")})
     ee.guardar("status.json", st)
