@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exam Analytics · Exámenes oficiales, carreras y cursos | España y EE. UU.</title>
+<meta name="description" content="Exámenes oficiales de España y EE. UU. (MIR, PIR, EIR, oposiciones, USMLE, NCLEX, EPPP, idiomas), temas más preguntados, fechas, carreras y cursos gratis y de pago para llenar tu currículum rápido.">
+<meta name="theme-color" content="#070b14">
+<link rel="canonical" href="https://ivanjalda.github.io/EXAM-ANALITICS/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="alternate" type="application/rss+xml" title="Exam Analytics" href="feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Exam Analytics">
+<meta property="og:title" content="Exam Analytics · Exámenes oficiales, carreras y cursos">
+<meta property="og:description" content="Temas más preguntados, fechas oficiales, carreras y cursos para llenar tu currículum rápido. España y EE. UU.">
+<meta property="og:image" content="https://ivanjalda.github.io/EXAM-ANALITICS/img/og-image.png">
+<meta property="og:url" content="https://ivanjalda.github.io/EXAM-ANALITICS/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://ivanjalda.github.io/EXAM-ANALITICS/#org","name":"Exam Analytics","url":"https://ivanjalda.github.io/EXAM-ANALITICS/","logo":"https://ivanjalda.github.io/EXAM-ANALITICS/img/logo-512.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC"},"email":"community16jalda@gmail.com"},
+{"@type":"WebSite","name":"Exam Analytics","alternateName":"Exam Analytics & Smart Prep Hub","url":"https://ivanjalda.github.io/EXAM-ANALITICS/","inLanguage":["es","en"],"publisher":{"@id":"https://ivanjalda.github.io/EXAM-ANALITICS/#org"}}]}
+</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="ticker"><span id="ticker"></span></div>
+<header class="top">
+ <div class="wrap bar">
+  <a class="brand" href="#/inicio"><img src="img/logo.svg" alt="Exam Analytics" width="36" height="36"><span>EXAM ANALYTICS<small>SMART PREP HUB</small></span></a>
+  <nav class="menu" id="menu"></nav>
+  <div class="acc">
+   <button class="btn sm lang" id="lang" type="button">EN</button>
+   <a class="btn sm pri" id="cuenta-btn" href="#/mi-espacio">Mi espacio</a>
+  </div>
+ </div>
+</header>
+<main class="wrap" id="app"></main>
+<footer>
+ <div class="wrap cols">
+  <div><a class="brand" href="#/inicio" style="display:flex"><img src="img/logo.svg" alt="" width="30" height="30"> EXAM ANALYTICS</a>
+   <p id="pie-txt"></p><p>© <span id="anio"></span> Community16 LLC · Albuquerque, NM, USA</p></div>
+  <div><h4 data-t="explorar"></h4><a href="#/examenes" data-t="m_examenes"></a><a href="#/estadisticas" data-t="m_estadisticas"></a><a href="#/calendario" data-t="m_calendario"></a><a href="#/carreras" data-t="m_carreras"></a><a href="#/cursos" data-t="m_cursos"></a></div>
+  <div><h4 data-t="cuenta"></h4><a href="#/mi-espacio" data-t="m_espacio"></a><a href="#/planes" data-t="m_planes"></a><a href="feed.xml">RSS</a><span id="redes"></span></div>
+  <div><h4>Legal</h4><a href="legal.html#privacidad" data-t="privacidad"></a><a href="legal.html#terminos" data-t="terminos"></a><a href="legal.html#cookies" data-t="cookies"></a><a href="legal.html#aviso" data-t="aviso"></a></div>
+ </div>
+</footer>
+<button class="btn pri" id="bot-btn" type="button">💬 <span data-t="asistente"></span></button>
+<section id="bot" aria-label="Asistente">
+ <div class="hd"><img src="img/logo.svg" width="30" height="30" alt=""><div><b data-t="asistente"></b><br><small style="color:var(--mut)" data-t="bot_sub"></small></div><button class="btn sm" id="bot-x" style="margin-left:auto" type="button">✕</button></div>
+ <div class="msgs" id="bot-msgs"></div>
+ <form id="bot-f"><input id="bot-i" autocomplete="off"><button class="btn pri sm" type="submit">➤</button></form>
+</section>
+<div class="modal" id="modal"><div class="panel" id="modal-c"></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
