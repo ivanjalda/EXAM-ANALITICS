@@ -1,0 +1,464 @@
+/* Exam Analytics · Smart Prep Hub — web estática (ES/EN) */
+(function () {
+"use strict";
+const $ = (s, el) => (el || document).querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+let L = store.get("ea_lang", (navigator.language || "es").slice(0, 2) === "en" ? "en" : "es");
+const D = { config: {}, catalogo: { categorias: [], examenes: [], carreras: [], cursos: [] }, status: null, publicacion: null, frecuencias: { examenes: {} }, proximas: { fechas: [] }, enlaces: {} };
+
+/* ------------------------------------------------------------ textos */
+const T = {
+ es: {m_inicio:"Inicio",m_examenes:"Exámenes",m_estadisticas:"Temas top",m_calendario:"Calendario",m_carreras:"Carreras",m_cursos:"Cursos",m_curriculum:"Currículum rápido",m_planes:"Planes",m_espacio:"Mi espacio",
+  explorar:"Explorar",cuenta:"Tu cuenta",privacidad:"Privacidad",terminos:"Términos de uso",cookies:"Cookies",aviso:"Aviso legal",asistente:"Asistente",bot_sub:"Exámenes, carreras y cursos al momento",
+  pie:"Plataforma de análisis de exámenes oficiales de España y EE. UU. Datos de fuentes oficiales; cuando un dato no está verificado, lo indicamos.",
+  hero_k:"Análisis de exámenes oficiales · España y EE. UU.",hero_t:"Estudia lo que <em>más cae</em>. Llena tu currículum <em>rápido</em>.",
+  hero_p:"MIR, PIR, EIR, oposiciones, USMLE, NCLEX, EPPP, idiomas y más: requisitos, fechas, temas más preguntados, carreras y cursos con certificado. Todo en un sitio, gratis.",
+  buscar:"Busca un examen, carrera o curso: MIR, psicología, policía, TOEFL…",ir:"Buscar",
+  k_ex:"exámenes oficiales",k_car:"carreras con ruta",k_cur:"cursos enlazados",k_free:"cursos gratis",
+  hoy:"Hoy en Exam Analytics",ex_dia:"Examen del día",cu_dia:"Curso del día",ca_dia:"Carrera del día",
+  cats:"Categorías",cats_sub:"Todo separado por áreas. Elige la tuya.",pais_es:"España",pais_us:"EE. UU.",ambos:"Ambos",
+  como:"Cómo funciona",como_sub:"Un motor que trabaja cada día para ti.",
+  paso1:"<b>Elige tu objetivo</b>: examen, carrera o curso.",paso2:"<b>Mira lo que más se pregunta</b>: el motor ordena los temas por frecuencia real en convocatorias oficiales.",
+  paso3:"<b>Apúntalo en Mi espacio</b>: fechas, notas y favoritos en tu perfil.",paso4:"<b>Recibe avisos</b>: plazos y novedades por Telegram con Premium.",
+  ver:"Ver",ver_todos:"Ver todos",oficial:"Web oficial",org:"Organismo",nivel:"Requisito",periodo:"Cuándo",formato:"Formato",
+  filtros:"Filtros",pais:"País",categoria:"Categoría",todas:"Todas",texto:"Texto",resultados:"resultados",
+  fav_add:"Guardar en favoritos",mis_add:"Añadir a mis exámenes",anadido:"Añadido a Mi espacio",
+  enlace_ok:"Enlace oficial comprobado",enlace_ko:"Enlace oficial sin respuesta en la última revisión",
+  top_t:"Temas más preguntados",top_sub:"Ranking por frecuencia en convocatorias oficiales. La columna «acumulado» marca el 20 % de temas que concentra el 80 % de las preguntas.",
+  tema:"Tema",preg:"Preguntas",pct:"% total",rec:"% últimos 3 años",tend:"Tendencia",acum:"Acumulado",sube:"↑ sube",baja:"↓ baja",estable:"→ estable",
+  pareto:"Con estos temas cubres el 80 % del examen",
+  top_vacio:"El motor estadístico está listo. En cuanto se carguen los cuadernillos oficiales de este examen, aquí aparecerá el ranking de temas.",
+  est_t:"Temas top por examen",est_sub:"Estadística sobre preguntas reales de convocatorias oficiales. Enfoque Pareto: estudia primero lo que más cae.",
+  est_vacio:"El motor estadístico está en marcha y se alimenta solo de cuadernillos oficiales. Los primeros rankings se publican aquí en cuanto se carguen; mientras, tienes requisitos, fechas y enlaces oficiales de cada examen.",
+  cal_t:"Calendario de exámenes",cal_sub:"Fechas oficiales confirmadas y periodos habituales según convocatorias anteriores.",
+  cal_conf:"Fechas oficiales confirmadas",cal_hab:"Periodo habitual (según años anteriores; confirma siempre en la web oficial)",
+  cal_mis:"Tus fechas",dias:"días",hoy_d:"hoy",
+  car_t:"Carreras y cómo llegar",car_sub:"El camino paso a paso en España y EE. UU., con los exámenes que necesitas.",ex_rel:"Exámenes relacionados",
+  cur_t:"Cursos para tu currículum",cur_sub:"Gratis y de pago, con certificado. Enlaces a las plataformas oficiales.",gratis:"Gratis",pago:"De pago",mixto:"Gratis + certificado de pago",cert:"Con certificado",area:"Área",
+  cv_t:"Llena tu currículum rápido",cv_sub:"Rutas listas por objetivo: cursos con certificado que puedes empezar hoy y exámenes que más valoran las empresas.",
+  cv_cursos:"Cursos recomendados",cv_ex:"Exámenes y certificados",
+  pl_t:"Planes",pl_sub:"Empieza gratis. Pasa a Premium cuando quieras ir más rápido.",
+  pl_free:"Gratis",pl_free_l:["Catálogo completo de exámenes de España y EE. UU.","Temas más preguntados de cada examen","Carreras, cursos y rutas de currículum","Mi espacio: favoritos, mis exámenes, fechas y notas","Asistente virtual"],
+  pl_prem:"Premium",pl_prem_l:["Todo lo del plan Gratis","Avisos por Telegram: plazos, fechas y novedades","Resumen diario personalizado de tus exámenes","Plan de estudio por temas que más caen","Soporte prioritario"],
+  pl_cen:"Academias y centros",pl_cen_l:["Presencia destacada en tu categoría","Enlace a tus cursos","Estadísticas de interés"],
+  pl_btn_free:"Crear mi espacio gratis",pl_btn_prem:"Quiero Premium",pl_btn_cen:"Contactar",mes:"/mes",
+  prem_m:"¡Gracias! Te avisamos en cuanto Premium esté disponible para tu cuenta.",prem_mail:"Escribir al equipo",
+  es_t:"Mi espacio",es_new:"Crea tu perfil",es_new_p:"Tu espacio personal: favoritos, tus exámenes con fechas y notas, y tus apuntes.",
+  nombre:"Nombre",email:"Correo",objetivo:"Objetivo principal",idioma:"Idioma",crear:"Crear mi espacio",
+  t_resumen:"Resumen",t_favs:"Favoritos",t_mis:"Mis exámenes",t_notas:"Mis notas",t_ajustes:"Ajustes",t_panel:"Panel de control",
+  hola:"Hola",plan:"Plan",favs_vacio:"Aún no tienes favoritos. Pulsa ☆ en cualquier examen, carrera o curso.",
+  mis_vacio:"Añade tus exámenes para seguir fechas, estado y notas.",examen:"Examen",fecha:"Fecha",estado:"Estado",nota:"Nota",
+  e_ins:"Inscrito",e_pre:"Preparando",e_hecho:"Presentado",e_apr:"Aprobado",e_sus:"Suspendido",guardar:"Guardar",borrar:"Borrar",
+  notas_ph:"Escribe aquí tus apuntes, temas pendientes, recordatorios…",guardado:"Guardado",
+  perfiles:"Perfiles en este dispositivo",cambiar:"Cambiar",nuevo:"Nuevo perfil",borrar_perfil:"Borrar este perfil",
+  pan_t:"Panel de control del propietario",pan_sub:"Estado de los motores automáticos, contenido y publicaciones. Se actualiza solo cada día.",
+  motores:"Motores",activos:"activos",contenido:"Contenido",avisos:"Avisos del revisor",sin_avisos:"Todo correcto. Sin avisos.",
+  pubs:"Últimas publicaciones automáticas",redes_t:"Canales",conectado:"Conectado",pendiente:"Pendiente de conectar",act:"Actualizado",
+  bot_hola:"¡Hola! Soy el asistente de Exam Analytics. Pregúntame por un examen (MIR, PIR, policía, USMLE…), una carrera (psicología, psiquiatría…) o cursos gratis para tu currículum.",
+  bot_nada:"No he encontrado eso exactamente. Prueba con el nombre del examen, la carrera o el tema (por ejemplo: «PIR», «enfermería EE. UU.», «cursos gratis de psicología»).",
+  bot_plan:"Tienes el plan Gratis con todo el catálogo, y Premium con avisos por Telegram y resumen diario personalizado.",
+  bot_mis:"En Mi espacio puedes añadir tus exámenes con fecha, estado y nota, guardar favoritos y escribir apuntes.",
+  bot_enc:"Esto es lo que he encontrado:",ir_a:"Abrir",
+  nf:"Página no encontrada",volver:"Volver al inicio",dato_verif:"Dato de fuente oficial",sin_verif:"Periodo habitual: confirma en la web oficial"},
+ en: {m_inicio:"Home",m_examenes:"Exams",m_estadisticas:"Top topics",m_calendario:"Calendar",m_carreras:"Careers",m_cursos:"Courses",m_curriculum:"Fast CV",m_planes:"Plans",m_espacio:"My space",
+  explorar:"Explore",cuenta:"Your account",privacidad:"Privacy",terminos:"Terms of use",cookies:"Cookies",aviso:"Legal notice",asistente:"Assistant",bot_sub:"Exams, careers and courses instantly",
+  pie:"Analytics platform for official exams in Spain and the USA. Data from official sources; anything not verified is clearly marked.",
+  hero_k:"Official exam analytics · Spain & USA",hero_t:"Study what <em>comes up most</em>. Build your CV <em>fast</em>.",
+  hero_p:"MIR, PIR, USMLE, NCLEX, EPPP, civil service, languages and more: requirements, dates, most-asked topics, careers and certified courses. All in one place, free.",
+  buscar:"Search an exam, career or course: USMLE, psychology, nursing, TOEFL…",ir:"Search",
+  k_ex:"official exams",k_car:"career paths",k_cur:"linked courses",k_free:"free courses",
+  hoy:"Today on Exam Analytics",ex_dia:"Exam of the day",cu_dia:"Course of the day",ca_dia:"Career of the day",
+  cats:"Categories",cats_sub:"Everything sorted by area. Pick yours.",pais_es:"Spain",pais_us:"USA",ambos:"Both",
+  como:"How it works",como_sub:"An engine working for you every day.",
+  paso1:"<b>Pick your goal</b>: exam, career or course.",paso2:"<b>See what is asked most</b>: the engine ranks topics by real frequency in official papers.",
+  paso3:"<b>Save it in My space</b>: dates, scores and favourites in your profile.",paso4:"<b>Get alerts</b>: deadlines and news on Telegram with Premium.",
+  ver:"View",ver_todos:"View all",oficial:"Official website",org:"Body",nivel:"Requirement",periodo:"When",formato:"Format",
+  filtros:"Filters",pais:"Country",categoria:"Category",todas:"All",texto:"Text",resultados:"results",
+  fav_add:"Save to favourites",mis_add:"Add to my exams",anadido:"Added to My space",
+  enlace_ok:"Official link checked",enlace_ko:"Official link not responding at last check",
+  top_t:"Most-asked topics",top_sub:"Ranking by frequency in official papers. «Cumulative» marks the 20% of topics behind 80% of questions.",
+  tema:"Topic",preg:"Questions",pct:"% total",rec:"% last 3 years",tend:"Trend",acum:"Cumulative",sube:"↑ rising",baja:"↓ falling",estable:"→ steady",
+  pareto:"These topics cover 80% of the exam",
+  top_vacio:"The statistics engine is ready. As soon as the official papers for this exam are loaded, the topic ranking will appear here.",
+  est_t:"Top topics by exam",est_sub:"Statistics on real questions from official papers. Pareto approach: study what comes up most first.",
+  est_vacio:"The statistics engine is running and only uses official papers. The first rankings appear here as soon as they are loaded; meanwhile you have requirements, dates and official links for every exam.",
+  cal_t:"Exam calendar",cal_sub:"Confirmed official dates and usual periods based on previous calls.",
+  cal_conf:"Confirmed official dates",cal_hab:"Usual period (based on previous years; always confirm on the official website)",
+  cal_mis:"Your dates",dias:"days",hoy_d:"today",
+  car_t:"Careers and how to get there",car_sub:"Step-by-step path in Spain and the USA, with the exams you need.",ex_rel:"Related exams",
+  cur_t:"Courses for your CV",cur_sub:"Free and paid, with certificates. Links to official platforms.",gratis:"Free",pago:"Paid",mixto:"Free + paid certificate",cert:"Certificate",area:"Area",
+  cv_t:"Build your CV fast",cv_sub:"Ready-made paths by goal: certified courses you can start today and the exams employers value most.",
+  cv_cursos:"Recommended courses",cv_ex:"Exams & certificates",
+  pl_t:"Plans",pl_sub:"Start free. Go Premium whenever you want to move faster.",
+  pl_free:"Free",pl_free_l:["Full catalog of Spain & USA exams","Most-asked topics for each exam","Careers, courses and CV paths","My space: favourites, my exams, dates and notes","Virtual assistant"],
+  pl_prem:"Premium",pl_prem_l:["Everything in Free","Telegram alerts: deadlines, dates and news","Personal daily brief of your exams","Study plan by most-asked topics","Priority support"],
+  pl_cen:"Academies & schools",pl_cen_l:["Featured listing in your category","Link to your courses","Interest statistics"],
+  pl_btn_free:"Create my free space",pl_btn_prem:"I want Premium",pl_btn_cen:"Contact us",mes:"/month",
+  prem_m:"Thank you! We will let you know as soon as Premium is available for your account.",prem_mail:"Email the team",
+  es_t:"My space",es_new:"Create your profile",es_new_p:"Your personal space: favourites, your exams with dates and scores, and your notes.",
+  nombre:"Name",email:"Email",objetivo:"Main goal",idioma:"Language",crear:"Create my space",
+  t_resumen:"Overview",t_favs:"Favourites",t_mis:"My exams",t_notas:"My notes",t_ajustes:"Settings",t_panel:"Control panel",
+  hola:"Hi",plan:"Plan",favs_vacio:"No favourites yet. Tap ☆ on any exam, career or course.",
+  mis_vacio:"Add your exams to track dates, status and scores.",examen:"Exam",fecha:"Date",estado:"Status",nota:"Score",
+  e_ins:"Registered",e_pre:"Preparing",e_hecho:"Taken",e_apr:"Passed",e_sus:"Failed",guardar:"Save",borrar:"Delete",
+  notas_ph:"Write your notes, pending topics, reminders…",guardado:"Saved",
+  perfiles:"Profiles on this device",cambiar:"Switch",nuevo:"New profile",borrar_perfil:"Delete this profile",
+  pan_t:"Owner control panel",pan_sub:"Status of the automatic engines, content and posts. Updates itself every day.",
+  motores:"Engines",activos:"active",contenido:"Content",avisos:"Checker warnings",sin_avisos:"All good. No warnings.",
+  pubs:"Latest automatic posts",redes_t:"Channels",conectado:"Connected",pendiente:"Ready to connect",act:"Updated",
+  bot_hola:"Hi! I'm the Exam Analytics assistant. Ask me about an exam (USMLE, NCLEX, MIR…), a career (psychology, psychiatry…) or free courses for your CV.",
+  bot_nada:"I couldn't find exactly that. Try the exam name, career or topic (e.g. «EPPP», «nursing Spain», «free psychology courses»).",
+  bot_plan:"The Free plan includes the whole catalog; Premium adds Telegram alerts and a personal daily brief.",
+  bot_mis:"In My space you can add your exams with date, status and score, save favourites and write notes.",
+  bot_enc:"Here's what I found:",ir_a:"Open",
+  nf:"Page not found",volver:"Back to home",dato_verif:"Official source",sin_verif:"Usual period: confirm on the official site"}
+};
+const t = k => (T[L] && T[L][k] != null ? T[L][k] : T.es[k] != null ? T.es[k] : k);
+const en = () => L === "en";
+
+/* ------------------------------------------------------------ perfiles (Mi espacio) */
+const P = {
+  all() { return store.get("ea_perfiles", { lista: [], activo: null }); },
+  save(x) { store.set("ea_perfiles", x); },
+  cur() { const a = this.all(); return a.lista.find(p => p.id === a.activo) || null; },
+  update(fn) { const a = this.all(); const p = a.lista.find(q => q.id === a.activo); if (p) { fn(p); this.save(a); } },
+  isOwner() { const p = this.cur(); return !!(p && D.config.propietario && norm(p.email) === norm(D.config.propietario)); }
+};
+const favKey = (tipo, id) => tipo + ":" + id;
+function isFav(tipo, id) { const p = P.cur(); return !!(p && p.favs.includes(favKey(tipo, id))); }
+function toggleFav(tipo, id) {
+  if (!P.cur()) { location.hash = "#/mi-espacio"; return; }
+  P.update(p => { const k = favKey(tipo, id); const i = p.favs.indexOf(k); if (i >= 0) p.favs.splice(i, 1); else p.favs.push(k); });
+  render();
+}
+const favBtn = (tipo, id) => `<button class="fav ${isFav(tipo, id) ? "on" : ""}" data-fav="${tipo}|${esc(id)}" title="${esc(t("fav_add"))}">${isFav(tipo, id) ? "★" : "☆"}</button>`;
+
+/* ------------------------------------------------------------ utilidades de datos */
+const EX = () => D.catalogo.examenes || [];
+const exById = id => EX().find(e => e.id === id);
+const catById = id => (D.catalogo.categorias || []).find(c => c.id === id) || { es: id, en: id, ico: "•" };
+const exName = e => (en() ? e.en : e.nombre);
+const flag = p => p === "ES" ? `<span class="tag es">🇪🇸 ${t("pais_es")}</span>` : `<span class="tag us">🇺🇸 ${t("pais_us")}</span>`;
+const gratisTag = g => g === "si" ? `<span class="tag free">${t("gratis")}</span>` : g === "pago" ? `<span class="tag pay">${t("pago")}</span>` : `<span class="tag free">${t("mixto")}</span>`;
+function qs() { const h = location.hash.split("?")[1] || ""; const o = {}; h.split("&").forEach(p => { if (p) { const [k, v] = p.split("="); o[decodeURIComponent(k)] = decodeURIComponent(v || ""); } }); return o; }
+
+function exCard(e) {
+  const c = catById(e.cat);
+  return `<article class="card">${favBtn("ex", e.id)}
+   <div class="meta">${flag(e.pais)}<span class="tag">${c.ico} ${esc(en() ? c.en : c.es)}</span></div>
+   <h3><a href="#/examen/${e.id}">${esc(exName(e))}</a></h3>
+   <p>${esc(e.org)}</p><p>🗓 ${esc(en() ? e.periodo_en : e.periodo_es)}</p>
+   <div style="margin-top:auto"><a class="btn sm" href="#/examen/${e.id}">${t("ver")} →</a></div></article>`;
+}
+function cursoCard(c) {
+  return `<article class="card">${favBtn("cu", c.n)}
+   <div class="meta">${gratisTag(c.gratis)}${c.cert ? `<span class="tag ok">✓ ${t("cert")}</span>` : ""}<span class="tag">${esc(c.idioma)}</span></div>
+   <h3>${esc(c.n)}</h3><p>${esc(en() ? c.en : c.es)}</p>
+   <div style="margin-top:auto"><a class="btn sm" href="${esc(c.url)}" target="_blank" rel="noopener">${t("ir_a")} ↗</a></div></article>`;
+}
+function carreraCard(k) {
+  const exs = EX().filter(e => (e.carreras || []).includes(k.id));
+  return `<article class="card">${favBtn("ca", k.id)}
+   <h3>🧭 ${esc(en() ? k.en : k.es)}</h3><p>${esc(en() ? k.ruta_en : k.ruta_es)}</p>
+   ${exs.length ? `<div class="meta">${exs.map(e => `<a class="tag" href="#/examen/${e.id}">${esc(e.id.toUpperCase())}</a>`).join("")}</div>` : ""}</article>`;
+}
+
+/* ------------------------------------------------------------ vistas */
+const V = {};
+V.inicio = () => {
+  const ex = EX(), cur = D.catalogo.cursos || [], car = D.catalogo.carreras || [];
+  const pub = D.publicacion || {};
+  const cats = D.catalogo.categorias || [];
+  return `<section class="hero">
+   <div class="panel"><div class="kicker">${t("hero_k")}</div><h1>${t("hero_t")}</h1><p class="lead">${t("hero_p")}</p>
+    <form class="search" id="home-s"><input id="home-q" placeholder="${esc(t("buscar"))}" aria-label="${esc(t("buscar"))}"><button class="btn pri">${t("ir")}</button></form>
+    <div class="chips">${["MIR","PIR","EIR","USMLE","NCLEX","EPPP","Policía","TOEFL"].map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
+   <div class="panel"><div class="kpis">
+    <div class="kpi"><b>${ex.length}</b><span>${t("k_ex")}</span></div><div class="kpi"><b>${car.length}</b><span>${t("k_car")}</span></div>
+    <div class="kpi"><b>${cur.length}</b><span>${t("k_cur")}</span></div><div class="kpi"><b>${cur.filter(c => c.gratis === "si").length}</b><span>${t("k_free")}</span></div></div>
+    <div class="kpis" style="margin-top:12px"><div class="kpi"><b>${ex.filter(e => e.pais === "ES").length}</b><span>🇪🇸 ${t("pais_es")}</span></div><div class="kpi"><b>${ex.filter(e => e.pais === "US").length}</b><span>🇺🇸 ${t("pais_us")}</span></div></div></div>
+  </section>
+  ${pub.fecha ? `<section class="sec"><h2>📡 ${t("hoy")}</h2><p class="sub">${esc(pub.fecha)}</p><div class="grid g3">
+   ${pub.examen ? `<div><div class="kicker" style="margin-bottom:6px">${t("ex_dia")}</div>${exCard(pub.examen)}</div>` : ""}
+   ${pub.curso ? `<div><div class="kicker" style="margin-bottom:6px">${t("cu_dia")}</div>${cursoCard(pub.curso)}</div>` : ""}
+   ${pub.carrera ? `<div><div class="kicker" style="margin-bottom:6px">${t("ca_dia")}</div>${carreraCard(pub.carrera)}</div>` : ""}</div></section>` : ""}
+  <section class="sec"><h2>${t("cats")}</h2><p class="sub">${t("cats_sub")}</p><div class="grid g4">
+   ${cats.map(c => { const n = ex.filter(e => e.cat === c.id).length; return `<a class="card cat" href="#/examenes?cat=${c.id}" style="text-decoration:none;color:inherit"><span class="ico">${c.ico}</span><h3>${esc(en() ? c.en : c.es)}</h3><b>${n}</b><p>${ex.filter(e => e.cat === c.id && e.pais === "ES").length} 🇪🇸 · ${ex.filter(e => e.cat === c.id && e.pais === "US").length} 🇺🇸</p></a>`; }).join("")}
+   <a class="card cat" href="#/cursos" style="text-decoration:none;color:inherit"><span class="ico">📚</span><h3>${t("m_cursos")}</h3><b>${cur.length}</b><p>${t("cur_sub")}</p></a></div></section>
+  <section class="sec grid g2">
+   <div class="panel"><h2 style="margin-top:0">${t("como")}</h2><p class="sub">${t("como_sub")}</p><div class="steps"><div>${t("paso1")}</div><div>${t("paso2")}</div><div>${t("paso3")}</div><div>${t("paso4")}</div></div></div>
+   <div class="panel"><h2 style="margin-top:0">🚀 ${t("cv_t")}</h2><p class="sub">${t("cv_sub")}</p>
+    <div class="chips">${RUTAS.map(r => `<a class="chip" href="#/curriculum">${r.ico} ${esc(en() ? r.en : r.es)}</a>`).join("")}</div>
+    <p style="margin-top:16px"><a class="btn pri" href="#/curriculum">${t("ver_todos")} →</a> <a class="btn gold" href="#/planes">⭐ ${t("pl_prem")}</a></p></div>
+  </section>`;
+};
+
+V.examenes = () => {
+  const q = qs(); const cats = D.catalogo.categorias || [];
+  const pais = q.pais || "", cat = q.cat || "", txt = q.q || "";
+  const words = norm(txt).split(/\s+/).filter(Boolean);
+  const lista = EX().filter(e => (!pais || e.pais === pais) && (!cat || e.cat === cat) &&
+    words.every(w => norm([e.id, e.nombre, e.en, e.org, e.nivel, catById(e.cat).es, catById(e.cat).en].join(" ")).includes(w)));
+  return `<div class="layout"><aside class="side panel"><h3 style="margin:0">${t("filtros")}</h3>
+   <div class="f"><label>${t("texto")}</label><input id="fx-q" value="${esc(txt)}" placeholder="MIR, USMLE…"></div>
+   <div class="f"><label>${t("pais")}</label><select id="fx-p"><option value="">${t("ambos")}</option><option value="ES" ${pais === "ES" ? "selected" : ""}>🇪🇸 ${t("pais_es")}</option><option value="US" ${pais === "US" ? "selected" : ""}>🇺🇸 ${t("pais_us")}</option></select></div>
+   <div class="f"><label>${t("categoria")}</label><select id="fx-c"><option value="">${t("todas")}</option>${cats.map(c => `<option value="${c.id}" ${cat === c.id ? "selected" : ""}>${c.ico} ${esc(en() ? c.en : c.es)}</option>`).join("")}</select></div>
+  </aside><section><h2 style="margin:0 0 4px">${t("m_examenes")}</h2><p class="sub" style="color:var(--mut)">${lista.length} ${t("resultados")}</p>
+   <div class="grid g3">${lista.map(exCard).join("") || `<div class="empty">${t("bot_nada")}</div>`}</div></section></div>`;
+};
+
+function rankingTabla(fr) {
+  const corte = fr.pareto_temas;
+  return `<div class="note info">🎯 ${t("pareto")}: <b>${corte}</b> / ${fr.temas} · ${fr.preguntas} ${t("preg").toLowerCase()} · ${fr.convocatorias.join(", ")}</div>
+  <div style="overflow:auto;margin-top:12px"><table class="t"><thead><tr><th>#</th><th>${t("tema")}</th><th>${t("pct")}</th><th>${t("preg")}</th><th>${t("rec")}</th><th>${t("tend")}</th><th>${t("acum")}</th></tr></thead><tbody>
+  ${fr.ranking.slice(0, 40).map(r => `<tr style="${r.rango <= corte ? "" : "opacity:.6"}"><td>${r.rango}</td><td><b>${esc(r.tema)}</b>${r.subtemas && r.subtemas.length ? `<br><small style="color:var(--mut)">${r.subtemas.map(s => esc(s.s)).join(" · ")}</small>` : ""}</td>
+   <td style="min-width:140px"><div class="barra"><i style="width:${Math.min(100, r.porcentaje * 4)}%"></i></div><small>${r.porcentaje}%</small></td><td>${r.preguntas}</td><td>${r.porcentaje_recientes}%</td><td>${t(r.tendencia)}</td><td>${r.acumulado}%</td></tr>`).join("")}
+  </tbody></table></div>${fr.fuente ? `<p><small>${t("dato_verif")}: <a href="${esc(fr.fuente)}" target="_blank" rel="noopener">${esc(fr.fuente)}</a></small></p>` : ""}`;
+}
+
+V.examen = id => {
+  const e = exById(id); if (!e) return V.nf();
+  const c = catById(e.cat), lk = D.enlaces[e.url], fr = (D.frecuencias.examenes || {})[e.id];
+  const cars = (D.catalogo.carreras || []).filter(k => (e.carreras || []).includes(k.id));
+  const fechas = (D.proximas.fechas || []).filter(f => f.examen === e.id);
+  const parecidos = EX().filter(x => x.cat === e.cat && x.id !== e.id).slice(0, 3);
+  return `<section class="hero"><div class="panel" style="position:relative">${favBtn("ex", e.id)}
+   <div class="meta">${flag(e.pais)}<span class="tag">${c.ico} ${esc(en() ? c.en : c.es)}</span>${lk ? (lk.ok ? `<span class="tag ok">✓ ${t("enlace_ok")} · ${esc(lk.revisado)}</span>` : `<span class="tag warn">⚠ ${t("enlace_ko")}</span>`) : ""}</div>
+   <h1 style="font-size:clamp(26px,3vw,40px)">${esc(exName(e))}</h1>
+   <table class="t"><tr><td>${t("org")}</td><td><b>${esc(e.org)}</b></td></tr><tr><td>${t("nivel")}</td><td>${esc(e.nivel)}</td></tr>
+   <tr><td>${t("periodo")}</td><td>${esc(en() ? e.periodo_en : e.periodo_es)} <span class="tag warn">${t("sin_verif")}</span></td></tr><tr><td>${t("formato")}</td><td>${esc(en() ? e.formato_en : e.formato_es)}</td></tr></table>
+   <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn pri" href="${esc(e.url)}" target="_blank" rel="noopener">${t("oficial")} ↗</a><button class="btn" data-mis="${e.id}">➕ ${t("mis_add")}</button><a class="btn gold" href="#/planes">🔔 Telegram</a></p></div>
+   <div class="panel"><h3 style="margin-top:0">🗓 ${t("cal_conf")}</h3>${fechas.length ? fechas.map(f => `<p><b>${esc(f.fecha)}</b> · ${esc(f.tipo || "")} · <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${t("oficial")}</a></p>`).join("") : `<p class="sub" style="color:var(--mut)">${esc(en() ? e.periodo_en : e.periodo_es)}</p>`}
+    ${cars.length ? `<h3>🧭 ${t("m_carreras")}</h3>${cars.map(k => `<p><b>${esc(en() ? k.en : k.es)}</b><br><small style="color:var(--mut)">${esc(en() ? k.ruta_en : k.ruta_es)}</small></p>`).join("")}` : ""}</div></section>
+  <section class="sec panel"><h2>📊 ${t("top_t")}</h2><p class="sub">${t("top_sub")}</p>${fr ? rankingTabla(fr) : `<div class="empty">${t("top_vacio")}</div>`}</section>
+  ${parecidos.length ? `<section class="sec"><h2>${esc(en() ? c.en : c.es)}</h2><div class="grid g3">${parecidos.map(exCard).join("")}</div></section>` : ""}`;
+};
+
+V.estadisticas = () => {
+  const fr = D.frecuencias.examenes || {}; const ids = Object.keys(fr);
+  return `<section class="panel"><h1 style="margin-top:0">📊 ${t("est_t")}</h1><p class="sub">${t("est_sub")}</p>
+   ${ids.length ? ids.map(id => { const e = exById(id); return `<div class="sec"><h2>${esc(e ? exName(e) : id)}</h2>${rankingTabla(fr[id])}</div>`; }).join("") : `<div class="empty">${t("est_vacio")}</div>`}</section>
+   <section class="sec"><h2>${t("m_examenes")}</h2><div class="grid g4">${EX().map(exCard).join("")}</div></section>`;
+};
+
+V.calendario = () => {
+  const conf = D.proximas.fechas || [];
+  const p = P.cur(); const mias = p ? (p.mis || []).filter(m => m.fecha).sort((a, b) => a.fecha.localeCompare(b.fecha)) : [];
+  const hoyD = new Date(); hoyD.setHours(0, 0, 0, 0);
+  const dias = f => Math.round((new Date(f + "T00:00:00") - hoyD) / 864e5);
+  return `<section class="panel"><h1 style="margin-top:0">🗓 ${t("cal_t")}</h1><p class="sub">${t("cal_sub")}</p>
+   ${mias.length ? `<h2>${t("cal_mis")}</h2><table class="t"><tbody>${mias.map(m => { const e = exById(m.examen); const d = dias(m.fecha); return `<tr><td><b>${esc(m.fecha)}</b></td><td>${esc(e ? exName(e) : m.examen)}</td><td>${esc(t(m.estado || "e_pre"))}</td><td>${d === 0 ? t("hoy_d") : d > 0 ? d + " " + t("dias") : ""}</td></tr>`; }).join("")}</tbody></table>` : ""}
+   <h2>✅ ${t("cal_conf")}</h2>${conf.length ? `<table class="t"><tbody>${conf.map(f => { const e = exById(f.examen); return `<tr><td><b>${esc(f.fecha)}</b></td><td>${esc(e ? exName(e) : f.examen)}</td><td>${esc(f.tipo || "")}</td><td>${f.dias >= 0 ? f.dias + " " + t("dias") : ""}</td><td><a href="${esc(f.fuente)}" target="_blank" rel="noopener">${t("oficial")} ↗</a></td></tr>`; }).join("")}</tbody></table>` : `<div class="empty">${t("cal_hab")}</div>`}
+   <h2>${t("cal_hab")}</h2><div style="overflow:auto"><table class="t"><thead><tr><th>${t("examen")}</th><th>${t("pais")}</th><th>${t("periodo")}</th><th>${t("org")}</th><th></th></tr></thead><tbody>
+   ${EX().map(e => `<tr><td><a href="#/examen/${e.id}"><b>${esc(exName(e))}</b></a></td><td>${e.pais === "ES" ? "🇪🇸" : "🇺🇸"}</td><td>${esc(en() ? e.periodo_en : e.periodo_es)}</td><td>${esc(e.org)}</td><td><a href="${esc(e.url)}" target="_blank" rel="noopener">↗</a></td></tr>`).join("")}</tbody></table></div></section>`;
+};
+
+V.carreras = () => `<h1>🧭 ${t("car_t")}</h1><p class="sub" style="color:var(--mut)">${t("car_sub")}</p><div class="grid g3">${(D.catalogo.carreras || []).map(carreraCard).join("")}</div>`;
+
+V.cursos = () => {
+  const q = qs(); const g = q.g || "";
+  const lista = (D.catalogo.cursos || []).filter(c => !g || c.gratis === g || (g === "si" && c.gratis === "mixto"));
+  return `<h1>📚 ${t("cur_t")}</h1><p class="sub" style="color:var(--mut)">${t("cur_sub")}</p>
+   <div class="tabs"><a class="chip ${!g ? "on" : ""}" href="#/cursos">${t("todas")}</a><a class="chip ${g === "si" ? "on" : ""}" href="#/cursos?g=si">${t("gratis")}</a><a class="chip ${g === "pago" ? "on" : ""}" href="#/cursos?g=pago">${t("pago")}</a></div>
+   <div class="grid g4">${lista.map(cursoCard).join("")}</div>`;
+};
+
+const RUTAS = [
+ {id:"sanidad",ico:"🩺",es:"Sanidad",en:"Healthcare",areas:["sanidad"],ex:["mir","eir","fir","usmle","nclex"]},
+ {id:"psicologia",ico:"🧠",es:"Psicología y salud mental",en:"Psychology & mental health",areas:["psicologia","sanidad"],ex:["pir","eppp","nce","abpn"]},
+ {id:"tecnologia",ico:"💻",es:"Tecnología",en:"Technology",areas:["informatica"],ex:["fe-pe"]},
+ {id:"idiomas",ico:"🌍",es:"Idiomas",en:"Languages",areas:["idiomas"],ex:["cambridge","toefl","ielts","dele","aptis"]},
+ {id:"publico",ico:"🏛️",es:"Empleo público",en:"Public sector",areas:["todas"],ex:["auxiliar-estado","administrativo-estado","policia-nacional","guardia-civil","justicia"]},
+ {id:"empresa",ico:"📈",es:"Empresa y marketing",en:"Business & marketing",areas:["ade"],ex:["gmat","cpa","series7","hacienda"]}
+];
+V.curriculum = () => `<h1>🚀 ${t("cv_t")}</h1><p class="sub" style="color:var(--mut)">${t("cv_sub")}</p><div class="grid g2">
+ ${RUTAS.map(r => { const cs = (D.catalogo.cursos || []).filter(c => r.areas.includes(c.area) && c.cert && c.gratis !== "pago").slice(0, 5); const xs = r.ex.map(exById).filter(Boolean);
+  return `<section class="panel"><h2 style="margin-top:0">${r.ico} ${esc(en() ? r.en : r.es)}</h2><h4>${t("cv_cursos")}</h4>
+   ${cs.map(c => `<p>✓ <a href="${esc(c.url)}" target="_blank" rel="noopener"><b>${esc(c.n)}</b></a> ${gratisTag(c.gratis)}<br><small style="color:var(--mut)">${esc(en() ? c.en : c.es)}</small></p>`).join("") || `<p class="sub">—</p>`}
+   <h4>${t("cv_ex")}</h4><div class="meta">${xs.map(e => `<a class="tag" href="#/examen/${e.id}">${e.pais === "ES" ? "🇪🇸" : "🇺🇸"} ${esc(exName(e))}</a>`).join("")}</div></section>`; }).join("")}</div>`;
+
+V.planes = () => `<section style="text-align:center"><h1>${t("pl_t")}</h1><p class="sub" style="color:var(--mut)">${t("pl_sub")}</p></section>
+ <div class="plans">
+  <div class="panel plan"><h2>${t("pl_free")}</h2><div class="price">0 €</div><ul>${t("pl_free_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="#/mi-espacio">${t("pl_btn_free")}</a></div>
+  <div class="panel plan best"><div class="kicker">⭐ Premium</div><h2>${t("pl_prem")}</h2><div class="price" style="color:var(--gold)">${D.config.premium_precio ? esc(D.config.premium_precio) + `<small style="font-size:14px">${t("mes")}</small>` : "⭐"}</div><ul>${t("pl_prem_l").map(x => `<li>${x}</li>`).join("")}</ul>
+   ${D.config.premium_pago ? `<a class="btn gold" href="${esc(D.config.premium_pago)}" target="_blank" rel="noopener">${t("pl_btn_prem")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}</div>
+  <div class="panel plan"><h2>${t("pl_cen")}</h2><div class="price">B2B</div><ul>${t("pl_cen_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="mailto:${esc(D.config.correo)}?subject=Exam%20Analytics%20-%20Academias">${t("pl_btn_cen")}</a></div>
+ </div>`;
+
+/* ------------------------------------------------------------ Mi espacio */
+V["mi-espacio"] = () => {
+  const p = P.cur();
+  if (!p) {
+    const a = P.all();
+    return `<div class="grid g2"><section class="panel"><h1 style="margin-top:0">${t("es_new")}</h1><p class="sub">${t("es_new_p")}</p>
+     <form id="perfil-f"><div class="f"><label>${t("nombre")}</label><input name="nombre" required maxlength="60"></div>
+     <div class="f"><label>${t("email")}</label><input name="email" type="email" required maxlength="120"></div>
+     <div class="f"><label>${t("objetivo")}</label><select name="objetivo"><option value="">—</option>${EX().map(e => `<option value="${e.id}">${esc(exName(e))}</option>`).join("")}</select></div>
+     <button class="btn pri">${t("crear")}</button></form></section>
+     <section class="panel"><h2 style="margin-top:0">${t("perfiles")}</h2>${a.lista.length ? a.lista.map(x => `<p><b>${esc(x.nombre)}</b> · ${esc(x.email)} <button class="btn sm" data-cambiar="${x.id}">${t("cambiar")}</button></p>`).join("") : `<p class="sub">—</p>`}
+     <div class="steps"><div>${t("paso3")}</div><div>${t("paso4")}</div></div></section></div>`;
+  }
+  const tab = qs().t || "resumen";
+  const owner = P.isOwner();
+  const tabs = ["resumen", "favs", "mis", "notas", "ajustes"].concat(owner ? ["panel"] : []);
+  let body = "";
+  if (tab === "resumen") {
+    const prox = (p.mis || []).filter(m => m.fecha).sort((a, b) => a.fecha.localeCompare(b.fecha))[0];
+    const obj = exById(p.objetivo);
+    body = `<div class="grid g4"><div class="kpi"><b>${p.favs.length}</b><span>${t("t_favs")}</span></div><div class="kpi"><b>${(p.mis || []).length}</b><span>${t("t_mis")}</span></div>
+     <div class="kpi"><b>${(p.mis || []).filter(m => m.estado === "e_apr").length}</b><span>${t("e_apr")}</span></div><div class="kpi"><b>${p.plan === "premium" ? "⭐" : "0 €"}</b><span>${t("plan")}: ${p.plan === "premium" ? t("pl_prem") : t("pl_free")}</span></div></div>
+     ${obj ? `<div class="sec"><h3>🎯 ${t("objetivo")}</h3>${exCard(obj)}</div>` : ""}
+     ${prox ? `<div class="sec note info">🗓 ${esc(prox.fecha)} · ${esc(exById(prox.examen) ? exName(exById(prox.examen)) : prox.examen)}</div>` : ""}
+     ${p.plan !== "premium" ? `<div class="sec panel"><h3 style="margin-top:0">⭐ ${t("pl_prem")}</h3><ul>${t("pl_prem_l").slice(1).map(x => `<li>${x}</li>`).join("")}</ul><a class="btn gold" href="#/planes">${t("pl_btn_prem")}</a></div>` : ""}`;
+  } else if (tab === "favs") {
+    const ex = p.favs.filter(f => f.startsWith("ex:")).map(f => exById(f.slice(3))).filter(Boolean);
+    const cu = p.favs.filter(f => f.startsWith("cu:")).map(f => (D.catalogo.cursos || []).find(c => c.n === f.slice(3))).filter(Boolean);
+    const ca = p.favs.filter(f => f.startsWith("ca:")).map(f => (D.catalogo.carreras || []).find(c => c.id === f.slice(3))).filter(Boolean);
+    body = ex.length + cu.length + ca.length ? `<div class="grid g3">${ex.map(exCard).join("")}${ca.map(carreraCard).join("")}${cu.map(cursoCard).join("")}</div>` : `<div class="empty">${t("favs_vacio")}</div>`;
+  } else if (tab === "mis") {
+    const est = ["e_ins", "e_pre", "e_hecho", "e_apr", "e_sus"];
+    body = `<form id="mis-f" class="grid g4" style="align-items:end"><div class="f"><label>${t("examen")}</label><select name="examen" required>${EX().map(e => `<option value="${e.id}">${esc(exName(e))}</option>`).join("")}</select></div>
+     <div class="f"><label>${t("fecha")}</label><input type="date" name="fecha"></div><div class="f"><label>${t("estado")}</label><select name="estado">${est.map(s => `<option value="${s}">${t(s)}</option>`).join("")}</select></div>
+     <div class="f"><label>${t("nota")}</label><input name="nota" maxlength="20"></div><button class="btn pri" style="margin-bottom:10px">➕ ${t("guardar")}</button></form>
+     ${(p.mis || []).length ? `<table class="t"><thead><tr><th>${t("examen")}</th><th>${t("fecha")}</th><th>${t("estado")}</th><th>${t("nota")}</th><th></th></tr></thead><tbody>${p.mis.map((m, i) => { const e = exById(m.examen); return `<tr><td><a href="#/examen/${m.examen}">${esc(e ? exName(e) : m.examen)}</a></td><td>${esc(m.fecha || "—")}</td><td>${esc(t(m.estado))}</td><td>${esc(m.nota || "—")}</td><td><button class="btn sm" data-mis-del="${i}">${t("borrar")}</button></td></tr>`; }).join("")}</tbody></table>` : `<div class="empty">${t("mis_vacio")}</div>`}`;
+  } else if (tab === "notas") {
+    body = `<div class="f"><textarea id="notas" rows="14" placeholder="${esc(t("notas_ph"))}">${esc(p.notas || "")}</textarea></div><button class="btn pri" id="notas-g">${t("guardar")}</button> <span id="notas-ok" style="color:var(--green)"></span>`;
+  } else if (tab === "ajustes") {
+    const a = P.all();
+    body = `<div class="grid g2"><form id="ajustes-f" class="panel"><div class="f"><label>${t("nombre")}</label><input name="nombre" value="${esc(p.nombre)}"></div><div class="f"><label>${t("email")}</label><input name="email" type="email" value="${esc(p.email)}"></div>
+     <div class="f"><label>${t("objetivo")}</label><select name="objetivo"><option value="">—</option>${EX().map(e => `<option value="${e.id}" ${p.objetivo === e.id ? "selected" : ""}>${esc(exName(e))}</option>`).join("")}</select></div><button class="btn pri">${t("guardar")}</button></form>
+     <div class="panel"><h3 style="margin-top:0">${t("perfiles")}</h3>${a.lista.map(x => `<p>${x.id === a.activo ? "● " : ""}<b>${esc(x.nombre)}</b> · ${esc(x.email)} ${x.id !== a.activo ? `<button class="btn sm" data-cambiar="${x.id}">${t("cambiar")}</button>` : ""}</p>`).join("")}
+     <p><button class="btn sm" data-nuevo="1">➕ ${t("nuevo")}</button> <button class="btn sm" data-borrar-perfil="1">🗑 ${t("borrar_perfil")}</button></p></div></div>`;
+  } else if (tab === "panel" && owner) {
+    body = panelHTML();
+  }
+  return `<section class="panel"><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><div style="width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--teal),var(--sky));display:grid;place-items:center;font:800 22px var(--font);color:#04111c">${esc((p.nombre || "?")[0].toUpperCase())}</div>
+   <div><div class="kicker">${owner ? "👑 " + t("t_panel") : t("es_t")}</div><h1 style="margin:2px 0">${t("hola")}, ${esc(p.nombre)}</h1></div></div>
+   <div class="tabs" style="margin-top:16px">${tabs.map(x => `<a class="chip ${tab === x ? "on" : ""}" href="#/mi-espacio?t=${x}">${t("t_" + x)}</a>`).join("")}</div>${body}</section>`;
+};
+
+function panelHTML() {
+  const s = D.status; const cfg = D.config;
+  if (!s) return `<div class="empty">…</div>`;
+  const act = s.motores.filter(m => m.estado === "ok").length;
+  const pubs = D.publicaciones || [];
+  const canales = [["Telegram ES", cfg.telegram_es], ["Telegram EN", cfg.telegram_en], ["Pinterest", (cfg.redes || {}).pinterest], ["Instagram", (cfg.redes || {}).instagram], ["Facebook", (cfg.redes || {}).facebook], ["TikTok", (cfg.redes || {}).tiktok], ["Cloudflare Analytics", cfg.cloudflare_token], ["Premium (pago)", cfg.premium_pago]];
+  return `<p class="sub">${t("pan_sub")} · ${t("act")}: <b>${esc(s.actualizado)}</b></p>
+   <div class="grid g4"><div class="kpi"><b>${act}/${s.motores.length}</b><span>${t("motores")} ${t("activos")}</span></div><div class="kpi"><b>${s.contenido.examenes}</b><span>${t("k_ex")}</span></div>
+    <div class="kpi"><b>${s.contenido.cursos}</b><span>${t("k_cur")}</span></div><div class="kpi"><b>${pubs.length}</b><span>${t("pubs")}</span></div></div>
+   <div class="grid g2 sec"><div class="panel"><h3 style="margin-top:0">⚙️ ${t("motores")}</h3>${s.motores.map(m => `<div class="motor" style="margin:10px 0"><span class="dot ${m.estado}"></span><div><b>${m.id}. ${esc(en() ? m.en : m.es)}</b><br><small style="color:var(--mut)">${esc(en() ? m.detalle_en : m.detalle)} · ${esc(m.hora)}</small></div></div>`).join("")}</div>
+    <div class="panel"><h3 style="margin-top:0">📡 ${t("redes_t")}</h3>${canales.map(([n, v]) => `<div class="motor" style="margin:8px 0"><span class="dot ${v ? "ok" : "espera"}"></span><div><b>${n}</b> · <small style="color:var(--mut)">${v ? t("conectado") : t("pendiente")}</small></div></div>`).join("")}
+     <h3>🛡 ${t("avisos")}</h3>${s.avisos.length ? `<ul>${s.avisos.map(a => `<li><small>${esc(a)}</small></li>`).join("")}</ul>` : `<p class="sub" style="color:var(--green)">${t("sin_avisos")}</p>`}</div></div>
+   <div class="panel sec"><h3 style="margin-top:0">🗞 ${t("pubs")}</h3><table class="t"><tbody>${pubs.slice(0, 10).map(x => `<tr><td>${esc(x.fecha)}</td><td>${x.examen ? esc(exName(x.examen)) : ""}</td><td>${x.curso ? esc(x.curso.n) : ""}</td><td>${x.carrera ? esc(en() ? x.carrera.en : x.carrera.es) : ""}</td></tr>`).join("")}</tbody></table>
+   <p><a class="btn sm" href="feed.xml" target="_blank">RSS / Pinterest ↗</a></p></div>`;
+}
+
+V.nf = () => `<div class="panel" style="text-align:center"><h1>${t("nf")}</h1><a class="btn pri" href="#/inicio">${t("volver")}</a></div>`;
+
+/* ------------------------------------------------------------ router */
+const MENU = ["inicio", "examenes", "estadisticas", "calendario", "carreras", "cursos", "curriculum", "planes"];
+function render() {
+  const h = (location.hash.replace(/^#\/?/, "").split("?")[0] || "inicio").split("/");
+  const ruta = h[0];
+  document.documentElement.lang = L;
+  $("#menu").innerHTML = MENU.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("");
+  $("#lang").textContent = en() ? "ES" : "EN";
+  const p = P.cur(); $("#cuenta-btn").textContent = p ? (P.isOwner() ? "👑 " : "👤 ") + p.nombre.split(" ")[0] : t("m_espacio");
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t(el.dataset.t); });
+  $("#pie-txt").textContent = t("pie");
+  $("#bot-i").placeholder = t("buscar");
+  const fn = V[ruta];
+  $("#app").innerHTML = ruta === "examen" ? V.examen(h[1]) : ruta === "panel" ? (P.isOwner() ? `<section class="panel"><h1 style="margin-top:0">👑 ${t("pan_t")}</h1>${panelHTML()}</section>` : V["mi-espacio"]()) : fn ? fn() : V.nf();
+  const titulo = { inicio: "", examen: (exById(h[1]) ? exName(exById(h[1])) : "") }[ruta];
+  document.title = (titulo !== undefined && titulo !== "" ? titulo : ruta !== "inicio" ? t("m_" + ruta) : "") + (ruta !== "inicio" ? " · " : "") + "Exam Analytics" + (ruta === "inicio" ? (en() ? " · Official exams, careers & courses" : " · Exámenes oficiales, carreras y cursos") : "");
+  bind();
+}
+function goFiltros() {
+  const q = $("#fx-q").value.trim(), p = $("#fx-p").value, c = $("#fx-c").value;
+  const parts = []; if (q) parts.push("q=" + encodeURIComponent(q)); if (p) parts.push("pais=" + p); if (c) parts.push("cat=" + c);
+  history.replaceState(null, "", "#/examenes" + (parts.length ? "?" + parts.join("&") : "")); render();
+  const i = $("#fx-q"); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
+}
+function bind() {
+  const hs = $("#home-s"); if (hs) hs.onsubmit = ev => { ev.preventDefault(); location.hash = "#/examenes?q=" + encodeURIComponent($("#home-q").value.trim()); };
+  if ($("#fx-q")) { $("#fx-q").oninput = goFiltros; $("#fx-p").onchange = goFiltros; $("#fx-c").onchange = goFiltros; }
+  document.querySelectorAll("[data-fav]").forEach(b => b.onclick = ev => { ev.preventDefault(); const [tp, id] = b.dataset.fav.split("|"); toggleFav(tp, id); });
+  document.querySelectorAll("[data-mis]").forEach(b => b.onclick = () => {
+    if (!P.cur()) { location.hash = "#/mi-espacio"; return; }
+    P.update(p => { p.mis = p.mis || []; if (!p.mis.some(m => m.examen === b.dataset.mis)) p.mis.push({ examen: b.dataset.mis, fecha: "", estado: "e_pre", nota: "" }); });
+    b.textContent = "✓ " + t("anadido");
+  });
+  const pf = $("#perfil-f"); if (pf) pf.onsubmit = ev => {
+    ev.preventDefault(); const f = new FormData(pf); const a = P.all();
+    const p = { id: "p" + Date.now().toString(36), nombre: f.get("nombre").trim(), email: f.get("email").trim(), objetivo: f.get("objetivo"), plan: "gratis", favs: [], mis: [], notas: "", creado: new Date().toISOString() };
+    a.lista.push(p); a.activo = p.id; P.save(a); location.hash = "#/mi-espacio"; render();
+  };
+  const mf = $("#mis-f"); if (mf) mf.onsubmit = ev => { ev.preventDefault(); const f = new FormData(mf); P.update(p => { p.mis = p.mis || []; p.mis.push({ examen: f.get("examen"), fecha: f.get("fecha"), estado: f.get("estado"), nota: f.get("nota") }); }); render(); };
+  document.querySelectorAll("[data-mis-del]").forEach(b => b.onclick = () => { P.update(p => p.mis.splice(+b.dataset.misDel, 1)); render(); });
+  const ng = $("#notas-g"); if (ng) ng.onclick = () => { P.update(p => p.notas = $("#notas").value); $("#notas-ok").textContent = "✓ " + t("guardado"); };
+  const af = $("#ajustes-f"); if (af) af.onsubmit = ev => { ev.preventDefault(); const f = new FormData(af); P.update(p => { p.nombre = f.get("nombre").trim() || p.nombre; p.email = f.get("email").trim() || p.email; p.objetivo = f.get("objetivo"); }); render(); };
+  document.querySelectorAll("[data-cambiar]").forEach(b => b.onclick = () => { const a = P.all(); a.activo = b.dataset.cambiar; P.save(a); location.hash = "#/mi-espacio"; render(); });
+  document.querySelectorAll("[data-nuevo]").forEach(b => b.onclick = () => { const a = P.all(); a.activo = null; P.save(a); render(); });
+  document.querySelectorAll("[data-borrar-perfil]").forEach(b => b.onclick = () => { if (!confirm(t("borrar_perfil") + "?")) return; const a = P.all(); a.lista = a.lista.filter(x => x.id !== a.activo); a.activo = a.lista[0] ? a.lista[0].id : null; P.save(a); render(); });
+  document.querySelectorAll("[data-premium]").forEach(b => b.onclick = () => {
+    P.update(p => p.premium_interes = new Date().toISOString());
+    const p = P.cur();
+    $("#modal-c").innerHTML = `<h2 style="margin-top:0">⭐ ${t("pl_prem")}</h2><p>${t("prem_m")}</p><p><a class="btn gold" href="mailto:${esc(D.config.correo)}?subject=${encodeURIComponent("Exam Analytics Premium")}&body=${encodeURIComponent((p ? p.nombre + " · " + p.email : ""))}">${t("prem_mail")}</a> <button class="btn" id="modal-x">OK</button></p>`;
+    $("#modal").classList.add("open"); $("#modal-x").onclick = () => $("#modal").classList.remove("open");
+  });
+}
+
+/* ------------------------------------------------------------ asistente */
+function botAdd(html, quien) { const d = document.createElement("div"); d.className = "m " + (quien || "b"); d.innerHTML = html; $("#bot-msgs").appendChild(d); $("#bot-msgs").scrollTop = 1e9; }
+function botResponder(q) {
+  const n = norm(q);
+  if (/premium|precio|price|pago|pagar|plan|telegram|suscrip|subscri/.test(n)) return botAdd(`${t("bot_plan")}<br><a href="#/planes">${t("m_planes")} →</a>`);
+  if (/mi espacio|perfil|favorit|anot|apunt|mis examenes|my space|profile|notes/.test(n)) return botAdd(`${t("bot_mis")}<br><a href="#/mi-espacio">${t("m_espacio")} →</a>`);
+  if (/^(hola|buenas|hello|hi|hey)\b/.test(n)) return botAdd(t("bot_hola"));
+  const stop = new Set("de del la el los las un una para por que como con en y o a mi me quiero saber sobre ser hacer llegar puedo the of for to in and how what is are i want about become be can curso cursos course courses examen examenes exam exams eeuu usa ee uu estados unidos espana spain gratis free".split(" "));
+  const ws = n.split(/[^a-z0-9]+/).filter(w => w.length > 1 && !stop.has(w)).map(w => w.length > 6 ? w.slice(0, 6) : w);
+  const pais = /eeuu|ee uu|usa|estados unidos|united states|america/.test(n) ? "US" : /espana|spain/.test(n) ? "ES" : "";
+  const quiereCurso = /curso|course|gratis|free|certific|curriculum|cv/.test(n);
+  const sc = txt => { const s = norm(txt); return ws.reduce((a, w) => a + (s.includes(w) ? (w.length > 3 ? 2 : 1) : 0), 0); };
+  const res = [];
+  EX().forEach(e => { const s = sc([e.id, e.nombre, e.en, e.org, e.nivel, catById(e.cat).es, catById(e.cat).en, (e.carreras || []).join(" ")].join(" ")); if (s && (!pais || e.pais === pais)) res.push({ s: s + (quiereCurso ? 0 : 1) + (pais ? 1 : 0), h: `🎓 <a href="#/examen/${e.id}"><b>${esc(exName(e))}</b></a><small> · ${esc(e.org)} · ${esc(en() ? e.periodo_en : e.periodo_es)}</small>` }); });
+  (D.catalogo.carreras || []).forEach(k => { const s = sc([k.id, k.es, k.en, k.ruta_es, k.ruta_en].join(" ")); if (s) res.push({ s: s + 1, h: `🧭 <a href="#/carreras"><b>${esc(en() ? k.en : k.es)}</b></a><small> · ${esc(en() ? k.ruta_en : k.ruta_es)}</small>` }); });
+  (D.catalogo.cursos || []).forEach(c => { const s = sc([c.n, c.es, c.en, c.area].join(" ")) + (quiereCurso && /gratis|free/.test(n) && c.gratis === "si" ? 1 : 0); if (s) res.push({ s: s + (quiereCurso ? 2 : 0), h: `📚 <a href="${esc(c.url)}" target="_blank" rel="noopener"><b>${esc(c.n)}</b></a><small> · ${esc(en() ? c.en : c.es)}</small>` }); });
+  if (!res.length && quiereCurso) return botAdd(`${t("cur_t")}<br><a href="#/cursos?g=si">${t("gratis")} →</a><br><a href="#/curriculum">${t("cv_t")} →</a>`);
+  if (!res.length) return botAdd(t("bot_nada"));
+  res.sort((a, b) => b.s - a.s);
+  botAdd(`${t("bot_enc")}<br>${res.slice(0, 5).map(r => r.h).join("<br>")}`);
+}
+function botInit() {
+  $("#bot-btn").onclick = () => { $("#bot").classList.toggle("open"); if (!$("#bot-msgs").children.length) botAdd(t("bot_hola")); $("#bot-i").focus(); };
+  $("#bot-x").onclick = () => $("#bot").classList.remove("open");
+  $("#bot-f").onsubmit = ev => { ev.preventDefault(); const q = $("#bot-i").value.trim(); if (!q) return; botAdd(esc(q), "u"); $("#bot-i").value = ""; setTimeout(() => botResponder(q), 250); };
+}
+
+/* ------------------------------------------------------------ arranque */
+async function cargar(n, d) { try { const r = await fetch("data/" + n + ".json?v=" + Date.now().toString().slice(0, 7), { cache: "no-cache" }); if (!r.ok) throw 0; return await r.json(); } catch (e) { return d; } }
+async function init() {
+  $("#anio").textContent = new Date().getFullYear();
+  const [config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones] = await Promise.all([
+    cargar("config", {}), cargar("catalogo", D.catalogo), cargar("status", null), cargar("publicacion", null),
+    cargar("frecuencias", { examenes: {} }), cargar("proximas", { fechas: [] }), cargar("enlaces", {}), cargar("publicaciones", [])]);
+  Object.assign(D, { config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones });
+  const ex = EX();
+  const tk = ex.map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join("");
+  $("#ticker").innerHTML = tk + tk;
+  const r = config.redes || {};
+  $("#redes").innerHTML = Object.keys(r).filter(k => r[k]).map(k => `<a href="${esc(r[k])}" target="_blank" rel="noopener">${k[0].toUpperCase() + k.slice(1)}</a>`).join("");
+  if (config.cloudflare_token) { const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.setAttribute("data-cf-beacon", JSON.stringify({ token: config.cloudflare_token })); document.body.appendChild(s); }
+  $("#lang").onclick = () => { L = en() ? "es" : "en"; store.set("ea_lang", L); $("#bot-msgs").innerHTML = ""; init2(); };
+  botInit(); init2();
+  window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+  $("#modal").onclick = ev => { if (ev.target.id === "modal") $("#modal").classList.remove("open"); };
+}
+function init2() { const tk = EX().map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join(""); $("#ticker").innerHTML = tk + tk; render(); }
+init();
+})();
