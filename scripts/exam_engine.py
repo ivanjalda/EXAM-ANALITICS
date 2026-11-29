@@ -105,7 +105,7 @@ def verificar_enlaces():
     previo = leer("enlaces.json", {})
     urls = set()
     for e in CAT.get("examenes", []):
-        urls |= {e.get(k) for k in ("url", "inscripcion", "practica", "info") if e.get(k)}
+        urls |= {e.get(k) for k in ("url", "inscripcion", "practica", "info", "convocatoria") if e.get(k)}
     urls |= {c["url"] for c in CAT.get("cursos", []) + CAT.get("universidades", []) if c.get("url")}
     urls = sorted(urls)
     if SIN_RED:

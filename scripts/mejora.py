@@ -74,7 +74,9 @@ def pagina(ruta, titulo, descripcion, cuerpo, imagen="img/og-image.png", tipo="W
 
 
 def pais(p):
-    return "🇪🇸 España" if p == "ES" else "🇺🇸 EE. UU."
+    base = {"ES": {"es": "España", "bandera": "🇪🇸"}, "US": {"es": "EE. UU.", "bandera": "🇺🇸"}}
+    x = CAT.get("paises", {}).get(p) or base.get(p) or {"es": p, "bandera": ""}
+    return ("%s %s" % (x.get("bandera", ""), x.get("es", p))).strip()
 
 
 TIPOS_N = {"inscripcion": "✍ Inscripción y solicitudes", "temario": "📚 Temario, bases y contenido", "anteriores": "📝 Exámenes anteriores y práctica",
@@ -111,7 +113,7 @@ def ficha_examen(x, enl, fr):
                   " <span class='tag ok'>✓ comprobado %s</span>" % e(lk["revisado"]) if lk.get("ok") else ""),
               "<div class='cta'>%s%s%s</div>" % (
                   "<a class='btn pri' href='%s' target='_blank' rel='noopener'>✍ Inscripción oficial</a>" % e(x["inscripcion"]) if x.get("inscripcion") else "",
-                  "<a class='btn' href='%s' target='_blank' rel='noopener'>📝 Exámenes anteriores y práctica oficial</a>" % e(x["practica"]) if x.get("practica") else "",
+                  ("<a class='btn' href='%s' target='_blank' rel='noopener'>📝 Exámenes anteriores y práctica oficial</a>" % e(x["practica"]) if x.get("practica") else "") + ("<a class='btn' href='%s' target='_blank' rel='noopener'>📢 Convocatoria oficial</a>" % e(x["convocatoria"]) if x.get("convocatoria") else ""),
                   "<a class='btn' href='../#/examen/%s'>➕ Guardar en Mi espacio</a>" % x["id"])]
     if fr:
         cuerpo.append("<h2>📊 Temas que más se preguntan</h2><p>Con <b>%d temas</b> se cubre el 80 %% de las %d preguntas analizadas (convocatorias %s).</p><ol>%s</ol>" % (
@@ -241,7 +243,7 @@ def guia_del_dia():
 
 
 # ------------------------------------------------------------------ calidad y mejoras pendientes
-PESO_CAT = {"sanidad": 5, "psicologia": 5, "oposiciones": 5, "idiomas": 4, "acceso": 4, "profesional": 3, "homologacion": 2}
+PESO_CAT = {"ciudadania": 4, "fp": 3, "sanidad": 5, "psicologia": 5, "oposiciones": 5, "idiomas": 4, "acceso": 4, "profesional": 3, "homologacion": 2}
 
 
 def calidad(enl, fr, fechas):
