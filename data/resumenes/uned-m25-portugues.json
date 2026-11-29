@@ -1,0 +1,1344 @@
+{
+ "id": "uned-m25-portugues",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Portugués",
+ "asignatura_en": "Portuguese",
+ "fase": "general",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen escrito de 60 minutos sin material. De 2018 a 2021 tiene dos partes: traducir al portugués 10 oraciones en español (5 puntos, 0,5 cada una) y escribir una redacción de 150-200 palabras sobre un tema cotidiano (5 puntos; desde 2020 se elige uno de dos temas). En 2022 y 2023 la hoja conservada es un test de 10 preguntas de gramática y léxico con 3 opciones, y en 2024 y 2025 vuelve la traducción de 10 frases.",
+ "estructura_en": "60-minute written exam, no materials allowed. From 2018 to 2021 it has two parts: translating 10 Spanish sentences into Portuguese (5 points, 0.5 each) and writing a 150-200 word composition on an everyday topic (5 points; since 2020 you choose one of two topics). In 2022 and 2023 the surviving sheet is a 10-question grammar and vocabulary test with 3 options, and in 2024 and 2025 the 10-sentence translation returns.",
+ "temas": [
+  {
+   "tema_es": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)",
+   "tema_en": "Everyday vocabulary and false friends (workshop, office, juice, broken, cutlery...)",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 37,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir que el coche está en el taller usando 'oficina' y no 'taller'.",
+    "Traducir una frase con gafas rotas o con cubiertos y un cuchillo en la mesa."
+   ]
+  },
+  {
+   "tema_es": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro",
+   "tema_en": "Indicative tenses: simple past, imperfect, pluperfect and future",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 21,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir 'He perdido la carpeta' con pretérito perfeito simples (perdi).",
+    "Distinguir 'comprámos' (pasado) de 'compramos' (presente)."
+   ]
+  },
+  {
+   "tema_es": "Presente de subjuntivo (espero que, talvez, embora, caso)",
+   "tema_en": "Present subjunctive (espero que, talvez, embora, caso)",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 62,
+   "preguntas": 13,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir 'Espero que sepáis lo que hacéis' con presente de subjuntivo.",
+    "Completar 'Talvez eles não ___ a verdade' con saibam."
+   ]
+  },
+  {
+   "tema_es": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)",
+   "tema_en": "Placement of clitic pronouns (enclisis, proclisis and mesoclisis)",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 62,
+   "preguntas": 13,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir 'Ya te lo había dicho' colocando bien el pronombre tras 'já'.",
+    "Reconocer la mesóclise en 'comprar-te-ei'."
+   ]
+  },
+  {
+   "tema_es": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)",
+   "tema_en": "Prepositions and contractions (gostar de, em, de carro, à, aos sábados)",
+   "convocatorias_con_tema": 9,
+   "porcentaje": 56,
+   "preguntas": 13,
+   "ultima": "2025 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Traducir 'Me gusta jugar al fútbol los sábados' con gostar de y aos sábados.",
+    "Elegir 'de carro' o 'pela edição' entre varias preposiciones."
+   ]
+  },
+  {
+   "tema_es": "Días de la semana, horas y fechas",
+   "tema_en": "Days of the week, times and dates",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 50,
+   "preguntas": 9,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir 'Pasado mañana será jueves' (quinta-feira).",
+    "Traducir '¿A qué hora quedamos? A las siete y media'."
+   ]
+  },
+  {
+   "tema_es": "Redacción en portugués (temas personales y cotidianos)",
+   "tema_en": "Composition in Portuguese (personal and everyday topics)",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 50,
+   "preguntas": 8,
+   "ultima": "2021 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Escribir unas 150-200 palabras sobre tus pasatiempos o el deporte.",
+    "Elegir entre presentar tu ciudad o proponer medidas contra la contaminación."
+   ]
+  },
+  {
+   "tema_es": "Imperativo afirmativo y negativo",
+   "tema_en": "Affirmative and negative imperative",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
+   "preguntas": 12,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Traducir 'Levantaos inmediatamente' o 'Sentaos a la mesa' con vocês.",
+    "Traducir 'No te preocupes de eso' con imperativo negativo."
+   ]
+  },
+  {
+   "tema_es": "Tratamiento: 'vosotros' como vocês, vos y posesivos",
+   "tema_en": "Forms of address: 'vosotros' as vocês, vos and possessives",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 38,
+   "preguntas": 9,
+   "ultima": "2024 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Traducir '¿Vosotros os compráis los zapatos en la ciudad?'.",
+    "Elegir entre 'convosco' y 'com vocês', o entre 'vossas' y 'suas'."
+   ]
+  },
+  {
+   "tema_es": "Imperfecto de subjuntivo y oraciones condicionales",
+   "tema_en": "Imperfect subjunctive and conditional sentences",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 38,
+   "preguntas": 7,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir 'Te compraría eso si tuviera dinero'.",
+    "Traducir 'Mi hermana me dijo que le cuidara las plantas'."
+   ]
+  },
+  {
+   "tema_es": "Determinantes, interrogativos, relativos y comparativos",
+   "tema_en": "Determiners, interrogatives, relatives and comparatives",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 38,
+   "preguntas": 6,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir '¿Quiénes son tus amigos?' con quem (invariable).",
+    "Traducir 'La conferencia de hoy fue más interesante que la de ayer'."
+   ]
+  },
+  {
+   "tema_es": "Futuro de subjuntivo (quando souberes, se souberem, quem souber)",
+   "tema_en": "Future subjunctive (quando souberes, se souberem, quem souber)",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 31,
+   "preguntas": 5,
+   "ultima": "2024 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Traducir 'Cuando lo sepas, dímelo' con futuro de subjuntivo.",
+    "Traducir 'Cuando lleguéis, nos vamos de vacaciones'."
+   ]
+  },
+  {
+   "tema_es": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)",
+   "tema_en": "Spelling, accents and pronunciation (avó/avô, homophones, plurals)",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 25,
+   "preguntas": 6,
+   "ultima": "2023 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Elegir 'avó' para decir abuela.",
+    "Decidir cuál no es plural de 'verão' o cómo suena la x de 'trouxeram'."
+   ]
+  },
+  {
+   "tema_es": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)",
+   "tema_en": "Verbal periphrases (estar a + infinitive, ter de, ficar a)",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "preguntas": 7,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir 'Estábamos cocinando arroz con pollo' con estar a + infinitivo.",
+    "Traducir 'Me tengo que ir de vacaciones' con ter de."
+   ]
+  },
+  {
+   "tema_es": "Infinitivo personal o conjugado",
+   "tema_en": "Personal (inflected) infinitive",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 12,
+   "preguntas": 2,
+   "ultima": "2023 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Traducir 'hay bastante tiempo para comprar los billetes' usando infinitivo conjugado.",
+    "Completar 'Essa é uma boa hipótese para vocês ___' con fazerem."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Imperfecto de subjuntivo y oraciones condicionales"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Determinantes, interrogativos, relativos y comparativos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Imperfecto de subjuntivo y oraciones condicionales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Infinitivo personal o conjugado"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Imperfecto de subjuntivo y oraciones condicionales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Imperfecto de subjuntivo y oraciones condicionales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Futuro de subjuntivo (quando souberes, se souberem, quem souber)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Determinantes, interrogativos, relativos y comparativos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Futuro de subjuntivo (quando souberes, se souberem, quem souber)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Redacción en portugués (temas personales y cotidianos)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Determinantes, interrogativos, relativos y comparativos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Determinantes, interrogativos, relativos y comparativos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Imperfecto de subjuntivo y oraciones condicionales"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Determinantes, interrogativos, relativos y comparativos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Infinitivo personal o conjugado"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Futuro de subjuntivo (quando souberes, se souberem, quem souber)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Imperfecto de subjuntivo y oraciones condicionales"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Futuro de subjuntivo (quando souberes, se souberem, quem souber)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Futuro de subjuntivo (quando souberes, se souberem, quem souber)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Imperfecto de subjuntivo y oraciones condicionales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Determinantes, interrogativos, relativos y comparativos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Imperativo afirmativo y negativo"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Días de la semana, horas y fechas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Días de la semana, horas y fechas"
+  }
+ ],
+ "claves_es": [
+  "Usa una sola variante sin mezclar: en septiembre de 2024 se pide indicar si escribes portugués de Portugal o de Brasil. Los enunciados siguen la norma europea: desporto, autocarro, comboio, pequeno-almoço, casa de banho, telemóvel.",
+  "'Vosotros' se traduce con vocês y verbo en 3.ª persona del plural: Vocês compram; imperativo Levantem-se, Sentem-se à mesa, Não venham tarde.",
+  "Pronombres: en frase afirmativa van detrás del verbo con guion (Comprei-me, Explica-mo, Lava-tas); delante con não, nunca, já, quem, que y los interrogativos (Não te preocupes, Já to tinha dito, Quando te levantas?).",
+  "Nunca se empieza una frase con pronombre átono: 'Me compré...' → Comprei umas calças; 'Me gusta...' → Gosto de...",
+  "Mesóclise en futuro y condicional: comprar-te-ei, dir-lhe-ia. Con o/a tras -r, -s, -z: fazê-lo, comprá-los; tras nasal: levam-no.",
+  "Pasado: el 'he + participio' español casi siempre es pretérito perfeito simples (Perdi a pasta, Já vi esse filme, Trouxeram-me uma garrafa); el 'tenho + particípio' indica repetición hasta hoy.",
+  "1.ª persona del plural del pasado con acento: comprámos, falámos (presente: compramos, falamos).",
+  "Presente de subjuntivo tras espero que, talvez, embora, caso: Espero que saibam, Talvez não saibam, Embora seja tarde, Caso queiras falar.",
+  "Futuro de subjuntivo en oraciones temporales y condicionales de futuro: Quando souberes, diz-mo; Quando chegarem, vamos de férias; Se souberem falar italiano; Quem souber a verdade.",
+  "Imperfecto de subjuntivo: Se tivesse dinheiro, comprava-te isso; Pediu-me que ficasse com os bilhetes; Esperava que entendessem.",
+  "Infinitivo pessoal (se conjuga): para comprarmos os bilhetes, uma boa hipótese para vocês fazerem.",
+  "Perífrasis de Portugal: estar a + infinitivo (Estávamos a cozinhar, Está a aprender italiano), ter de + infinitivo (Tenho de ir de férias).",
+  "Preposiciones: gostar de + artículo (Gosto do bacalhau, Gosto das sardinhas), aos sábados, de manhã, em Berlim, na cidade, de carro, de bicicleta, a pé, às sete e meia.",
+  "Días: segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira, sábado, domingo; 'na segunda-feira' para un día concreto.",
+  "Falsos amigos que han salido: oficina = taller, escritório = oficina, sumo = zumo, óculos = gafas, talheres = cubiertos, copo = vaso, calças compridas = pantalones largos, ementa = menú, esquisito = raro, partido / avariado = roto.",
+  "Más léxico de examen: genro (yerno), presidente da câmara (alcalde), às riscas (de rayas), bilhete (entrada), sobremesa (postre), tapete (alfombra), apanhar o avião, testa (frente), sacos (bolsas), mala (maleta), couro (cuero), data de nascimento.",
+  "Ortografía: avó (abuela) / avô (abuelo); casar, caçar y cassar se pronuncian igual; plural de verão: verões o verãos; la x de trouxeram suena como ss.",
+  "'Quem' es invariable: Quem são os teus amigos?; 'Não sei quem vocês são'.",
+  "Redacción en tres párrafos: introdução (Atualmente...), desenvolvimento con conectores (Por um lado... Por outro lado..., Além disso, No entanto) y conclusão (Em suma...).",
+  "Temas de redacción que han caído: deporte, pasatiempos, película favorita, medio de transporte, la cuarentena, tu ciudad, la contaminación, la vida tras la pandemia, cómo te comunicas y la importancia de las plantas."
+ ],
+ "claves_en": [
+  "Use one variety without mixing: in September 2024 candidates had to state whether they write European or Brazilian Portuguese. The papers follow the European norm: desporto, autocarro, comboio, pequeno-almoço, casa de banho, telemóvel.",
+  "Spanish 'vosotros' becomes vocês with a 3rd person plural verb: Vocês compram; imperative Levantem-se, Sentem-se à mesa, Não venham tarde.",
+  "Pronouns: in affirmative sentences they follow the verb with a hyphen (Comprei-me, Explica-mo, Lava-tas); they go before it after não, nunca, já, quem, que and question words (Não te preocupes, Já to tinha dito, Quando te levantas?).",
+  "Never start a sentence with a clitic pronoun: 'Me compré...' → Comprei umas calças; 'Me gusta...' → Gosto de...",
+  "Mesoclisis in the future and conditional: comprar-te-ei, dir-lhe-ia. With o/a after -r, -s, -z: fazê-lo, comprá-los; after a nasal: levam-no.",
+  "Past: the Spanish 'he + participle' is usually the simple past (Perdi a pasta, Já vi esse filme, Trouxeram-me uma garrafa); 'tenho + particípio' means repetition up to now.",
+  "1st person plural past takes an accent: comprámos, falámos (present: compramos, falamos).",
+  "Present subjunctive after espero que, talvez, embora, caso: Espero que saibam, Talvez não saibam, Embora seja tarde, Caso queiras falar.",
+  "Future subjunctive in future time and conditional clauses: Quando souberes, diz-mo; Quando chegarem, vamos de férias; Se souberem falar italiano; Quem souber a verdade.",
+  "Imperfect subjunctive: Se tivesse dinheiro, comprava-te isso; Pediu-me que ficasse com os bilhetes; Esperava que entendessem.",
+  "Personal infinitive (inflected): para comprarmos os bilhetes, uma boa hipótese para vocês fazerem.",
+  "European Portuguese periphrases: estar a + infinitive (Estávamos a cozinhar, Está a aprender italiano), ter de + infinitive (Tenho de ir de férias).",
+  "Prepositions: gostar de + article (Gosto do bacalhau, Gosto das sardinhas), aos sábados, de manhã, em Berlim, na cidade, de carro, de bicicleta, a pé, às sete e meia.",
+  "Days: segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira, sábado, domingo; 'na segunda-feira' for a specific day.",
+  "False friends seen in exams: oficina = workshop, escritório = office, sumo = juice, óculos = glasses, talheres = cutlery, copo = glass, calças compridas = long trousers, ementa = menu, esquisito = odd, partido / avariado = broken.",
+  "More exam vocabulary: genro (son-in-law), presidente da câmara (mayor), às riscas (striped), bilhete (ticket), sobremesa (dessert), tapete (rug), apanhar o avião, testa (forehead), sacos (bags), mala (suitcase), couro (leather), data de nascimento.",
+  "Spelling: avó (grandmother) / avô (grandfather); casar, caçar and cassar sound the same; plural of verão: verões or verãos; the x in trouxeram sounds like ss.",
+  "'Quem' is invariable: Quem são os teus amigos?; 'Não sei quem vocês são'.",
+  "Composition in three paragraphs: introdução (Atualmente...), desenvolvimento with linkers (Por um lado... Por outro lado..., Além disso, No entanto) and conclusão (Em suma...).",
+  "Composition topics so far: sport, hobbies, favourite film, means of transport, lockdown, your town, pollution, life after the pandemic, how you communicate and the importance of plants."
+ ],
+ "trampas_es": [
+  "Traducir 'vosotros' con vós y 2.ª persona del plural en lugar de vocês + 3.ª persona.",
+  "Empezar la frase con pronombre átono o colocarlo mal tras não, já o nunca.",
+  "Traducir 'he comprado' por 'tenho comprado': en portugués es 'comprei'.",
+  "Escribir 'quando saibas' o 'se sabem' donde el portugués exige futuro de subjuntivo (quando souberes, se souberem).",
+  "Dejarse los falsos amigos: 'taller' por oficina, 'oficina' por escritório, 'roto' por partido o avariado, 'exquisita' no es 'esquisita'.",
+  "Olvidar la contracción de preposición y artículo (gosto do, na cidade, às sete) o poner los signos ¿ y ¡ del español.",
+  "Mezclar la norma de Portugal con la de Brasil, o colar palabras de lenguas vecinas que no son portugués.",
+  "Pasarse o quedarse corto en el número de palabras de la redacción."
+ ],
+ "tecnica_es": [
+  "Traduce primero las 10 frases (unos 25 minutos) revisando en cada una: tiempo verbal, posición del pronombre, preposición y falso amigo.",
+  "Cada frase vale 0,5 y debe estar totalmente correcta: mejor una frase sencilla y segura que una literal con errores.",
+  "En la redacción escribe un borrador de ideas en 5 minutos, usa estructuras que dominas y cuenta las palabras al final.",
+  "Incluye en la redacción dos o tres estructuras de nivel (futuro de subjuntivo, infinitivo pessoal, estar a + infinitivo) bien usadas.",
+  "Reserva los últimos 5 minutos para revisar tildes (á, â, ã, ç) y que no haya signos de apertura ¿ ¡.",
+  "En el formato de test, descarta primero las formas que no existen en portugués y luego decide entre las dos restantes."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Vocabulario cotidiano y falsos amigos: haz una lista con todas las palabras de las frases de 2018–2025 y su traducción correcta."
+  },
+  {
+   "dias": "Días 4-6",
+   "tarea": "Pasados y futuro de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito composto y la tilde de comprámos."
+  },
+  {
+   "dias": "Días 7-9",
+   "tarea": "Subjuntivo: presente, imperfecto y futuro; traduce todas las frases de examen con 'espero que', 'cuando' y 'si'."
+  },
+  {
+   "dias": "Días 10-11",
+   "tarea": "Preposiciones y contracciones (gostar de, à, aos, na, de carro) y días de la semana, horas y fechas."
+  },
+  {
+   "dias": "Días 12-14",
+   "tarea": "Colocación de pronombres (ênclise, próclise, mesóclise) e imperativo con vocês, afirmativo y negativo."
+  },
+  {
+   "dias": "Días 15-16",
+   "tarea": "Tratamiento (vocês, vos, convosco), determinantes e interrogativos, infinitivo pessoal y perífrasis estar a / ter de."
+  },
+  {
+   "dias": "Días 17-19",
+   "tarea": "Redacción: prepara una plantilla de tres párrafos y escribe sobre cuatro de los temas que han caído."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Ortografía y pronunciación: acentos, ç, ss, homófonos y plurales en -ão; haz los tests de 2022 y 2023."
+  },
+  {
+   "dias": "Días 22-27",
+   "tarea": "Simulacros de 60 minutos con los exámenes reales: 10 frases + una redacción, comparando con tus listas de errores."
+  },
+  {
+   "dias": "Días 28-30",
+   "tarea": "Repaso de la lista de errores, de los falsos amigos y de los tiempos de subjuntivo; último simulacro completo."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 3,
+ "nota_es": "Se han analizado 16 exámenes (junio y septiembre de 2018 a 2025). En los archivos de 2022 a 2025 solo se conserva una hoja (el test de 10 preguntas en 2022–2023 o las 10 frases de traducción en 2024–2025); no aparece la redacción, por eso el tema de redacción solo cuenta en 2018–2021 y su porcentaje real es probablemente mayor y su tendencia se ha dejado como estable en lugar de calcularla. En 2024 septiembre hay además una casilla para indicar la variante (Portugal o Brasil), que no se ha contado como pregunta. Cada frase de traducción se ha clasificado por su punto gramatical principal."
+}

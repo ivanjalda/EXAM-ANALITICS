@@ -1,0 +1,2338 @@
+{
+ "id": "uned-m25-lengua-castellana",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Lengua Castellana",
+ "asignatura_en": "Spanish Language",
+ "fase": "general",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen tipo test de 20 preguntas con 4 opciones (a-d) que se marcan en la hoja de lectura óptica; en 2020 hubo 24 preguntas y solo contaban las 20 primeras contestadas. Cada acierto suma 0,50 puntos y cada error resta 0,16 (0,166 en 2018); en blanco no puntúa. Duración de 60 minutos y sin material. El orden casi no cambia: teoría de la comunicación, tildes y puntuación, gramática, sintaxis, léxico y préstamos, historia y variedades, registros y tipos de textos.",
+ "estructura_en": "Multiple-choice test of 20 questions with 4 options (a-d) marked on an optical answer sheet; in 2020 there were 24 questions and only the first 20 answered counted. Each correct answer adds 0.50 points and each wrong answer subtracts 0.16 (0.166 in 2018); blanks score zero. 60 minutes, no materials allowed. The order barely changes: communication theory, accents and punctuation, grammar, syntax, vocabulary and loanwords, history and varieties, registers and text types.",
+ "temas": [
+  {
+   "tema_es": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción",
+   "tema_en": "Word classes: noun, adjective, pronoun, adverb, preposition and conjunction",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 43,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Identificar un sustantivo epiceno o de género ambiguo entre varias opciones.",
+    "Escoger la serie formada solo por adverbios, o la frase con un pronombre personal átono."
+   ]
+  },
+  {
+   "tema_es": "Acentuación y reglas de la tilde",
+   "tema_en": "Stress and written accent rules",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 32,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Elegir la palabra mal acentuada entre truhan, guion, criais, baúles o bonsái.",
+    "Decidir si palabras como dúplex, caracteres o récords son llanas, agudas o esdrújulas."
+   ]
+  },
+  {
+   "tema_es": "Oración compuesta: coordinación y subordinación",
+   "tema_en": "Complex sentences: coordination and subordination",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 22,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Encontrar la opción con subordinada sustantiva de complemento directo.",
+    "Identificar la condicional introducida por 'como' con subjuntivo."
+   ]
+  },
+  {
+   "tema_es": "Puntuación, abreviaturas, símbolos y números",
+   "tema_en": "Punctuation, abbreviations, symbols and numbers",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 21,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Detectar el enunciado mal puntuado: coma entre sujeto y verbo o año escrito con punto.",
+    "Saber si tras punto y coma o dos puntos va mayúscula y si los símbolos llevan punto."
+   ]
+  },
+  {
+   "tema_es": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia",
+   "tema_en": "Semantics and figures: synonyms, antonyms, homonyms, paronyms, metaphor and metonymy",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 20,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Indicar qué par no son sinónimos, como escritor y novelista.",
+    "Reconocer la metonimia en 'tengo un Velázquez' frente a una metáfora."
+   ]
+  },
+  {
+   "tema_es": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)",
+   "tema_en": "Loanwords and word origins (Arabic, French, Italian, English, Greek)",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 18,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Clasificar cifra, álgebra y jabalí según su lengua de origen.",
+    "Detectar el error en una lista que llama arabismo a alfabeto o anglicismo a hotel."
+   ]
+  },
+  {
+   "tema_es": "Impropiedades léxicas y parónimos de uso",
+   "tema_en": "Lexical misuse and confusable words",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 16,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Elegir la frase sin impropiedad entre adolecer, proscribir, inicuo o especies mal usados.",
+    "Detectar el error en frases con 'la mesa no cogía' o 'cesar al ministro'."
+   ]
+  },
+  {
+   "tema_es": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad",
+   "tema_en": "Simple sentence: syntactic functions (subject, objects, attribute, predicative, prepositional complement) and modality",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 23,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Detectar el análisis erróneo que toma 'a tu hermana' por complemento indirecto.",
+    "Saber qué función tiene 'te' en una oración reflexiva como lavarse el cabello."
+   ]
+  },
+  {
+   "tema_es": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)",
+   "tema_en": "Grammatical correctness and norms (dequeísmo, leísmo, laísmo, agreement)",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 16,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Marcar la frase correcta entre 'detrás suya', 'mucho hambre', 'superior que' y otra bien construida.",
+    "Localizar el dequeísmo o el leísmo en una serie de oraciones."
+   ]
+  },
+  {
+   "tema_es": "Variedades del español: dialectos y español de América",
+   "tema_en": "Varieties of Spanish: dialects and Latin American Spanish",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 16,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Señalar el rasgo propio del español de América: seseo, ustedes, voseo.",
+    "Distinguir dialectos históricos del latín de las variedades meridionales del español."
+   ]
+  },
+  {
+   "tema_es": "Sintagmas: tipo y estructura",
+   "tema_en": "Phrases: type and structure",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 15,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Decidir si 'delante de mi madre' es sintagma adverbial o preposicional.",
+    "Clasificar 'demasiado fácil' y 'demasiado fácilmente' como adjetival y adverbial."
+   ]
+  },
+  {
+   "tema_es": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)",
+   "tema_en": "Communication, the linguistic sign and levels of language (phonetics, phonology, morphology, syntax)",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 16,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Señalar la afirmación falsa sobre la arbitrariedad del signo o el carácter dinámico de la lengua.",
+    "Relacionar cada disciplina (fonética, lexicografía, sintaxis) con lo que estudia."
+   ]
+  },
+  {
+   "tema_es": "Historia del español y lenguas de España",
+   "tema_en": "History of Spanish and the languages of Spain",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 16,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Saber que las lenguas románicas vienen del latín vulgar y que el vasco no procede del latín.",
+    "Detectar errores sobre Alfonso X, Nebrija, las Glosas Emilianenses o la RAE."
+   ]
+  },
+  {
+   "tema_es": "Registros, niveles de lengua y lengua oral frente a escrita",
+   "tema_en": "Registers, language levels and spoken vs written language",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 81,
+   "preguntas": 13,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Marcar la falsa: 'una persona culta nunca usa un registro informal'.",
+    "Elegir el rasgo propio de la lengua escrita, como su permanencia en el tiempo."
+   ]
+  },
+  {
+   "tema_es": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario",
+   "tema_en": "Text types: journalistic, scientific, legal, advertising and literary language",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 81,
+   "preguntas": 13,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Detectar el error 'el lenguaje científico debe evitar los tecnicismos'.",
+    "Clasificar noticia, editorial y columna como géneros informativos o de opinión."
+   ]
+  },
+  {
+   "tema_es": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)",
+   "tema_en": "Morphology and word formation (roots, morphemes, prefixes, infixes, parasynthesis)",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 75,
+   "preguntas": 14,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Elegir la segmentación correcta de enmudecer o reagrupamiento.",
+    "Reconocer la palabra con interfijo (polvareda) o la formada por composición (pelirrojo)."
+   ]
+  },
+  {
+   "tema_es": "El verbo: conjugación, irregulares, modos y perífrasis",
+   "tema_en": "The verb: conjugation, irregular verbs, moods and periphrases",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 75,
+   "preguntas": 14,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Identificar el tiempo de 'satisficierais' o de 'hubiera bebido'.",
+    "Decir qué valor tiene una perífrasis como 'echarse a llorar'."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Acentuación y reglas de la tilde"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Puntuación, abreviaturas, símbolos y números"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "El verbo: conjugación, irregulares, modos y perífrasis"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Sintagmas: tipo y estructura"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Oración compuesta: coordinación y subordinación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Impropiedades léxicas y parónimos de uso"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Historia del español y lenguas de España"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Variedades del español: dialectos y español de América"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Registros, niveles de lengua y lengua oral frente a escrita"
+  }
+ ],
+ "claves_es": [
+  "Cuenta exacta: 20 aciertos = 10; cada fallo quita un tercio de acierto (0,16). Con dos opciones descartadas, compensa contestar.",
+  "Sin tilde por ser monosílabos o llanas en vocal: guion, truhan, criais, riais, lio, ruido, boina, jesuita, arduo, altruista, continuo, examen, caracteres.",
+  "Con tilde: baúl/baúles, búho, bonsái, tráiler, yóquey, reír, regímenes, exámenes, casuístico, ventrílocuo, transeúntes; 'aún' cuando significa 'todavía'.",
+  "Puntuación: nunca coma entre sujeto y verbo; vocativo siempre entre comas (Luis, ¿me prestas...?); años y códigos postales sin punto (2002, 28040).",
+  "Símbolos sin punto y con espacio (2 kg, 200 m, 18.00 h); tras punto y coma, minúscula; tras ? o ! no se añade punto (¡Vaya faena!).",
+  "Teoría: el signo lingüístico es arbitrario, la lengua es dinámica, el español tiene 24 fonemas (5 vocálicos y 19 consonánticos); la fonética estudia sonidos y alófonos, la fonología fonemas, la lexicografía hace diccionarios.",
+  "Género: epicenos (víctima, persona, jirafa, hormiga, cuervo, comadreja, gacela); ambiguos (el/la mar, el/la azúcar); comunes (taxista, policía, paciente, cantante); heterónimos (toro/vaca, macho/hembra).",
+  "Norma: detrás de mí (no 'detrás mío'), mucha hambre, esta aula, superior a, mayor que, me alegro de que, no cabe duda de que, el chico cuyo padre; 'la regaló flores' es laísmo.",
+  "Leísmo de persona masculino singular (le vieron a Miguel) es leísmo, aunque la norma lo admite; el leísmo en plural o femenino no.",
+  "Verbos: caber → cupe/cupo; andar → anduve; apretar → aprieto; fregar → friego; satisfacer → satisficiera; prever se conjuga como ver; imprimido e impreso son válidos.",
+  "Perífrasis: echarse a / ponerse a + infinitivo = incoativa; deber + infinitivo = obligación; deber de = probabilidad; soler = habitual; venir a = aproximación.",
+  "Sintagma según su núcleo: 'delante de mi madre', 'fuera de la ciudad', 'bastante lejos' = adverbiales; 'demasiado fácil' = adjetival; 'en poco tiempo' = preposicional.",
+  "CD de persona lleva 'a' (Saludamos a mis primas → las saludamos); en 'te lavas el cabello' el 'te' es reflexivo CI; el complemento de régimen exige preposición (trata sobre).",
+  "Subordinadas: sustantivas (Me molesta que fumes; Dijo que llegaría), de relativo (la casa que tengo), adverbiales; 'como' + subjuntivo y 'siempre que' / 'a no ser que' introducen condicionales.",
+  "Figuras: metáfora (Juan es un lince); metonimia (un Velázquez, tomarse otro plato, pasear en berlina, las mejores raquetas). Parónimos: actitud/aptitud, adaptar/adoptar, acerbo/acervo, apertura/abertura.",
+  "Préstamos: arabismos (cifra, álgebra, alcohol, acequia, aduana, azafrán, albañil, alcachofa, tambor); galicismos (hotel, ballet, maniquí, chef, champiñón, bisturí); italianismos (soneto, brújula, libreto, confeti, lasaña); anglicismos (líder, cóctel, esmoquin); helenismos (drama, alfabeto, epidemia, biblioteca).",
+  "Impropiedades: adolecer = padecer (no carecer); proscribir = prohibir (caducar es prescribir); inicuo = injusto (no inocuo); infligir un castigo / infringir una ley; especias de cocina; la mesa no cabía; destituir a alguien, pero un ministro cesa.",
+  "Historia: las románicas vienen del latín vulgar; el vasco no procede del latín ni es indoeuropeo; Glosas Emilianenses y Silenses; Alfonso X impulsó la norma toledana; Nebrija, Gramática de 1492; la RAE se creó en 1713.",
+  "Dialectos: históricos del latín = asturleonés y navarroaragonés; variedades meridionales del español = andaluz, extremeño, murciano (panocho) y canario.",
+  "Español de América: seseo y yeísmo generalizados, 'ustedes' en lugar de 'vosotros', voseo en algunas zonas, conserva arcaísmos y no destaca por el laísmo; guaraní en Paraguay, náhuatl de los aztecas.",
+  "Variación: diatópica (geográfica), diastrática (social), diafásica (registro o situación). El hablante culto también usa el registro informal; la lengua escrita permanece y no se apoya en gestos.",
+  "Textos: noticia y reportaje = informativos; editorial, artículo y columna = opinión; el científico es denotativo y usa tecnicismos; el jurídico usa sintaxis compleja, latinismos y futuro de subjuntivo; la publicidad busca convencer."
+ ],
+ "claves_en": [
+  "Exact scoring: 20 correct = 10; each wrong answer removes a third of a correct one (0.16). If you can rule out two options, it pays to answer.",
+  "No accent because they are monosyllables or paroxytones ending in a vowel: guion, truhan, criais, riais, lio, ruido, boina, jesuita, arduo, altruista, continuo, examen, caracteres.",
+  "With accent: baúl/baúles, búho, bonsái, tráiler, yóquey, reír, regímenes, exámenes, casuístico, ventrílocuo, transeúntes; 'aún' when it means 'todavía'.",
+  "Punctuation: never a comma between subject and verb; vocatives always between commas; years and postcodes without a dot (2002, 28040).",
+  "Symbols take no dot and a space (2 kg, 200 m, 18.00 h); after a semicolon, lowercase; no full stop after ? or ! (¡Vaya faena!).",
+  "Theory: the linguistic sign is arbitrary, language is dynamic, Spanish has 24 phonemes (5 vowels and 19 consonants); phonetics studies sounds and allophones, phonology phonemes, lexicography makes dictionaries.",
+  "Gender: epicene nouns (víctima, persona, jirafa, hormiga, cuervo, comadreja, gacela); ambiguous (el/la mar, el/la azúcar); common (taxista, policía, paciente, cantante); heteronyms (toro/vaca, macho/hembra).",
+  "Norm: detrás de mí (not 'detrás mío'), mucha hambre, esta aula, superior a, mayor que, me alegro de que, no cabe duda de que, el chico cuyo padre; 'la regaló flores' is laísmo.",
+  "Masculine singular personal leísmo (le vieron a Miguel) is leísmo, although the norm accepts it; plural or feminine leísmo is not accepted.",
+  "Verbs: caber → cupe/cupo; andar → anduve; apretar → aprieto; fregar → friego; satisfacer → satisficiera; prever conjugates like ver; both imprimido and impreso are valid.",
+  "Periphrases: echarse a / ponerse a + infinitive = inchoative; deber + infinitive = obligation; deber de = probability; soler = habitual; venir a = approximation.",
+  "Phrase type depends on the head: 'delante de mi madre', 'fuera de la ciudad', 'bastante lejos' = adverbial; 'demasiado fácil' = adjectival; 'en poco tiempo' = prepositional.",
+  "A personal direct object takes 'a' (Saludamos a mis primas → las saludamos); in 'te lavas el cabello' 'te' is a reflexive indirect object; the prepositional complement requires a preposition (trata sobre).",
+  "Subordinate clauses: noun clauses (Me molesta que fumes; Dijo que llegaría), relative clauses (la casa que tengo), adverbial clauses; 'como' + subjunctive and 'siempre que' / 'a no ser que' introduce conditionals.",
+  "Figures: metaphor (Juan es un lince); metonymy (un Velázquez, tomarse otro plato, pasear en berlina, las mejores raquetas). Paronyms: actitud/aptitud, adaptar/adoptar, acerbo/acervo, apertura/abertura.",
+  "Loanwords: Arabic (cifra, álgebra, alcohol, acequia, aduana, azafrán, albañil, alcachofa, tambor); French (hotel, ballet, maniquí, chef, champiñón, bisturí); Italian (soneto, brújula, libreto, confeti, lasaña); English (líder, cóctel, esmoquin); Greek (drama, alfabeto, epidemia, biblioteca).",
+  "Misuse: adolecer = suffer from (not lack); proscribir = forbid (to expire is prescribir); inicuo = unjust (not harmless); infligir a punishment / infringir a law; especias for spices; la mesa no cabía; you destituir someone, but a minister cesa.",
+  "History: Romance languages come from Vulgar Latin; Basque does not come from Latin and is not Indo-European; Glosas Emilianenses and Silenses; Alfonso X promoted the Toledo standard; Nebrija's Grammar of 1492; the RAE was founded in 1713.",
+  "Dialects: historical dialects of Latin = Astur-Leonese and Navarro-Aragonese; southern varieties of Spanish = Andalusian, Extremaduran, Murcian (panocho) and Canarian.",
+  "Latin American Spanish: widespread seseo and yeísmo, 'ustedes' instead of 'vosotros', voseo in some areas, keeps archaisms and is not marked by laísmo; Guaraní in Paraguay, Nahuatl of the Aztecs.",
+  "Variation: diatopic (geographical), diastratic (social), diaphasic (register or situation). Educated speakers also use informal register; written language lasts and does not rely on gestures.",
+  "Texts: news story and report = informative; editorial, opinion article and column = opinion; scientific language is denotative and uses technical terms; legal language uses complex syntax, Latin phrases and the future subjunctive; advertising aims to persuade."
+ ],
+ "trampas_es": [
+  "Leer deprisa el enunciado: alternan 'marque la correcta', 'la incorrecta', 'hay un error de contenido' y preguntas con 'no' ('¿en qué opción no hay...?'). Subraya la palabra clave.",
+  "Responder más de 20 preguntas cuando el examen trae 24: solo cuentan las 20 primeras contestadas, aunque estén mal.",
+  "Poner tilde a monosílabos con diptongo (guion, truhan, criais, lio) o a llanas en vocal (arduo, jesuita, boina, altruista).",
+  "Confundir el CD de persona con 'a' con el complemento indirecto (a tu hermana, a mis primas, a tus profesores).",
+  "Tomar por preposicionales sintagmas cuyo núcleo es un adverbio (delante de, detrás de, fuera de, lejos de).",
+  "Creer que 'adolecer' es carecer, que 'proscribir' es caducar o que 'inicuo' es inofensivo.",
+  "Afirmaciones absolutas con 'siempre', 'nunca', 'todas', 'ninguna': casi siempre son la opción falsa (p. ej. 'todas las lenguas de España vienen del latín').",
+  "Atribuir al andaluz el voseo o al español de América el laísmo y el uso de 'vosotros'."
+ ],
+ "tecnica_es": [
+  "Haz una primera vuelta rápida contestando solo lo seguro (unos 25 minutos) y una segunda para las dudosas.",
+  "Contesta una duda solo si has descartado al menos dos opciones; a ciegas, déjala en blanco.",
+  "Muchas preguntas se repiten casi literalmente de un año a otro: repasar los exámenes 2018–2025 es el mejor entrenamiento.",
+  "En las de tilde y puntuación, comprueba cada opción con la regla (aguda, llana, esdrújula; hiato o diptongo) en lugar de fiarte del 'me suena'.",
+  "Para sintaxis, sustituye por pronombres (lo/la para CD, le para CI) y busca el núcleo del sintagma antes de elegir.",
+  "Pasa las respuestas a la hoja de lectura óptica rellenando todo el recuadro, con bolígrafo azul o negro y sin tachones."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Acentuación: reglas generales, diptongo, hiato, monosílabos y la lista de palabras trampa de los exámenes. Haz todas las preguntas de tilde de 2018–2025."
+  },
+  {
+   "dias": "Días 4-5",
+   "tarea": "Puntuación y escritura de números, símbolos y abreviaturas; mayúsculas tras punto y coma y dos puntos."
+  },
+  {
+   "dias": "Días 6-8",
+   "tarea": "Clases de palabras: género (epicenos, ambiguos, comunes), pronombres, adverbios, preposiciones y conjunciones; series de palabras."
+  },
+  {
+   "dias": "Días 9-10",
+   "tarea": "El verbo: tiempos compuestos de subjuntivo, irregulares (caber, andar, apretar, satisfacer) y valores de las perífrasis."
+  },
+  {
+   "dias": "Días 11-12",
+   "tarea": "Teoría de la comunicación y disciplinas lingüísticas; morfología: segmentar palabras, prefijos, interfijos, parasíntesis y composición."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Sintaxis: tipos de sintagma, funciones (CD, CI, atributo, predicativo, CRég) y clases de subordinadas y coordinadas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Corrección gramatical e impropiedades léxicas: haz una ficha con todas las frases erróneas que han salido."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Semántica y préstamos: listas de sinónimos, parónimos, metáforas y metonimias, y arabismos, galicismos, italianismos, anglicismos y helenismos."
+  },
+  {
+   "dias": "Días 20-22",
+   "tarea": "Historia del español, lenguas de España, dialectos y español de América; registros y tipos de textos."
+  },
+  {
+   "dias": "Días 23-28",
+   "tarea": "Simulacros cronometrados (60 minutos) con los 16 exámenes: dos por día, corrigiendo y anotando cada fallo en tu ficha de errores."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repaso final de la ficha de errores y de las listas de palabras trampa; un último simulacro aplicando la regla de contestar solo con dos opciones descartadas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Se han analizado los 16 exámenes (junio y septiembre de 2018 a 2025, modelo tipo A). En el texto OCR de septiembre de 2025 faltaba la pregunta 15 y parte de la 6; se completaron con el PDF original. Cada pregunta se ha asignado a un único tema, el dominante, aunque algunas mezclan dos (p. ej. tilde y puntuación). Varias preguntas se repiten casi idénticas entre convocatorias (p. ej. junio 2025 repite el bloque final de septiembre 2024)."
+}

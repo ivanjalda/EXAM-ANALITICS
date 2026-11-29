@@ -1,0 +1,518 @@
+{
+ "id": "uned-m25-comentario-de-texto",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Comentario de Texto",
+ "asignatura_en": "Text Commentary",
+ "fase": "general",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Se da un artículo de opinión de prensa (unas 30-40 líneas) y siempre las mismas tres preguntas: resumen de 5 a 8 líneas (3 puntos), tema o idea esencial (2 puntos) y opinión personal razonada de 15 a 18 líneas (5 puntos). En 2018 y 2019 el tema se redactaba (2-3 líneas); desde 2020 se elige entre tres opciones y se escribe la correcta en la hoja de respuesta. La ortografía y la corrección de la escritura se tienen en cuenta en todas las respuestas.",
+ "estructura_en": "You get a newspaper opinion piece (about 30-40 lines) and always the same three questions: a 5-to-8-line summary (3 points), the topic or main idea (2 points) and a reasoned personal opinion of 15 to 18 lines (5 points). In 2018 and 2019 the topic had to be written (2-3 lines); since 2020 you choose one of three options and write the correct one on the answer sheet. Spelling and correct writing count in every answer.",
+ "temas": [
+  {
+   "tema_es": "Lectura y hábito lector",
+   "tema_en": "Reading and reading habits",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "preguntas": 9,
+   "ultima": "2024 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Texto sobre cómo los padres transmiten el hábito de leer a sus hijos (2024 Junio).",
+    "Noticia sobre el acompañamiento lector en casa y la comprensión lectora (2024 Septiembre)."
+   ]
+  },
+  {
+   "tema_es": "Trabajo, economía y desigualdad social",
+   "tema_en": "Work, economy and social inequality",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "preguntas": 9,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Columna sobre la brecha salarial entre hombres y mujeres (2018 Septiembre).",
+    "Artículo sobre el cansancio crónico y cómo trabajamos (2025 Septiembre)."
+   ]
+  },
+  {
+   "tema_es": "Tecnología y sociedad: redes sociales, pantallas y comunicación",
+   "tema_en": "Technology and society: social media, screens and communication",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 12,
+   "preguntas": 6,
+   "ultima": "2025 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Artículo sobre cómo las redes sociales dañan la salud mental de los adolescentes (2023 Junio).",
+    "Columna sobre la soledad y la falta de conversación cara a cara por los móviles (2025 Junio)."
+   ]
+  },
+  {
+   "tema_es": "Brecha digital y personas mayores",
+   "tema_en": "Digital divide and older people",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 12,
+   "preguntas": 6,
+   "ultima": "2022 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Columna sobre una app municipal para mayores y la necesidad de ayuda presencial (2022 Junio).",
+    "Reflexión de un autor que se siente analfabeto ante la cultura digital (2019 Septiembre)."
+   ]
+  },
+  {
+   "tema_es": "Educación, aprendizaje y desigualdad",
+   "tema_en": "Education, learning and inequality",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 12,
+   "preguntas": 6,
+   "ultima": "2023 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Artículo sobre el valor de la memoria en la escuela y la desigualdad educativa (2021 Septiembre).",
+    "Texto sobre la pérdida de aprendizaje en vacaciones en las familias con menos recursos (2023 Septiembre)."
+   ]
+  },
+  {
+   "tema_es": "Valores y personalidad: mentira, genialidad y vida social",
+   "tema_en": "Values and personality: lying, genius and social life",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 12,
+   "preguntas": 6,
+   "ultima": "2020 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Texto sobre la simpatía hacia los mentirosos de ficción frente a los de la vida real (2020 Junio).",
+    "Artículo sobre si los grandes creadores tienen que ser brillantes en sociedad (2020 Septiembre)."
+   ]
+  },
+  {
+   "tema_es": "Infancia, videojuegos y educación digital",
+   "tema_en": "Childhood, video games and digital education",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 6,
+   "preguntas": 3,
+   "ultima": "2022 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Columna que defiende educar en el uso de videojuegos en lugar de prohibirlos (2022 Septiembre)."
+   ]
+  },
+  {
+   "tema_es": "Medios de comunicación y espectáculo",
+   "tema_en": "Mass media and spectacle",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 6,
+   "preguntas": 3,
+   "ultima": "2019 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Columna que compara los informativos con un espectáculo que anestesia al público (2019 Junio)."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Medios de comunicación y espectáculo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Medios de comunicación y espectáculo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Medios de comunicación y espectáculo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Brecha digital y personas mayores"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Brecha digital y personas mayores"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Brecha digital y personas mayores"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Valores y personalidad: mentira, genialidad y vida social"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Valores y personalidad: mentira, genialidad y vida social"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Valores y personalidad: mentira, genialidad y vida social"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Valores y personalidad: mentira, genialidad y vida social"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Valores y personalidad: mentira, genialidad y vida social"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Valores y personalidad: mentira, genialidad y vida social"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Educación, aprendizaje y desigualdad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Educación, aprendizaje y desigualdad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Educación, aprendizaje y desigualdad"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Brecha digital y personas mayores"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Brecha digital y personas mayores"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Brecha digital y personas mayores"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Infancia, videojuegos y educación digital"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Infancia, videojuegos y educación digital"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Infancia, videojuegos y educación digital"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Tecnología y sociedad: redes sociales, pantallas y comunicación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Tecnología y sociedad: redes sociales, pantallas y comunicación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Tecnología y sociedad: redes sociales, pantallas y comunicación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Educación, aprendizaje y desigualdad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Educación, aprendizaje y desigualdad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Educación, aprendizaje y desigualdad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Lectura y hábito lector"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Tecnología y sociedad: redes sociales, pantallas y comunicación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Tecnología y sociedad: redes sociales, pantallas y comunicación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Tecnología y sociedad: redes sociales, pantallas y comunicación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Trabajo, economía y desigualdad social"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Trabajo, economía y desigualdad social"
+  }
+ ],
+ "claves_es": [
+  "Las tres preguntas no cambian nunca: resumen (3), tema (2) y opinión (5). Lo que cambia es el texto; prepara la técnica, no un temario.",
+  "Respeta los límites de líneas: resumen de 5 a 8 líneas y opinión de 15 a 18. Salirse del margen resta.",
+  "Resumen: con tus palabras, en tercera persona, objetivo y sin opinar; recoge la tesis y los argumentos principales en el orden del autor.",
+  "En el resumen no copies frases del texto ni incluyas cifras, porcentajes, nombres propios, anécdotas o ejemplos concretos.",
+  "Usa fórmulas impersonales y conectores: 'El autor sostiene que...', 'Asimismo...', 'Por ello...', 'En definitiva, defiende que...'.",
+  "Tema tipo test: descarta la opción que copia una frase o un dato del texto, la que es demasiado general o vaga y la que expresa una opinión en primera persona; la correcta une el asunto y la postura del autor.",
+  "Copia en la hoja de respuesta la letra y el texto completo de la opción elegida; el enunciado pide escribirla, no marcarla en la hoja del examen.",
+  "Opinión en tres párrafos (unas 4 + 9 + 4 líneas): introducción con el problema y tu postura, dos argumentos propios desarrollados y una conclusión que cierre.",
+  "Argumenta con ideas propias: causa y consecuencia, un ejemplo de la vida real, datos generales conocidos o la experiencia; no repitas el texto.",
+  "Conectores para la opinión: 'A mi juicio', 'Por un lado... por otro', 'Además', 'Sin embargo', 'Por consiguiente', 'En conclusión'.",
+  "Puedes estar a favor, en contra o matizar; se puntúa la madurez y la coherencia del razonamiento, no que coincidas con el autor.",
+  "Temas que más se repiten en los textos: tecnología y redes (y su impacto en jóvenes y mayores), lectura, educación y desigualdad, trabajo y economía.",
+  "Ten preparadas ideas y vocabulario sobre: brecha digital, salud mental, hábito lector, papel de la familia, igualdad de oportunidades, conciliación y precariedad laboral.",
+  "Ortografía y puntuación cuentan en todo el examen: tildes, ninguna coma entre sujeto y verbo, punto al final de cada oración.",
+  "Léxico preciso y variado: evita 'cosa', 'hacer', 'bueno', 'muy muy'; usa 'evidenciar', 'repercutir', 'fomentar', 'plantear', 'subrayar'.",
+  "Presentación: letra legible, márgenes, sangría al empezar cada párrafo y sin tachones."
+ ],
+ "claves_en": [
+  "The three questions never change: summary (3), topic (2) and opinion (5). Only the text changes; prepare the technique, not a syllabus.",
+  "Respect the line limits: summary 5 to 8 lines and opinion 15 to 18. Going outside them loses marks.",
+  "Summary: in your own words, third person, objective, no opinion; include the thesis and main arguments in the author's order.",
+  "In the summary do not copy sentences or include figures, percentages, proper names, anecdotes or specific examples.",
+  "Use impersonal phrases and linkers: 'El autor sostiene que...', 'Asimismo...', 'Por ello...', 'En definitiva, defiende que...'.",
+  "Multiple-choice topic: discard the option that copies a sentence or figure from the text, the one that is too general and the one written as a first-person opinion; the right one combines the subject and the author's stance.",
+  "Copy the letter and full text of the chosen option on the answer sheet; the instructions ask you to write it, not mark it on the question paper.",
+  "Opinion in three paragraphs (about 4 + 9 + 4 lines): introduction with the problem and your stance, two developed arguments of your own and a closing conclusion.",
+  "Argue with your own ideas: cause and effect, a real-life example, well-known general facts or experience; do not repeat the text.",
+  "Linkers for the opinion: 'A mi juicio', 'Por un lado... por otro', 'Además', 'Sin embargo', 'Por consiguiente', 'En conclusión'.",
+  "You may agree, disagree or take a nuanced view; marks reward mature, coherent reasoning, not agreement with the author.",
+  "Most frequent text topics: technology and social media (and their impact on young and old), reading, education and inequality, work and economy.",
+  "Prepare ideas and vocabulary on: digital divide, mental health, reading habits, the family's role, equal opportunities, work-life balance and job insecurity.",
+  "Spelling and punctuation count throughout: accents, no comma between subject and verb, a full stop at the end of every sentence.",
+  "Precise, varied vocabulary: avoid 'cosa', 'hacer', 'bueno'; use 'evidenciar', 'repercutir', 'fomentar', 'plantear', 'subrayar'.",
+  "Presentation: legible handwriting, margins, an indent at the start of each paragraph and no crossings-out."
+ ],
+ "trampas_es": [
+  "Hacer el resumen más largo de 8 líneas o la opinión más corta de 15.",
+  "Copiar frases literales del texto en el resumen o en la opinión.",
+  "Opinar o usar la primera persona dentro del resumen.",
+  "Meter en el resumen ejemplos, cifras o citas (porcentajes, nombres de autores o estudios).",
+  "Elegir como tema la frase llamativa del texto (suele ser la primera) o una opción que solo recoge un dato.",
+  "Convertir la opinión en un segundo resumen o limitarse a decir 'estoy de acuerdo con el autor'.",
+  "Faltas de ortografía, tildes olvidadas y comas entre sujeto y verbo, que restan en todas las preguntas."
+ ],
+ "tecnica_es": [
+  "Lee el texto dos veces: la primera para entenderlo y la segunda subrayando la tesis y una idea clave por párrafo.",
+  "Haz primero el tema: te obliga a fijar la idea central y te sirve de guía para el resumen.",
+  "Escribe un borrador breve del resumen y cuenta las líneas antes de pasarlo a limpio.",
+  "Para la opinión, apunta en un esquema tu postura y dos argumentos antes de escribir; dedícale la mitad del tiempo, porque vale 5 puntos.",
+  "Reserva los últimos minutos para releer buscando tildes, comas y concordancias.",
+  "Practica con los 16 textos de 2018–2025 cronometrando y comparando tus resúmenes con el original."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-2",
+   "tarea": "Estudia la estructura del examen y los criterios: límites de líneas, qué se valora en cada pregunta y errores que restan."
+  },
+  {
+   "dias": "Días 3-6",
+   "tarea": "Resumen: haz un resumen diario de 5-8 líneas de los textos de 2018–2021 y revisa que no tenga copias, cifras ni opinión."
+  },
+  {
+   "dias": "Días 7-8",
+   "tarea": "Tema: resuelve todas las preguntas de tema de 2020–2025 explicando por qué descartas cada opción incorrecta."
+  },
+  {
+   "dias": "Días 9-13",
+   "tarea": "Opinión: escribe una opinión de 15-18 líneas al día con la estructura de tres párrafos, sobre tecnología, redes y brecha digital (el bloque que más cae)."
+  },
+  {
+   "dias": "Días 14-17",
+   "tarea": "Opiniones sobre lectura, educación y desigualdad; prepara una lista de argumentos y ejemplos reutilizables."
+  },
+  {
+   "dias": "Días 18-20",
+   "tarea": "Opiniones sobre trabajo, economía, igualdad y valores (mentira, creatividad, medios de comunicación)."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Repaso de ortografía y puntuación: tildes, comas, conectores y léxico culto."
+  },
+  {
+   "dias": "Días 23-28",
+   "tarea": "Simulacros completos con los textos de 2022–2025 y con artículos de opinión actuales de prensa, cronometrados."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repasa tus correcciones, la plantilla de conectores y la lista de argumentos; un último simulacro en condiciones reales."
+  }
+ ],
+ "dificultad": 2,
+ "previsibilidad": 5,
+ "nota_es": "Se han analizado los 16 exámenes (junio y septiembre de 2018 a 2025). Como las tres preguntas son siempre las mismas (resumen, tema y opinión), los temas de esta ficha clasifican el asunto del texto: las tres preguntas de cada examen se asignan al tema de su texto. La previsibilidad alta se refiere al formato; el asunto del texto cambia en cada convocatoria. El tiempo de examen no figura en los enunciados conservados. En septiembre de 2025 el OCR muestra '9 puntos' en la pregunta 3 por error de lectura; son 5 puntos como en el resto."
+}

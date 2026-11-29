@@ -1,0 +1,1302 @@
+{
+ "id": "uned-m25-matematicas-aplicadas",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Matemáticas aplicadas a las Ciencias Sociales",
+ "asignatura_en": "Mathematics applied to Social Sciences",
+ "fase": "especifica",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen tipo test de 1 hora con calculadora: 10 preguntas con 3 opciones; acierto +1, fallo -0,25 y en blanco 0, total 10 puntos. En 2020 se ofrecieron 14 preguntas para contestar como máximo 10. El orden es casi fijo: lógica, conjuntos, aritmética o ecuaciones, geometría analítica, geometría métrica, funciones y límites, derivadas, probabilidad y estadística.",
+ "estructura_en": "1-hour multiple-choice exam with a calculator: 10 questions with 3 options; correct +1, wrong -0.25, blank 0, 10 points in total. In 2020, 14 questions were offered and at most 10 could be answered. The order is almost fixed: logic, sets, arithmetic or equations, analytic geometry, metric geometry, functions and limits, derivatives, probability and statistics.",
+ "temas": [
+  {
+   "tema_es": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+   "tema_en": "Sets and mappings: operations, cardinality, injective and surjective",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 21,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Calcular la unión o intersección de dos conjuntos dados.",
+    "Decidir si una aplicación entre conjuntos finitos es inyectiva o sobreyectiva."
+   ]
+  },
+  {
+   "tema_es": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+   "tema_en": "Probability: Laplace rule, independent events and conditional probability",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 18,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Probabilidad de sacar cara y un 5 al lanzar moneda y dado.",
+    "Extracción de dos bolas sin reemplazamiento sabiendo el color de la primera."
+   ]
+  },
+  {
+   "tema_es": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+   "tema_en": "Descriptive statistics: mean, standard deviation, coefficient of variation and frequencies",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 17,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Obtener la media sabiendo la desviación típica y el coeficiente de variación.",
+    "Porcentaje de datos que cumplen una condición en una tabla de frecuencias."
+   ]
+  },
+  {
+   "tema_es": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+   "tema_en": "Analytic geometry: lines (parallel, perpendicular, intersection) and circle",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 16,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Punto de corte de las rectas que siguen dos ciclistas.",
+    "Recta paralela a otra que pasa por un punto dado."
+   ]
+  },
+  {
+   "tema_es": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+   "tema_en": "Derivatives: differentiation rules and slope of the tangent line",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 15,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Pendiente de la tangente a una parábola en un punto dado.",
+    "Derivada de un polinomio evaluada en un punto."
+   ]
+  },
+  {
+   "tema_es": "Funciones: dominio, gráfica, límites y continuidad",
+   "tema_en": "Functions: domain, graph, limits and continuity",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 15,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Límite de un cociente de polinomios cuando x tiende a 2.",
+    "Comprobar por qué punto pasa la gráfica de una parábola."
+   ]
+  },
+  {
+   "tema_es": "Geometría métrica: distancias, áreas y perímetros",
+   "tema_en": "Metric geometry: distances, areas and perimeters",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 15,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Área de un campo circular conocido lo que costó cercarlo.",
+    "Diagonal de un rectángulo dado por sus vértices."
+   ]
+  },
+  {
+   "tema_es": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+   "tema_en": "Arithmetic and real numbers: fractions, powers, radicals, divisibility and intervals",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 15,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Simplificar una expresión con potencias de base 3.",
+    "Cociente entre el mcm y el mcd de dos números."
+   ]
+  },
+  {
+   "tema_es": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+   "tema_en": "Propositional logic: propositions, connectives and arguments",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 14,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Decidir si una frase es proposición simple, compuesta o no es proposición.",
+    "Simbolizar \"si no pienso, no triunfo\" con conectivas lógicas."
+   ]
+  },
+  {
+   "tema_es": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+   "tema_en": "Equations and word problems (ages, fractions of a total)",
+   "convocatorias_con_tema": 9,
+   "porcentaje": 56,
+   "preguntas": 10,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Dentro de cuántos años la edad del padre será triple de la del hijo.",
+    "Capacidad de un depósito sabiendo qué fracciones se gastan y lo que queda."
+   ]
+  },
+  {
+   "tema_es": "Sistemas de numeración: cambio de base",
+   "tema_en": "Number systems: base conversion",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 38,
+   "preguntas": 6,
+   "ultima": "2024 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Pasar a decimal un número escrito en base 5.",
+    "Número de cifras de un número decimal escrito en base 3."
+   ]
+  },
+  {
+   "tema_es": "Porcentajes y variaciones porcentuales",
+   "tema_en": "Percentages and percentage changes",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 38,
+   "preguntas": 6,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Subida total de un precio tras dos subidas sucesivas del 1% y 3%.",
+    "Variación porcentual del precio de un móvil que pasa de 380 a 520 €."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Sistemas de numeración: cambio de base"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Sistemas de numeración: cambio de base"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Sistemas de numeración: cambio de base"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Porcentajes y variaciones porcentuales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Sistemas de numeración: cambio de base"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Porcentajes y variaciones porcentuales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Porcentajes y variaciones porcentuales"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Porcentajes y variaciones porcentuales"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Sistemas de numeración: cambio de base"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Sistemas de numeración: cambio de base"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Porcentajes y variaciones porcentuales"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Funciones: dominio, gráfica, límites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Porcentajes y variaciones porcentuales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría métrica: distancias, áreas y perímetros"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias"
+  }
+ ],
+ "claves_es": [
+  "Estadística y probabilidad caen en los 16 exámenes: son 2 puntos casi seguros.",
+  "Coeficiente de variación CV = σ / media (en % si se multiplica por 100). De ahí: media = σ/CV y σ = CV·media. Con varianza, σ = √varianza (varianza 0,36 → σ = 0,6).",
+  "Media con tabla de frecuencias: x̄ = Σ(xi·Fi)/N; media ponderada de precios = Σ(precio·cantidad)/cantidad total. Frecuencia relativa = Fi/N.",
+  "Variables estadísticas: cualitativas (sexo, color), cuantitativas discretas (número de hijos) y continuas (estatura, edad medida con precisión).",
+  "Laplace: P = casos favorables/casos posibles. Dos dados = 36 casos; tres monedas = 8 casos. Sucesos independientes: P(A y B) = P(A)·P(B).",
+  "Sin reemplazamiento: tras sacar una bola, quita una del total (6 azules y 7 rojas, sale roja → P(azul) = 6/12 = 1/2). Condicionada: P(B|A) = P(A∩B)/P(A).",
+  "Derivadas básicas: (xⁿ)' = n·xⁿ⁻¹; (k)' = 0; (√x)' = 1/(2√x); producto (f·g)' = f'g + fg'; cociente (f/g)' = (f'g - fg')/g². La pendiente de la tangente en x = a es f'(a).",
+  "Límites: en polinomios basta sustituir; si sale 0/0, factoriza y simplifica (por ejemplo (x²-9)/(x-3) → x+3); k/0 da infinito. Dominio: el denominador no puede ser 0 y el radicando par no puede ser negativo.",
+  "Rectas: pendiente m = (y2 - y1)/(x2 - x1); ecuación y - y1 = m(x - x1); paralelas misma pendiente; perpendiculares m1·m2 = -1. Punto de corte: resolver el sistema de las dos rectas.",
+  "Circunferencia de centro (a, b) y radio r: (x - a)² + (y - b)² = r². Para ver si un punto está en ella, sustituye.",
+  "Distancia entre puntos d = √((x2-x1)² + (y2-y1)²). Áreas: triángulo b·h/2, paralelogramo b·h, círculo πr², longitud de circunferencia 2πr.",
+  "Lógica: 'si p entonces q' = p → q; 'y' = ∧; 'o' = ∨; 'no' = ¬. 'El que no arriesga no aprueba' = ¬p → ¬q. Las preguntas y órdenes no son proposiciones; 'y', 'pero', 'sin embargo' unen dos proposiciones (compuesta).",
+  "Conjuntos: A∪B, A∩B, A - B, complementario; A∩(B∪C) = (A∩B)∪(A∩C). Cardinal: n(A∪B) = n(A) + n(B) - n(A∩B) y n(A - B) = n(A) - n(A∩B).",
+  "Aplicaciones: inyectiva si no repite imágenes; sobreyectiva si todo el conjunto final tiene preimagen; biyectiva si es ambas. Composición (g∘f)(x) = g(f(x)).",
+  "Cambio de base: (2140)₅ = 2·5³ + 1·5² + 4·5 + 0 = 295. De decimal a otra base, divisiones sucesivas y restos de abajo arriba.",
+  "Potencias y radicales: aᵐ·aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ; √a = a^(1/2); 8 = 2³, 9 = 3², 27 = 3³. mcd con factores comunes al menor exponente, mcm con todos al mayor.",
+  "Porcentajes encadenados se multiplican: subir 1% y luego 3% = 1,01·1,03 = 1,0403 → 4,03%. Variación % = (final - inicial)/inicial·100.",
+  "Problemas de fracciones de un total: plantea x - (gastos en fracciones de x) = lo que sobra; con edades, escribe las dos edades 'dentro de t años' y resuelve.",
+  "Muchas preguntas se repiten casi iguales: 2025 Junio repite 2018 Junio en límite, tangente, dado y moneda y botellas de agua; 2025 Septiembre repite la aplicación 3n - 1 de 2020 Septiembre."
+ ],
+ "claves_en": [
+  "Statistics and probability appeared in all 16 exams: 2 almost guaranteed points.",
+  "Coefficient of variation CV = σ / mean (as % if multiplied by 100). Hence mean = σ/CV and σ = CV·mean. With variance, σ = √variance (variance 0.36 → σ = 0.6).",
+  "Mean from a frequency table: x̄ = Σ(xi·Fi)/N; weighted average price = Σ(price·quantity)/total quantity. Relative frequency = Fi/N.",
+  "Statistical variables: qualitative (sex, colour), discrete quantitative (number of children) and continuous (height, precisely measured age).",
+  "Laplace: P = favourable cases/possible cases. Two dice = 36 cases; three coins = 8 cases. Independent events: P(A and B) = P(A)·P(B).",
+  "Without replacement: after drawing one ball, remove it from the total (6 blue and 7 red, red drawn → P(blue) = 6/12 = 1/2). Conditional: P(B|A) = P(A∩B)/P(A).",
+  "Basic derivatives: (xⁿ)' = n·xⁿ⁻¹; (k)' = 0; (√x)' = 1/(2√x); product (f·g)' = f'g + fg'; quotient (f/g)' = (f'g - fg')/g². The tangent slope at x = a is f'(a).",
+  "Limits: for polynomials just substitute; if you get 0/0, factor and simplify (e.g. (x²-9)/(x-3) → x+3); k/0 gives infinity. Domain: denominator cannot be 0 and even roots need a non-negative radicand.",
+  "Lines: slope m = (y2 - y1)/(x2 - x1); equation y - y1 = m(x - x1); parallel lines share the slope; perpendicular m1·m2 = -1. Intersection: solve the system of both lines.",
+  "Circle with centre (a, b) and radius r: (x - a)² + (y - b)² = r². To check whether a point lies on it, substitute.",
+  "Distance between points d = √((x2-x1)² + (y2-y1)²). Areas: triangle b·h/2, parallelogram b·h, circle πr², circumference 2πr.",
+  "Logic: 'if p then q' = p → q; 'and' = ∧; 'or' = ∨; 'not' = ¬. 'Who does not risk does not pass' = ¬p → ¬q. Questions and commands are not propositions; 'and', 'but', 'however' join two propositions (compound).",
+  "Sets: A∪B, A∩B, A - B, complement; A∩(B∪C) = (A∩B)∪(A∩C). Cardinality: n(A∪B) = n(A) + n(B) - n(A∩B) and n(A - B) = n(A) - n(A∩B).",
+  "Mappings: injective if no image repeats; surjective if every element of the target has a preimage; bijective if both. Composition (g∘f)(x) = g(f(x)).",
+  "Base conversion: (2140)₅ = 2·5³ + 1·5² + 4·5 + 0 = 295. From decimal to another base, repeated division and read remainders bottom-up.",
+  "Powers and radicals: aᵐ·aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ; √a = a^(1/2); 8 = 2³, 9 = 3², 27 = 3³. gcd uses common factors at the lowest power, lcm all factors at the highest.",
+  "Successive percentages multiply: +1% then +3% = 1.01·1.03 = 1.0403 → 4.03%. Percentage change = (final - initial)/initial·100.",
+  "Fraction-of-a-total problems: write x - (expenses as fractions of x) = what is left; with ages, write both ages 'in t years' and solve.",
+  "Many questions repeat almost unchanged: June 2025 repeats June 2018 in the limit, tangent, dice-and-coin and water bottles questions; September 2025 repeats the 3n - 1 mapping from September 2020."
+ ],
+ "trampas_es": [
+  "Cada fallo resta 0,25: con 3 opciones, contesta solo si puedes descartar al menos una o has hecho el cálculo.",
+  "Preguntas en negativo ('no es correcto afirmar', 'no pasa por el punto', 'no es perpendicular'): lee dos veces el enunciado.",
+  "Porcentajes sucesivos no se suman (1% + 3% no es 4%, es 4,03%); rebajar un impuesto un 6% no es restar 6 puntos.",
+  "Confundir varianza con desviación típica al calcular el coeficiente de variación.",
+  "En probabilidad sin reemplazamiento, olvidar quitar la bola ya extraída del total.",
+  "En límites, dar el resultado de 0/0 sin factorizar primero.",
+  "En cambio de base, leer los restos en el orden equivocado o usar potencias empezando por 1 en lugar de por la base elevada a 0.",
+  "En 2020 había 14 preguntas: si contestas más de 10, solo cuentan las 10 primeras."
+ ],
+ "tecnica_es": [
+  "Una hora para 10 preguntas: 6 minutos por pregunta. Haz primero estadística, probabilidad, derivadas y lógica, que son las más mecánicas.",
+  "Usa la calculadora para comprobar: sustituye cada opción en la ecuación o en la recta y mira cuál cumple (muy útil en rectas, circunferencias y ecuaciones).",
+  "Con +1/-0,25, si descartas una opción y dudas entre dos, contestar compensa de media.",
+  "Escribe en el borrador el cálculo completo antes de marcar; luego pasa las respuestas a la hoja con cuidado de no desplazarte de casilla.",
+  "Practica los 16 exámenes: las preguntas siguen el mismo orden y muchas se repiten con otros números."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Estadística descriptiva: media, media ponderada, varianza, desviación típica, CV, frecuencias absolutas y relativas, tipos de variable."
+  },
+  {
+   "dias": "Días 4-6",
+   "tarea": "Probabilidad: Laplace con dados, monedas y urnas, independencia, sin reemplazamiento y condicionada."
+  },
+  {
+   "dias": "Días 7-9",
+   "tarea": "Lógica proposicional y conjuntos: simbolizar frases, conectivas, operaciones con conjuntos, cardinales, aplicaciones inyectivas y sobreyectivas."
+  },
+  {
+   "dias": "Días 10-12",
+   "tarea": "Derivadas y pendiente de la tangente; funciones: dominio, gráfica, límites y continuidad."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Geometría analítica: pendiente, ecuación de la recta, paralelas y perpendiculares, punto de corte, circunferencia."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Geometría métrica: distancias entre puntos, áreas de triángulos, paralelogramos y círculos."
+  },
+  {
+   "dias": "Días 18-20",
+   "tarea": "Aritmética: fracciones, potencias, radicales, mcd y mcm, sistemas de numeración en otras bases."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Ecuaciones con enunciado (edades, fracciones de un total) y porcentajes encadenados."
+  },
+  {
+   "dias": "Días 23-28",
+   "tarea": "Simulacros de 1 hora con los 16 exámenes, aplicando la regla +1/-0,25."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repaso de los fallos y de la lista de fórmulas; repetir los exámenes 2024-2025."
+  }
+ ],
+ "dificultad": 2,
+ "previsibilidad": 5,
+ "nota_es": "Se analizaron 16 convocatorias (2018-2025) del examen de Matemáticas Aplicadas a las Ciencias Sociales. En 2020 se ofrecieron 14 preguntas (se contestan 10), por eso esos años suman más preguntas. El OCR de algunas fórmulas (potencias, raíces y fracciones) salía ilegible, pero el tipo de pregunta se identifica bien por el enunciado y las opciones."
+}

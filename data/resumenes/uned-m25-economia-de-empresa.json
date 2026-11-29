@@ -1,0 +1,1233 @@
+{
+ "id": "uned-m25-economia-de-empresa",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Economía de empresa",
+ "asignatura_en": "Business Economics",
+ "fase": "especifica",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen tipo test de 60 minutos con calculadora no programable (en los papeles figura como 'Administración y Dirección de Empresas'). Normalmente es un único bloque de 10 preguntas con 3 opciones: cada acierto suma 1 punto, cada error resta 0,30 y en blanco no puntúa. En 2020 se dieron 13 preguntas y había que contestar solo 10. Alrededor de la mitad de las preguntas son ejercicios de cálculo (balance, PERT, VAN, punto muerto, elasticidad, localización). En los exámenes no aparece ninguna PEC.",
+ "estructura_en": "60-minute multiple-choice exam with a non-programmable calculator (the papers call it 'Business Administration and Management'). Usually a single block of 10 questions with 3 options: each correct answer adds 1 point, each wrong answer subtracts 0.30 and blanks score zero. In 2020 there were 13 questions and only 10 had to be answered. About half of the questions are calculations (balance sheet, PERT, NPV, break-even, elasticity, location). No continuous-assessment task (PEC) appears on the papers.",
+ "temas": [
+  {
+   "tema_es": "Contabilidad: patrimonio, balance y masas patrimoniales",
+   "tema_en": "Accounting: assets, balance sheet and balance-sheet groups",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 93,
+   "preguntas": 26,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Calcular el capital social a partir de un balance con un dato desconocido.",
+    "Si las facturas pendientes de cobro son activo, pasivo o neto."
+   ]
+  },
+  {
+   "tema_es": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria",
+   "tema_en": "Investment appraisal: NPV, IRR, payback and cash flow per monetary unit",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 87,
+   "preguntas": 21,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Decidir si un proyecto es efectuable con el VAN a una tasa dada.",
+    "Elegir entre dos proyectos según el plazo de recuperación."
+   ]
+  },
+  {
+   "tema_es": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción",
+   "tema_en": "Market and marketing: market types, price elasticity and promotion",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 80,
+   "preguntas": 14,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Calcular la elasticidad-precio tras una subida de precio y su efecto en ingresos.",
+    "Las cuatro variables básicas del marketing."
+   ]
+  },
+  {
+   "tema_es": "Costes, punto muerto, productividad, procesos y localización",
+   "tema_en": "Costs, break-even point, productivity, processes and location",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 73,
+   "preguntas": 21,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Calcular el punto muerto con costes fijos, variables y precio.",
+    "Elegir localización con el modelo aditivo o multiplicativo."
+   ]
+  },
+  {
+   "tema_es": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico",
+   "tema_en": "Production scheduling: PERT chart, early/last times and critical path",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 67,
+   "preguntas": 20,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Calcular el tiempo early de un nudo en un grafo PERT.",
+    "Identificar el camino crítico y su duración."
+   ]
+  },
+  {
+   "tema_es": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios",
+   "tema_en": "Financing and securities: shares, bonds, sources of finance and average periods",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 53,
+   "preguntas": 12,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Calcular la capitalización bursátil con nominal y cotización.",
+    "Calcular el periodo medio de almacenamiento."
+   ]
+  },
+  {
+   "tema_es": "Planificación: planes, estrategias, políticas, programas y presupuestos",
+   "tema_en": "Planning: plans, strategies, policies, programmes and budgets",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 47,
+   "preguntas": 10,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Nombre de la subfunción que fija objetivos, plazos y forma de lograrlos.",
+    "Cómo se llama un plan expresado en cifras."
+   ]
+  },
+  {
+   "tema_es": "Dirección, motivación, control y toma de decisiones",
+   "tema_en": "Management, motivation, control and decision-making",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 47,
+   "preguntas": 9,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Qué son las necesidades fisiológicas de Maslow.",
+    "Comportamiento de los trabajadores según la Teoría Y de McGregor."
+   ]
+  },
+  {
+   "tema_es": "Organización: organización formal e informal, función de organización y staff",
+   "tema_en": "Organisation: formal and informal organisation, organising function and staff",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 40,
+   "preguntas": 8,
+   "ultima": "2024 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Elegir un ejemplo de órgano staff.",
+    "Cómo se llaman las organizaciones sin objetivos comunes conscientes."
+   ]
+  },
+  {
+   "tema_es": "Forma jurídica de la empresa: sociedades y comunidad de bienes",
+   "tema_en": "Legal form of the firm: companies and joint ownership",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 40,
+   "preguntas": 6,
+   "ultima": "2024 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Diferencia entre sociedad colectiva y comanditaria.",
+    "Si la comunidad de bienes exige escritura pública o registro."
+   ]
+  },
+  {
+   "tema_es": "Contabilidad: asientos, cuentas y libros contables",
+   "tema_en": "Accounting: journal entries, accounts and books",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 33,
+   "preguntas": 7,
+   "ultima": "2022 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Interpretar un asiento de caja contra mercaderías.",
+    "Asiento de la amortización anual por el método indirecto."
+   ]
+  },
+  {
+   "tema_es": "La empresa y la actividad económica: necesidades, bienes y servicios",
+   "tema_en": "The firm and economic activity: needs, goods and services",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 13,
+   "preguntas": 2,
+   "ultima": "2021 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Por qué satisfacer necesidades exige realizar una actividad.",
+    "Cómo se llama satisfacer necesidades con medios inmateriales."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "La empresa y la actividad económica: necesidades, bienes y servicios"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Contabilidad: asientos, cuentas y libros contables"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Contabilidad: asientos, cuentas y libros contables"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Forma jurídica de la empresa: sociedades y comunidad de bienes"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Contabilidad: asientos, cuentas y libros contables"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Contabilidad: asientos, cuentas y libros contables"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Contabilidad: asientos, cuentas y libros contables"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Forma jurídica de la empresa: sociedades y comunidad de bienes"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Contabilidad: asientos, cuentas y libros contables"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Forma jurídica de la empresa: sociedades y comunidad de bienes"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Forma jurídica de la empresa: sociedades y comunidad de bienes"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "La empresa y la actividad económica: necesidades, bienes y servicios"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Contabilidad: asientos, cuentas y libros contables"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Forma jurídica de la empresa: sociedades y comunidad de bienes"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Forma jurídica de la empresa: sociedades y comunidad de bienes"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Organización: organización formal e informal, función de organización y staff"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Dirección, motivación, control y toma de decisiones"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Costes, punto muerto, productividad, procesos y localización"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Contabilidad: patrimonio, balance y masas patrimoniales"
+  }
+ ],
+ "claves_es": [
+  "Ecuación del patrimonio: Activo = Pasivo + Neto. Activo = bienes y derechos; Pasivo = obligaciones con terceros con fecha de devolución; Neto = aportaciones de los socios y reservas, sin obligación de devolverlas mientras la empresa exista.",
+  "Capital social = Activo total − Pasivo exigible − Reservas. Es uno de los cálculos más repetidos (cae en 2019, 2020 y en todas las convocatorias de 2024 y 2025).",
+  "Las facturas pendientes de cobro (clientes) son derechos y, por tanto, activo; los derechos de cobro a corto plazo son activo circulante realizable. Terrenos, construcciones, maquinaria, equipos informáticos y vehículos son activo fijo.",
+  "Activo circulante = caja y bancos + existencias + clientes. El fondo de maniobra es la parte del activo circulante financiada con recursos permanentes.",
+  "Asientos: lo de la izquierda se carga (debe) y lo de la derecha se abona (haber). 'Caja a Mercaderías' = venta al contado. Las cuentas de activo tienen saldo deudor y las de pasivo y neto, acreedor. Amortización indirecta: Gastos por amortización a Amortización acumulada.",
+  "PERT: el tiempo early de un nudo es el mayor de los tiempos de los caminos que llegan a él; el tiempo last se calcula hacia atrás tomando el menor; el camino crítico es el más largo (holgura cero). Repasa también las prelaciones lineales, convergentes y divergentes.",
+  "VAN = −A + Σ Qt/(1+k)^t. Efectuable si VAN > 0, indiferente si = 0, no efectuable si < 0. VAN y TIR son los métodos dinámicos; el plazo de recuperación y los flujos por unidad monetaria son estáticos.",
+  "TIR: tasa que hace VAN = 0; el proyecto es efectuable si la TIR supera la rentabilidad mínima exigida.",
+  "Flujo neto total por unidad monetaria = ΣQ/A (efectuable si > 1). Flujo neto medio = (ΣQ/n)/A. Plazo de recuperación = tiempo en que los flujos acumulados igualan el desembolso. Los flujos netos de caja son cobros menos pagos (no ingresos menos gastos).",
+  "Elasticidad-precio = variación % de la cantidad / variación % del precio. Si es > 1 (elástica), subir el precio reduce los ingresos y bajarlo los aumenta; si es < 1 (inelástica) ocurre lo contrario.",
+  "Punto muerto (umbral de rentabilidad) = Costes fijos / (Precio − Coste variable unitario). En ese punto el beneficio es nulo; por encima hay beneficios.",
+  "Coste medio total = Coste total / Cantidad; coste marginal = lo que aumenta el coste total al producir una unidad más; los costes variables suben y bajan con la producción. El coste se produce cuando se consumen los factores.",
+  "Localización: modelo aditivo = suma de puntuación × ponderación; modelo multiplicativo = producto de las puntuaciones elevadas a su ponderación. Gana la localidad con mayor resultado.",
+  "Procesos: intermitentes (lotes pequeños y variados, poca automatización); en línea (coste fijo alto y coste variable bajo). Productividad = producción obtenida / factores empleados.",
+  "Administración: planificación (objetivos, plazos y forma de alcanzarlos), organización (distribuir los elementos del patrimonio), dirección (liderar y decidir) y control (muy ligado a la planificación; mide durante y al final de la tarea). Presupuesto = plan cuantificado; políticas = principios generales; programa = plan con metas, procedimientos y reglas para una unidad.",
+  "Organización formal: cada miembro conoce su papel y los límites de su autoridad; la informal no persigue conscientemente objetivos comunes; el staff asesora (por ejemplo, una asesoría fiscal).",
+  "Motivación: pirámide de Maslow (las fisiológicas son las primeras; muchos autores no aceptan su jerarquía tal cual) y Teoría Y de McGregor (el trabajo como algo positivo y aceptación de responsabilidades).",
+  "Valor nominal = Capital social / número de acciones. Capitalización bursátil = número de acciones × cotización. Las obligaciones son deuda dividida en títulos; capital y reservas son financiación propia; el capital y sus ampliaciones, financiación a largo plazo externa a la actividad.",
+  "Mercados: un oferente = monopolio; varios oferentes = oligopolio. Marketing: producto, precio, distribución y promoción. La publicidad es unidireccional y la venta personal, bidireccional.",
+  "Sociedades: en la colectiva los socios responden solidaria e ilimitadamente; en la comanditaria hay socios que solo responden con lo aportado; en la limitada el capital se divide en participaciones."
+ ],
+ "claves_en": [
+  "Balance equation: Assets = Liabilities + Equity. Assets = goods and rights; Liabilities = obligations to third parties with a repayment date; Equity = owners' contributions and reserves, not repayable while the firm exists.",
+  "Share capital = Total assets − Liabilities − Reserves. It is one of the most repeated calculations (asked in 2019, 2020 and in every 2024 and 2025 sitting).",
+  "Invoices pending collection (customers) are rights and therefore assets; short-term receivables are realisable current assets. Land, buildings, machinery, IT equipment and vehicles are fixed assets.",
+  "Current assets = cash and banks + inventories + customers. Working capital is the part of current assets financed with permanent funds.",
+  "Journal entries: the left side is debited and the right side credited. 'Cash to Goods' = a cash sale. Asset accounts have debit balances; liability and equity accounts have credit balances. Indirect depreciation: Depreciation expense to Accumulated depreciation.",
+  "PERT: a node's early time is the largest of the path times reaching it; the last time is computed backwards taking the smallest; the critical path is the longest one (zero slack). Also review linear, convergent and divergent precedences.",
+  "NPV = −A + Σ Qt/(1+k)^t. Accept if NPV > 0, indifferent if = 0, reject if < 0. NPV and IRR are dynamic methods; payback and cash flow per monetary unit are static.",
+  "IRR: the rate that makes NPV = 0; the project is accepted if IRR exceeds the minimum required return.",
+  "Total net cash flow per monetary unit = ΣQ/A (accept if > 1). Average net cash flow = (ΣQ/n)/A. Payback = time for cumulative flows to equal the outlay. Net cash flows are receipts minus payments (not income minus expenses).",
+  "Price elasticity = % change in quantity / % change in price. If > 1 (elastic), raising the price lowers revenue and cutting it raises revenue; if < 1 (inelastic) the opposite happens.",
+  "Break-even point = Fixed costs / (Price − Unit variable cost). At that point profit is zero; above it there is profit.",
+  "Average total cost = Total cost / Quantity; marginal cost = the increase in total cost from one more unit; variable costs move with output. A cost arises when factors are consumed.",
+  "Location: additive model = sum of score × weight; multiplicative model = product of scores raised to their weights. The place with the highest result wins.",
+  "Processes: intermittent (small, varied batches, little automation); flow/line (high fixed cost, low variable cost). Productivity = output / inputs used.",
+  "Management functions: planning (goals, timing and means), organising (arranging the firm's resources), directing (leading and deciding) and control (closely tied to planning; measures during and after the task). Budget = quantified plan; policies = general principles; programme = plan with goals, procedures and rules for a unit.",
+  "Formal organisation: each member knows their role and the limits of their authority; informal organisation does not consciously pursue common goals; staff units advise (e.g. a tax advisory firm).",
+  "Motivation: Maslow's pyramid (physiological needs come first; many authors do not accept its hierarchy as such) and McGregor's Theory Y (work as something positive and acceptance of responsibility).",
+  "Nominal value = Share capital / number of shares. Market capitalisation = number of shares × market price. Bonds are debt divided into securities; capital and reserves are own funds; capital and its increases are long-term financing.",
+  "Markets: one seller = monopoly; several sellers = oligopoly. Marketing mix: product, price, distribution and promotion. Advertising is one-way and personal selling two-way.",
+  "Companies: in a general partnership partners have joint and unlimited liability; in a limited partnership some partners only risk their contribution; in a limited company capital is divided into equal shares (participaciones)."
+ ],
+ "trampas_es": [
+  "Los errores restan 0,30: no marques al azar; responde solo si puedes descartar al menos una opción.",
+  "Confundir derechos con bienes u obligaciones: las facturas pendientes de cobro son derechos (activo), no deudas.",
+  "Olvidar restar las reservas al calcular el capital social, o meter el mobiliario en el activo circulante.",
+  "Leer el asiento al revés: 'Caja a Mercaderías' es una venta, no una compra.",
+  "En el PERT, tomar el menor en lugar del mayor para el tiempo early (o al revés para el last).",
+  "Calcular la elasticidad sin porcentajes o olvidar el efecto sobre los ingresos que pide la pregunta.",
+  "Confundir flujos de caja (cobros − pagos) con beneficios (ingresos − gastos), y métodos estáticos con dinámicos.",
+  "Opciones casi iguales de un año a otro con un cambio (por ejemplo, 'efectuable' frente a 'no efectuable', o 'programa' frente a 'procedimiento'): lee el enunciado completo.",
+  "Cuando hay más preguntas de las que se puntúan (como en 2020), contestar más de 10: solo cuentan las primeras."
+ ],
+ "tecnica_es": [
+  "Haz primero las preguntas teóricas (1-2 minutos cada una) y deja unos 35 minutos para las de cálculo.",
+  "Lleva una calculadora no programable con potencias para el VAN y el modelo multiplicativo.",
+  "Dibuja el grafo PERT en sucio y escribe sobre cada nudo su tiempo early y last antes de mirar las opciones.",
+  "Para el balance, ordena los datos en dos columnas (activo / pasivo + neto) y comprueba que cuadran.",
+  "Con 3 opciones y −0,30 por fallo, si dudas entre dos merece la pena contestar; si dudas entre las tres, déjala en blanco.",
+  "Marca la hoja de lectura óptica respetando la numeración de cada pregunta."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-4",
+   "tarea": "Patrimonio y balance: masas patrimoniales, activo fijo y circulante, cálculo del capital social y del neto. Haz todos los ejercicios de balance de los exámenes."
+  },
+  {
+   "dias": "Días 5-7",
+   "tarea": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos neto total y medio por unidad monetaria, con ejercicios."
+  },
+  {
+   "dias": "Días 8-10",
+   "tarea": "Grafo PERT: numerar nudos, tiempos early y last, prelaciones y camino crítico."
+  },
+  {
+   "dias": "Días 11-13",
+   "tarea": "Costes y producción: coste medio y marginal, punto muerto, procesos, productividad y modelos de localización aditivo y multiplicativo."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Mercado y marketing: tipos de mercado, elasticidad-precio y su efecto en los ingresos, variables del marketing y promoción."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Asientos contables, saldos de las cuentas y amortización."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Planificación, organización, dirección y control: definiciones de plan, presupuesto, política, programa, estrategia; organización formal, informal y staff; Maslow y McGregor."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Financiación y valores (valor nominal, capitalización bursátil, obligaciones, fuentes propias y ajenas, periodo medio) y formas jurídicas."
+  },
+  {
+   "dias": "Días 22-27",
+   "tarea": "Hacer los 15 exámenes cronometrados (60 minutos), corrigiendo con la puntuación real (+1 / −0,30)."
+  },
+  {
+   "dias": "Días 28-30",
+   "tarea": "Repetir solo los ejercicios fallados y repasar fórmulas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "15 convocatorias distintas analizadas (2018-2025). Hay dos copias idénticas del examen de junio de 2023 y se ha contado una sola vez; no hay examen de septiembre de 2023. Los grafos PERT y algunas tablas son imágenes y no se leen en el texto, pero el tipo de pregunta sí se identifica. En septiembre de 2022 se perdió la numeración y las preguntas se han numerado por orden de aparición. En septiembre de 2020 las instrucciones están mal reconocidas, pero la cabecera indica correcta = 1 y error = −0,30."
+}

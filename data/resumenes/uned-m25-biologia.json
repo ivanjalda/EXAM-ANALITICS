@@ -1,0 +1,2846 @@
+{
+ "id": "uned-m25-biologia",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Biología",
+ "asignatura_en": "Biology",
+ "fase": "especifica",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen tipo test de 60 minutos sin material, en hoja de lectura óptica: 25 preguntas con 3 opciones (en 2020 se ofrecieron 30 para contestar solo 25). Cada acierto suma 0,4, cada error resta 0,1 y en blanco 0; total 10 puntos. Recorre todo el temario, de las biomoléculas a la ecología y la evolución, en un orden casi fijo.",
+ "estructura_en": "60-minute multiple-choice exam with no materials, answered on an optical answer sheet: 25 questions with 3 options (in 2020, 30 were offered and only 25 had to be answered). Each correct answer adds 0.4, each wrong one subtracts 0.1, blanks score 0; 10 points in total. It covers the whole syllabus, from biomolecules to ecology and evolution, in an almost fixed order.",
+ "temas": [
+  {
+   "tema_es": "La célula: membrana plasmática, orgánulos y tipos celulares",
+   "tema_en": "The cell: plasma membrane, organelles and cell types",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 42,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Función de los lisosomas o de las mitocondrias.",
+    "Modelo de mosaico fluido y transporte a través de la membrana."
+   ]
+  },
+  {
+   "tema_es": "Genética molecular: replicación, transcripción, traducción y código genético",
+   "tema_en": "Molecular genetics: replication, transcription, translation and genetic code",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 42,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Qué molécula lleva los aminoácidos al ribosoma (tRNA).",
+    "Anticodón que corresponde a un codón dado del mRNA."
+   ]
+  },
+  {
+   "tema_es": "Ciclo celular, cromosomas, mitosis y meiosis",
+   "tema_en": "Cell cycle, chromosomes, mitosis and meiosis",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 39,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "En qué fase de la meiosis hay sobrecruzamiento (profase I).",
+    "Cuántos cromosomas tienen las células hijas tras la meiosis de una célula 2n."
+   ]
+  },
+  {
+   "tema_es": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas",
+   "tema_en": "Biomolecules: carbohydrates, lipids, proteins, enzymes and vitamins",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 35,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Identificar el polisacárido de reserva de las plantas (almidón) o el estructural (celulosa).",
+    "Qué es el centro activo de una enzima."
+   ]
+  },
+  {
+   "tema_es": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo",
+   "tema_en": "Mendelian genetics: crosses, gametes, blood groups and sex-linked inheritance",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 30,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Genotipo de unos padres sanos con un hijo con enfermedad recesiva.",
+    "Gametos que produce un individuo AaBb."
+   ]
+  },
+  {
+   "tema_es": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos",
+   "tema_en": "Ecology: population, community, ecosystem, food chains and cycles",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 26,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Definición de población biológica.",
+    "Cómo entra el CO2 atmosférico en los seres vivos (fotosíntesis de los productores)."
+   ]
+  },
+  {
+   "tema_es": "Sangre y aparato circulatorio (corazón, vasos, linfa)",
+   "tema_en": "Blood and circulatory system (heart, vessels, lymph)",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "preguntas": 24,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Por qué cavidad del corazón entra la sangre que viene de los pulmones.",
+    "Cómo se transporta el oxígeno en la sangre."
+   ]
+  },
+  {
+   "tema_es": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria",
+   "tema_en": "Nucleic acids: DNA and RNA structure, bases and complementary strand",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 32,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Escribir la cadena complementaria de un fragmento de DNA dado.",
+    "Qué base es exclusiva del RNA (uracilo) o del DNA (timina)."
+   ]
+  },
+  {
+   "tema_es": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación",
+   "tema_en": "Human reproduction: gametogenesis, menstrual cycle and fertilisation",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 88,
+   "preguntas": 23,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Función del cuerpo lúteo en el ciclo menstrual.",
+    "Dónde ocurre normalmente la fecundación (trompas de Falopio)."
+   ]
+  },
+  {
+   "tema_es": "Sistema endocrino: hormonas y glándulas",
+   "tema_en": "Endocrine system: hormones and glands",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 81,
+   "preguntas": 23,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Hormonas de efectos opuestos sobre la glucosa (insulina y glucagón).",
+    "Qué hormona eleva el calcio en sangre (paratiroidea)."
+   ]
+  },
+  {
+   "tema_es": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores",
+   "tema_en": "Nervous system: neuron, synapse, nerve impulse and receptors",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 81,
+   "preguntas": 17,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Qué es la sinapsis.",
+    "Por qué el impulso es más rápido en fibras con mielina (conducción saltatoria)."
+   ]
+  },
+  {
+   "tema_es": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)",
+   "tema_en": "Nutrition and digestive system (enzymes, liver, bile, pancreas)",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 69,
+   "preguntas": 16,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Función digestiva de la bilis (emulsionar grasas).",
+    "Qué enzima digiere las proteínas en el estómago (pepsina)."
+   ]
+  },
+  {
+   "tema_es": "Aparato respiratorio e intercambio de gases",
+   "tema_en": "Respiratory system and gas exchange",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 69,
+   "preguntas": 12,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Dónde se produce el intercambio de gases (alvéolos).",
+    "Por qué mecanismo pasan O2 y CO2 (difusión)."
+   ]
+  },
+  {
+   "tema_es": "Sistema inmunitario: anticuerpos, antígenos, linfocitos",
+   "tema_en": "Immune system: antibodies, antigens, lymphocytes",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 69,
+   "preguntas": 12,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Naturaleza química de un anticuerpo (proteína).",
+    "Función de los linfocitos T."
+   ]
+  },
+  {
+   "tema_es": "Evolución: Darwin, Lamarck y selección natural",
+   "tema_en": "Evolution: Darwin, Lamarck and natural selection",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 69,
+   "preguntas": 11,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Qué propuso Lamarck (uso y desuso de los órganos).",
+    "Idea central de Darwin: la selección natural."
+   ]
+  },
+  {
+   "tema_es": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis",
+   "tema_en": "Metabolism: ATP, catabolism, anabolism, glycolysis and photosynthesis",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 62,
+   "preguntas": 12,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Cuántos ATP produce la glucólisis y en qué condiciones.",
+    "Finalidad del anabolismo."
+   ]
+  },
+  {
+   "tema_es": "Aparato excretor: riñón y nefrona",
+   "tema_en": "Excretory system: kidney and nephron",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 62,
+   "preguntas": 12,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Cuál es la unidad funcional del riñón (nefrona).",
+    "Dónde ocurre la filtración (glomérulo/cápsula de Bowman)."
+   ]
+  },
+  {
+   "tema_es": "Ingeniería genética y biotecnología",
+   "tema_en": "Genetic engineering and biotechnology",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 12,
+   "preguntas": 2,
+   "ultima": "2021 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Para qué sirve la PCR (amplificar DNA).",
+    "Si se puede introducir un gen humano en una bacteria."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 26,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 27,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 28,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 29,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 30,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Ingeniería genética y biotecnología"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 26,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 27,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 28,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 29,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 30,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Ingeniería genética y biotecnología"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 11,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 13,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 14,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 15,
+   "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 16,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 17,
+   "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 18,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 19,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 20,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 21,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 22,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 23,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 24,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 25,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "La célula: membrana plasmática, orgánulos y tipos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Genética molecular: replicación, transcripción, traducción y código genético"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Ciclo celular, cromosomas, mitosis y meiosis"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 11,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 12,
+   "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 13,
+   "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 14,
+   "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 15,
+   "tema": "Aparato respiratorio e intercambio de gases"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 16,
+   "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 17,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 18,
+   "tema": "Aparato excretor: riñón y nefrona"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 19,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 20,
+   "tema": "Sistema endocrino: hormonas y glándulas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 21,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 22,
+   "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 23,
+   "tema": "Evolución: Darwin, Lamarck y selección natural"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 24,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 25,
+   "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos"
+  }
+ ],
+ "claves_es": [
+  "Monómeros: proteínas = aminoácidos; ácidos nucleicos = nucleótidos; polisacáridos = monosacáridos (glucosa).",
+  "Almidón = reserva vegetal; glucógeno = reserva animal (hígado y músculo); celulosa = función estructural en la pared vegetal.",
+  "Colesterol = esteroide (lípido); triglicéridos = lípidos de reserva; fosfolípidos = membranas. Las enzimas son proteínas, no lípidos.",
+  "Enzimas: proteínas que aceleran reacciones; el sustrato se une al centro activo; algunas necesitan coenzimas o cofactores (muchas vitaminas actúan como coenzimas).",
+  "DNA: doble hélice, desoxirribosa, bases A, G, C, T; A=T con 2 puentes de hidrógeno y G≡C con 3; fuera alternan azúcar y fosfato. RNA: ribosa, una cadena, U en lugar de T.",
+  "Cadena complementaria: A↔T, G↔C (DNA). Al transcribir a RNA: A→U, T→A, G→C, C→G. Comprueba letra a letra: es pregunta casi segura.",
+  "Flujo de información: DNA → (transcripción, en el núcleo, RNA polimerasa) → mRNA → (traducción, en ribosomas) → proteína. Replicación = copia del DNA (DNA polimerasa), semiconservativa.",
+  "Codón = triplete de bases del mRNA que codifica un aminoácido; anticodón = triplete complementario en el tRNA (codón AUG → anticodón UAC). El tRNA lleva los aminoácidos al ribosoma.",
+  "Orgánulos estrella: mitocondria = ATP (respiración celular); cloroplasto = fotosíntesis (solo vegetales); lisosoma = digestión intracelular; ribosoma = síntesis de proteínas; Golgi = modifica y empaqueta proteínas; núcleo = guarda el DNA y fabrica RNA.",
+  "Membrana: bicapa de fosfolípidos con proteínas (mosaico fluido). Difusión facilitada: proteína transportadora sin energía; transporte activo: con energía y contra gradiente.",
+  "Ciclo celular: interfase = G1, S (replicación del DNA), G2. Mitosis: profase, metafase, anafase (cromátidas a los polos), telofase; da 2 células idénticas 2n. Citocinesis = división del citoplasma.",
+  "Meiosis: 4 células haploides (n), distintas; el sobrecruzamiento/recombinación y el apareamiento de homólogos ocurren en la profase I. Si 2n = 16, cada gameto tiene 8.",
+  "Mendel: Aa x Aa → 25% AA, 50% Aa, 25% aa (3:1 fenotípico); Aa x aa → 50%/50%. Padres sanos con hijo enfermo recesivo = Aa y Aa. AaBb da gametos AB, Ab, aB, ab (1/4 cada uno).",
+  "Grupos sanguíneos: A y B codominantes, O recesivo. AB x OO → 50% A y 50% B. Padres A y B con hijos de los cuatro grupos → AO y BO. Hemofilia ligada al X: madre portadora XᴴXʰ.",
+  "Metabolismo: catabolismo degrada y libera energía (ATP); anabolismo construye moléculas complejas y consume ATP. Glucólisis: en el citoplasma, anaerobia, glucosa → 2 piruvatos, 2 ATP netos.",
+  "Digestión: amilasa salival (boca, almidón); pepsina (estómago, proteínas, pH ácido); bilis del hígado guardada en la vesícula emulsiona grasas; páncreas = jugo pancreático (lipasas, amilasas) + insulina y glucagón; absorción en el intestino delgado (microvellosidades).",
+  "Corazón: aurícula derecha recibe sangre sin oxígeno (venas cavas) → válvula tricúspide → ventrículo derecho → arteria pulmonar. Venas pulmonares (con O2) → aurícula izquierda → ventrículo izquierdo → aorta. Músculo = miocardio.",
+  "Respiración: intercambio de gases por difusión en los alvéolos; el bulbo raquídeo controla respiración y ritmo cardiaco; aire: nariz → laringe → tráquea → bronquios → bronquiolos → alvéolos.",
+  "Riñón: unidad funcional = nefrona (cápsula de Bowman, glomérulo, asa de Henle); filtración en el glomérulo/cápsula de Bowman; hormonas renales: ADH (hipotálamo) y aldosterona.",
+  "Inmunidad: anticuerpo = proteína (inmunoglobulina) que se une a un antígeno concreto; antígeno = sustancia extraña; linfocitos B fabrican anticuerpos, linfocitos T destruyen células extrañas; histamina = respuesta inespecífica.",
+  "Nervioso: neurona = soma, dendritas (reciben) y axón (transmite); sinapsis con neurotransmisores; mielina = conducción saltatoria más rápida; conos y bastones = fotorreceptores; olfato y gusto = quimiorreceptores.",
+  "Hormonas: insulina (baja glucosa, células beta) vs glucagón (sube glucosa); paratiroidea sube calcio y calcitonina lo baja; cortisol = estrés; adrenalina = médula suprarrenal; melatonina = pineal; hipófisis = glándula maestra; hipotálamo produce oxitocina y ADH; prolactina + oxitocina = leche.",
+  "Reproducción: ovogénesis en ovarios, fecundación en trompas de Falopio, implantación en el endometrio del útero; cuerpo lúteo segrega estrógenos y progesterona; LH provoca la ovulación; FSH + testosterona estimulan la espermatogénesis.",
+  "Ecología: población = misma especie en un lugar y tiempo; comunidad = conjunto de poblaciones; nicho = papel de la especie; productores autótrofos en la base; descomponedores heterótrofos reciclan; capacidad de carga; ciclos biogeoquímicos (C por fotosíntesis, N vuelve a la atmósfera por bacterias desnitrificantes).",
+  "Evolución: Darwin = selección natural y descendencia con modificaciones heredables; Lamarck = uso y desuso y herencia de caracteres adquiridos; órganos homólogos = mismo origen evolutivo."
+ ],
+ "claves_en": [
+  "Monomers: proteins = amino acids; nucleic acids = nucleotides; polysaccharides = monosaccharides (glucose).",
+  "Starch = plant storage; glycogen = animal storage (liver and muscle); cellulose = structural role in the plant cell wall.",
+  "Cholesterol = steroid (lipid); triglycerides = storage lipids; phospholipids = membranes. Enzymes are proteins, not lipids.",
+  "Enzymes: proteins that speed up reactions; the substrate binds the active site; some need coenzymes or cofactors (many vitamins act as coenzymes).",
+  "DNA: double helix, deoxyribose, bases A, G, C, T; A=T with 2 hydrogen bonds and G≡C with 3; sugar and phosphate alternate on the outside. RNA: ribose, single strand, U instead of T.",
+  "Complementary strand: A↔T, G↔C (DNA). When transcribing to RNA: A→U, T→A, G→C, C→G. Check letter by letter: almost guaranteed question.",
+  "Information flow: DNA → (transcription, nucleus, RNA polymerase) → mRNA → (translation, ribosomes) → protein. Replication = copying DNA (DNA polymerase), semiconservative.",
+  "Codon = base triplet in mRNA coding for one amino acid; anticodon = complementary triplet on tRNA (codon AUG → anticodon UAC). tRNA carries amino acids to the ribosome.",
+  "Key organelles: mitochondrion = ATP (cellular respiration); chloroplast = photosynthesis (plants only); lysosome = intracellular digestion; ribosome = protein synthesis; Golgi = modifies and packages proteins; nucleus = stores DNA and makes RNA.",
+  "Membrane: phospholipid bilayer with proteins (fluid mosaic). Facilitated diffusion: carrier protein, no energy; active transport: uses energy, against the gradient.",
+  "Cell cycle: interphase = G1, S (DNA replication), G2. Mitosis: prophase, metaphase, anaphase (chromatids to the poles), telophase; gives 2 identical 2n cells. Cytokinesis = division of the cytoplasm.",
+  "Meiosis: 4 different haploid (n) cells; crossing-over/recombination and pairing of homologues occur in prophase I. If 2n = 16, each gamete has 8.",
+  "Mendel: Aa x Aa → 25% AA, 50% Aa, 25% aa (3:1 phenotype); Aa x aa → 50%/50%. Healthy parents with a child with a recessive disease = Aa and Aa. AaBb gives gametes AB, Ab, aB, ab (1/4 each).",
+  "Blood groups: A and B codominant, O recessive. AB x OO → 50% A and 50% B. Parents A and B with children of all four groups → AO and BO. Haemophilia is X-linked: carrier mother XᴴXʰ.",
+  "Metabolism: catabolism breaks down and releases energy (ATP); anabolism builds complex molecules and uses ATP. Glycolysis: in the cytoplasm, anaerobic, glucose → 2 pyruvates, 2 net ATP.",
+  "Digestion: salivary amylase (mouth, starch); pepsin (stomach, proteins, acidic pH); bile from the liver, stored in the gallbladder, emulsifies fats; pancreas = pancreatic juice (lipases, amylases) + insulin and glucagon; absorption in the small intestine (microvilli).",
+  "Heart: right atrium receives deoxygenated blood (venae cavae) → tricuspid valve → right ventricle → pulmonary artery. Pulmonary veins (oxygenated) → left atrium → left ventricle → aorta. Muscle = myocardium.",
+  "Breathing: gas exchange by diffusion in the alveoli; the medulla oblongata controls breathing and heart rate; air path: nose → larynx → trachea → bronchi → bronchioles → alveoli.",
+  "Kidney: functional unit = nephron (Bowman's capsule, glomerulus, loop of Henle); filtration in the glomerulus/Bowman's capsule; kidney hormones: ADH (hypothalamus) and aldosterone.",
+  "Immunity: antibody = protein (immunoglobulin) binding a specific antigen; antigen = foreign substance; B lymphocytes make antibodies, T lymphocytes destroy foreign cells; histamine = non-specific response.",
+  "Nervous system: neuron = soma, dendrites (receive) and axon (transmits); synapse with neurotransmitters; myelin = faster saltatory conduction; cones and rods = photoreceptors; smell and taste = chemoreceptors.",
+  "Hormones: insulin (lowers glucose, beta cells) vs glucagon (raises glucose); parathyroid hormone raises calcium, calcitonin lowers it; cortisol = stress; adrenaline = adrenal medulla; melatonin = pineal; pituitary = master gland; hypothalamus makes oxytocin and ADH; prolactin + oxytocin = milk.",
+  "Reproduction: oogenesis in the ovaries, fertilisation in the Fallopian tubes, implantation in the endometrium; corpus luteum secretes oestrogen and progesterone; LH triggers ovulation; FSH + testosterone stimulate spermatogenesis.",
+  "Ecology: population = same species in one place and time; community = set of populations; niche = role of the species; autotrophic producers at the base; heterotrophic decomposers recycle; carrying capacity; biogeochemical cycles (C via photosynthesis, N back to the air via denitrifying bacteria).",
+  "Evolution: Darwin = natural selection and descent with heritable modification; Lamarck = use and disuse and inheritance of acquired traits; homologous organs = common evolutionary origin."
+ ],
+ "trampas_es": [
+  "Los errores restan 0,1: con 3 opciones, contesta si puedes descartar al menos una; si dudas entre las tres, mejor en blanco.",
+  "Preguntas en negativo ('no forma parte', 'señale la incorrecta', 'no es una función'): subraya el NO antes de leer las opciones.",
+  "Cadena complementaria de DNA frente a transcripción a RNA: en el RNA nunca hay T, hay U. Las opciones trampa mezclan ambas.",
+  "Codón (en el mRNA) frente a anticodón (en el tRNA): el anticodón nunca lleva T.",
+  "Meiosis I frente a meiosis II y mitosis: la recombinación es en la profase I, no en la II ni en la mitosis.",
+  "Opciones casi iguales en el corazón: aurícula/ventrículo y derecho/izquierdo; arteria pulmonar sin oxígeno, venas pulmonares con oxígeno.",
+  "Lamarck frente a Darwin: 'uso y desuso' y 'caracteres adquiridos' son de Lamarck, nunca de Darwin.",
+  "Glucógeno (animal) frente a almidón (vegetal); el colesterol no es polisacárido; las enzimas no son lípidos ni vitaminas.",
+  "En 2020 había 30 preguntas para contestar 25: solo cuentan las 25 primeras que marques; no contestes de más."
+ ],
+ "tecnica_es": [
+  "Tienes 60 minutos para 25 preguntas: unos 2 minutos cada una. Haz una primera vuelta rápida con las seguras y deja las dudosas para la segunda.",
+  "Marca primero en el enunciado y pasa a la hoja óptica al final, con bolígrafo y sin tachones (no se admite corrector).",
+  "Cálculo de riesgo: acertar suma 0,4 y fallar resta 0,1; si descartas una opción, contestar compensa.",
+  "Para genética y secuencias de DNA, escribe el cruce (cuadro de Punnett) o empareja base a base en el borrador antes de mirar las opciones.",
+  "El orden del examen es casi fijo (biomoléculas → célula → ácidos nucleicos → genética → fisiología → reproducción → ecología → evolución): úsalo para situarte rápido.",
+  "Muchas preguntas se repiten casi iguales entre convocatorias: haz todos los exámenes de 2018 a 2025 al menos dos veces."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Biomoléculas (glúcidos, lípidos, proteínas, enzimas, vitaminas): tabla de monómeros y funciones; test de 2018-2019."
+  },
+  {
+   "dias": "Días 4-6",
+   "tarea": "La célula y la membrana: orgánulo → función; tipos de transporte; procariota frente a eucariota."
+  },
+  {
+   "dias": "Días 7-9",
+   "tarea": "Ácidos nucleicos y genética molecular: DNA/RNA, cadena complementaria, transcripción, traducción, codón/anticodón; practicar 20 secuencias."
+  },
+  {
+   "dias": "Días 10-12",
+   "tarea": "Ciclo celular, mitosis y meiosis: dibujar las fases, recuentos de cromosomas (n/2n)."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Genética mendeliana: cruces mono y dihíbridos, gametos, grupos sanguíneos y hemofilia; hacer todos los problemas de los exámenes."
+  },
+  {
+   "dias": "Días 16-19",
+   "tarea": "Fisiología: digestivo, circulatorio y sangre, respiratorio, excretor; esquema del recorrido de la sangre por el corazón."
+  },
+  {
+   "dias": "Días 20-22",
+   "tarea": "Sistema endocrino, nervioso e inmunitario: tabla hormona → glándula → efecto; neurona y sinapsis; anticuerpos y linfocitos."
+  },
+  {
+   "dias": "Días 23-24",
+   "tarea": "Metabolismo, reproducción, ecología y evolución: ATP, glucólisis, ciclo menstrual, niveles tróficos, Darwin frente a Lamarck."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacros cronometrados (60 min) con los exámenes 2020-2025, corrigiendo con la regla +0,4/-0,1."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repaso de fallos y de la lista de claves; último simulacro con 2025."
+  }
+ ],
+ "dificultad": 2,
+ "previsibilidad": 5,
+ "nota_es": "Se analizaron 16 convocatorias (2018-2025, junio y septiembre), todas de tipo test. El texto de 2024 Septiembre y 2025 viene con ruido de escaneo en la cabecera, pero las preguntas se leen bien. En 2020 había 30 preguntas (se contestan 25), por eso ese año suma más preguntas. Los temas se han agrupado según el orden habitual del temario de Biología de la UNED."
+}

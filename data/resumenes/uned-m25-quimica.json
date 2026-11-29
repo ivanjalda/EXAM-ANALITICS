@@ -1,0 +1,800 @@
+{
+ "id": "uned-m25-quimica",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Química",
+ "asignatura_en": "Chemistry",
+ "fase": "especifica",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen escrito de 1 hora con calculadora (sin tabla periódica): 4 cuestiones de hasta 1,5 puntos cada una y 1 problema de hasta 4 puntos, total 10. Hay que razonar y justificar todos los cálculos. En 2020 se ofrecieron 6 cuestiones y 2 problemas para elegir 4 y 1. Entre 2018 y 2020 el examen de junio solo cubría la Parte II (temas 7 a 12); desde 2021 entra todo el temario (temas 1 a 12).",
+ "estructura_en": "1-hour written exam with a calculator (no periodic table): 4 short questions worth up to 1.5 points each and 1 problem worth up to 4 points, 10 in total. All answers and calculations must be reasoned. In 2020, 6 questions and 2 problems were offered, choosing 4 and 1. From 2018 to 2020 the June exam only covered Part II (units 7-12); since 2021 the whole syllabus (units 1-12) is examined.",
+ "temas": [
+  {
+   "tema_es": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry",
+   "tema_en": "Acids and bases: pH, pOH and Arrhenius and Brønsted-Lowry theories",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 17,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Hallar [H3O+] y el pH a partir de una [OH-] dada y decir si es ácida o básica.",
+    "Clasificar especies como ácido o base según Brønsted-Lowry y dar sus pares conjugados."
+   ]
+  },
+  {
+   "tema_es": "Estructura atómica: configuración electrónica, números cuánticos e isótopos",
+   "tema_en": "Atomic structure: electron configuration, quantum numbers and isotopes",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 81,
+   "preguntas": 13,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Escribir la configuración electrónica de átomos e iones y contar electrones desapareados.",
+    "Dar los números cuánticos de un electrón 1s y de uno 4f."
+   ]
+  },
+  {
+   "tema_es": "Equilibrio químico: constante Kc y concentraciones en el equilibrio",
+   "tema_en": "Chemical equilibrium: Kc and equilibrium concentrations",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 69,
+   "preguntas": 11,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Calcular Kc conociendo los moles iniciales y los que quedan en el equilibrio.",
+    "Decidir si una mezcla está en equilibrio comparando Q con Kc."
+   ]
+  },
+  {
+   "tema_es": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón",
+   "tema_en": "Redox: oxidation numbers and ion-electron balancing",
+   "convocatorias_con_tema": 9,
+   "porcentaje": 56,
+   "preguntas": 10,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Ajustar por ion-electrón la oxidación de Fe2+ con permanganato en medio ácido.",
+    "Asignar números de oxidación a los elementos de varias especies."
+   ]
+  },
+  {
+   "tema_es": "Química orgánica: formulación, grupos funcionales y reacciones",
+   "tema_en": "Organic chemistry: nomenclature, functional groups and reactions",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
+   "preguntas": 8,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Completar la reacción de un ácido carboxílico con un alcohol y nombrar el éster.",
+    "Identificar qué fórmula es éster, amida, cetona o éter."
+   ]
+  },
+  {
+   "tema_es": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones",
+   "tema_en": "Stoichiometry: moles, Avogadro number, empirical formula and reaction calculations",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
+   "preguntas": 8,
+   "ultima": "2025 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Moléculas, átomos de H y volumen en condiciones normales de una mezcla de H2 y etano.",
+    "Masa de HCl necesaria y CO2 obtenido al atacar carbonato cálcico."
+   ]
+  },
+  {
+   "tema_es": "Leyes de los gases (Boyle, Charles, Gay-Lussac)",
+   "tema_en": "Gas laws (Boyle, Charles, Gay-Lussac)",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 31,
+   "preguntas": 5,
+   "ultima": "2024 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Temperatura a la que hay que enfriar un gas para reducir su volumen a la mitad.",
+    "Temperatura final de un gas en recipiente cerrado si se dobla la presión."
+   ]
+  },
+  {
+   "tema_es": "Isomería: geométrica (cis-trans) y óptica",
+   "tema_en": "Isomerism: geometric (cis-trans) and optical",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 25,
+   "preguntas": 4,
+   "ultima": "2023 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Decidir qué alquenos presentan isomería geométrica y dibujarlos.",
+    "Isómeros de fórmula C2H2Cl2 y tipo de isomería."
+   ]
+  },
+  {
+   "tema_es": "Termoquímica: entalpías de reacción y primer principio",
+   "tema_en": "Thermochemistry: reaction enthalpies and first law",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 25,
+   "preguntas": 4,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Calcular la entalpía de una reacción con entalpías de formación.",
+    "Variación de energía interna de un gas que absorbe calor y hace trabajo."
+   ]
+  },
+  {
+   "tema_es": "Cinética química: velocidad y ecuación de velocidad",
+   "tema_en": "Chemical kinetics: rate and rate law",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "preguntas": 3,
+   "ultima": "2020 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Escribir la ecuación de velocidad de reacciones elementales y su orden.",
+    "Velocidad de descomposición del agua oxigenada en un tiempo dado."
+   ]
+  },
+  {
+   "tema_es": "Disoluciones: concentración y propiedades coligativas",
+   "tema_en": "Solutions: concentration and colligative properties",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "preguntas": 3,
+   "ultima": "2024 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Masa de soluto para preparar una disolución de concentración en g/L.",
+    "Presión osmótica de una disolución acuosa diluida."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Cinética química: velocidad y ecuación de velocidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Leyes de los gases (Boyle, Charles, Gay-Lussac)"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Isomería: geométrica (cis-trans) y óptica"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Cinética química: velocidad y ecuación de velocidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Leyes de los gases (Boyle, Charles, Gay-Lussac)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Cinética química: velocidad y ecuación de velocidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Termoquímica: entalpías de reacción y primer principio"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Leyes de los gases (Boyle, Charles, Gay-Lussac)"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Disoluciones: concentración y propiedades coligativas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Isomería: geométrica (cis-trans) y óptica"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Disoluciones: concentración y propiedades coligativas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Termoquímica: entalpías de reacción y primer principio"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Isomería: geométrica (cis-trans) y óptica"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Leyes de los gases (Boyle, Charles, Gay-Lussac)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Isomería: geométrica (cis-trans) y óptica"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Disoluciones: concentración y propiedades coligativas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Leyes de los gases (Boyle, Charles, Gay-Lussac)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Termoquímica: entalpías de reacción y primer principio"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Química orgánica: formulación, grupos funcionales y reacciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Termoquímica: entalpías de reacción y primer principio"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio"
+  }
+ ],
+ "claves_es": [
+  "pH = -log[H3O+]; pOH = -log[OH-]; pH + pOH = 14; [H3O+]·[OH-] = 10^-14 a 25 °C. pH < 7 ácida, = 7 neutra, > 7 básica. Ha caído en los 16 exámenes.",
+  "Ácido o base fuerte se disocia del todo: HCl 0,012 M → pH = -log 0,012 = 1,92; NaOH 0,1 M → pOH = 1, pH = 13. Si te dan el pH: [H3O+] = 10^-pH (pH 10,40 → 3,98·10^-11 M).",
+  "Brønsted-Lowry: ácido cede H+, base lo acepta; cada ácido tiene su base conjugada (HSO4- puede actuar como ácido y como base: anfótero). Arrhenius: ácido da H+ en agua, base da OH-.",
+  "Hidrólisis de sales: NaCl neutra; NH4NO3 ácida (NH4+ cede H+); K2CO3 básica (CO3 2- capta H+).",
+  "Configuración electrónica por el diagrama de Moeller: 1s 2s 2p 3s 3p 4s 3d 4p... Para iones positivos quita electrones (en metales de transición, primero los 4s: Fe2+ = [Ar]3d6). Cuenta desapareados con la regla de Hund.",
+  "Números cuánticos (n, l, m, s): 1s → (1, 0, 0, ±1/2); 4f → n = 4, l = 3, m de -3 a +3, s ±1/2: 14 combinaciones posibles. Para n = 4 y l = 3 caben 14 electrones.",
+  "Isótopos: Z = protones, A = protones + neutrones; electrones = Z menos la carga. Masa atómica media = Σ(masa isotópica × abundancia)/100.",
+  "Equilibrio: Kc = [productos]^coef / [reactivos]^coef, en mol/L (divide moles entre volumen). Tabla inicial-cambio-equilibrio con x. Si Q < Kc avanza hacia productos; Q = Kc está en equilibrio.",
+  "Relación entre constantes: si multiplicas la ecuación por 2, la nueva K = K²; si la inviertes, K' = 1/K. Kp = Kc(RT)^Δn.",
+  "Ion-electrón en medio ácido: separa semirreacciones, ajusta O con H2O y H con H+, ajusta cargas con electrones, iguala electrones y suma. MnO4- + 8H+ + 5e- → Mn2+ + 4H2O; Fe2+ → Fe3+ + e-.",
+  "Números de oxidación: O = -2 (salvo peróxidos -1), H = +1, metales alcalinos +1, alcalinotérreos +2; la suma = carga de la especie (Cr2O7 2-: Cr = +6; KMnO4: Mn = +7). Oxidación = pierde electrones (sube el número); reducción = los gana.",
+  "Mol: n = m/M; N = n·6,022·10^23; en condiciones normales 1 mol de gas = 22,4 L. Ejemplo que se repite: 0,60 g de H2 = 0,30 mol; 0,10 mol de C2H6.",
+  "Fórmula empírica: % → divide por la masa atómica → divide por el menor → enteros; fórmula molecular = empírica × (masa molecular/masa empírica).",
+  "Estequiometría: ajusta la reacción (CaCO3 + 2HCl → CaCl2 + CO2 + H2O), pasa a moles, usa la proporción de coeficientes y vuelve a gramos o litros.",
+  "Gases: P1V1 = P2V2 (Boyle, T constante); V1/T1 = V2/T2 (Charles, P constante); P1/T1 = P2/T2 (Gay-Lussac, V constante); PV = nRT con R = 0,082 atm·L/(mol·K). Temperaturas siempre en kelvin (T = °C + 273).",
+  "Termoquímica: ΔH reacción = Σ ΔHf(productos) - Σ ΔHf(reactivos) (ley de Hess). Primer principio: ΔU = Q + W con criterio de signos (calor absorbido +, trabajo hecho por el sistema -): 150 J - 100 J = 50 J.",
+  "Orgánica: grupos funcionales -OH alcohol, -CHO aldehído, -CO- cetona, -COOH ácido, -COO- éster, -O- éter, -NH2 amina, -CONH2 amida. Ácido + alcohol → éster + agua (esterificación).",
+  "Reacciones orgánicas típicas: alqueno + HBr = adición (regla de Markovnikov); alcohol + H2SO4 con calor = eliminación (deshidratación a alqueno); aldehído + KMnO4 = oxidación a ácido; fenol + NaOH = fenóxido sódico (ácido-base).",
+  "Isomería geométrica: doble enlace C=C con dos sustituyentes distintos en cada carbono (2-buteno sí, 1-hexeno no). Isomería óptica: carbono asimétrico con 4 sustituyentes diferentes (como en la alanina).",
+  "Cinética: para reacción elemental aA + bB → productos, v = k[A]^a[B]^b; orden total = a + b. Velocidad media = -Δ[reactivo]/Δt.",
+  "Disoluciones: c(g/L) = masa soluto/volumen; molaridad M = n/V(L); presión osmótica π = M·R·T.",
+  "Muchos ejercicios se repiten casi idénticos: 2023 Sep = 2018 Sep; 2024 Sep = 2019 Sep; 2025 Junio y Septiembre repiten cuestiones de 2020 Sep (números cuánticos 1s/4f, entalpía del H2SO4, pH 10,40, números de oxidación de Ca3(PO4)2 y Na2B4O7)."
+ ],
+ "claves_en": [
+  "pH = -log[H3O+]; pOH = -log[OH-]; pH + pOH = 14; [H3O+]·[OH-] = 10^-14 at 25 °C. pH < 7 acidic, = 7 neutral, > 7 basic. It appeared in all 16 exams.",
+  "Strong acids or bases dissociate completely: HCl 0.012 M → pH = -log 0.012 = 1.92; NaOH 0.1 M → pOH = 1, pH = 13. Given the pH: [H3O+] = 10^-pH (pH 10.40 → 3.98·10^-11 M).",
+  "Brønsted-Lowry: an acid donates H+, a base accepts it; each acid has its conjugate base (HSO4- can act as acid and base: amphoteric). Arrhenius: acid releases H+ in water, base releases OH-.",
+  "Salt hydrolysis: NaCl neutral; NH4NO3 acidic (NH4+ donates H+); K2CO3 basic (CO3 2- takes H+).",
+  "Electron configuration by the Moeller diagram: 1s 2s 2p 3s 3p 4s 3d 4p... For positive ions remove electrons (in transition metals, 4s first: Fe2+ = [Ar]3d6). Count unpaired electrons with Hund's rule.",
+  "Quantum numbers (n, l, m, s): 1s → (1, 0, 0, ±1/2); 4f → n = 4, l = 3, m from -3 to +3, s ±1/2: 14 possible combinations. n = 4 and l = 3 hold 14 electrons.",
+  "Isotopes: Z = protons, A = protons + neutrons; electrons = Z minus the charge. Average atomic mass = Σ(isotope mass × abundance)/100.",
+  "Equilibrium: Kc = [products]^coef / [reactants]^coef, in mol/L (divide moles by volume). Initial-change-equilibrium table with x. If Q < Kc it shifts to products; Q = Kc means equilibrium.",
+  "Relating constants: multiplying the equation by 2 gives K²; reversing it gives 1/K. Kp = Kc(RT)^Δn.",
+  "Ion-electron in acid medium: split half-reactions, balance O with H2O and H with H+, balance charge with electrons, equalise electrons and add. MnO4- + 8H+ + 5e- → Mn2+ + 4H2O; Fe2+ → Fe3+ + e-.",
+  "Oxidation numbers: O = -2 (except peroxides -1), H = +1, alkali metals +1, alkaline earths +2; the sum equals the species charge (Cr2O7 2-: Cr = +6; KMnO4: Mn = +7). Oxidation = loses electrons (number rises); reduction = gains them.",
+  "Mole: n = m/M; N = n·6.022·10^23; at STP 1 mol of gas = 22.4 L. Recurring example: 0.60 g of H2 = 0.30 mol; 0.10 mol of C2H6.",
+  "Empirical formula: % → divide by atomic mass → divide by the smallest → whole numbers; molecular formula = empirical × (molar mass/empirical mass).",
+  "Stoichiometry: balance the reaction (CaCO3 + 2HCl → CaCl2 + CO2 + H2O), convert to moles, use the coefficient ratio and convert back to grams or litres.",
+  "Gases: P1V1 = P2V2 (Boyle, constant T); V1/T1 = V2/T2 (Charles, constant P); P1/T1 = P2/T2 (Gay-Lussac, constant V); PV = nRT with R = 0.082 atm·L/(mol·K). Temperatures always in kelvin (T = °C + 273).",
+  "Thermochemistry: ΔH reaction = Σ ΔHf(products) - Σ ΔHf(reactants) (Hess's law). First law: ΔU = Q + W with sign convention (heat absorbed +, work done by the system -): 150 J - 100 J = 50 J.",
+  "Organic: functional groups -OH alcohol, -CHO aldehyde, -CO- ketone, -COOH acid, -COO- ester, -O- ether, -NH2 amine, -CONH2 amide. Acid + alcohol → ester + water (esterification).",
+  "Typical organic reactions: alkene + HBr = addition (Markovnikov's rule); alcohol + H2SO4 with heat = elimination (dehydration to alkene); aldehyde + KMnO4 = oxidation to acid; phenol + NaOH = sodium phenoxide (acid-base).",
+  "Geometric isomerism: C=C double bond with two different substituents on each carbon (2-butene yes, 1-hexene no). Optical isomerism: asymmetric carbon with 4 different substituents (as in alanine).",
+  "Kinetics: for an elementary reaction aA + bB → products, v = k[A]^a[B]^b; overall order = a + b. Average rate = -Δ[reactant]/Δt.",
+  "Solutions: c(g/L) = solute mass/volume; molarity M = n/V(L); osmotic pressure π = M·R·T.",
+  "Many exercises repeat almost word for word: 2023 Sep = 2018 Sep; 2024 Sep = 2019 Sep; June and September 2025 repeat questions from 2020 Sep (quantum numbers 1s/4f, enthalpy of H2SO4, pH 10.40, oxidation numbers in Ca3(PO4)2 and Na2B4O7)."
+ ],
+ "trampas_es": [
+  "Dar solo el resultado sin razonar: el enunciado exige justificar cada paso y el corrector puntúa el procedimiento.",
+  "Usar °C en las leyes de los gases o en PV = nRT: siempre kelvin.",
+  "En equilibrio, meter moles en Kc sin dividir por el volumen del recipiente.",
+  "Olvidar que pH + pOH = 14: si te dan [OH-], calcula primero pOH o [H3O+] = 10^-14/[OH-].",
+  "En iones de metales de transición, quitar los electrones 3d antes que los 4s.",
+  "En redox, no igualar el número de electrones ganados y perdidos antes de sumar semirreacciones, o no pasar de la ecuación iónica a la molecular.",
+  "No hay tabla periódica: hay que saber deducir periodo, grupo y bloque a partir de la configuración electrónica.",
+  "Confundir isomería geométrica (doble enlace) con óptica (carbono asimétrico)."
+ ],
+ "tecnica_es": [
+  "Una hora para 5 ejercicios: unos 8-9 minutos por cuestión y 20-25 minutos para el problema, que vale 4 puntos.",
+  "Empieza por las cuestiones que reconozcas de exámenes anteriores (se repiten mucho) y deja el problema con tiempo suficiente.",
+  "Escribe siempre datos, fórmula, sustitución con unidades y resultado subrayado; si te equivocas en un número, el planteamiento sigue puntuando.",
+  "En equilibrio, dibuja la tabla inicial-cambio-equilibrio; en redox, escribe las dos semirreacciones por separado.",
+  "Lleva una calculadora no programable y practica con ella el logaritmo decimal y las potencias de 10.",
+  "Repasa el resultado: un pH fuera de 0-14 o una temperatura absoluta negativa indican un error."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-4",
+   "tarea": "Ácidos y bases: pH, pOH, ácidos y bases fuertes, Brønsted-Lowry y pares conjugados, hidrólisis de sales. Hacer todas las cuestiones de pH de 2018-2025."
+  },
+  {
+   "dias": "Días 5-8",
+   "tarea": "Estructura atómica: configuraciones de átomos e iones, números cuánticos, isótopos y masa atómica media, deducir posición en la tabla."
+  },
+  {
+   "dias": "Días 9-12",
+   "tarea": "Equilibrio químico: Kc, tablas ICE, cociente de reacción, relación entre constantes. Resolver todos los problemas de equilibrio de los exámenes."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Redox: números de oxidación y ajuste ion-electrón en medio ácido (permanganato y dicromato) con cálculo estequiométrico final."
+  },
+  {
+   "dias": "Días 16-18",
+   "tarea": "Estequiometría y mol: Avogadro, volumen molar, fórmula empírica y molecular, cálculos en reacciones."
+  },
+  {
+   "dias": "Días 19-21",
+   "tarea": "Química orgánica e isomería: formulación de grupos funcionales, esterificación, adición, eliminación, oxidación; isomería cis-trans y óptica."
+  },
+  {
+   "dias": "Días 22-23",
+   "tarea": "Gases, termoquímica, cinética y disoluciones: leyes de los gases, ley de Hess, primer principio, ecuación de velocidad, molaridad y presión osmótica."
+  },
+  {
+   "dias": "Días 24-28",
+   "tarea": "Simulacros de 1 hora con los exámenes 2021-2025 (temario completo), redactando con todos los pasos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repetir los ejercicios que más se repiten (2018 Sep/2023 Sep, 2019 Sep/2024 Sep, 2020 Sep/2025) y repasar la lista de fórmulas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Se analizaron 16 convocatorias (2018-2025). Cada examen tiene 4 cuestiones y 1 problema, salvo 2020 (6 cuestiones y 2 problemas ofrecidos, de los que se eligen 4 y 1); se han contado todos los ejercicios ofrecidos. Los exámenes de junio de 2018, 2019 y 2020 solo cubrían la Parte II (temas 7-12), por lo que allí no aparece la parte de estructura atómica. Se repiten exámenes casi enteros entre años. El OCR de fórmulas tenía errores menores en subíndices y cargas que no afectan a la clasificación."
+}

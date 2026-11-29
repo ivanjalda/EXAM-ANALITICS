@@ -1,0 +1,593 @@
+{
+ "id": "uned-m25-fisica",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Física",
+ "asignatura_en": "Physics",
+ "fase": "especifica",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen escrito de problemas con calculadora no programable: normalmente 3 problemas (4 en 2018 y en 2025 Septiembre) de 2 a 4 puntos cada uno, que suman 10. Casi siempre el primero es de cinemática o movimiento circular, el segundo de dinámica (fuerzas, rozamiento, choques o muelles) y el tercero de electrostática. Cada apartado pide además dibujar un esquema con los vectores, y desde 2024 no poner unidades en un resultado resta 0,1. En 2020 se ofrecieron 6 problemas en dos bloques para resolver 3.",
+ "estructura_en": "Written problem-solving exam with a non-programmable calculator: usually 3 problems (4 in 2018 and September 2025) worth 2 to 4 points each, adding up to 10. The first is almost always kinematics or circular motion, the second dynamics (forces, friction, collisions or springs) and the third electrostatics. Each problem also asks for a vector diagram, and since 2024 a result without units loses 0.1. In 2020, 6 problems in two blocks were offered and 3 had to be solved.",
+ "temas": [
+  {
+   "tema_es": "Electrostática: ley de Coulomb, campo y potencial eléctrico",
+   "tema_en": "Electrostatics: Coulomb's law, electric field and potential",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "preguntas": 17,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Campo eléctrico vectorial creado por dos cargas iguales en el origen y en otro punto.",
+    "Dónde colocar una tercera carga para que la fuerza neta sobre ella sea nula."
+   ]
+  },
+  {
+   "tema_es": "Dinámica: leyes de Newton, rozamiento y plano inclinado",
+   "tema_en": "Dynamics: Newton's laws, friction and inclined plane",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 62,
+   "preguntas": 11,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Fuerza para subir un bloque por un plano inclinado a velocidad constante y su trabajo.",
+    "Coeficiente de rozamiento de un jugador que desliza hasta pararse."
+   ]
+  },
+  {
+   "tema_es": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA",
+   "tema_en": "Kinematics: projectile motion, horizontal launch, free fall and uniformly accelerated motion",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 50,
+   "preguntas": 9,
+   "ultima": "2024 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Velocidad mínima de despegue en un salto de longitud con ángulo de 45°.",
+    "Altura de una mesa sabiendo la velocidad de la bola y dónde cae."
+   ]
+  },
+  {
+   "tema_es": "Movimiento circular y órbitas: aceleración centrípeta y satélites",
+   "tema_en": "Circular motion and orbits: centripetal acceleration and satellites",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 31,
+   "preguntas": 5,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Aceleración centrípeta de la Luna comparada con g.",
+    "Periodo de giro de una estación espacial para simular la gravedad terrestre."
+   ]
+  },
+  {
+   "tema_es": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff",
+   "tema_en": "Electric circuits: Ohm's law, resistors, capacitors and Kirchhoff",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 31,
+   "preguntas": 5,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Resistencia equivalente de dos resistencias en paralelo y corriente por cada una.",
+    "Fem y resistencia interna de una batería con dos medidas de corriente."
+   ]
+  },
+  {
+   "tema_es": "Magnetismo: fuerza de Lorentz sobre cargas en movimiento",
+   "tema_en": "Magnetism: Lorentz force on moving charges",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 25,
+   "preguntas": 4,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Campo magnético necesario para que un protón describa una órbita circular de radio dado.",
+    "Campo eléctrico que anula la fuerza magnética sobre un electrón."
+   ]
+  },
+  {
+   "tema_es": "Muelles y movimiento armónico simple (ley de Hooke)",
+   "tema_en": "Springs and simple harmonic motion (Hooke's law)",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "preguntas": 3,
+   "ultima": "2024 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Frecuencia y periodo de un sistema masa-muelle.",
+    "Constante elástica de un tendón que se alarga al colgarle una masa."
+   ]
+  },
+  {
+   "tema_es": "Cantidad de movimiento y choques",
+   "tema_en": "Momentum and collisions",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 12,
+   "preguntas": 2,
+   "ultima": "2024 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Velocidad común tras el choque de dos patinadores que quedan abrazados.",
+    "Velocidad del tercer fragmento de una bomba que explota."
+   ]
+  },
+  {
+   "tema_es": "Trabajo y energía mecánica",
+   "tema_en": "Work and mechanical energy",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 6,
+   "preguntas": 1,
+   "ultima": "2020 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Compresión máxima de un muelle sobre el que cae una bola desde cierta altura."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Magnetismo: fuerza de Lorentz sobre cargas en movimiento"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Muelles y movimiento armónico simple (ley de Hooke)"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Movimiento circular y órbitas: aceleración centrípeta y satélites"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Magnetismo: fuerza de Lorentz sobre cargas en movimiento"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Movimiento circular y órbitas: aceleración centrípeta y satélites"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Trabajo y energía mecánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Magnetismo: fuerza de Lorentz sobre cargas en movimiento"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Movimiento circular y órbitas: aceleración centrípeta y satélites"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Muelles y movimiento armónico simple (ley de Hooke)"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Movimiento circular y órbitas: aceleración centrípeta y satélites"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Cantidad de movimiento y choques"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Cantidad de movimiento y choques"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Muelles y movimiento armónico simple (ley de Hooke)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Magnetismo: fuerza de Lorentz sobre cargas en movimiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Movimiento circular y órbitas: aceleración centrípeta y satélites"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico"
+  }
+ ],
+ "claves_es": [
+  "Electrostática cae en los 16 exámenes: ley de Coulomb F = k·q1·q2/r², con k = 8,99·10^9 N·m²/C²; misma carga se repelen, distinta se atraen.",
+  "Campo eléctrico de una carga puntual E = k·q/r², dirigido hacia fuera si q > 0 y hacia dentro si q < 0. Con varias cargas, suma vectorial por componentes (x e y), luego módulo √(Ex² + Ey²).",
+  "Punto de campo o fuerza nula entre dos cargas del mismo signo: k·q1/x² = k·q2/(d-x)², está más cerca de la carga pequeña; el valor de la tercera carga no influye.",
+  "Potencial eléctrico V = k·q/r (escalar, se suma con signo); trabajo del campo W = q·E·d = q·ΔV; entre placas paralelas E = V/d; condensador C = ε0·A/d y Q = C·V.",
+  "Carga equilibrada por la gravedad (Millikan, bolas que flotan): q·E = m·g o k·q²/r² = m·g. Número de electrones = q/e, con e = 1,6·10^-19 C.",
+  "Tiro parabólico: vx = v0·cos α (constante), vy = v0·sen α - g·t; x = v0x·t; y = y0 + v0y·t - ½g·t². Altura máxima cuando vy = 0; alcance máximo en terreno llano R = v0²·sen 2α/g (máximo con 45°).",
+  "Tiro horizontal y caída libre: el tiempo de caída sale de h = ½g·t²; v = √(2gh). En la Luna g = g/6.",
+  "MRUA: v = v0 + a·t; x = v0·t + ½a·t²; v² = v0² + 2a·x (muy útil para frenadas y despegues sin tiempo).",
+  "Dinámica: ΣF = m·a; peso P = m·g; en plano inclinado Px = m·g·sen α y Py = m·g·cos α; normal N = Py (si no hay otras fuerzas verticales); rozamiento Fr = μ·N.",
+  "Frenada por rozamiento en horizontal: a = μ·g, así que d = v0²/(2μg). Trabajo del rozamiento W = -Fr·d = variación de energía cinética.",
+  "Movimiento circular: v = 2πR/T; ac = v²/R = ω²R; Fc = m·v²/R. Para simular gravedad en una estación giratoria, v²/R = 9,8 m/s².",
+  "Órbitas: usa R = radio de la Tierra + altura; la Luna: T = 27,3 días y R = 3,84·10^8 m dan ac ≈ 2,7·10^-3 m/s², unas 3.600 veces menor que g.",
+  "Fuerza magnética de Lorentz F = q·v·B·sen θ, perpendicular a v y a B (regla de la mano derecha); en órbita circular q·v·B = m·v²/r, así que r = m·v/(q·B). Para fuerza neta nula, E = v·B.",
+  "Circuitos: V = I·R; serie R = R1 + R2; paralelo 1/R = 1/R1 + 1/R2; batería real ε = I·(R + r). Condensadores: en serie 1/C = 1/C1 + 1/C2 (igual carga) y en paralelo se suman.",
+  "Muelles: ley de Hooke F = k·x; MAS ω = √(k/m), T = 2π/ω, f = 1/T; x(t) = A·cos(ωt + φ).",
+  "Choques: se conserva la cantidad de movimiento p = m·v (vectorial). En choque perfectamente inelástico (quedan unidos) v' = (m1·v1 + m2·v2)/(m1 + m2) y la energía cinética no se conserva.",
+  "Energía: Ec = ½m·v², Ep = m·g·h, Ep elástica = ½k·x²; sin rozamiento la energía mecánica se conserva.",
+  "Pasa siempre a unidades del SI antes de operar: km/h ÷ 3,6 = m/s; µC = 10^-6 C; nC = 10^-9 C; mm = 10^-3 m; g = 10^-3 kg.",
+  "Algunos problemas se repiten casi iguales: 2019 Sep = 2021 Sep (Luna, globo, dos cargas de 15 µC); 2024 Jun y 2024 Sep comparten el de la carga en un campo de 500 N/C; 2022 Sep y 2025 repiten la estación de 'Interstellar', el deportista que desliza 3,5 m y las tres cargas en un cuadrado."
+ ],
+ "claves_en": [
+  "Electrostatics appeared in all 16 exams: Coulomb's law F = k·q1·q2/r², with k = 8.99·10^9 N·m²/C²; like charges repel, unlike charges attract.",
+  "Electric field of a point charge E = k·q/r², pointing outwards if q > 0 and inwards if q < 0. With several charges, add vectors by components (x and y), then modulus √(Ex² + Ey²).",
+  "Zero-field or zero-force point between two like charges: k·q1/x² = k·q2/(d-x)², closer to the smaller charge; the value of the third charge does not matter.",
+  "Electric potential V = k·q/r (scalar, added with sign); work of the field W = q·E·d = q·ΔV; between parallel plates E = V/d; capacitor C = ε0·A/d and Q = C·V.",
+  "Charge balanced by gravity (Millikan, floating balls): q·E = m·g or k·q²/r² = m·g. Number of electrons = q/e, with e = 1.6·10^-19 C.",
+  "Projectile motion: vx = v0·cos α (constant), vy = v0·sin α - g·t; x = v0x·t; y = y0 + v0y·t - ½g·t². Maximum height when vy = 0; maximum range on level ground R = v0²·sin 2α/g (largest at 45°).",
+  "Horizontal launch and free fall: fall time from h = ½g·t²; v = √(2gh). On the Moon g = g/6.",
+  "Uniformly accelerated motion: v = v0 + a·t; x = v0·t + ½a·t²; v² = v0² + 2a·x (very useful for braking and take-off without time).",
+  "Dynamics: ΣF = m·a; weight P = m·g; on an incline Px = m·g·sin α and Py = m·g·cos α; normal N = Py (if no other vertical forces); friction Fr = μ·N.",
+  "Braking by friction on level ground: a = μ·g, so d = v0²/(2μg). Work of friction W = -Fr·d = change in kinetic energy.",
+  "Circular motion: v = 2πR/T; ac = v²/R = ω²R; Fc = m·v²/R. To simulate gravity in a rotating station, v²/R = 9.8 m/s².",
+  "Orbits: use R = Earth radius + altitude; the Moon: T = 27.3 days and R = 3.84·10^8 m give ac ≈ 2.7·10^-3 m/s², about 3,600 times smaller than g.",
+  "Magnetic Lorentz force F = q·v·B·sin θ, perpendicular to v and B (right-hand rule); in a circular orbit q·v·B = m·v²/r, so r = m·v/(q·B). For zero net force, E = v·B.",
+  "Circuits: V = I·R; series R = R1 + R2; parallel 1/R = 1/R1 + 1/R2; real battery ε = I·(R + r). Capacitors: in series 1/C = 1/C1 + 1/C2 (same charge), in parallel they add.",
+  "Springs: Hooke's law F = k·x; SHM ω = √(k/m), T = 2π/ω, f = 1/T; x(t) = A·cos(ωt + φ).",
+  "Collisions: momentum p = m·v is conserved (vector). In a perfectly inelastic collision (they stick) v' = (m1·v1 + m2·v2)/(m1 + m2) and kinetic energy is not conserved.",
+  "Energy: Ek = ½m·v², Ep = m·g·h, elastic Ep = ½k·x²; without friction mechanical energy is conserved.",
+  "Always convert to SI units before calculating: km/h ÷ 3.6 = m/s; µC = 10^-6 C; nC = 10^-9 C; mm = 10^-3 m; g = 10^-3 kg.",
+  "Some problems repeat almost unchanged: 2019 Sep = 2021 Sep (Moon, balloon, two 15 µC charges); June and September 2024 share the charge in a 500 N/C field; 2022 Sep and 2025 repeat the 'Interstellar' station, the player sliding 3.5 m and the three charges on a square."
+ ],
+ "trampas_es": [
+  "No poner unidades en el resultado: desde 2024 resta 0,1 por cada resultado.",
+  "Olvidar el esquema de vectores que pide cada problema: suele valer 0,5-1 punto que se pierde gratis.",
+  "Mezclar unidades (km/h con m/s, µC con C, mm con m, toneladas con kg) sin pasar antes al SI.",
+  "Sumar campos o fuerzas eléctricas como números en lugar de como vectores: hay que descomponer en x e y.",
+  "En órbitas, usar la altura sobre la superficie como radio en vez de R(Tierra) + h.",
+  "En el plano inclinado, confundir seno y coseno al descomponer el peso.",
+  "En choques inelásticos, afirmar que se conserva la energía cinética.",
+  "Calculadora en grados o radianes equivocados al calcular senos y cosenos."
+ ],
+ "tecnica_es": [
+  "Lee los 3 problemas, empieza por el que reconozcas de exámenes anteriores y reparte el tiempo según los puntos de cada apartado.",
+  "Para cada apartado: datos en SI, dibujo, fórmula general, sustitución con unidades y resultado con unidades subrayado.",
+  "El corrector puntúa 'correctamente calculado y explicado': escribe una frase que diga qué ley aplicas (Newton, Coulomb, conservación de p...).",
+  "Haz siempre el esquema con los vectores aunque no te salga el cálculo: puntúa por separado.",
+  "Si te atascas en un apartado, da un valor razonado y sigue con los siguientes: los apartados posteriores se corrigen con tu resultado.",
+  "Comprueba el orden de magnitud del resultado (una aceleración de un coche no puede ser 500 m/s²)."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-5",
+   "tarea": "Electrostática (sale siempre): Coulomb, campo de varias cargas por componentes, punto de campo nulo, potencial, trabajo, placas paralelas. Hacer los 16 problemas de cargas de los exámenes."
+  },
+  {
+   "dias": "Días 6-9",
+   "tarea": "Dinámica: diagramas de fuerzas, plano inclinado, rozamiento, frenadas, trabajo del rozamiento."
+  },
+  {
+   "dias": "Días 10-13",
+   "tarea": "Cinemática: MRUA, caída libre, tiro horizontal y parabólico (altura máxima, alcance, ángulo y velocidad mínima)."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Movimiento circular y órbitas: v = 2πR/T, aceleración y fuerza centrípeta, satélites, Luna, estación espacial giratoria."
+  },
+  {
+   "dias": "Días 17-19",
+   "tarea": "Circuitos y condensadores: Ohm, serie y paralelo, fem y resistencia interna, Kirchhoff, condensadores en serie."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Magnetismo: fuerza de Lorentz, radio de la órbita de una partícula, regla de la mano derecha, selector E = v·B."
+  },
+  {
+   "dias": "Días 22-23",
+   "tarea": "Muelles y MAS, choques y cantidad de movimiento, energía mecánica."
+  },
+  {
+   "dias": "Días 24-28",
+   "tarea": "Simulacros completos con los exámenes 2021-2025, con esquemas y unidades en todos los resultados."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repetir los problemas que se repiten entre años y repasar el formulario."
+  }
+ ],
+ "dificultad": 4,
+ "previsibilidad": 4,
+ "nota_es": "Se analizaron 16 convocatorias (2018-2025). Los exámenes de 2019 Junio y 2025 Junio son de 'segundo parcial' (solo electricidad, magnetismo y oscilaciones), por eso faltan allí los problemas de mecánica. En 2020 se ofrecieron 6 problemas para elegir 3; se han contado todos. Algunos esquemas de circuitos del OCR de 2018 no se leen, pero el enunciado permite clasificarlos."
+}

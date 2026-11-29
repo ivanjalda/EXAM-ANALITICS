@@ -1,0 +1,141 @@
+{
+ "fuente": "https://www.uned.es/universidad/inicio/estudios/acceso/acceso25/contenido-prueba.html",
+ "fuentes": [
+  "https://www.uned.es/universidad/inicio/estudios/acceso/acceso25/contenido-prueba.html",
+  "https://www.uned.es/universidad/inicio/estudios/acceso/acceso25/prueba-25/calificaciones.html",
+  "https://www.uned.es/universidad/inicio/estudios/acceso/acceso25/prueba-25/asignaturas-prueba-25.html"
+ ],
+ "fecha_consulta": "2026-11-30",
+ "fase_general_es": "Tiene como objetivo valorar la madurez e idoneidad para seguir estudios universitarios y la capacidad de razonamiento y de expresión escrita. Consta de 3 exámenes: Comentario de texto (o desarrollo de un tema general de actualidad), Lengua castellana y una lengua extranjera a elegir entre alemán, francés, inglés, italiano y portugués.",
+ "fase_especifica_es": "Tiene como objetivo valorar las aptitudes para cursar estudios de cada rama de conocimiento. Consta de 2 exámenes: primero se elige la opción (A a E) que corresponde al grado que se quiere estudiar y después 2 asignaturas de esa opción, siguiendo sus normas: en Ciencias (B) y en Ingeniería y Arquitectura (E) una de ellas debe ser Matemáticas Avanzadas; en Ciencias de la Salud (C) y en Ciencias Sociales y Jurídicas (D) exactamente una debe ser Matemáticas Aplicadas a las Ciencias Sociales o Matemáticas Avanzadas; en Artes y Humanidades (A) se eligen 2 libremente de la lista.",
+ "fase_general_en": "It assesses maturity and suitability for university study, as well as reasoning and written expression. It consists of 3 exams: Text commentary (or an essay on a general current-affairs topic), Spanish language and one foreign language chosen from German, French, English, Italian and Portuguese.",
+ "fase_especifica_en": "It assesses aptitude for studying in each branch of knowledge. It consists of 2 exams: first you choose the option (A to E) matching the degree you want to study, then 2 subjects from that option following its rules: in Sciences (B) and in Engineering and Architecture (E) one of them must be Advanced Mathematics; in Health Sciences (C) and Social and Legal Sciences (D) exactly one must be Mathematics Applied to Social Sciences or Advanced Mathematics; in Arts and Humanities (A) any 2 subjects from the list may be chosen.",
+ "calificacion_es": "Según la página oficial de calificaciones de la UNED: cada examen se califica de 0 a 10; la nota de cada fase es la media aritmética de sus exámenes (no hace falta aprobar cada examen para hacer la media); la nota final es la media aritmética de la fase general y la específica. Para superar la prueba hay que obtener una media mínima de 4 en cada fase y, cumplido eso, una nota final de al menos 5. No hay límite de convocatorias, la prueba superada no caduca, se puede volver a hacer la prueba completa para subir nota (solo cuenta si es mayor) y, si se aprueba otra opción, se puede elegir qué nota usar según el grado. La página no indica reglas de redondeo.",
+ "ramas": [
+  {
+   "id": "artes-humanidades",
+   "opcion": "A",
+   "es": "Artes y Humanidades",
+   "en": "Arts and Humanities",
+   "regla_es": "Elegir 2 materias de la lista.",
+   "regla_en": "Choose 2 subjects from the list.",
+   "materias": [
+    "Filosofía",
+    "Geografía",
+    "Historia del Arte",
+    "Historia del Mundo Contemporáneo",
+    "Lenguas y Cultura Latina",
+    "Literatura",
+    "Matemáticas Aplicadas a las Ciencias Sociales",
+    "Política y Sociedad"
+   ],
+   "grados_ejemplo_es": [
+    "Lengua y Literatura Españolas",
+    "Estudios Ingleses: Lengua, Literatura y Cultura",
+    "Geografía e Historia",
+    "Historia del Arte",
+    "Filosofía",
+    "Filosofía, Política y Economía"
+   ]
+  },
+  {
+   "id": "ciencias",
+   "opcion": "B",
+   "es": "Ciencias",
+   "en": "Sciences",
+   "regla_es": "Elegir 2 materias; una de ellas debe ser Matemáticas Avanzadas.",
+   "regla_en": "Choose 2 subjects; one must be Advanced Mathematics.",
+   "materias": [
+    "Biología",
+    "Física",
+    "Matemáticas Avanzadas",
+    "Química"
+   ],
+   "grados_ejemplo_es": [
+    "Física",
+    "Química",
+    "Matemáticas",
+    "Ciencias Ambientales",
+    "Doble grado en Matemáticas y Física",
+    "Doble grado en Economía y Matemáticas"
+   ]
+  },
+  {
+   "id": "ciencias-salud",
+   "opcion": "C",
+   "es": "Ciencias de la Salud",
+   "en": "Health Sciences",
+   "regla_es": "Elegir 2 materias; exactamente una debe ser Matemáticas Aplicadas a las Ciencias Sociales o Matemáticas Avanzadas.",
+   "regla_en": "Choose 2 subjects; exactly one must be Mathematics Applied to Social Sciences or Advanced Mathematics.",
+   "materias": [
+    "Biología",
+    "Física",
+    "Matemáticas Avanzadas",
+    "Química",
+    "Matemáticas Aplicadas a las Ciencias Sociales",
+    "Psicología"
+   ],
+   "grados_ejemplo_es": [
+    "Psicología",
+    "Doble grado en Psicología y Criminología"
+   ]
+  },
+  {
+   "id": "ciencias-sociales-juridicas",
+   "opcion": "D",
+   "es": "Ciencias Sociales y Jurídicas",
+   "en": "Social and Legal Sciences",
+   "regla_es": "Elegir 2 materias; exactamente una debe ser Matemáticas Aplicadas a las Ciencias Sociales o Matemáticas Avanzadas.",
+   "regla_en": "Choose 2 subjects; exactly one must be Mathematics Applied to Social Sciences or Advanced Mathematics.",
+   "materias": [
+    "Administración y Dirección de Empresas",
+    "Antropología",
+    "Educación",
+    "Filosofía",
+    "Historia del Mundo Contemporáneo",
+    "Matemáticas Avanzadas",
+    "Matemáticas Aplicadas a las Ciencias Sociales",
+    "Nociones Jurídicas Básicas",
+    "Política y Sociedad"
+   ],
+   "grados_ejemplo_es": [
+    "Derecho",
+    "Administración y Dirección de Empresas",
+    "Economía",
+    "Educación Social",
+    "Pedagogía",
+    "Educación Infantil",
+    "Sociología",
+    "Ciencia Política y de la Administración",
+    "Criminología",
+    "Turismo"
+   ]
+  },
+  {
+   "id": "ingenieria-arquitectura",
+   "opcion": "E",
+   "es": "Ingeniería y Arquitectura",
+   "en": "Engineering and Architecture",
+   "regla_es": "Elegir 2 materias; al menos una debe ser Matemáticas Avanzadas.",
+   "regla_en": "Choose 2 subjects; at least one must be Advanced Mathematics.",
+   "materias": [
+    "Fundamentos de la Tecnología",
+    "Fundamentos de la Informática",
+    "Matemáticas Avanzadas",
+    "Administración y Dirección de Empresas",
+    "Química",
+    "Dibujo Técnico"
+   ],
+   "grados_ejemplo_es": [
+    "Ingeniería Informática",
+    "Ingeniería en Tecnologías de la Información",
+    "Ingeniería Mecánica",
+    "Ingeniería Eléctrica",
+    "Ingeniería en Electrónica Industrial y Automática",
+    "Ingeniería en Tecnologías Industriales",
+    "Ingeniería de la Energía"
+   ]
+  }
+ ],
+ "consejo_eleccion_es": "1) Decide primero qué grado quieres estudiar y en qué universidad: la opción de la fase específica debe ser la de la rama de ese grado. La UNED indica que quienes superan la prueba tienen preferencia para ingresar en las universidades donde la han hecho, en los grados de la rama ligada a la opción elegida. 2) Dentro de la opción, cumple la regla de matemáticas (obligatoria en Ciencias, Ciencias de la Salud, Ciencias Sociales y Jurídicas e Ingeniería y Arquitectura) y elige la otra materia que mejor se te dé o que esté más relacionada con el grado (por ejemplo, Psicología para el grado de Psicología, o Administración y Dirección de Empresas para ADE). 3) Si después quieres un grado de otra rama, puedes aprobar otra opción y usar la nota que te convenga. 4) Las páginas oficiales de la UNED consultadas no explican cómo valoran esta prueba otras universidades ni sus plazas reservadas: consulta siempre a la universidad de destino antes de matricularte. Nota: los grados de cada rama son los que la UNED enumera en su página; en Ciencias de la Salud solo figuran dos (Psicología y el doble grado en Psicología y Criminología), y en la página general de asignaturas la materia latina aparece como 'Lengua y Cultura Latinas'."
+}

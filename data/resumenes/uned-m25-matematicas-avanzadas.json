@@ -1,0 +1,961 @@
+{
+ "id": "uned-m25-matematicas-avanzadas",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Matemáticas avanzadas",
+ "asignatura_en": "Advanced Mathematics",
+ "fase": "especifica",
+ "convocatorias": [
+  "2018 Septiembre",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Examen tipo test sin calculadora ni material, con 3 opciones por pregunta. Lo habitual es 8 preguntas (acierto +1,25, fallo -0,3); en 2018 Septiembre y 2021 había 10 (acierto +1, fallo -0,25) y en 2024 y 2025 Junio solo 5 de análisis (acierto +2, fallo -0,5). En 2020 se daban 10 preguntas (5 de cada parcial) para contestar 8. Combina álgebra (polinomios, matrices, sistemas, vectores, trigonometría) y análisis (funciones, límites, derivadas, integrales).",
+ "estructura_en": "Multiple-choice exam with no calculator or materials, 3 options per question. Usually 8 questions (correct +1.25, wrong -0.3); September 2018 and 2021 had 10 (correct +1, wrong -0.25) and June 2024 and 2025 only 5 calculus questions (correct +2, wrong -0.5). In 2020, 10 questions (5 per part) were given and 8 had to be answered. It combines algebra (polynomials, matrices, systems, vectors, trigonometry) and calculus (functions, limits, derivatives, integrals).",
+ "temas": [
+  {
+   "tema_es": "Funciones: dominio, continuidad, asíntotas, raíces e inversa",
+   "tema_en": "Functions: domain, continuity, asymptotes, roots and inverse",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "preguntas": 27,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Estudiar la continuidad de una función definida a trozos en el punto de unión.",
+    "Calcular el dominio de una raíz cuadrada de un cociente."
+   ]
+  },
+  {
+   "tema_es": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos",
+   "tema_en": "Algebra: polynomials, binomial theorem, partial fractions and logarithms",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 86,
+   "preguntas": 15,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Coeficiente de un término al desarrollar un binomio.",
+    "Resto de dividir un polinomio entre x + 1."
+   ]
+  },
+  {
+   "tema_es": "Integrales definidas y áreas",
+   "tema_en": "Definite integrals and areas",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 86,
+   "preguntas": 12,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Integral de 0 a 1 de una exponencial con constante.",
+    "Área bajo la función seno entre 0 y 2π."
+   ]
+  },
+  {
+   "tema_es": "Límites: indeterminaciones, número e y límites trigonométricos",
+   "tema_en": "Limits: indeterminate forms, number e and trigonometric limits",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 79,
+   "preguntas": 11,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Límite de (1 + 5/x) elevado a 2x cuando x tiende a infinito.",
+    "Límite en 0 de un cociente con seno y coseno."
+   ]
+  },
+  {
+   "tema_es": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales",
+   "tema_en": "Matrices and determinants: product, inverse, rank and matrix equations",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 71,
+   "preguntas": 11,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Rango de una matriz 3x3 según el valor de un parámetro.",
+    "Comprobar si dos matrices conmutan al multiplicarlas."
+   ]
+  },
+  {
+   "tema_es": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos",
+   "tema_en": "Derivatives and applications: tangent line, monotonicity, maxima and minima",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 57,
+   "preguntas": 10,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Intervalos de crecimiento y decrecimiento de una función racional.",
+    "Decidir si un punto es máximo o mínimo relativo."
+   ]
+  },
+  {
+   "tema_es": "Sistemas de ecuaciones lineales: resolución y discusión",
+   "tema_en": "Systems of linear equations: solving and classification",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 57,
+   "preguntas": 8,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Clasificar un sistema de 3 ecuaciones como compatible o incompatible.",
+    "Hallar la solución de un sistema 3x3 sencillo."
+   ]
+  },
+  {
+   "tema_es": "Geometría analítica: rectas, planos y distancias",
+   "tema_en": "Analytic geometry: lines, planes and distances",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 57,
+   "preguntas": 8,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Distancia de un punto a una recta del plano.",
+    "Distancia de un punto a un plano en el espacio."
+   ]
+  },
+  {
+   "tema_es": "Vectores: dependencia e independencia lineal",
+   "tema_en": "Vectors: linear dependence and independence",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 50,
+   "preguntas": 7,
+   "ultima": "2024 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Valor del parámetro que hace dependientes tres vectores de R3."
+   ]
+  },
+  {
+   "tema_es": "Trigonometría y triángulos rectángulos",
+   "tema_en": "Trigonometry and right triangles",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 50,
+   "preguntas": 7,
+   "ultima": "2023 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Hipotenusa de un triángulo rectángulo conocido un cateto y el seno del ángulo opuesto.",
+    "Valor de tg(π + α) cuando seno y coseno coinciden."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Trigonometría y triángulos rectángulos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Vectores: dependencia e independencia lineal"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Trigonometría y triángulos rectángulos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Vectores: dependencia e independencia lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Vectores: dependencia e independencia lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Trigonometría y triángulos rectángulos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Trigonometría y triángulos rectángulos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 9,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 10,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Trigonometría y triángulos rectángulos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Vectores: dependencia e independencia lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 9,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 10,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Trigonometría y triángulos rectángulos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Trigonometría y triángulos rectángulos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Vectores: dependencia e independencia lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Vectores: dependencia e independencia lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Vectores: dependencia e independencia lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones lineales: resolución y discusión"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Geometría analítica: rectas, planos y distancias"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Integrales definidas y áreas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Límites: indeterminaciones, número e y límites trigonométricos"
+  }
+ ],
+ "claves_es": [
+  "Continuidad en un punto a trozos (cae casi siempre): calcula los límites laterales y el valor f(a); es continua solo si los tres coinciden.",
+  "Dominio: denominador ≠ 0; raíz par → radicando ≥ 0 (estudia el signo de un cociente con una tabla); logaritmo → argumento > 0; 1/sen x excluye los múltiplos de π.",
+  "Asíntotas de funciones racionales: vertical donde se anula el denominador (y no el numerador); horizontal si grado numerador ≤ grado denominador; oblicua si el numerador tiene un grado más.",
+  "Raíces: factoriza (x³ - x = x(x-1)(x+1)) o usa Bolzano (cambio de signo en un intervalo). Función inversa: despeja x y cambia los nombres (f(x) = 2x - 9 → f⁻¹(x) = (x + 9)/2).",
+  "Límites: 1^∞ → lím (1 + a/x)^(bx) = e^(ab) (con a = 5 y b = 2 sale e^10). 0/0 con funciones trigonométricas: sen x ≈ x, 1 - cos x ≈ x²/2 cerca de 0, o usa la regla de L'Hôpital.",
+  "Límite ∞ - ∞ con raíces: multiplica por el conjugado (√(x+1) - √x → 0).",
+  "Derivadas: (xⁿ)' = n·xⁿ⁻¹; (eˣ)' = eˣ; (ln x)' = 1/x; (sen x)' = cos x; (√u)' = u'/(2√u); cociente (f/g)' = (f'g - fg')/g². Tangente: y - f(a) = f'(a)(x - a) (para ln x en x = 1: y = x - 1).",
+  "Crecimiento: f' > 0 crece, f' < 0 decrece; máximo o mínimo relativo donde f' = 0 y cambia de signo (1/(x²+1) tiene un máximo en (0, 1)).",
+  "Integrales tipo: ∫ k·eˣ dx = k·eˣ; ∫ f'/f dx = ln|f| (∫ 2x/(x²+1) entre 2 y 3 = ln 10 - ln 5 = ln 2); ∫ 6x²e^(2x³) = e^(2x³); regla de Barrow F(b) - F(a).",
+  "Áreas: si la función cambia de signo, separa los trozos y suma valores absolutos (área de sen x entre 0 y 2π = 4, no 0). ∫ de -1 a 1 de |x| = 1.",
+  "Binomio de Newton: el término con x^k en (x + a)ⁿ es C(n, k)·a^(n-k)·x^k, con C(n, k) = n!/(k!(n-k)!). Ejemplo: coeficiente de x² en (x + 1)⁶ = C(6, 2) = 15.",
+  "Teorema del resto: el resto de dividir P(x) entre x - a es P(a) (entre x + 1, sustituye x = -1). Fracciones simples: factoriza el denominador y halla A y B igualando numeradores.",
+  "Logaritmos: log(a·b) = log a + log b; log(aⁿ) = n·log a; sumar 3 al log₁₀ equivale a multiplicar por 1000.",
+  "Matrices: el producto no es conmutativo en general (A·B ≠ B·A); A⁻¹ existe si |A| ≠ 0 y |A⁻¹| = 1/|A|; rango = número de filas independientes (mira cuándo se anula el determinante según el parámetro).",
+  "Determinante 3x3 por la regla de Sarrus. Si se anula el determinante de tres vectores, son linealmente dependientes; si no, independientes.",
+  "Sistemas: teorema de Rouché-Frobenius. rango A = rango ampliada = nº incógnitas → compatible determinado; rango A = rango ampliada < incógnitas → indeterminado; rangos distintos → incompatible.",
+  "Distancias: de punto a recta ax + by + c = 0, d = |a·x0 + b·y0 + c|/√(a² + b²); de punto a plano, igual con tres coordenadas. Rectas perpendiculares: pendientes m1·m2 = -1.",
+  "Trigonometría: sen α = cateto opuesto/hipotenusa; sen 30° = 1/2, sen 45° = cos 45° = √2/2; tg(π + α) = tg α; Pitágoras a² = b² + c² (catetos 2x y 3x no dan hipotenusa 5x).",
+  "Se repiten ejercicios casi iguales: 2021 Sep y 2023 Jun comparten el binomio, la hipotenusa, la continuidad en π, las raíces de x³ + 2x² - x - 2, el dominio y el logaritmo; 2020 Sep y 2023 Sep comparten fracciones simples, distancia, integral de eˣ, asíntotas y crecimiento."
+ ],
+ "claves_en": [
+  "Continuity of a piecewise function at a point (almost always asked): compute the one-sided limits and f(a); it is continuous only if all three match.",
+  "Domain: denominator ≠ 0; even root → radicand ≥ 0 (study the sign of a quotient with a table); logarithm → argument > 0; 1/sin x excludes multiples of π.",
+  "Asymptotes of rational functions: vertical where the denominator vanishes (and the numerator does not); horizontal if numerator degree ≤ denominator degree; oblique if the numerator has one more degree.",
+  "Roots: factorise (x³ - x = x(x-1)(x+1)) or use Bolzano (sign change on an interval). Inverse function: solve for x and swap names (f(x) = 2x - 9 → f⁻¹(x) = (x + 9)/2).",
+  "Limits: 1^∞ → lim (1 + a/x)^(bx) = e^(ab) (with a = 5 and b = 2 it gives e^10). 0/0 with trig functions: sin x ≈ x, 1 - cos x ≈ x²/2 near 0, or use L'Hôpital's rule.",
+  "∞ - ∞ limit with roots: multiply by the conjugate (√(x+1) - √x → 0).",
+  "Derivatives: (xⁿ)' = n·xⁿ⁻¹; (eˣ)' = eˣ; (ln x)' = 1/x; (sin x)' = cos x; (√u)' = u'/(2√u); quotient (f/g)' = (f'g - fg')/g². Tangent: y - f(a) = f'(a)(x - a) (for ln x at x = 1: y = x - 1).",
+  "Monotonicity: f' > 0 increasing, f' < 0 decreasing; relative max or min where f' = 0 and changes sign (1/(x²+1) has a maximum at (0, 1)).",
+  "Typical integrals: ∫ k·eˣ dx = k·eˣ; ∫ f'/f dx = ln|f| (∫ 2x/(x²+1) from 2 to 3 = ln 10 - ln 5 = ln 2); ∫ 6x²e^(2x³) = e^(2x³); Barrow's rule F(b) - F(a).",
+  "Areas: if the function changes sign, split and add absolute values (area of sin x from 0 to 2π = 4, not 0). ∫ from -1 to 1 of |x| = 1.",
+  "Binomial theorem: the x^k term in (x + a)ⁿ is C(n, k)·a^(n-k)·x^k, with C(n, k) = n!/(k!(n-k)!). Example: coefficient of x² in (x + 1)⁶ = C(6, 2) = 15.",
+  "Remainder theorem: the remainder of P(x) divided by x - a is P(a) (for x + 1, substitute x = -1). Partial fractions: factor the denominator and find A and B by matching numerators.",
+  "Logarithms: log(a·b) = log a + log b; log(aⁿ) = n·log a; adding 3 to log₁₀ means multiplying by 1000.",
+  "Matrices: the product is not commutative in general (A·B ≠ B·A); A⁻¹ exists if |A| ≠ 0 and |A⁻¹| = 1/|A|; rank = number of independent rows (check when the determinant vanishes depending on the parameter).",
+  "3x3 determinant by Sarrus' rule. If the determinant of three vectors is zero they are linearly dependent; otherwise independent.",
+  "Systems: Rouché-Frobenius theorem. rank A = rank augmented = number of unknowns → unique solution; rank A = rank augmented < unknowns → infinitely many; different ranks → inconsistent.",
+  "Distances: point to line ax + by + c = 0, d = |a·x0 + b·y0 + c|/√(a² + b²); point to plane, same with three coordinates. Perpendicular lines: slopes m1·m2 = -1.",
+  "Trigonometry: sin α = opposite/hypotenuse; sin 30° = 1/2, sin 45° = cos 45° = √2/2; tan(π + α) = tan α; Pythagoras a² = b² + c² (legs 2x and 3x do not give hypotenuse 5x).",
+  "Exercises repeat almost unchanged: Sep 2021 and Jun 2023 share the binomial, hypotenuse, continuity at π, roots of x³ + 2x² - x - 2, domain and logarithm; Sep 2020 and Sep 2023 share partial fractions, distance, integral of eˣ, asymptotes and monotonicity."
+ ],
+ "trampas_es": [
+  "El fallo resta (de -0,25 a -0,5 según el año): con 3 opciones, solo responde si puedes descartar alguna.",
+  "Calcular el área como integral directa cuando la función cambia de signo: da 0 en lugar del área real.",
+  "Decir que una función es continua solo porque está definida en el punto: hay que comparar los límites laterales.",
+  "Dominio de raíces de cociente: el punto que anula el denominador nunca entra, aunque el cociente sea 0 en el otro extremo.",
+  "Suponer que A·B = B·A con matrices.",
+  "Asíntotas: olvidar la oblicua cuando el numerador tiene un grado más que el denominador.",
+  "En 2020, contestar las 5 preguntas de un parcial: solo contaban las 4 primeras.",
+  "Sin calculadora: memoriza los valores de seno y coseno de 0, 30°, 45°, 60°, 90°, π y 2π, y que e⁰ = 1 y ln 1 = 0."
+ ],
+ "tecnica_es": [
+  "Sin calculadora: los números están pensados para salir 'bonitos'. Si te salen cuentas raras, revisa el planteamiento.",
+  "Comprueba opciones sustituyendo: en sistemas, mete cada opción en las ecuaciones; en inversas, comprueba que f(f⁻¹(x)) = x; en tangentes, que la recta pasa por el punto.",
+  "Empieza por los tipos que más caen (continuidad, dominio, límites, integrales y binomio), que son rápidos y casi mecánicos.",
+  "En 2025 Septiembre todas las opciones C eran 'ninguna de las dos anteriores': no la marques por descarte sin haber comprobado las otras dos.",
+  "Haz todos los exámenes 2018-2025: hay ejercicios que vuelven casi idénticos de un año a otro."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-5",
+   "tarea": "Funciones: dominio, continuidad de funciones a trozos, asíntotas, raíces (Bolzano) y función inversa. Hacer todas las preguntas de los exámenes."
+  },
+  {
+   "dias": "Días 6-8",
+   "tarea": "Límites: indeterminaciones 0/0, ∞/∞, 1^∞ (número e), ∞ - ∞ con conjugado, límites trigonométricos y L'Hôpital."
+  },
+  {
+   "dias": "Días 9-11",
+   "tarea": "Integrales: inmediatas, tipo f'/f, exponenciales, cambio de variable sencillo, regla de Barrow y áreas."
+  },
+  {
+   "dias": "Días 12-14",
+   "tarea": "Álgebra: polinomios (Ruffini, teorema del resto, factorización), fracciones simples, binomio de Newton y logaritmos."
+  },
+  {
+   "dias": "Días 15-17",
+   "tarea": "Matrices y determinantes: operaciones, inversa, rango con parámetro, Sarrus; vectores linealmente dependientes."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Sistemas lineales: Gauss y Rouché-Frobenius; discusión con parámetro."
+  },
+  {
+   "dias": "Días 20-22",
+   "tarea": "Derivadas: reglas, recta tangente, crecimiento, máximos y mínimos."
+  },
+  {
+   "dias": "Días 23-24",
+   "tarea": "Geometría analítica (distancias punto-recta y punto-plano, paralelas) y trigonometría (razones, ángulos notables, triángulo rectángulo)."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacros sin calculadora con los 14 exámenes, aplicando la penalización del año."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repaso de fallos y del formulario; repetir los ejercicios que se repiten entre convocatorias."
+  }
+ ],
+ "dificultad": 4,
+ "previsibilidad": 4,
+ "nota_es": "Se analizaron 14 convocatorias: faltan los exámenes de junio de 2018 y de 2019. Los exámenes de junio de 2024 y 2025 tienen solo 5 preguntas, todas de análisis (parece la parte de segundo parcial). En 2020 había 10 preguntas para elegir 8; se han contado todas. El OCR de fórmulas era muy deficiente, por lo que varias preguntas se comprobaron abriendo el PDF original."
+}

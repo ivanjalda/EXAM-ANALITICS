@@ -1,0 +1,795 @@
+{
+ "id": "uned-m25-geografia",
+ "examen": "mayores-uned",
+ "institucion": "UNED",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años",
+ "prueba_en": "University access for over-25s",
+ "asignatura_es": "Geografía",
+ "asignatura_en": "Geography",
+ "fase": "especifica",
+ "convocatorias": [
+  "2018 Junio",
+  "2018 Septiembre",
+  "2019 Junio",
+  "2019 Septiembre",
+  "2020 Junio",
+  "2020 Septiembre",
+  "2021 Junio",
+  "2021 Septiembre",
+  "2022 Junio",
+  "2022 Septiembre",
+  "2023 Junio",
+  "2023 Septiembre",
+  "2024 Junio",
+  "2024 Septiembre",
+  "2025 Junio",
+  "2025 Septiembre"
+ ],
+ "estructura_es": "Desde 2021 el examen trae 5 preguntas cortas de 2 puntos cada una (media cara de folio por respuesta); quien ha hecho la PEC contesta solo 4 y la PEC completa la nota. En 2020 se ofrecieron 8 preguntas para elegir 4 o 5 y en 2019 se podía elegir entre desarrollar un tema con guion o responder 5 preguntas cortas. No se permite ningún material; los enunciados no indican la duración.",
+ "estructura_en": "Since 2021 the exam has 5 short questions worth 2 points each (about half a page per answer); students who did the coursework (PEC) answer only 4 and the PEC makes up the rest of the grade. In 2020 there were 8 questions to choose 4 or 5 from, and in 2019 students chose between one long essay with an outline or 5 short questions. No materials are allowed; the papers do not state the duration.",
+ "temas": [
+  {
+   "tema_es": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca",
+   "tema_en": "Rural spaces: farming systems, field patterns, rural settlement, livestock and fishing",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 81,
+   "preguntas": 15,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Defina ager y saltus.",
+    "Diferencias entre ganadería nómada y trashumancia."
+   ]
+  },
+  {
+   "tema_es": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides",
+   "tema_en": "Population: demographic transition, birth rate, fertility, mortality and population pyramids",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 75,
+   "preguntas": 14,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Describa las fases del modelo de transición demográfica.",
+    "Factores que explican la caída de la fecundidad."
+   ]
+  },
+  {
+   "tema_es": "Climas y biomas del mundo",
+   "tema_en": "World climates and biomes",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 69,
+   "preguntas": 12,
+   "ultima": "2025 Septiembre",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Diferencia esencial entre clima mediterráneo y subtropical húmedo.",
+    "Temperaturas, estación seca y latitud del clima tropical."
+   ]
+  },
+  {
+   "tema_es": "El espacio urbano: modelos de estructura y crecimiento de la ciudad",
+   "tema_en": "Urban space: models of city structure and growth",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 50,
+   "preguntas": 9,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Rasgos del modelo de crecimiento urbano metropolitano.",
+    "Explique el modelo multinuclear de estructura urbana."
+   ]
+  },
+  {
+   "tema_es": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas",
+   "tema_en": "Climatology: atmospheric dynamics, pressure, temperature and ocean currents",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
+   "preguntas": 9,
+   "ultima": "2025 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Qué le ocurre al aire que asciende por una ladera y cómo se llama el proceso.",
+    "Causas y tipos de corrientes oceánicas, con dos ejemplos."
+   ]
+  },
+  {
+   "tema_es": "Migraciones: tipos, etapas y consecuencias",
+   "tema_en": "Migration: types, stages and consequences",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
+   "preguntas": 7,
+   "ultima": "2024 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Los tipos de migración según su motivación.",
+    "Consecuencias de las migraciones en las zonas de salida."
+   ]
+  },
+  {
+   "tema_es": "Cartografía, SIG y representación gráfica",
+   "tema_en": "Cartography, GIS and graphic representation",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
+   "preguntas": 7,
+   "ultima": "2025 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Características de los formatos ráster y vectorial en los SIG.",
+    "Defina escala y curva de nivel."
+   ]
+  },
+  {
+   "tema_es": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar",
+   "tema_en": "Landforms and geomorphology: rocks, fluvial, karst and glacial landforms",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 38,
+   "preguntas": 7,
+   "ultima": "2025 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Formas características del relieve kárstico.",
+    "Diferencias entre morrenas laterales y frontales."
+   ]
+  },
+  {
+   "tema_es": "Industria: paisajes industriales, concentración empresarial e industrialización de Japón",
+   "tema_en": "Industry: industrial landscapes, business concentration and Japan's industrialisation",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 31,
+   "preguntas": 5,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Factores que explican la industrialización de Japón.",
+    "Diferencia entre un cártel y un trust."
+   ]
+  },
+  {
+   "tema_es": "La Tierra como planeta: movimientos y ecosfera",
+   "tema_en": "The Earth as a planet: movements and the ecosphere",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "preguntas": 3,
+   "ultima": "2022 Septiembre",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Por qué enero es el mes más frío del hemisferio norte si la Tierra está más cerca del Sol.",
+    "Defina ecosfera y sus subsistemas."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Migraciones: tipos, etapas y consecuencias"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Industria: paisajes industriales, concentración empresarial e industrialización de Japón"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Migraciones: tipos, etapas y consecuencias"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2018,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Cartografía, SIG y representación gráfica"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Migraciones: tipos, etapas y consecuencias"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Migraciones: tipos, etapas y consecuencias"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Cartografía, SIG y representación gráfica"
+  },
+  {
+   "anio": 2019,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Cartografía, SIG y representación gráfica"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Industria: paisajes industriales, concentración empresarial e industrialización de Japón"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 6,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 7,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2020,
+   "conv": "Junio",
+   "n": 8,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "La Tierra como planeta: movimientos y ecosfera"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Industria: paisajes industriales, concentración empresarial e industrialización de Japón"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 6,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 7,
+   "tema": "Cartografía, SIG y representación gráfica"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "n": 8,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Migraciones: tipos, etapas y consecuencias"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2021,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Cartografía, SIG y representación gráfica"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "La Tierra como planeta: movimientos y ecosfera"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "La Tierra como planeta: movimientos y ecosfera"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2022,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Industria: paisajes industriales, concentración empresarial e industrialización de Japón"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2023,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Migraciones: tipos, etapas y consecuencias"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "Migraciones: tipos, etapas y consecuencias"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2024,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Cartografía, SIG y representación gráfica"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Climas y biomas del mundo"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 4,
+   "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "n": 5,
+   "tema": "Industria: paisajes industriales, concentración empresarial e industrialización de Japón"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 1,
+   "tema": "Cartografía, SIG y representación gráfica"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 2,
+   "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 3,
+   "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 4,
+   "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre",
+   "n": 5,
+   "tema": "Climas y biomas del mundo"
+  }
+ ],
+ "claves_es": [
+  "Transición demográfica (la pregunta estrella): fase 1 pretransicional (natalidad y mortalidad altas, crecimiento lento), fase 2 (cae la mortalidad, crecimiento explosivo), fase 3 (cae la natalidad, se frena el crecimiento) y fase 4 (ambas bajas, crecimiento casi nulo).",
+  "Descenso de la fecundidad: incorporación de la mujer al trabajo y a la educación, urbanización, anticonceptivos, coste de criar hijos, retraso de la edad de matrimonio y secularización.",
+  "Pirámides de población: gráfico de barras horizontales por edad y sexo (hombres a la izquierda, mujeres a la derecha); tipos progresiva (pagoda), estancada (campana) y regresiva (bulbo o urna).",
+  "Definiciones demográficas: densidad = habitantes/km²; tasa de natalidad = nacidos por cada 1.000 habitantes al año; diferencias de mortalidad (infecciosas en países pobres, degenerativas en ricos).",
+  "Espacio agrario: ager (tierras de cultivo), saltus (pastos y monte) y silva (bosque); parcelario cerrado (bocage) y abierto (openfield); hábitat concentrado, disperso e intercalar.",
+  "Sistemas agrarios: agricultura intensiva frente a extensiva, de subsistencia frente a de mercado, rotación de cultivos (año y vez, trienal, Norfolk), nuevos métodos (hidroponía, invernaderos, agroindustria).",
+  "Ganadería nómada (desplazamiento continuo sin residencia fija) frente a trashumancia (desplazamiento estacional entre pastos de verano e invierno con residencia fija); pesca industrial (grandes buques congeladores, caladeros lejanos).",
+  "Climas que más caen: mediterráneo (veranos secos y calurosos, inviernos suaves, 400-800 mm, fachadas occidentales en latitudes 30-45°) frente a subtropical húmedo o chino (verano lluvioso, fachadas orientales).",
+  "Clima ecuatorial y tropical: ecuatorial con lluvias todo el año, más de 2.000 mm, unos 25-27 °C y amplitud térmica menor de 3 °C, cerca de 0-10° de latitud; tropical con estación seca en invierno.",
+  "Climas secos: desiertos por altas presiones subtropicales (Sáhara), por continentalidad (Gobi) y por corrientes frías costeras (Atacama, Namib); tundra, taiga y clima continental (gran amplitud térmica).",
+  "Dinámica atmosférica: el aire que asciende se enfría por expansión (enfriamiento adiabático, nubes y lluvia en barlovento); el que desciende se calienta y se seca (efecto Foehn en sotavento).",
+  "Presión: se mide con el barómetro, las isobaras unen puntos de igual presión, centros de acción anticiclón (altas) y borrasca (bajas); la ZCIT se forma por convergencia de los alisios en la zona ecuatorial.",
+  "Temperatura en altura: en la troposfera baja unos 6,5 °C por km (gradiente vertical); en la estratosfera sube por la absorción de radiación ultravioleta por el ozono.",
+  "Corrientes oceánicas: las mueven los vientos, la rotación terrestre (Coriolis) y la diferencia de densidad; corrientes frías en fachadas occidentales subtropicales por afloramiento (Canarias, Humboldt) y cálida del Golfo, que templa la costa europea.",
+  "Estaciones: dependen de la inclinación del eje terrestre (23,5°) y no de la distancia al Sol; por eso enero es frío en el hemisferio norte aunque la Tierra esté en el perihelio.",
+  "Relieve: modelado kárstico (lapiaz, dolinas, uvalas, poljés, simas, cuevas con estalactitas y estalagmitas), fluvial (meandros, terrazas, deltas, conos de deyección) y glaciar (circo, valle en U, morrenas laterales, frontales y de fondo).",
+  "Migraciones: clasificación por motivo (económicas, políticas, ambientales, otras), por destino y duración; tres grandes etapas desde el siglo XIX (masiva a América, posguerra hacia Europa, globalización actual hacia países ricos).",
+  "Ciudad: modelos de estructura urbana concéntrico (Burgess), sectorial (Hoyt) y multinuclear (Harris y Ullman); crecimiento metropolitano y policéntrico; vivienda obrera del XIX (ciudad jardín, ensanches).",
+  "Cartografía y SIG: escala numérica y gráfica, mapas a gran y pequeña escala, curvas de nivel e hipsometría; formato ráster (celdas o píxeles) frente a vectorial (puntos, líneas y polígonos).",
+  "Industria: cártel (acuerdo entre empresas independientes para fijar precios) frente a trust (fusión bajo una sola dirección); industrialización de Japón (era Meiji, Estado, zaibatsu, mano de obra, tecnología importada)."
+ ],
+ "claves_en": [
+  "Demographic transition (the star question): stage 1 pre-transition (high birth and death rates, slow growth), stage 2 (death rate falls, explosive growth), stage 3 (birth rate falls, growth slows) and stage 4 (both low, near-zero growth).",
+  "Falling fertility: women entering work and education, urbanisation, contraception, cost of raising children, later marriage and secularisation.",
+  "Population pyramids: horizontal bar chart by age and sex (men on the left, women on the right); expansive (pagoda), stationary (bell) and constrictive (urn) types.",
+  "Demographic definitions: density = inhabitants/km²; birth rate = births per 1,000 inhabitants per year; mortality differences (infectious diseases in poor countries, degenerative ones in rich countries).",
+  "Rural space: ager (cropland), saltus (pasture and scrub) and silva (forest); enclosed (bocage) and open (openfield) field patterns; concentrated, dispersed and intermediate settlement.",
+  "Farming systems: intensive versus extensive, subsistence versus market agriculture, crop rotation (two-field, three-field, Norfolk), new methods (hydroponics, greenhouses, agro-industry).",
+  "Nomadic herding (constant movement with no fixed home) versus transhumance (seasonal movement between summer and winter pastures with a fixed home); industrial fishing (large freezer vessels, distant fishing grounds).",
+  "Most frequent climates: Mediterranean (hot dry summers, mild winters, 400-800 mm, western coasts at 30-45° latitude) versus humid subtropical or 'Chinese' climate (rainy summer, eastern coasts).",
+  "Equatorial and tropical climates: equatorial with rain all year, over 2,000 mm, about 25-27 °C and annual range below 3 °C, near 0-10° latitude; tropical with a dry winter season.",
+  "Dry climates: deserts caused by subtropical high pressure (Sahara), continentality (Gobi) and cold coastal currents (Atacama, Namib); tundra, taiga and continental climate (large temperature range).",
+  "Atmospheric dynamics: rising air cools by expansion (adiabatic cooling, clouds and rain on the windward side); descending air warms and dries (Foehn effect on the lee side).",
+  "Pressure: measured with a barometer, isobars join points of equal pressure, centres of action are anticyclones (high) and depressions (low); the ITCZ forms where the trade winds converge near the equator.",
+  "Temperature with height: in the troposphere it falls about 6.5 °C per km (lapse rate); in the stratosphere it rises because ozone absorbs ultraviolet radiation.",
+  "Ocean currents: driven by winds, Earth's rotation (Coriolis) and density differences; cold currents on subtropical western coasts due to upwelling (Canary, Humboldt) and the warm Gulf Stream, which warms the European coast.",
+  "Seasons depend on the tilt of Earth's axis (23.5°), not on distance from the Sun; that is why January is cold in the northern hemisphere even though Earth is at perihelion.",
+  "Landforms: karst (lapiés, dolines, uvalas, poljes, sinkholes, caves with stalactites and stalagmites), fluvial (meanders, terraces, deltas, alluvial fans) and glacial (cirque, U-shaped valley, lateral, terminal and ground moraines).",
+  "Migration: classification by motive (economic, political, environmental, other), destination and duration; three major stages since the 19th century (mass emigration to the Americas, post-war flows to Europe, current globalisation towards rich countries).",
+  "Cities: urban structure models concentric (Burgess), sector (Hoyt) and multiple-nuclei (Harris and Ullman); metropolitan and polycentric growth; 19th-century workers' housing (garden city, urban extensions).",
+  "Cartography and GIS: numeric and graphic scale, large- and small-scale maps, contour lines and hypsometric tints; raster format (cells or pixels) versus vector format (points, lines and polygons).",
+  "Industry: cartel (agreement between independent firms to fix prices) versus trust (merger under single management); Japan's industrialisation (Meiji era, the state, zaibatsu, labour force, imported technology)."
+ ],
+ "trampas_es": [
+  "Contestar 5 preguntas habiendo hecho la PEC (o 4 sin haberla hecho): hay que marcar si se ha hecho la PEC y responder el número que corresponde.",
+  "Pasarse del espacio de media cara: el espacio está limitado y la respuesta debe ser concreta.",
+  "Responder solo sí o no en preguntas de razonamiento (como la de anticiclones en la cuenca del Congo): el enunciado exige justificar.",
+  "Confundir climas parecidos: mediterráneo frente a subtropical húmedo, tundra frente a polar, ecuatorial frente a tropical.",
+  "Explicar las estaciones por la distancia al Sol en lugar de por la inclinación del eje.",
+  "Confundir el aire que asciende (se enfría y llueve) con el que desciende (se calienta y se seca, efecto Foehn).",
+  "Dejar sin rellenar alguno de los datos pedidos en las preguntas de ficha climática (temperaturas, estación seca, precipitación, latitud).",
+  "Definir con vaguedad términos técnicos (ager, bocage, cártel, trust, ráster, isobara): el corrector busca la definición precisa."
+ ],
+ "tecnica_es": [
+  "Lee las 5 preguntas y descarta primero la que peor domines si has hecho la PEC.",
+  "Empieza cada respuesta con una definición precisa y después desarrolla causas, tipos o ejemplos.",
+  "Usa ejemplos concretos de lugares (Sáhara, Atacama, corriente del Golfo, Tokio) porque demuestran dominio.",
+  "En preguntas de ficha (clima tropical o mediterráneo) responde a cada apartado con un valor aproximado y una explicación breve.",
+  "Reparte el tiempo por igual entre las preguntas: todas valen 2 puntos.",
+  "Si una pregunta pide enumerar, haz una lista numerada con una línea de explicación por elemento."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-4",
+   "tarea": "Población: transición demográfica (las 4 fases), natalidad, fecundidad, mortalidad, esperanza de vida y pirámides."
+  },
+  {
+   "dias": "Días 5-8",
+   "tarea": "Espacios agrarios: ager, saltus y silva, parcelario, hábitat rural, sistemas de cultivo, ganadería y pesca."
+  },
+  {
+   "dias": "Días 9-12",
+   "tarea": "Climas y biomas: mediterráneo, subtropical húmedo, ecuatorial, tropical, secos, continental, tundra y taiga, con fichas de temperatura, lluvia y latitud."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Dinámica atmosférica: presión, anticiclones y borrascas, ZCIT, aire ascendente y descendente, capas de la atmósfera y corrientes oceánicas."
+  },
+  {
+   "dias": "Días 16-18",
+   "tarea": "Ciudad: modelos de estructura urbana (concéntrico, sectorial, multinuclear), crecimiento metropolitano y policéntrico, grandes aglomeraciones."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Relieve: rocas, modelado kárstico, fluvial y glaciar, dominios morfoclimáticos."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Migraciones (tipos, etapas, consecuencias), cartografía y SIG, industria (Japón, cártel y trust) y movimientos de la Tierra."
+  },
+  {
+   "dias": "Días 23-28",
+   "tarea": "Simulacros: dos exámenes oficiales por día respondiendo 4 o 5 preguntas en media cara cada una."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Repaso de definiciones y fichas climáticas; revisar las preguntas que se repiten casi iguales."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 3,
+ "nota_es": "Se han analizado las 16 convocatorias de 2018 a 2025. Junio 2018 y Junio 2019 eran exámenes parciales que solo cubrían la segunda parte de la asignatura, por lo que faltan en ellos los temas de geografía física. En 2019 la primera opción era un tema largo; se ha contado como una pregunta más junto a las cinco cortas."
+}
