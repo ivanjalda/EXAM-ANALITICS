@@ -1,4 +1,4 @@
-/* Exam Analytics · Smart Prep Hub — web estática (ES/EN) */
+/* Study Analytic · Smart Prep Hub — web estática (ES/EN) */
 (function () {
 "use strict";
 const $ = (s, el) => (el || document).querySelector(s);
@@ -21,7 +21,7 @@ const T = {
   hero_p:"MIR, PIR, EIR, oposiciones, USMLE, NCLEX, EPPP, idiomas y más: requisitos, fechas, temas más preguntados, carreras y cursos con certificado. Todo en un sitio, gratis.",
   buscar:"Busca un examen, carrera o curso: MIR, psicología, policía, TOEFL…",ir:"Buscar",
   k_ex:"exámenes oficiales",k_car:"carreras con ruta",k_cur:"cursos enlazados",k_free:"cursos gratis",
-  hoy:"Hoy en Exam Analytics",ex_dia:"Examen del día",cu_dia:"Curso del día",ca_dia:"Carrera del día",
+  hoy:"Hoy en Study Analytic",ex_dia:"Examen del día",cu_dia:"Curso del día",ca_dia:"Carrera del día",
   cats:"Categorías",cats_sub:"Todo separado por áreas. Elige la tuya.",pais_es:"España",pais_us:"EE. UU.",ambos:"Ambos",
   como:"Cómo funciona",como_sub:"Un motor que trabaja cada día para ti.",
   paso1:"<b>Elige tu objetivo</b>: examen, carrera o curso.",paso2:"<b>Mira lo que más se pregunta</b>: el motor ordena los temas por frecuencia real en convocatorias oficiales.",
@@ -48,7 +48,7 @@ const T = {
   pl_prem:"Premium",pl_prem_l:["Todo lo del plan Gratis","Avisos por Telegram: plazos, fechas y novedades","Resumen diario personalizado de tus exámenes","Plan de estudio por temas que más caen","Soporte prioritario"],
   pl_cen:"Academias y centros",pl_cen_l:["Presencia destacada en tu categoría","Enlace a tus cursos","Estadísticas de interés"],
   pl_btn_free:"Crear mi espacio gratis",pl_btn_prem:"Quiero Premium",pl_btn_cen:"Contactar",mes:"/mes",
-  prem_ok:"¡Ya eres Premium! Gracias por confiar en Exam Analytics. Los avisos por Telegram y tu resumen diario se activan en tu cuenta.",prem_m:"¡Gracias! Te avisamos en cuanto Premium esté disponible para tu cuenta.",prem_mail:"Escribir al equipo",
+  prem_ok:"¡Ya eres Premium! Gracias por confiar en Study Analytic. Los avisos por Telegram y tu resumen diario se activan en tu cuenta.",prem_m:"¡Gracias! Te avisamos en cuanto Premium esté disponible para tu cuenta.",prem_mail:"Escribir al equipo",
   es_t:"Mi espacio",es_new:"Crea tu perfil",es_new_p:"Tu espacio personal: favoritos, tus exámenes con fechas y notas, y tus apuntes.",
   nombre:"Nombre",email:"Correo",objetivo:"Objetivo principal",idioma:"Idioma",crear:"Crear mi espacio",
   t_resumen:"Resumen",t_favs:"Favoritos",t_mis:"Mis exámenes",t_notas:"Mis notas",t_ajustes:"Ajustes",t_panel:"Panel de control",
@@ -60,7 +60,7 @@ const T = {
   pan_t:"Panel de control del propietario",pan_sub:"Estado de los motores automáticos, contenido y publicaciones. Se actualiza solo cada día.",
   motores:"Motores",activos:"activos",contenido:"Contenido",avisos:"Avisos del revisor",sin_avisos:"Todo correcto. Sin avisos.",
   pubs:"Últimas publicaciones automáticas",redes_t:"Canales",conectado:"Conectado",pendiente:"Pendiente de conectar",act:"Actualizado",
-  bot_hola:"¡Hola! Soy el asistente de Exam Analytics. Pregúntame por un examen (MIR, PIR, policía, USMLE…), una carrera (psicología, psiquiatría…) o cursos gratis para tu currículum.",
+  bot_hola:"¡Hola! Soy el asistente de Study Analytic. Pregúntame por un examen (MIR, PIR, policía, USMLE…), una carrera (psicología, psiquiatría…) o cursos gratis para tu currículum.",
   bot_nada:"No he encontrado eso exactamente. Prueba con el nombre del examen, la carrera o el tema (por ejemplo: «PIR», «enfermería EE. UU.», «cursos gratis de psicología»).",
   bot_plan:"Tienes el plan Gratis con todo el catálogo, y Premium con avisos por Telegram y resumen diario personalizado.",
   bot_mis:"En Mi espacio puedes añadir tus exámenes con fecha, estado y nota, guardar favoritos y escribir apuntes.",
@@ -73,7 +73,7 @@ const T = {
   hero_p:"MIR, PIR, USMLE, NCLEX, EPPP, civil service, languages and more: requirements, dates, most-asked topics, careers and certified courses. All in one place, free.",
   buscar:"Search an exam, career or course: USMLE, psychology, nursing, TOEFL…",ir:"Search",
   k_ex:"official exams",k_car:"career paths",k_cur:"linked courses",k_free:"free courses",
-  hoy:"Today on Exam Analytics",ex_dia:"Exam of the day",cu_dia:"Course of the day",ca_dia:"Career of the day",
+  hoy:"Today on Study Analytic",ex_dia:"Exam of the day",cu_dia:"Course of the day",ca_dia:"Career of the day",
   cats:"Categories",cats_sub:"Everything sorted by area. Pick yours.",pais_es:"Spain",pais_us:"USA",ambos:"Both",
   como:"How it works",como_sub:"An engine working for you every day.",
   paso1:"<b>Pick your goal</b>: exam, career or course.",paso2:"<b>See what is asked most</b>: the engine ranks topics by real frequency in official papers.",
@@ -100,7 +100,7 @@ const T = {
   pl_prem:"Premium",pl_prem_l:["Everything in Free","Telegram alerts: deadlines, dates and news","Personal daily brief of your exams","Study plan by most-asked topics","Priority support"],
   pl_cen:"Academies & schools",pl_cen_l:["Featured listing in your category","Link to your courses","Interest statistics"],
   pl_btn_free:"Create my free space",pl_btn_prem:"I want Premium",pl_btn_cen:"Contact us",mes:"/month",
-  prem_ok:"You are Premium now! Thank you for trusting Exam Analytics. Telegram alerts and your daily brief are enabled for your account.",prem_m:"Thank you! We will let you know as soon as Premium is available for your account.",prem_mail:"Email the team",
+  prem_ok:"You are Premium now! Thank you for trusting Study Analytic. Telegram alerts and your daily brief are enabled for your account.",prem_m:"Thank you! We will let you know as soon as Premium is available for your account.",prem_mail:"Email the team",
   es_t:"My space",es_new:"Create your profile",es_new_p:"Your personal space: favourites, your exams with dates and scores, and your notes.",
   nombre:"Name",email:"Email",objetivo:"Main goal",idioma:"Language",crear:"Create my space",
   t_resumen:"Overview",t_favs:"Favourites",t_mis:"My exams",t_notas:"My notes",t_ajustes:"Settings",t_panel:"Control panel",
@@ -112,7 +112,7 @@ const T = {
   pan_t:"Owner control panel",pan_sub:"Status of the automatic engines, content and posts. Updates itself every day.",
   motores:"Engines",activos:"active",contenido:"Content",avisos:"Checker warnings",sin_avisos:"All good. No warnings.",
   pubs:"Latest automatic posts",redes_t:"Channels",conectado:"Connected",pendiente:"Ready to connect",act:"Updated",
-  bot_hola:"Hi! I'm the Exam Analytics assistant. Ask me about an exam (USMLE, NCLEX, MIR…), a career (psychology, psychiatry…) or free courses for your CV.",
+  bot_hola:"Hi! I'm the Study Analytic assistant. Ask me about an exam (USMLE, NCLEX, MIR…), a career (psychology, psychiatry…) or free courses for your CV.",
   bot_nada:"I couldn't find exactly that. Try the exam name, career or topic (e.g. «EPPP», «nursing Spain», «free psychology courses»).",
   bot_plan:"The Free plan includes the whole catalog; Premium adds Telegram alerts and a personal daily brief.",
   bot_mis:"In My space you can add your exams with date, status and score, save favourites and write notes.",
@@ -456,7 +456,7 @@ function render() {
   const fn = V[ruta];
   $("#app").innerHTML = ruta === "examen" ? V.examen(h[1]) : ruta === "panel" ? (P.isOwner() ? `<section class="panel"><h1 style="margin-top:0">👑 ${t("pan_t")}</h1>${panelHTML()}</section>` : V["mi-espacio"]()) : fn ? fn() : V.nf();
   const titulo = { inicio: "", examen: (exById(h[1]) ? exName(exById(h[1])) : "") }[ruta];
-  document.title = (titulo !== undefined && titulo !== "" ? titulo : ruta !== "inicio" ? t("m_" + ruta) : "") + (ruta !== "inicio" ? " · " : "") + "Exam Analytics" + (ruta === "inicio" ? (en() ? " · Official exams, careers & courses" : " · Exámenes oficiales, carreras y cursos") : "");
+  document.title = (titulo !== undefined && titulo !== "" ? titulo : ruta !== "inicio" ? t("m_" + ruta) : "") + (ruta !== "inicio" ? " · " : "") + "Study Analytic" + (ruta === "inicio" ? (en() ? " · Official exams, careers & courses" : " · Exámenes oficiales, carreras y cursos") : "");
   bind();
 }
 function goFiltros() {
@@ -490,7 +490,7 @@ function bind() {
   document.querySelectorAll("[data-premium]").forEach(b => b.onclick = () => {
     P.update(p => p.premium_interes = new Date().toISOString());
     const p = P.cur();
-    $("#modal-c").innerHTML = `<h2 style="margin-top:0">⭐ ${t("pl_prem")}</h2><p>${t("prem_m")}</p><p><a class="btn gold" href="mailto:${esc(D.config.correo)}?subject=${encodeURIComponent("Exam Analytics Premium")}&body=${encodeURIComponent((p ? p.nombre + " · " + p.email : ""))}">${t("prem_mail")}</a> <button class="btn" id="modal-x">OK</button></p>`;
+    $("#modal-c").innerHTML = `<h2 style="margin-top:0">⭐ ${t("pl_prem")}</h2><p>${t("prem_m")}</p><p><a class="btn gold" href="mailto:${esc(D.config.correo)}?subject=${encodeURIComponent("Study Analytic Premium")}&body=${encodeURIComponent((p ? p.nombre + " · " + p.email : ""))}">${t("prem_mail")}</a> <button class="btn" id="modal-x">OK</button></p>`;
     $("#modal").classList.add("open"); $("#modal-x").onclick = () => $("#modal").classList.remove("open");
   });
 }
