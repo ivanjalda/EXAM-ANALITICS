@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-11-29",
- "calidad_media": 54.1,
+ "calidad_media": 42.7,
  "fichas": [
   {
    "id": "aptis",
@@ -10,6 +10,346 @@
   {
    "id": "ged",
    "nombre": "GED – Título de secundaria",
+   "nota": 35
+  },
+  {
+   "id": "mossos-esquadra",
+   "nombre": "Mossos d'Esquadra (escala básica)",
+   "nota": 35
+  },
+  {
+   "id": "ertzaintza",
+   "nombre": "Ertzaintza (agente escala básica)",
+   "nota": 35
+  },
+  {
+   "id": "policia-local",
+   "nombre": "Policía Local",
+   "nota": 35
+  },
+  {
+   "id": "bomberos",
+   "nombre": "Bombero/a",
+   "nota": 35
+  },
+  {
+   "id": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "nota": 35
+  },
+  {
+   "id": "gestion-age",
+   "nombre": "Cuerpo de Gestión de la Administración Civil del Estado",
+   "nota": 35
+  },
+  {
+   "id": "carrera-judicial-fiscal",
+   "nombre": "Carrera Judicial y Fiscal (jueces y fiscales)",
+   "nota": 35
+  },
+  {
+   "id": "notarias",
+   "nombre": "Oposiciones a Notarías",
+   "nota": 35
+  },
+  {
+   "id": "registros",
+   "nombre": "Oposiciones a Registros (Registradores de la Propiedad, Mercantiles y de Bienes Muebles)",
+   "nota": 35
+  },
+  {
+   "id": "profesores-secundaria",
+   "nombre": "Profesores de Enseñanza Secundaria",
+   "nota": 35
+  },
+  {
+   "id": "ope-sanidad",
+   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
+   "nota": 35
+  },
+  {
+   "id": "acceso-grado-medio",
+   "nombre": "Prueba de acceso a ciclos formativos de Grado Medio",
+   "nota": 35
+  },
+  {
+   "id": "acceso-grado-superior",
+   "nombre": "Prueba de acceso a ciclos formativos de Grado Superior",
+   "nota": 35
+  },
+  {
+   "id": "pruebas-libres-eso",
+   "nombre": "Pruebas libres para el título de Graduado en ESO (mayores de 18)",
+   "nota": 35
+  },
+  {
+   "id": "pruebas-libres-bachillerato",
+   "nombre": "Pruebas libres para el título de Bachiller (mayores de 20)",
+   "nota": 35
+  },
+  {
+   "id": "mayores-40",
+   "nombre": "Acceso a la universidad para mayores de 40 años (experiencia profesional)",
+   "nota": 35
+  },
+  {
+   "id": "mayores-45",
+   "nombre": "Prueba de acceso a la universidad para mayores de 45 años",
+   "nota": 35
+  },
+  {
+   "id": "homologacion-no-universitaria",
+   "nombre": "Homologación y convalidación de títulos extranjeros no universitarios",
+   "nota": 35
+  },
+  {
+   "id": "certacles",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "nota": 35
+  },
+  {
+   "id": "trinity-ise",
+   "nombre": "Trinity ISE (Integrated Skills in English)",
+   "nota": 35
+  },
+  {
+   "id": "oxford-test",
+   "nombre": "Oxford Test of English",
+   "nota": 35
+  },
+  {
+   "id": "goethe",
+   "nombre": "Goethe-Zertifikat (alemán)",
+   "nota": 35
+  },
+  {
+   "id": "delf-dalf",
+   "nombre": "DELF / DALF (francés)",
+   "nota": 35
+  },
+  {
+   "id": "celi",
+   "nombre": "CELI (italiano)",
+   "nota": 35
+  },
+  {
+   "id": "cils",
+   "nombre": "CILS (italiano)",
+   "nota": 35
+  },
+  {
+   "id": "siele",
+   "nombre": "SIELE (español)",
+   "nota": 35
+  },
+  {
+   "id": "hsk",
+   "nombre": "HSK (chino)",
+   "nota": 35
+  },
+  {
+   "id": "permiso-a",
+   "nombre": "Permiso de conducir A (A1, A2 y A)",
+   "nota": 35
+  },
+  {
+   "id": "permiso-c",
+   "nombre": "Permiso de conducir C (camión)",
+   "nota": 35
+  },
+  {
+   "id": "cap-conductores",
+   "nombre": "CAP - Certificado de Aptitud Profesional para conductores profesionales",
+   "nota": 35
+  },
+  {
+   "id": "per-nautica",
+   "nombre": "Patrón de Embarcaciones de Recreo (PER)",
+   "nota": 35
+  },
+  {
+   "id": "gestor-administrativo",
+   "nombre": "Prueba de aptitud para Gestor Administrativo",
+   "nota": 35
+  },
+  {
+   "id": "ccse",
+   "nombre": "Prueba CCSE de nacionalidad (y DELE A2 del Instituto Cervantes)",
+   "nota": 35
+  },
+  {
+   "id": "psat-nmsqt",
+   "nombre": "PSAT/NMSQT",
+   "nota": 35
+  },
+  {
+   "id": "ap-exams",
+   "nombre": "Exámenes AP (Advanced Placement)",
+   "nota": 35
+  },
+  {
+   "id": "clep",
+   "nombre": "CLEP (créditos universitarios por examen)",
+   "nota": 35
+  },
+  {
+   "id": "hiset",
+   "nombre": "HiSET (equivalencia de secundaria)",
+   "nota": 35
+  },
+  {
+   "id": "ati-teas",
+   "nombre": "ATI TEAS (acceso a escuelas de enfermería)",
+   "nota": 35
+  },
+  {
+   "id": "dat",
+   "nombre": "DAT (acceso a Odontología)",
+   "nota": 35
+  },
+  {
+   "id": "gre-subject",
+   "nombre": "GRE Subject Tests (Matemáticas, Física, Psicología)",
+   "nota": 35
+  },
+  {
+   "id": "duolingo-english-test",
+   "nombre": "Duolingo English Test",
+   "nota": 35
+  },
+  {
+   "id": "inbde",
+   "nombre": "INBDE (licencia de Odontología)",
+   "nota": 35
+  },
+  {
+   "id": "navle",
+   "nombre": "NAVLE (licencia de Veterinaria)",
+   "nota": 35
+  },
+  {
+   "id": "npte",
+   "nombre": "NPTE (licencia de Fisioterapia)",
+   "nota": 35
+  },
+  {
+   "id": "nbcot",
+   "nombre": "Examen NBCOT (Terapia Ocupacional, OTR/COTA)",
+   "nota": 35
+  },
+  {
+   "id": "aswb",
+   "nombre": "Examen ASWB (licencia de Trabajo Social)",
+   "nota": 35
+  },
+  {
+   "id": "cdr-rd",
+   "nombre": "Examen de Dietista Registrado (RD/RDN)",
+   "nota": 35
+  },
+  {
+   "id": "nremt",
+   "nombre": "NREMT (certificación de EMT y paramédico)",
+   "nota": 35
+  },
+  {
+   "id": "ptce",
+   "nombre": "PTCE (técnico de farmacia)",
+   "nota": 35
+  },
+  {
+   "id": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "nota": 35
+  },
+  {
+   "id": "ncmhce",
+   "nombre": "NCMHCE (licencia de consejero clínico en salud mental)",
+   "nota": 35
+  },
+  {
+   "id": "bcba",
+   "nombre": "Examen BCBA (analista de conducta certificado)",
+   "nota": 35
+  },
+  {
+   "id": "ncarb-are",
+   "nombre": "ARE (licencia de Arquitectura)",
+   "nota": 35
+  },
+  {
+   "id": "cfa",
+   "nombre": "CFA (analista financiero)",
+   "nota": 35
+  },
+  {
+   "id": "pmp",
+   "nombre": "PMP (dirección de proyectos)",
+   "nota": 35
+  },
+  {
+   "id": "cma",
+   "nombre": "CMA (contable de gestión certificado)",
+   "nota": 35
+  },
+  {
+   "id": "sie",
+   "nombre": "SIE (fundamentos de la industria de valores)",
+   "nota": 35
+  },
+  {
+   "id": "series-63",
+   "nombre": "Series 63 (agente de valores estatal)",
+   "nota": 35
+  },
+  {
+   "id": "series-65",
+   "nombre": "Series 65 (asesor de inversiones)",
+   "nota": 35
+  },
+  {
+   "id": "series-66",
+   "nombre": "Series 66 (agente y asesor combinado)",
+   "nota": 35
+  },
+  {
+   "id": "real-estate-license",
+   "nombre": "Examen de licencia inmobiliaria (por estado)",
+   "nota": 35
+  },
+  {
+   "id": "cdl",
+   "nombre": "Licencia de conducir comercial (CDL)",
+   "nota": 35
+  },
+  {
+   "id": "faa-private-pilot",
+   "nombre": "Examen teórico de piloto privado (FAA)",
+   "nota": 35
+  },
+  {
+   "id": "patent-bar",
+   "nombre": "Examen de registro de patentes (Patent Bar)",
+   "nota": 35
+  },
+  {
+   "id": "mpre",
+   "nombre": "MPRE (ética profesional para abogados)",
+   "nota": 35
+  },
+  {
+   "id": "usps-vea",
+   "nombre": "Examen de acceso a Correos de EE. UU. (USPS)",
+   "nota": 35
+  },
+  {
+   "id": "asvab",
+   "nombre": "ASVAB (acceso a las Fuerzas Armadas)",
+   "nota": 35
+  },
+  {
+   "id": "fsot",
+   "nombre": "Examen de Funcionario del Servicio Exterior (FSOT)",
    "nota": 35
   },
   {
@@ -221,158 +561,168 @@
    "id": "series7",
    "nombre": "FINRA Series 7",
    "nota": 55
+  },
+  {
+   "id": "tecnico-hacienda",
+   "nombre": "Cuerpo Técnico de Hacienda",
+   "nota": 55
+  },
+  {
+   "id": "inspector-hacienda",
+   "nombre": "Cuerpo Superior de Inspectores de Hacienda del Estado",
+   "nota": 55
   }
  ],
  "tareas": [
   {
-   "examen": "aptis",
-   "nombre": "Aptis – British Council",
+   "examen": "mossos-esquadra",
+   "nombre": "Mossos d'Esquadra (escala básica)",
    "tarea": "revisar enlace oficial",
-   "prioridad": 260
+   "prioridad": 325
   },
   {
-   "examen": "aptis",
-   "nombre": "Aptis – British Council",
+   "examen": "mossos-esquadra",
+   "nombre": "Mossos d'Esquadra (escala básica)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
+   "prioridad": 325
   },
   {
-   "examen": "aptis",
-   "nombre": "Aptis – British Council",
+   "examen": "mossos-esquadra",
+   "nombre": "Mossos d'Esquadra (escala básica)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
+   "prioridad": 325
   },
   {
-   "examen": "ged",
-   "nombre": "GED – Título de secundaria",
+   "examen": "ertzaintza",
+   "nombre": "Ertzaintza (agente escala básica)",
    "tarea": "revisar enlace oficial",
-   "prioridad": 260
+   "prioridad": 325
   },
   {
-   "examen": "ged",
-   "nombre": "GED – Título de secundaria",
+   "examen": "ertzaintza",
+   "nombre": "Ertzaintza (agente escala básica)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
+   "prioridad": 325
   },
   {
-   "examen": "ged",
-   "nombre": "GED – Título de secundaria",
+   "examen": "ertzaintza",
+   "nombre": "Ertzaintza (agente escala básica)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
+   "prioridad": 325
   },
   {
-   "examen": "mir",
-   "nombre": "MIR – Médico Interno Residente",
+   "examen": "policia-local",
+   "nombre": "Policía Local",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 325
+  },
+  {
+   "examen": "policia-local",
+   "nombre": "Policía Local",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "mir",
-   "nombre": "MIR – Médico Interno Residente",
+   "examen": "policia-local",
+   "nombre": "Policía Local",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "pir",
-   "nombre": "PIR – Psicólogo Interno Residente",
+   "examen": "bomberos",
+   "nombre": "Bombero/a",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 325
+  },
+  {
+   "examen": "bomberos",
+   "nombre": "Bombero/a",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "pir",
-   "nombre": "PIR – Psicólogo Interno Residente",
+   "examen": "bomberos",
+   "nombre": "Bombero/a",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "eir",
-   "nombre": "EIR – Enfermero Interno Residente",
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 325
+  },
+  {
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "eir",
-   "nombre": "EIR – Enfermero Interno Residente",
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "fir",
-   "nombre": "FIR – Farmacéutico Interno Residente",
+   "examen": "gestion-age",
+   "nombre": "Cuerpo de Gestión de la Administración Civil del Estado",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 325
+  },
+  {
+   "examen": "gestion-age",
+   "nombre": "Cuerpo de Gestión de la Administración Civil del Estado",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "fir",
-   "nombre": "FIR – Farmacéutico Interno Residente",
+   "examen": "gestion-age",
+   "nombre": "Cuerpo de Gestión de la Administración Civil del Estado",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "bir-qir",
-   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "examen": "carrera-judicial-fiscal",
+   "nombre": "Carrera Judicial y Fiscal (jueces y fiscales)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 325
+  },
+  {
+   "examen": "carrera-judicial-fiscal",
+   "nombre": "Carrera Judicial y Fiscal (jueces y fiscales)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "bir-qir",
-   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "examen": "carrera-judicial-fiscal",
+   "nombre": "Carrera Judicial y Fiscal (jueces y fiscales)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
+   "examen": "notarias",
+   "nombre": "Oposiciones a Notarías",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 325
+  },
+  {
+   "examen": "notarias",
+   "nombre": "Oposiciones a Notarías",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
+   "examen": "notarias",
+   "nombre": "Oposiciones a Notarías",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
-   "examen": "guardia-civil",
-   "nombre": "Guardia Civil – Cabos y Guardias",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "guardia-civil",
-   "nombre": "Guardia Civil – Cabos y Guardias",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "auxiliar-estado",
-   "nombre": "Auxiliar Administrativo del Estado",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "auxiliar-estado",
-   "nombre": "Auxiliar Administrativo del Estado",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "administrativo-estado",
-   "nombre": "Administrativo del Estado",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "administrativo-estado",
-   "nombre": "Administrativo del Estado",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "justicia",
-   "nombre": "Justicia – Auxilio, Tramitación y Gestión Procesal",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "examen": "registros",
+   "nombre": "Oposiciones a Registros (Registradores de la Propiedad, Mercantiles y de Bienes Muebles)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 325
   }
  ]
 }
