@@ -1,0 +1,40 @@
+name: Mantenimiento y mejora diaria
+
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+  pages: write
+
+concurrency:
+  group: motor-diario
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Motor de mejora diaria (paginas para Google, guia del dia, calidad)
+        run: python3 -u scripts/mejora.py
+
+      - name: Motor de mantenimiento (revisa y repara solo)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -u scripts/mantenimiento.py
+
+      - name: Guardar resultados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Mantenimiento y mejora $(date -u +'%F %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 10; done
