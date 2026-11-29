@@ -239,6 +239,9 @@ def feed(hist):
         if k:
             items.append(item_rss("Cómo llegar a ser: %s" % k["es"], k["ruta_es"],
                                   WEB + "#/carreras", WEB + "img/pin-carreras.png", h["fecha"], "ca-%s" % h["fecha"]))
+    for g in leer("guias.json", [])[:15]:
+        items.append(item_rss(g["titulo"], g["resumen"], WEB + g["url"], WEB + "img/pin-%s.png" % g.get("pin", "cursos"),
+                              g["fecha"], "gu-%s" % g["id"]))
     rss = ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Exam Analytics</title>"
            "<link>%s</link><description>Exámenes oficiales de España y EE. UU., carreras y cursos para llenar tu currículum.</description>"
            "<language>es</language>%s</channel></rss>\n") % (html.escape(WEB), "".join(items))
@@ -246,7 +249,7 @@ def feed(hist):
 
 
 # ------------------------------------------------------------------ 6. Google y Bing
-PAGINAS = ["", "legal.html"]
+PAGINAS = ["", "legal.html"] + [x for x in leer("paginas.json", []) if isinstance(x, str)]
 
 
 def sitemap():
@@ -331,6 +334,11 @@ def main():
               "contenido": {"examenes": len(ex), "carreras": len(CAT.get("carreras", [])), "cursos": len(CAT.get("cursos", [])),
                             "cursos_gratis": sum(1 for c in CAT.get("cursos", []) if c["gratis"] == "si"),
                             "categorias": len(CAT.get("categorias", []))}}
+    previo = leer("status.json", {})
+    otros = [m for m in previo.get("motores", []) if m.get("es") in ("Motor de mejora diaria", "Motor de mantenimiento")]
+    for m in otros:
+        m["id"] = len(status["motores"]) + 1
+        status["motores"].append(m)
     guardar("status.json", status)
     print("Motor terminado: %d motores, %d avisos" % (len(motores), len(avisos)))
     for m in motores:
