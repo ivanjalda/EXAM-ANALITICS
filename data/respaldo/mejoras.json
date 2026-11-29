@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-11-29",
- "calidad_media": 55.3,
+ "calidad_media": 48.1,
  "fichas": [
   {
    "id": "aptis",
@@ -18,58 +18,368 @@
    "nota": 35
   },
   {
+   "id": "pau-andalucia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Andalucía)",
+   "nota": 35
+  },
+  {
+   "id": "pau-aragon",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
+   "nota": 35
+  },
+  {
+   "id": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
+   "nota": 35
+  },
+  {
+   "id": "pau-baleares",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Illes Balears)",
+   "nota": 35
+  },
+  {
+   "id": "pau-canarias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Canarias)",
+   "nota": 35
+  },
+  {
+   "id": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "nota": 35
+  },
+  {
+   "id": "pau-castilla-la-mancha",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla-La Mancha)",
+   "nota": 35
+  },
+  {
+   "id": "pau-comunitat-valenciana",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)",
+   "nota": 35
+  },
+  {
+   "id": "pau-extremadura",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Extremadura)",
+   "nota": 35
+  },
+  {
+   "id": "pau-galicia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Galicia)",
+   "nota": 35
+  },
+  {
+   "id": "pau-madrid",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid)",
+   "nota": 35
+  },
+  {
+   "id": "pau-murcia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Región de Murcia)",
+   "nota": 35
+  },
+  {
+   "id": "pau-navarra",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad Foral de Navarra)",
+   "nota": 35
+  },
+  {
+   "id": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "nota": 35
+  },
+  {
+   "id": "pau-la-rioja",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (La Rioja)",
+   "nota": 35
+  },
+  {
+   "id": "pau-ceuta-melilla",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Ceuta y Melilla)",
+   "nota": 35
+  },
+  {
+   "id": "mayores-uned",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UNED",
+   "nota": 35
+  },
+  {
+   "id": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "nota": 35
+  },
+  {
+   "id": "mayores-unir",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UNIR",
+   "nota": 35
+  },
+  {
+   "id": "mayores-uoc",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UOC",
+   "nota": 35
+  },
+  {
+   "id": "mayores-viu",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – VIU",
+   "nota": 35
+  },
+  {
+   "id": "mayores-universidad-europea",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad Europea",
+   "nota": 35
+  },
+  {
+   "id": "mayores-ucm",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad Complutense de Madrid",
+   "nota": 35
+  },
+  {
+   "id": "mayores-ub",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
+   "nota": 35
+  },
+  {
+   "id": "mayores-us",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad de Sevilla",
+   "nota": 35
+  },
+  {
+   "id": "admision-uned",
+   "nombre": "Admisión y preinscripción en grados – UNED",
+   "nota": 35
+  },
+  {
+   "id": "admision-udima",
+   "nombre": "Admisión y preinscripción en grados – UDIMA",
+   "nota": 35
+  },
+  {
+   "id": "admision-unir",
+   "nombre": "Admisión y preinscripción en grados – UNIR",
+   "nota": 35
+  },
+  {
+   "id": "admision-uoc",
+   "nombre": "Admisión y preinscripción en grados – UOC",
+   "nota": 35
+  },
+  {
+   "id": "admision-viu",
+   "nombre": "Admisión y preinscripción en grados – VIU",
+   "nota": 35
+  },
+  {
+   "id": "admision-unie",
+   "nombre": "Admisión y preinscripción en grados – UNIE Universidad",
+   "nota": 35
+  },
+  {
+   "id": "admision-universidad-europea-online",
+   "nombre": "Admisión y preinscripción en grados – Universidad Europea (online)",
+   "nota": 35
+  },
+  {
+   "id": "fp-acceso-madrid",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Comunidad de Madrid",
+   "nota": 35
+  },
+  {
+   "id": "fp-acceso-andalucia",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Andalucía",
+   "nota": 35
+  },
+  {
+   "id": "fp-acceso-cataluna",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Cataluña",
+   "nota": 35
+  },
+  {
+   "id": "fp-acceso-comunitat-valenciana",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Comunitat Valenciana",
+   "nota": 35
+  },
+  {
+   "id": "fp-acceso-castilla-y-leon",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Castilla y León",
+   "nota": 35
+  },
+  {
+   "id": "fp-acceso-galicia",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Galicia",
+   "nota": 35
+  },
+  {
+   "id": "fp-acceso-pais-vasco",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – País Vasco",
+   "nota": 35
+  },
+  {
+   "id": "us-common-app",
+   "nombre": "Common App – solicitud única para universidades de EE. UU.",
+   "nota": 35
+  },
+  {
+   "id": "us-fafsa",
+   "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
+   "nota": 35
+  },
+  {
+   "id": "us-university-of-california",
+   "nombre": "Admisión en la University of California (UC)",
+   "nota": 35
+  },
+  {
+   "id": "us-cal-state-apply",
+   "nombre": "Cal State Apply – Admisión en la California State University (CSU)",
+   "nota": 35
+  },
+  {
+   "id": "us-suny",
+   "nombre": "Solicitud SUNY – Universidad Estatal de Nueva York",
+   "nota": 35
+  },
+  {
+   "id": "us-cuny",
+   "nombre": "Solicitud CUNY – Universidad de la Ciudad de Nueva York",
+   "nota": 35
+  },
+  {
+   "id": "us-applytexas",
+   "nombre": "ApplyTexas – Solicitud para universidades públicas de Texas (incluye UT Austin)",
+   "nota": 35
+  },
+  {
+   "id": "us-florida-sus",
+   "nombre": "Admisión en el sistema de universidades estatales de Florida",
+   "nota": 35
+  },
+  {
+   "id": "us-educationusa",
+   "nombre": "EducationUSA – Guía oficial para estudiar en EE. UU. (estudiantes internacionales)",
+   "nota": 35
+  },
+  {
+   "id": "us-naturalization-test",
+   "nombre": "Examen de naturalización: cívica e inglés",
+   "nota": 35
+  },
+  {
+   "id": "life-in-the-uk-test",
+   "nombre": "Life in the UK Test (examen de ciudadanía británica)",
+   "nota": 35
+  },
+  {
+   "id": "uk-english-b1-ciudadania",
+   "nombre": "Requisito de inglés B1 para la ciudadanía británica",
+   "nota": 35
+  },
+  {
+   "id": "canada-citizenship-test",
+   "nombre": "Examen de ciudadanía canadiense",
+   "nota": 35
+  },
+  {
+   "id": "australia-citizenship-test",
+   "nombre": "Examen de ciudadanía australiana",
+   "nota": 35
+  },
+  {
+   "id": "einbuergerungstest",
+   "nombre": "Examen de naturalización alemán (Einbürgerungstest)",
+   "nota": 35
+  },
+  {
+   "id": "staatsbuergerschaftspruefung",
+   "nombre": "Examen de ciudadanía austriaca (Staatsbürgerschaftsprüfung)",
+   "nota": 35
+  },
+  {
+   "id": "suiza-naturalizacion",
+   "nombre": "Naturalización suiza: pruebas de idioma y conocimientos (cantonales)",
+   "nota": 35
+  },
+  {
+   "id": "examen-civique-naturalisation",
+   "nombre": "Examen cívico para la naturalización francesa",
+   "nota": 35
+  },
+  {
+   "id": "italia-b1-cittadinanza",
+   "nombre": "Certificado de italiano B1 para la ciudadanía",
+   "nota": 35
+  },
+  {
+   "id": "portugal-ciple-nacionalidade",
+   "nombre": "Prueba de portugués para la nacionalidad (CIPLE y otros CAPLE)",
+   "nota": 35
+  },
+  {
+   "id": "nl-inburgeringsexamen-naturalisatie",
+   "nombre": "Examen de integración para la naturalización neerlandesa",
+   "nota": 35
+  },
+  {
+   "id": "indfodsretsproven",
+   "nombre": "Examen de ciudadanía danesa (Indfødsretsprøven)",
+   "nota": 35
+  },
+  {
+   "id": "statsborgerproven",
+   "nombre": "Examen de ciudadanía noruega (Statsborgerprøven)",
+   "nota": 35
+  },
+  {
+   "id": "se-medborgarskapsprov",
+   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
+   "nota": 35
+  },
+  {
+   "id": "mx-examen-naturalizacion",
+   "nombre": "Examen de historia y cultura de México para la naturalización",
+   "nota": 35
+  },
+  {
+   "id": "co-examen-conocimientos-nacionalidad",
+   "nombre": "Exámenes de conocimiento para la nacionalidad colombiana por adopción",
+   "nota": 35
+  },
+  {
+   "id": "br-celpe-bras-naturalizacao",
+   "nombre": "Celpe-Bras para la naturalización brasileña",
+   "nota": 35
+  },
+  {
+   "id": "ee-kodakondsuse-eksam",
+   "nombre": "Exámenes de ciudadanía estonia (estonio B1 y Constitución)",
+   "nota": 35
+  },
+  {
+   "id": "lv-naturalizacija",
+   "nombre": "Pruebas de naturalización de Letonia",
+   "nota": 35
+  },
+  {
+   "id": "gr-pegp",
+   "nombre": "Certificado de conocimientos para la naturalización griega (ΠΕΓΠ)",
+   "nota": 35
+  },
+  {
+   "id": "lu-sproochentest",
+   "nombre": "Sproochentest (prueba de luxemburgués para la nacionalidad)",
+   "nota": 35
+  },
+  {
+   "id": "lu-vivre-ensemble",
+   "nombre": "Curso o examen 'Vivre ensemble au Grand-Duché de Luxembourg'",
+   "nota": 35
+  },
+  {
+   "id": "cz-zkouska-obcanstvi",
+   "nombre": "Exámenes para la ciudadanía checa (checo B1 y realidades checas)",
+   "nota": 35
+  },
+  {
    "id": "policia-nacional",
    "nombre": "Policía Nacional – Escala Básica",
-   "nota": 55
-  },
-  {
-   "id": "ielts",
-   "nombre": "IELTS",
-   "nota": 55
-  },
-  {
-   "id": "toefl",
-   "nombre": "TOEFL iBT",
-   "nota": 55
-  },
-  {
-   "id": "homologacion",
-   "nombre": "Homologación de títulos universitarios extranjeros",
-   "nota": 55
-  },
-  {
-   "id": "usmle",
-   "nombre": "USMLE – Step 1, Step 2 CK y Step 3",
-   "nota": 55
-  },
-  {
-   "id": "comlex",
-   "nombre": "COMLEX-USA",
-   "nota": 55
-  },
-  {
-   "id": "mcat",
-   "nombre": "MCAT – acceso a Medicina",
-   "nota": 55
-  },
-  {
-   "id": "nclex",
-   "nombre": "NCLEX-RN / NCLEX-PN",
-   "nota": 55
-  },
-  {
-   "id": "eppp",
-   "nombre": "EPPP – Licencia de psicólogo",
-   "nota": 55
-  },
-  {
-   "id": "abpn",
-   "nombre": "Certificación en Psiquiatría (ABPN)",
-   "nota": 55
-  },
-  {
-   "id": "nce",
-   "nombre": "NCE – Consejero profesional",
    "nota": 55
   },
   {
@@ -78,58 +388,8 @@
    "nota": 55
   },
   {
-   "id": "pance",
-   "nombre": "PANCE – Physician Assistant",
-   "nota": 55
-  },
-  {
-   "id": "sat",
-   "nombre": "SAT",
-   "nota": 55
-  },
-  {
-   "id": "act",
-   "nombre": "ACT",
-   "nota": 55
-  },
-  {
-   "id": "gre",
-   "nombre": "GRE General Test",
-   "nota": 55
-  },
-  {
-   "id": "gmat",
-   "nombre": "GMAT",
-   "nota": 55
-  },
-  {
-   "id": "lsat",
-   "nombre": "LSAT – acceso a Derecho",
-   "nota": 55
-  },
-  {
-   "id": "ube",
-   "nombre": "Bar Exam (UBE)",
-   "nota": 55
-  },
-  {
-   "id": "cpa",
-   "nombre": "CPA Exam – Contador público",
-   "nota": 55
-  },
-  {
-   "id": "fe-pe",
-   "nombre": "FE y PE – Ingeniería",
-   "nota": 55
-  },
-  {
    "id": "praxis",
    "nombre": "Praxis – Docentes",
-   "nota": 55
-  },
-  {
-   "id": "civics",
-   "nombre": "Examen de ciudadanía (civismo e inglés)",
    "nota": 55
   },
   {
@@ -300,11 +560,6 @@
   {
    "id": "gestor-administrativo",
    "nombre": "Prueba de aptitud para Gestor Administrativo",
-   "nota": 55
-  },
-  {
-   "id": "ccse",
-   "nombre": "Prueba CCSE de nacionalidad (y DELE A2 del Instituto Cervantes)",
    "nota": 55
   },
   {
@@ -483,6 +738,36 @@
    "nota": 55
   },
   {
+   "id": "pau-castilla-y-leon",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla y León)",
+   "nota": 55
+  },
+  {
+   "id": "pau-cataluna",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cataluña)",
+   "nota": 55
+  },
+  {
+   "id": "us-coalition-scoir",
+   "nombre": "Coalition Application en Scoir",
+   "nota": 55
+  },
+  {
+   "id": "us-community-college",
+   "nombre": "Admisión en community colleges (universidades comunitarias de 2 años)",
+   "nota": 55
+  },
+  {
+   "id": "ccse-nacionalidad",
+   "nombre": "Prueba CCSE para la nacionalidad española",
+   "nota": 55
+  },
+  {
+   "id": "dele-a2-nacionalidad",
+   "nombre": "DELE A2 para la nacionalidad española",
+   "nota": 55
+  },
+  {
    "id": "mir",
    "nombre": "MIR – Médico Interno Residente",
    "nota": 60
@@ -571,6 +856,101 @@
    "id": "eoi",
    "nombre": "Certificados de las Escuelas Oficiales de Idiomas",
    "nota": 60
+  },
+  {
+   "id": "ielts",
+   "nombre": "IELTS",
+   "nota": 60
+  },
+  {
+   "id": "toefl",
+   "nombre": "TOEFL iBT",
+   "nota": 60
+  },
+  {
+   "id": "homologacion",
+   "nombre": "Homologación de títulos universitarios extranjeros",
+   "nota": 60
+  },
+  {
+   "id": "usmle",
+   "nombre": "USMLE – Step 1, Step 2 CK y Step 3",
+   "nota": 60
+  },
+  {
+   "id": "comlex",
+   "nombre": "COMLEX-USA",
+   "nota": 60
+  },
+  {
+   "id": "mcat",
+   "nombre": "MCAT – acceso a Medicina",
+   "nota": 60
+  },
+  {
+   "id": "nclex",
+   "nombre": "NCLEX-RN / NCLEX-PN",
+   "nota": 60
+  },
+  {
+   "id": "eppp",
+   "nombre": "EPPP – Licencia de psicólogo",
+   "nota": 60
+  },
+  {
+   "id": "abpn",
+   "nombre": "Certificación en Psiquiatría (ABPN)",
+   "nota": 60
+  },
+  {
+   "id": "nce",
+   "nombre": "NCE – Consejero profesional",
+   "nota": 60
+  },
+  {
+   "id": "pance",
+   "nombre": "PANCE – Physician Assistant",
+   "nota": 60
+  },
+  {
+   "id": "sat",
+   "nombre": "SAT",
+   "nota": 60
+  },
+  {
+   "id": "act",
+   "nombre": "ACT",
+   "nota": 60
+  },
+  {
+   "id": "gre",
+   "nombre": "GRE General Test",
+   "nota": 60
+  },
+  {
+   "id": "gmat",
+   "nombre": "GMAT",
+   "nota": 60
+  },
+  {
+   "id": "lsat",
+   "nombre": "LSAT – acceso a Derecho",
+   "nota": 60
+  },
+  {
+   "id": "ube",
+   "nombre": "Bar Exam (UBE)",
+   "nota": 60
+  },
+  {
+   "id": "cpa",
+   "nombre": "CPA Exam – Contador público",
+   "nota": 60
+  },
+  {
+   "id": "fe-pe",
+   "nombre": "FE y PE – Ingeniería",
+   "nota": 60
   }
  ],
  "tareas": [
@@ -629,100 +1009,100 @@
    "prioridad": 260
   },
   {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
+   "examen": "pau-andalucia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Andalucía)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "pau-andalucia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Andalucía)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
+   "examen": "pau-andalucia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Andalucía)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "usmle",
-   "nombre": "USMLE – Step 1, Step 2 CK y Step 3",
+   "examen": "pau-aragon",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "pau-aragon",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "usmle",
-   "nombre": "USMLE – Step 1, Step 2 CK y Step 3",
+   "examen": "pau-aragon",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "comlex",
-   "nombre": "COMLEX-USA",
+   "examen": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "comlex",
-   "nombre": "COMLEX-USA",
+   "examen": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "nclex",
-   "nombre": "NCLEX-RN / NCLEX-PN",
+   "examen": "pau-baleares",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Illes Balears)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "pau-baleares",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Illes Balears)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "nclex",
-   "nombre": "NCLEX-RN / NCLEX-PN",
+   "examen": "pau-baleares",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Illes Balears)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "eppp",
-   "nombre": "EPPP – Licencia de psicólogo",
+   "examen": "pau-canarias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Canarias)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "pau-canarias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Canarias)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "eppp",
-   "nombre": "EPPP – Licencia de psicólogo",
+   "examen": "pau-canarias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Canarias)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 260
   },
   {
-   "examen": "abpn",
-   "nombre": "Certificación en Psiquiatría (ABPN)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "abpn",
-   "nombre": "Certificación en Psiquiatría (ABPN)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "nce",
-   "nombre": "NCE – Consejero profesional",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "nce",
-   "nombre": "NCE – Consejero profesional",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "naplex",
-   "nombre": "NAPLEX – Farmacia",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "naplex",
-   "nombre": "NAPLEX – Farmacia",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "examen": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
   }
  ]
 }
