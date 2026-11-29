@@ -1,39 +1,41 @@
 {
  "fecha": "2026-11-29",
  "examen": {
-  "id": "cpa",
+  "id": "naplex",
   "pais": "US",
-  "cat": "profesional",
-  "nombre": "CPA Exam – Contador público",
-  "en": "CPA Exam",
-  "org": "AICPA y NASBA",
-  "url": "https://nasba.org/",
-  "nivel": "Estudios de contabilidad",
+  "cat": "sanidad",
+  "nombre": "NAPLEX – Farmacia",
+  "en": "NAPLEX – Pharmacy",
+  "org": "NABP",
+  "url": "https://nabp.pharmacy/",
+  "nivel": "PharmD",
   "periodo_es": "Todo el año",
   "periodo_en": "All year",
-  "formato_es": "Secciones troncales y una disciplina",
-  "formato_en": "Core sections plus one discipline",
+  "formato_es": "Test por ordenador",
+  "formato_en": "Computer-based",
   "carreras": [
-   "ade"
+   "farmacia"
   ],
-  "enlace_revisar": false
+  "enlace_revisar": false,
+  "inscripcion": "https://dashboard.nabp.pharmacy/",
+  "info": "https://nabp.pharmacy/programs/examinations/naplex/"
  },
  "curso": {
-  "n": "edX",
-  "url": "https://www.edx.org/",
+  "n": "DataCamp",
+  "url": "https://www.datacamp.com/",
   "gratis": "mixto",
-  "area": "todas",
+  "area": "informatica",
   "idioma": "ES/EN",
   "cert": true,
-  "es": "Harvard, MIT y más; modo gratuito y certificado de pago.",
-  "en": "Harvard, MIT and more; free audit, paid certificate."
+  "es": "Cursos de datos y Python; primeros capítulos gratis.",
+  "en": "Data and Python courses; first chapters free."
  },
  "carrera": {
-  "id": "derecho",
-  "es": "Derecho",
-  "en": "Law",
-  "area": "profesional",
-  "ruta_es": "España: Grado en Derecho (4 años) → Máster de acceso → examen de acceso a la Abogacía. EE. UU.: Bachelor → LSAT → JD (3 años) → Bar Exam.",
-  "ruta_en": "Spain: Law degree (4 years) → access master → bar access exam. USA: Bachelor → LSAT → JD (3 years) → Bar Exam."
+  "id": "terapia-ocupacional",
+  "es": "Terapia Ocupacional",
+  "en": "Occupational Therapy",
+  "area": "sanidad",
+  "ruta_es": "España: Grado en Terapia Ocupacional (4 años) y colegiación. EE. UU.: grado universitario + máster (MOT/MSOT) o doctorado (OTD) acreditado por ACOTE, examen NBCOT y licencia del estado.",
+  "ruta_en": "Spain: Bachelor's in Occupational Therapy (4 years) and professional registration. US: bachelor's + ACOTE-accredited master's (MOT/MSOT) or doctorate (OTD), NBCOT exam and state licence."
  }
 }
