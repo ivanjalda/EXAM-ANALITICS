@@ -1,0 +1,108 @@
+{
+ "actualizado": "2026-11-29 01:41 UTC",
+ "motores": [
+  {
+   "id": 1,
+   "es": "Revisor de calidad",
+   "en": "Quality checker",
+   "estado": "ok",
+   "detalle": "Catálogo sin errores",
+   "detalle_en": "Catalog clean",
+   "cifra": 0,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 2,
+   "es": "Catálogo de exámenes oficiales",
+   "en": "Official exam catalog",
+   "estado": "ok",
+   "detalle": "44 exámenes (21 España, 23 EE. UU.)",
+   "detalle_en": "44 exams (21 Spain, 23 USA)",
+   "cifra": 44,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 3,
+   "es": "Verificador de enlaces oficiales",
+   "en": "Official link checker",
+   "estado": "aviso",
+   "detalle": "58 enlaces comprobados, 4 sin respuesta",
+   "detalle_en": "58 links checked, 4 not responding",
+   "cifra": 54,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 4,
+   "es": "Motor estadístico de preguntas",
+   "en": "Question statistics engine",
+   "estado": "espera",
+   "detalle": "Listo; esperando cuadernillos oficiales en data/preguntas",
+   "detalle_en": "Ready; waiting for official papers in data/preguntas",
+   "cifra": 0,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 5,
+   "es": "Calendario oficial",
+   "en": "Official calendar",
+   "estado": "espera",
+   "detalle": "Mostrando periodos habituales; sin fechas nuevas publicadas",
+   "detalle_en": "Showing usual periods; no new dates published",
+   "cifra": 0,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 6,
+   "es": "Publicación diaria (Pinterest y Telegram)",
+   "en": "Daily publishing (Pinterest & Telegram)",
+   "estado": "ok",
+   "detalle": "Hoy: CPA Exam – Contador público",
+   "detalle_en": "Today: CPA Exam",
+   "cifra": 1,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 7,
+   "es": "Google y Bing (sitemap e IndexNow)",
+   "en": "Google & Bing (sitemap & IndexNow)",
+   "estado": "ok",
+   "detalle": "Sitemap actualizado; Bing avisado",
+   "detalle_en": "Sitemap updated; Bing notified",
+   "cifra": 202,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 8,
+   "es": "Avisos por Telegram (Premium)",
+   "en": "Telegram alerts (Premium)",
+   "estado": "espera",
+   "detalle": "Se activa al conectar el canal de Telegram",
+   "detalle_en": "Starts once the Telegram channel is connected",
+   "cifra": null,
+   "hora": "2026-11-29 01:41 UTC"
+  },
+  {
+   "id": 9,
+   "es": "Motor de mejora diaria",
+   "en": "Daily growth engine",
+   "estado": "ok",
+   "detalle": "57 páginas para Google · 1 guías · nueva hoy: Guía MIR – Médico Interno Residente: cómo prepararlo paso a paso · calidad media 54.1/100",
+   "detalle_en": "57 SEO pages · 1 guides · average quality 54.1/100",
+   "cifra": 55,
+   "hora": "2026-11-29 02:04 UTC"
+  }
+ ],
+ "avisos": [
+  "Enlace sin respuesta: https://ged.com/",
+  "Enlace sin respuesta: https://miriadax.net/",
+  "Enlace sin respuesta: https://www.britishcouncil.es/",
+  "Enlace sin respuesta: https://www.fundae.es/"
+ ],
+ "contenido": {
+  "examenes": 44,
+  "carreras": 10,
+  "cursos": 23,
+  "cursos_gratis": 13,
+  "categorias": 7
+ }
+}
