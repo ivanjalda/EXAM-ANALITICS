@@ -2,24 +2,22 @@
  {
   "fecha": "2026-11-29",
   "examen": {
-   "id": "naplex",
+   "id": "faa-private-pilot",
    "pais": "US",
-   "cat": "sanidad",
-   "nombre": "NAPLEX – Farmacia",
-   "en": "NAPLEX – Pharmacy",
-   "org": "NABP",
-   "url": "https://nabp.pharmacy/",
-   "nivel": "PharmD",
-   "periodo_es": "Todo el año",
-   "periodo_en": "All year",
-   "formato_es": "Test por ordenador",
-   "formato_en": "Computer-based",
-   "carreras": [
-    "farmacia"
-   ],
-   "enlace_revisar": false,
-   "inscripcion": "https://dashboard.nabp.pharmacy/",
-   "info": "https://nabp.pharmacy/programs/examinations/naplex/"
+   "cat": "profesional",
+   "nombre": "Examen teórico de piloto privado (FAA)",
+   "en": "FAA Private Pilot Knowledge Test",
+   "org": "Federal Aviation Administration (FAA)",
+   "url": "https://www.faa.gov/training_testing/testing",
+   "inscripcion": "https://www.faa.gov/training_testing/testing",
+   "practica": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/par_questions.pdf",
+   "nivel": "Aval de un instructor o curso de vuelo autorizado; edad mínima según normativa",
+   "periodo_es": "Todo el año en centros de examen autorizados por la FAA",
+   "periodo_en": "Year-round at FAA-approved testing centers",
+   "formato_es": "Examen por ordenador de opción múltiple, seguido de examen práctico con examinador",
+   "formato_en": "Computer-based multiple-choice test, followed by a practical test with an examiner",
+   "carreras": [],
+   "enlace_revisar": false
   },
   "curso": {
    "n": "DataCamp",
