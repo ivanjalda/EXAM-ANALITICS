@@ -1,0 +1,38 @@
+name: Motor diario
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: motor-diario
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Motor de examenes, enlaces, estadisticas y publicacion diaria
+        run: python3 -u scripts/exam_engine.py
+
+      - name: Avisos por Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ES: ${{ secrets.TELEGRAM_CHAT_ES }}
+          TELEGRAM_CHAT_EN: ${{ secrets.TELEGRAM_CHAT_EN }}
+        run: python3 -u scripts/telegram_notifier.py
+
+      - name: Guardar resultados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data feed.xml sitemap.xml
+          git diff --cached --quiet || git commit -m "Motor diario $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
