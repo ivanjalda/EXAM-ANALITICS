@@ -15,9 +15,24 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+
+      - name: Herramientas para leer exámenes (OCR)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa >/dev/null
+
+      - name: Memoria de exámenes ya descargados
+        uses: actions/cache@v4
+        with:
+          path: .cache_examenes
+          key: examenes-${{ github.run_id }}
+          restore-keys: examenes-
+
+      - name: Motor resumidor con IA (exámenes oficiales -> resúmenes y porcentajes)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -u scripts/resumidor.py || echo "resumidor con avisos"
 
       - name: Motor de examenes, enlaces, estadisticas y publicacion diaria
         run: python3 -u scripts/exam_engine.py
