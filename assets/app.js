@@ -13,7 +13,7 @@ const D = { config: {}, catalogo: { categorias: [], examenes: [], carreras: [], 
 
 /* ------------------------------------------------------------ textos */
 const T = {
- es: {m_inicio:"Inicio",m_examenes:"Exámenes",m_estadisticas:"Temas top",m_calendario:"Calendario",m_carreras:"Carreras",m_cursos:"Cursos",m_curriculum:"Currículum rápido",m_planes:"Planes",m_espacio:"Mi espacio",
+ es: {m_inicio:"Inicio",m_examenes:"Exámenes",m_estadisticas:"Temas top",m_calendario:"Calendario",m_carreras:"Carreras",m_cursos:"Cursos",m_curriculum:"Currículum rápido",m_planes:"Planes",m_espacio:"Mi espacio",m_guias:"Guías",gu_t:"Guías de estudio",gu_sub:"Una guía nueva cada día: exámenes, carreras y cursos con certificado.",gu_leer:"Leer guía",pag_full:"Página completa",mant_t:"Mantenimiento automático",mant_rep:"Reparaciones automáticas recientes",mant_ok:"Sin reparaciones necesarias: todo funciona.",crec_t:"Crecimiento diario",crec_pag:"páginas en Google",crec_gu:"guías publicadas",crec_cal:"calidad media",mej_t:"Próximas mejoras (por prioridad)",ultima:"Última revisión",
   explorar:"Explorar",cuenta:"Tu cuenta",privacidad:"Privacidad",terminos:"Términos de uso",cookies:"Cookies",aviso:"Aviso legal",asistente:"Asistente",bot_sub:"Exámenes, carreras y cursos al momento",
   pie:"Plataforma de análisis de exámenes oficiales de España y EE. UU. Datos de fuentes oficiales; cuando un dato no está verificado, lo indicamos.",
   hero_k:"Análisis de exámenes oficiales · España y EE. UU.",hero_t:"Estudia lo que <em>más cae</em>. Llena tu currículum <em>rápido</em>.",
@@ -65,7 +65,7 @@ const T = {
   bot_mis:"En Mi espacio puedes añadir tus exámenes con fecha, estado y nota, guardar favoritos y escribir apuntes.",
   bot_enc:"Esto es lo que he encontrado:",ir_a:"Abrir",
   nf:"Página no encontrada",volver:"Volver al inicio",dato_verif:"Dato de fuente oficial",sin_verif:"Periodo habitual: confirma en la web oficial"},
- en: {m_inicio:"Home",m_examenes:"Exams",m_estadisticas:"Top topics",m_calendario:"Calendar",m_carreras:"Careers",m_cursos:"Courses",m_curriculum:"Fast CV",m_planes:"Plans",m_espacio:"My space",
+ en: {m_inicio:"Home",m_examenes:"Exams",m_estadisticas:"Top topics",m_calendario:"Calendar",m_carreras:"Careers",m_cursos:"Courses",m_curriculum:"Fast CV",m_planes:"Plans",m_espacio:"My space",m_guias:"Guides",gu_t:"Study guides",gu_sub:"A new guide every day: exams, careers and certified courses.",gu_leer:"Read guide",pag_full:"Full page",mant_t:"Automatic maintenance",mant_rep:"Recent automatic fixes",mant_ok:"No fixes needed: everything works.",crec_t:"Daily growth",crec_pag:"pages on Google",crec_gu:"guides published",crec_cal:"average quality",mej_t:"Next improvements (by priority)",ultima:"Last check",
   explorar:"Explore",cuenta:"Your account",privacidad:"Privacy",terminos:"Terms of use",cookies:"Cookies",aviso:"Legal notice",asistente:"Assistant",bot_sub:"Exams, careers and courses instantly",
   pie:"Analytics platform for official exams in Spain and the USA. Data from official sources; anything not verified is clearly marked.",
   hero_k:"Official exam analytics · Spain & USA",hero_t:"Study what <em>comes up most</em>. Build your CV <em>fast</em>.",
@@ -238,7 +238,7 @@ V.examen = id => {
    <h1 style="font-size:clamp(26px,3vw,40px)">${esc(exName(e))}</h1>
    <table class="t"><tr><td>${t("org")}</td><td><b>${esc(e.org)}</b></td></tr><tr><td>${t("nivel")}</td><td>${esc(e.nivel)}</td></tr>
    <tr><td>${t("periodo")}</td><td>${esc(en() ? e.periodo_en : e.periodo_es)} <span class="tag warn">${t("sin_verif")}</span></td></tr><tr><td>${t("formato")}</td><td>${esc(en() ? e.formato_en : e.formato_es)}</td></tr></table>
-   <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn pri" href="${esc(e.url)}" target="_blank" rel="noopener">${t("oficial")} ↗</a><button class="btn" data-mis="${e.id}">➕ ${t("mis_add")}</button><a class="btn gold" href="#/planes">🔔 Telegram</a></p></div>
+   <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn pri" href="${esc(e.url)}" target="_blank" rel="noopener">${t("oficial")} ↗</a><button class="btn" data-mis="${e.id}">➕ ${t("mis_add")}</button><a class="btn" href="examenes/${e.id}.html">📄 ${t("pag_full")}</a><a class="btn gold" href="#/planes">🔔 Telegram</a></p></div>
    <div class="panel"><h3 style="margin-top:0">🗓 ${t("cal_conf")}</h3>${fechas.length ? fechas.map(f => `<p><b>${esc(f.fecha)}</b> · ${esc(f.tipo || "")} · <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${t("oficial")}</a></p>`).join("") : `<p class="sub" style="color:var(--mut)">${esc(en() ? e.periodo_en : e.periodo_es)}</p>`}
     ${cars.length ? `<h3>🧭 ${t("m_carreras")}</h3>${cars.map(k => `<p><b>${esc(en() ? k.en : k.es)}</b><br><small style="color:var(--mut)">${esc(en() ? k.ruta_en : k.ruta_es)}</small></p>`).join("")}` : ""}</div></section>
   <section class="sec panel"><h2>📊 ${t("top_t")}</h2><p class="sub">${t("top_sub")}</p>${fr ? rankingTabla(fr) : `<div class="empty">${t("top_vacio")}</div>`}</section>
@@ -264,6 +264,8 @@ V.calendario = () => {
    ${EX().map(e => `<tr><td><a href="#/examen/${e.id}"><b>${esc(exName(e))}</b></a></td><td>${e.pais === "ES" ? "🇪🇸" : "🇺🇸"}</td><td>${esc(en() ? e.periodo_en : e.periodo_es)}</td><td>${esc(e.org)}</td><td><a href="${esc(e.url)}" target="_blank" rel="noopener">↗</a></td></tr>`).join("")}</tbody></table></div></section>`;
 };
 
+V.guias = () => { const g = D.guias || [];
+  return `<h1>📘 ${t("gu_t")}</h1><p class="sub" style="color:var(--mut)">${t("gu_sub")}</p>${g.length ? `<div class="grid g3">${g.map(x => `<article class="card"><div class="meta"><span class="tag">${esc(x.fecha)}</span></div><h3><a href="${esc(x.url)}">${esc(x.titulo)}</a></h3><p>${esc(x.resumen)}</p><div style="margin-top:auto"><a class="btn sm" href="${esc(x.url)}">${t("gu_leer")} →</a></div></article>`).join("")}</div>` : `<div class="empty">${t("gu_sub")}</div>`}`; };
 V.carreras = () => `<h1>🧭 ${t("car_t")}</h1><p class="sub" style="color:var(--mut)">${t("car_sub")}</p><div class="grid g3">${(D.catalogo.carreras || []).map(carreraCard).join("")}</div>`;
 
 V.cursos = () => {
@@ -349,6 +351,17 @@ V["mi-espacio"] = () => {
    <div class="tabs" style="margin-top:16px">${tabs.map(x => `<a class="chip ${tab === x ? "on" : ""}" href="#/mi-espacio?t=${x}">${t("t_" + x)}</a>`).join("")}</div>${body}</section>`;
 };
 
+function panelExtra() {
+  const m = D.mantenimiento || {}, mj = D.mejoras || {}, cr = D.crecimiento || [];
+  const u = cr[cr.length - 1] || {}, p0 = cr.length > 1 ? cr[0] : null;
+  const mx = Math.max(1, ...cr.map(x => x.paginas || 0));
+  return `<div class="grid g2 sec"><div class="panel"><h3 style="margin-top:0">🛠 ${t("mant_t")}</h3><p class="sub">${t("ultima")}: <b>${esc(m.ultima || "—")}</b> · ${m.revisiones || 0}</p>
+    ${Object.entries(m.chequeos || {}).map(([k, v]) => `<div class="motor" style="margin:6px 0"><span class="dot ${String(v).startsWith("ok") || typeof v === "number" ? "ok" : "aviso"}"></span><div><b>${esc(k)}</b> · <small style="color:var(--mut)">${esc(v)}</small></div></div>`).join("")}
+    <h4>${t("mant_rep")}</h4>${(m.reparaciones || []).length ? `<ul>${m.reparaciones.slice(0, 8).map(r => `<li><small>${esc(r.fecha)} · ${esc(r.texto)}</small></li>`).join("")}</ul>` : `<p style="color:var(--green)">${t("mant_ok")}</p>`}</div>
+   <div class="panel"><h3 style="margin-top:0">📈 ${t("crec_t")}</h3><div class="kpis"><div class="kpi"><b>${u.paginas || 0}</b><span>${t("crec_pag")}${p0 ? ` (+${(u.paginas || 0) - (p0.paginas || 0)})` : ""}</span></div><div class="kpi"><b>${u.guias || 0}</b><span>${t("crec_gu")}</span></div><div class="kpi"><b>${u.calidad || 0}</b><span>${t("crec_cal")} /100</span></div><div class="kpi"><b>${u.enlaces_ok || 0}</b><span>${t("enlace_ok")}</span></div></div>
+    <div style="display:flex;align-items:flex-end;gap:3px;height:80px;margin-top:14px">${cr.slice(-30).map(x => `<div title="${esc(x.fecha)}: ${x.paginas}" style="flex:1;background:linear-gradient(var(--teal),var(--sky));border-radius:3px 3px 0 0;height:${Math.max(4, (x.paginas || 0) / mx * 100)}%"></div>`).join("")}</div>
+    <h4>${t("mej_t")}</h4><ol>${(mj.tareas || []).slice(0, 8).map(x => `<li><small><a href="#/examen/${esc(x.examen)}">${esc(x.nombre)}</a>: ${esc(x.tarea)}</small></li>`).join("")}</ol></div></div>`;
+}
 function panelHTML() {
   const s = D.status; const cfg = D.config;
   if (!s) return `<div class="empty">…</div>`;
@@ -361,6 +374,7 @@ function panelHTML() {
    <div class="grid g2 sec"><div class="panel"><h3 style="margin-top:0">⚙️ ${t("motores")}</h3>${s.motores.map(m => `<div class="motor" style="margin:10px 0"><span class="dot ${m.estado}"></span><div><b>${m.id}. ${esc(en() ? m.en : m.es)}</b><br><small style="color:var(--mut)">${esc(en() ? m.detalle_en : m.detalle)} · ${esc(m.hora)}</small></div></div>`).join("")}</div>
     <div class="panel"><h3 style="margin-top:0">📡 ${t("redes_t")}</h3>${canales.map(([n, v]) => `<div class="motor" style="margin:8px 0"><span class="dot ${v ? "ok" : "espera"}"></span><div><b>${n}</b> · <small style="color:var(--mut)">${v ? t("conectado") : t("pendiente")}</small></div></div>`).join("")}
      <h3>🛡 ${t("avisos")}</h3>${s.avisos.length ? `<ul>${s.avisos.map(a => `<li><small>${esc(a)}</small></li>`).join("")}</ul>` : `<p class="sub" style="color:var(--green)">${t("sin_avisos")}</p>`}</div></div>
+   ${panelExtra()}
    <div class="panel sec"><h3 style="margin-top:0">🗞 ${t("pubs")}</h3><table class="t"><tbody>${pubs.slice(0, 10).map(x => `<tr><td>${esc(x.fecha)}</td><td>${x.examen ? esc(exName(x.examen)) : ""}</td><td>${x.curso ? esc(x.curso.n) : ""}</td><td>${x.carrera ? esc(en() ? x.carrera.en : x.carrera.es) : ""}</td></tr>`).join("")}</tbody></table>
    <p><a class="btn sm" href="feed.xml" target="_blank">RSS / Pinterest ↗</a></p></div>`;
 }
@@ -368,7 +382,7 @@ function panelHTML() {
 V.nf = () => `<div class="panel" style="text-align:center"><h1>${t("nf")}</h1><a class="btn pri" href="#/inicio">${t("volver")}</a></div>`;
 
 /* ------------------------------------------------------------ router */
-const MENU = ["inicio", "examenes", "estadisticas", "calendario", "carreras", "cursos", "curriculum", "planes"];
+const MENU = ["inicio", "examenes", "estadisticas", "guias", "calendario", "carreras", "cursos", "curriculum", "planes"];
 function render() {
   const h = (location.hash.replace(/^#\/?/, "").split("?")[0] || "inicio").split("/");
   const ruta = h[0];
@@ -451,10 +465,11 @@ function botInit() {
 async function cargar(n, d) { try { const r = await fetch("data/" + n + ".json?v=" + Date.now().toString().slice(0, 7), { cache: "no-cache" }); if (!r.ok) throw 0; return await r.json(); } catch (e) { return d; } }
 async function init() {
   $("#anio").textContent = new Date().getFullYear();
-  const [config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones] = await Promise.all([
+  const [config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones, guias, mantenimiento, mejoras, crecimiento] = await Promise.all([
     cargar("config", {}), cargar("catalogo", D.catalogo), cargar("status", null), cargar("publicacion", null),
-    cargar("frecuencias", { examenes: {} }), cargar("proximas", { fechas: [] }), cargar("enlaces", {}), cargar("publicaciones", [])]);
-  Object.assign(D, { config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones });
+    cargar("frecuencias", { examenes: {} }), cargar("proximas", { fechas: [] }), cargar("enlaces", {}), cargar("publicaciones", []), cargar("guias", []), cargar("mantenimiento", {}), cargar("mejoras", {}), cargar("crecimiento", [])]);
+  catalogo.cursos = (catalogo.cursos || []).filter(c => c.activo !== false);
+  Object.assign(D, { config, catalogo, status, publicacion, frecuencias, proximas, enlaces, publicaciones, guias, mantenimiento, mejoras, crecimiento });
   const ex = EX();
   const tk = ex.map(e => `<b>${esc(e.id.toUpperCase())}</b> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join("");
   $("#ticker").innerHTML = tk + tk;
