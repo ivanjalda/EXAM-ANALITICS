@@ -2585,7 +2585,7 @@
    "formato_es": "Mayores de 25: fase general (comentario de texto, lengua castellana y lengua extranjera) y fase específica según la rama elegida. Mayores de 45: comentario de texto y lengua castellana más entrevista personal. Mayores de 40: valoración de la experiencia profesional (currículum y, a veces, entrevista), sin examen. Prueba organizada por la propia universidad online.",
    "formato_en": "Over 25: general part (text commentary, Spanish language and a foreign language) and a specific part by branch of study. Over 45: text commentary and Spanish language plus a personal interview. Over 40: assessment of professional experience (CV and sometimes an interview), no exam. Test organised by the online university itself.",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": true
   },
   {
    "id": "mayores-unir",
@@ -3059,7 +3059,7 @@
    "formato_es": "Formulario online gratuito con datos fiscales del estudiante y la familia; da acceso a becas Pell, préstamos federales y ayudas estatales/universitarias.",
    "formato_en": "Free online form with student and family tax information; unlocks Pell Grants, federal loans and state/college aid.",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": true
   },
   {
    "id": "us-community-college",
@@ -3603,7 +3603,7 @@
    "formato_es": "Examen oficial de portugués para extranjeros con parte escrita y parte oral presencial",
    "formato_en": "Official Portuguese exam for foreigners with a written part and a face-to-face oral part",
    "carreras": [],
-   "enlace_revisar": false
+   "enlace_revisar": true
   },
   {
    "id": "ee-kodakondsuse-eksam",
@@ -4591,7 +4591,8 @@
    "idioma": "ES/EN",
    "cert": false,
    "es": "App de idiomas por suscripción con lecciones cortas.",
-   "en": "Subscription language app with short lessons."
+   "en": "Subscription language app with short lessons.",
+   "activo": false
   },
   {
    "n": "The Open University",

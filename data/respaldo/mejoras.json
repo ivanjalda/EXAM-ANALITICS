@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-11-30",
- "calidad_media": 56.3,
+ "calidad_media": 56.7,
  "fichas": [
   {
    "id": "aptis",
@@ -58,93 +58,13 @@
    "nota": 55
   },
   {
-   "id": "hiset",
-   "nombre": "HiSET (equivalencia de secundaria)",
-   "nota": 55
-  },
-  {
-   "id": "ati-teas",
-   "nombre": "ATI TEAS (acceso a escuelas de enfermería)",
-   "nota": 55
-  },
-  {
-   "id": "dat",
-   "nombre": "DAT (acceso a Odontología)",
-   "nota": 55
-  },
-  {
-   "id": "gre-subject",
-   "nombre": "GRE Subject Tests (Matemáticas, Física, Psicología)",
-   "nota": 55
-  },
-  {
    "id": "duolingo-english-test",
    "nombre": "Duolingo English Test",
    "nota": 55
   },
   {
-   "id": "inbde",
-   "nombre": "INBDE (licencia de Odontología)",
-   "nota": 55
-  },
-  {
-   "id": "navle",
-   "nombre": "NAVLE (licencia de Veterinaria)",
-   "nota": 55
-  },
-  {
-   "id": "npte",
-   "nombre": "NPTE (licencia de Fisioterapia)",
-   "nota": 55
-  },
-  {
-   "id": "nbcot",
-   "nombre": "Examen NBCOT (Terapia Ocupacional, OTR/COTA)",
-   "nota": 55
-  },
-  {
-   "id": "aswb",
-   "nombre": "Examen ASWB (licencia de Trabajo Social)",
-   "nota": 55
-  },
-  {
-   "id": "cdr-rd",
-   "nombre": "Examen de Dietista Registrado (RD/RDN)",
-   "nota": 55
-  },
-  {
-   "id": "nremt",
-   "nombre": "NREMT (certificación de EMT y paramédico)",
-   "nota": 55
-  },
-  {
-   "id": "ptce",
-   "nombre": "PTCE (técnico de farmacia)",
-   "nota": 55
-  },
-  {
    "id": "mpje",
    "nombre": "MPJE (legislación farmacéutica por estado)",
-   "nota": 55
-  },
-  {
-   "id": "ncmhce",
-   "nombre": "NCMHCE (licencia de consejero clínico en salud mental)",
-   "nota": 55
-  },
-  {
-   "id": "bcba",
-   "nombre": "Examen BCBA (analista de conducta certificado)",
-   "nota": 55
-  },
-  {
-   "id": "ncarb-are",
-   "nombre": "ARE (licencia de Arquitectura)",
-   "nota": 55
-  },
-  {
-   "id": "cfa",
-   "nombre": "CFA (analista financiero)",
    "nota": 55
   },
   {
@@ -951,6 +871,86 @@
    "id": "clep",
    "nombre": "CLEP (créditos universitarios por examen)",
    "nota": 60
+  },
+  {
+   "id": "hiset",
+   "nombre": "HiSET (equivalencia de secundaria)",
+   "nota": 60
+  },
+  {
+   "id": "ati-teas",
+   "nombre": "ATI TEAS (acceso a escuelas de enfermería)",
+   "nota": 60
+  },
+  {
+   "id": "dat",
+   "nombre": "DAT (acceso a Odontología)",
+   "nota": 60
+  },
+  {
+   "id": "gre-subject",
+   "nombre": "GRE Subject Tests (Matemáticas, Física, Psicología)",
+   "nota": 60
+  },
+  {
+   "id": "inbde",
+   "nombre": "INBDE (licencia de Odontología)",
+   "nota": 60
+  },
+  {
+   "id": "navle",
+   "nombre": "NAVLE (licencia de Veterinaria)",
+   "nota": 60
+  },
+  {
+   "id": "npte",
+   "nombre": "NPTE (licencia de Fisioterapia)",
+   "nota": 60
+  },
+  {
+   "id": "nbcot",
+   "nombre": "Examen NBCOT (Terapia Ocupacional, OTR/COTA)",
+   "nota": 60
+  },
+  {
+   "id": "aswb",
+   "nombre": "Examen ASWB (licencia de Trabajo Social)",
+   "nota": 60
+  },
+  {
+   "id": "cdr-rd",
+   "nombre": "Examen de Dietista Registrado (RD/RDN)",
+   "nota": 60
+  },
+  {
+   "id": "nremt",
+   "nombre": "NREMT (certificación de EMT y paramédico)",
+   "nota": 60
+  },
+  {
+   "id": "ptce",
+   "nombre": "PTCE (técnico de farmacia)",
+   "nota": 60
+  },
+  {
+   "id": "ncmhce",
+   "nombre": "NCMHCE (licencia de consejero clínico en salud mental)",
+   "nota": 60
+  },
+  {
+   "id": "bcba",
+   "nombre": "Examen BCBA (analista de conducta certificado)",
+   "nota": 60
+  },
+  {
+   "id": "ncarb-are",
+   "nombre": "ARE (licencia de Arquitectura)",
+   "nota": 60
+  },
+  {
+   "id": "cfa",
+   "nombre": "CFA (analista financiero)",
+   "nota": 60
   }
  ],
  "tareas": [
@@ -1099,8 +1099,8 @@
    "prioridad": 225
   },
   {
-   "examen": "inbde",
-   "nombre": "INBDE (licencia de Odontología)",
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
    "prioridad": 225
   }
