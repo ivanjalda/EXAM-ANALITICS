@@ -1,4 +1,4989 @@
 {
- "actualizado": "2026-11-29",
- "examenes": {}
+ "actualizado": "2026-11-30",
+ "examenes": {
+  "uned-m25-biologia": {
+   "nombre": "Biología",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 410,
+   "temas": 18,
+   "pareto_temas": 11,
+   "ranking": [
+    {
+     "tema": "Genética molecular: replicación, transcripción, traducción y código genético",
+     "preguntas": 42,
+     "porcentaje": 10.24,
+     "porcentaje_recientes": 12.0,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 22
+      },
+      {
+       "s": "Junio",
+       "n": 20
+      }
+     ],
+     "acumulado": 10.24,
+     "rango": 1
+    },
+    {
+     "tema": "La célula: membrana plasmática, orgánulos y tipos celulares",
+     "preguntas": 42,
+     "porcentaje": 10.24,
+     "porcentaje_recientes": 9.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 23
+      },
+      {
+       "s": "Junio",
+       "n": 19
+      }
+     ],
+     "acumulado": 20.48,
+     "rango": 2
+    },
+    {
+     "tema": "Ciclo celular, cromosomas, mitosis y meiosis",
+     "preguntas": 39,
+     "porcentaje": 9.51,
+     "porcentaje_recientes": 8.67,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 22
+      },
+      {
+       "s": "Junio",
+       "n": 17
+      }
+     ],
+     "acumulado": 29.99,
+     "rango": 3
+    },
+    {
+     "tema": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo",
+     "preguntas": 30,
+     "porcentaje": 7.32,
+     "porcentaje_recientes": 8.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 16
+      },
+      {
+       "s": "Septiembre",
+       "n": 14
+      }
+     ],
+     "acumulado": 37.31,
+     "rango": 4
+    },
+    {
+     "tema": "Biomoléculas: glúcidos, lípidos, proteínas, enzimas y vitaminas",
+     "preguntas": 35,
+     "porcentaje": 8.54,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 18
+      },
+      {
+       "s": "Septiembre",
+       "n": 17
+      }
+     ],
+     "acumulado": 45.85,
+     "rango": 5
+    },
+    {
+     "tema": "Ácidos nucleicos: estructura del DNA y RNA, bases y cadena complementaria",
+     "preguntas": 32,
+     "porcentaje": 7.8,
+     "porcentaje_recientes": 6.0,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 19
+      },
+      {
+       "s": "Septiembre",
+       "n": 13
+      }
+     ],
+     "acumulado": 53.65,
+     "rango": 6
+    },
+    {
+     "tema": "Ecología: población, comunidad, ecosistema, cadenas tróficas y ciclos",
+     "preguntas": 26,
+     "porcentaje": 6.34,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 14
+      },
+      {
+       "s": "Junio",
+       "n": 12
+      }
+     ],
+     "acumulado": 59.99,
+     "rango": 7
+    },
+    {
+     "tema": "Reproducción humana: gametogénesis, ciclo menstrual y fecundación",
+     "preguntas": 23,
+     "porcentaje": 5.61,
+     "porcentaje_recientes": 7.33,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 12
+      },
+      {
+       "s": "Septiembre",
+       "n": 11
+      }
+     ],
+     "acumulado": 65.6,
+     "rango": 8
+    },
+    {
+     "tema": "Sangre y aparato circulatorio (corazón, vasos, linfa)",
+     "preguntas": 24,
+     "porcentaje": 5.85,
+     "porcentaje_recientes": 6.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 13
+      },
+      {
+       "s": "Septiembre",
+       "n": 11
+      }
+     ],
+     "acumulado": 71.45,
+     "rango": 9
+    },
+    {
+     "tema": "Sistema endocrino: hormonas y glándulas",
+     "preguntas": 23,
+     "porcentaje": 5.61,
+     "porcentaje_recientes": 4.67,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 12
+      },
+      {
+       "s": "Septiembre",
+       "n": 11
+      }
+     ],
+     "acumulado": 77.06,
+     "rango": 10
+    },
+    {
+     "tema": "Nutrición y aparato digestivo (enzimas, hígado, bilis, páncreas)",
+     "preguntas": 16,
+     "porcentaje": 3.9,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 7
+      }
+     ],
+     "acumulado": 80.96,
+     "rango": 11
+    },
+    {
+     "tema": "Sistema nervioso: neurona, sinapsis, impulso nervioso y receptores",
+     "preguntas": 17,
+     "porcentaje": 4.15,
+     "porcentaje_recientes": 4.67,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 8
+      }
+     ],
+     "acumulado": 85.11,
+     "rango": 12
+    },
+    {
+     "tema": "Aparato respiratorio e intercambio de gases",
+     "preguntas": 12,
+     "porcentaje": 2.93,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 88.04,
+     "rango": 13
+    },
+    {
+     "tema": "Sistema inmunitario: anticuerpos, antígenos, linfocitos",
+     "preguntas": 12,
+     "porcentaje": 2.93,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 90.97,
+     "rango": 14
+    },
+    {
+     "tema": "Metabolismo: ATP, catabolismo, anabolismo, glucólisis y fotosíntesis",
+     "preguntas": 12,
+     "porcentaje": 2.93,
+     "porcentaje_recientes": 2.67,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 93.9,
+     "rango": 15
+    },
+    {
+     "tema": "Evolución: Darwin, Lamarck y selección natural",
+     "preguntas": 11,
+     "porcentaje": 2.68,
+     "porcentaje_recientes": 2.67,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      },
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 96.58,
+     "rango": 16
+    },
+    {
+     "tema": "Aparato excretor: riñón y nefrona",
+     "preguntas": 12,
+     "porcentaje": 2.93,
+     "porcentaje_recientes": 1.33,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 99.51,
+     "rango": 17
+    },
+    {
+     "tema": "Ingeniería genética y biotecnología",
+     "preguntas": 2,
+     "porcentaje": 0.49,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 18
+    }
+   ]
+  },
+  "uned-m25-comentario-de-texto": {
+   "nombre": "Comentario de Texto",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 48,
+   "temas": 8,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Lectura y hábito lector",
+     "preguntas": 9,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      },
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 18.75,
+     "rango": 1
+    },
+    {
+     "tema": "Tecnología y sociedad: redes sociales, pantallas y comunicación",
+     "preguntas": 6,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 31.25,
+     "rango": 2
+    },
+    {
+     "tema": "Trabajo, economía y desigualdad social",
+     "preguntas": 9,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 3
+    },
+    {
+     "tema": "Educación, aprendizaje y desigualdad",
+     "preguntas": 6,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 62.5,
+     "rango": 4
+    },
+    {
+     "tema": "Brecha digital y personas mayores",
+     "preguntas": 6,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 75.0,
+     "rango": 5
+    },
+    {
+     "tema": "Valores y personalidad: mentira, genialidad y vida social",
+     "preguntas": 6,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 6
+    },
+    {
+     "tema": "Medios de comunicación y espectáculo",
+     "preguntas": 3,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 93.75,
+     "rango": 7
+    },
+    {
+     "tema": "Infancia, videojuegos y educación digital",
+     "preguntas": 3,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 8
+    }
+   ]
+  },
+  "uned-m25-economia-de-empresa": {
+   "nombre": "Economía de empresa",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 156,
+   "temas": 12,
+   "pareto_temas": 8,
+   "ranking": [
+    {
+     "tema": "Contabilidad: patrimonio, balance y masas patrimoniales",
+     "preguntas": 26,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 22.0,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 14
+      },
+      {
+       "s": "Junio",
+       "n": 12
+      }
+     ],
+     "acumulado": 16.67,
+     "rango": 1
+    },
+    {
+     "tema": "Costes, punto muerto, productividad, procesos y localización",
+     "preguntas": 21,
+     "porcentaje": 13.46,
+     "porcentaje_recientes": 22.0,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 13
+      },
+      {
+       "s": "Septiembre",
+       "n": 8
+      }
+     ],
+     "acumulado": 30.13,
+     "rango": 2
+    },
+    {
+     "tema": "Selección de inversiones: VAN, TIR, plazo de recuperación y flujos por unidad monetaria",
+     "preguntas": 21,
+     "porcentaje": 13.46,
+     "porcentaje_recientes": 16.0,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 11
+      },
+      {
+       "s": "Septiembre",
+       "n": 10
+      }
+     ],
+     "acumulado": 43.59,
+     "rango": 3
+    },
+    {
+     "tema": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico",
+     "preguntas": 20,
+     "porcentaje": 12.82,
+     "porcentaje_recientes": 12.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 11
+      },
+      {
+       "s": "Septiembre",
+       "n": 9
+      }
+     ],
+     "acumulado": 56.41,
+     "rango": 4
+    },
+    {
+     "tema": "Mercado y marketing: tipos de mercado, elasticidad-precio y promoción",
+     "preguntas": 14,
+     "porcentaje": 8.97,
+     "porcentaje_recientes": 8.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 65.38,
+     "rango": 5
+    },
+    {
+     "tema": "Financiación y valores: acciones, obligaciones, fuentes de financiación y periodos medios",
+     "preguntas": 12,
+     "porcentaje": 7.69,
+     "porcentaje_recientes": 6.0,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 73.07,
+     "rango": 6
+    },
+    {
+     "tema": "Dirección, motivación, control y toma de decisiones",
+     "preguntas": 9,
+     "porcentaje": 5.77,
+     "porcentaje_recientes": 6.0,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      },
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 78.84,
+     "rango": 7
+    },
+    {
+     "tema": "Planificación: planes, estrategias, políticas, programas y presupuestos",
+     "preguntas": 10,
+     "porcentaje": 6.41,
+     "porcentaje_recientes": 4.0,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 85.25,
+     "rango": 8
+    },
+    {
+     "tema": "Organización: organización formal e informal, función de organización y staff",
+     "preguntas": 8,
+     "porcentaje": 5.13,
+     "porcentaje_recientes": 2.0,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 90.38,
+     "rango": 9
+    },
+    {
+     "tema": "Forma jurídica de la empresa: sociedades y comunidad de bienes",
+     "preguntas": 6,
+     "porcentaje": 3.85,
+     "porcentaje_recientes": 2.0,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 94.23,
+     "rango": 10
+    },
+    {
+     "tema": "Contabilidad: asientos, cuentas y libros contables",
+     "preguntas": 7,
+     "porcentaje": 4.49,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 98.72,
+     "rango": 11
+    },
+    {
+     "tema": "La empresa y la actividad económica: necesidades, bienes y servicios",
+     "preguntas": 2,
+     "porcentaje": 1.28,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 12
+    }
+   ]
+  },
+  "uned-m25-educacion": {
+   "nombre": "Educación",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 167,
+   "temas": 14,
+   "pareto_temas": 11,
+   "ranking": [
+    {
+     "tema": "Socialización, agentes y ámbitos educativos",
+     "preguntas": 15,
+     "porcentaje": 8.98,
+     "porcentaje_recientes": 15.0,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 7
+      }
+     ],
+     "acumulado": 8.98,
+     "rango": 1
+    },
+    {
+     "tema": "TIC, Web 2.0 y educación virtual (e-learning, m-learning, v-learning)",
+     "preguntas": 20,
+     "porcentaje": 11.98,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 12
+      },
+      {
+       "s": "Septiembre",
+       "n": 8
+      }
+     ],
+     "acumulado": 20.96,
+     "rango": 2
+    },
+    {
+     "tema": "Nuevo contrato social para la educación (UNESCO): inclusión, equidad y escuela",
+     "preguntas": 10,
+     "porcentaje": 5.99,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 5
+      },
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 26.95,
+     "rango": 3
+    },
+    {
+     "tema": "Investigación educativa y método científico",
+     "preguntas": 17,
+     "porcentaje": 10.18,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 11
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 37.13,
+     "rango": 4
+    },
+    {
+     "tema": "Concepto de educación y Pedagogía: rasgos, educatividad y educabilidad",
+     "preguntas": 11,
+     "porcentaje": 6.59,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 7
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 43.72,
+     "rango": 5
+    },
+    {
+     "tema": "Derechos humanos y educación",
+     "preguntas": 13,
+     "porcentaje": 7.78,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 51.5,
+     "rango": 6
+    },
+    {
+     "tema": "Historia de la educación y grandes pedagogos",
+     "preguntas": 11,
+     "porcentaje": 6.59,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      },
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 58.09,
+     "rango": 7
+    },
+    {
+     "tema": "Educación permanente, aprendizaje a lo largo de la vida y pilares de Delors",
+     "preguntas": 11,
+     "porcentaje": 6.59,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 64.68,
+     "rango": 8
+    },
+    {
+     "tema": "Comunicación humana, pareja y familia",
+     "preguntas": 11,
+     "porcentaje": 6.59,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 71.27,
+     "rango": 9
+    },
+    {
+     "tema": "Educación comparada e intercultural",
+     "preguntas": 5,
+     "porcentaje": 2.99,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 74.26,
+     "rango": 10
+    },
+    {
+     "tema": "La persona: características, interpretaciones parciales e identidad",
+     "preguntas": 11,
+     "porcentaje": 6.59,
+     "porcentaje_recientes": 1.67,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 7
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 80.85,
+     "rango": 11
+    },
+    {
+     "tema": "Educación en valores, reconocimiento del otro y virtudes",
+     "preguntas": 10,
+     "porcentaje": 5.99,
+     "porcentaje_recientes": 1.67,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 86.84,
+     "rango": 12
+    },
+    {
+     "tema": "Conocimiento y aprender a pensar: verdad, opinión, creencia y certeza",
+     "preguntas": 9,
+     "porcentaje": 5.39,
+     "porcentaje_recientes": 1.67,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 5
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 92.23,
+     "rango": 13
+    },
+    {
+     "tema": "Liderazgo, autoridad y trabajo en equipo",
+     "preguntas": 13,
+     "porcentaje": 7.78,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 5
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 14
+    }
+   ]
+  },
+  "uned-m25-filosofia": {
+   "nombre": "Filosofía",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 50,
+   "temas": 11,
+   "pareto_temas": 8,
+   "ranking": [
+    {
+     "tema": "Descartes y el racionalismo: método, duda metódica y dualismo",
+     "preguntas": 9,
+     "porcentaje": 18.0,
+     "porcentaje_recientes": 22.22,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 5
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 18.0,
+     "rango": 1
+    },
+    {
+     "tema": "Hume: empirismo, cuestiones de hecho y crítica de la religión",
+     "preguntas": 5,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 28.0,
+     "rango": 2
+    },
+    {
+     "tema": "Platón: el Estado ideal y la metafísica",
+     "preguntas": 5,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 38.0,
+     "rango": 3
+    },
+    {
+     "tema": "Aristóteles: política, ética, metafísica y física",
+     "preguntas": 7,
+     "porcentaje": 14.0,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 52.0,
+     "rango": 4
+    },
+    {
+     "tema": "Renacimiento y revolución científica: nueva visión de la naturaleza",
+     "preguntas": 4,
+     "porcentaje": 8.0,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 60.0,
+     "rango": 5
+    },
+    {
+     "tema": "Nietzsche: muerte de Dios y método genealógico",
+     "preguntas": 4,
+     "porcentaje": 8.0,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 68.0,
+     "rango": 6
+    },
+    {
+     "tema": "Filosofía medieval: Agustín de Hipona, Tomás de Aquino y Maimónides",
+     "preguntas": 5,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 5.56,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 78.0,
+     "rango": 7
+    },
+    {
+     "tema": "Filosofía española del siglo XX: Ortega y Gasset y María Zambrano",
+     "preguntas": 3,
+     "porcentaje": 6.0,
+     "porcentaje_recientes": 5.56,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 84.0,
+     "rango": 8
+    },
+    {
+     "tema": "Sócrates, los sofistas y la Atenas clásica",
+     "preguntas": 3,
+     "porcentaje": 6.0,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 90.0,
+     "rango": 9
+    },
+    {
+     "tema": "La filosofía ante la ciencia y la técnica",
+     "preguntas": 3,
+     "porcentaje": 6.0,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.0,
+     "rango": 10
+    },
+    {
+     "tema": "Marx, Feuerbach y la alienación",
+     "preguntas": 2,
+     "porcentaje": 4.0,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 11
+    }
+   ]
+  },
+  "uned-m25-fisica": {
+   "nombre": "Física",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 57,
+   "temas": 9,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Electrostática: ley de Coulomb, campo y potencial eléctrico",
+     "preguntas": 17,
+     "porcentaje": 29.82,
+     "porcentaje_recientes": 36.84,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 8
+      }
+     ],
+     "acumulado": 29.82,
+     "rango": 1
+    },
+    {
+     "tema": "Dinámica: leyes de Newton, rozamiento y plano inclinado",
+     "preguntas": 11,
+     "porcentaje": 19.3,
+     "porcentaje_recientes": 15.79,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 7
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 49.12,
+     "rango": 2
+    },
+    {
+     "tema": "Cinemática: tiro parabólico, tiro horizontal, caída libre y MRUA",
+     "preguntas": 9,
+     "porcentaje": 15.79,
+     "porcentaje_recientes": 15.79,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 64.91,
+     "rango": 3
+    },
+    {
+     "tema": "Cantidad de movimiento y choques",
+     "preguntas": 2,
+     "porcentaje": 3.51,
+     "porcentaje_recientes": 10.53,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 68.42,
+     "rango": 4
+    },
+    {
+     "tema": "Movimiento circular y órbitas: aceleración centrípeta y satélites",
+     "preguntas": 5,
+     "porcentaje": 8.77,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 77.19,
+     "rango": 5
+    },
+    {
+     "tema": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff",
+     "preguntas": 5,
+     "porcentaje": 8.77,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 85.96,
+     "rango": 6
+    },
+    {
+     "tema": "Magnetismo: fuerza de Lorentz sobre cargas en movimiento",
+     "preguntas": 4,
+     "porcentaje": 7.02,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 92.98,
+     "rango": 7
+    },
+    {
+     "tema": "Muelles y movimiento armónico simple (ley de Hooke)",
+     "preguntas": 3,
+     "porcentaje": 5.26,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.24,
+     "rango": 8
+    },
+    {
+     "tema": "Trabajo y energía mecánica",
+     "preguntas": 1,
+     "porcentaje": 1.75,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 9
+    }
+   ]
+  },
+  "uned-m25-geografia": {
+   "nombre": "Geografía",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 88,
+   "temas": 10,
+   "pareto_temas": 7,
+   "ranking": [
+    {
+     "tema": "Climas y biomas del mundo",
+     "preguntas": 12,
+     "porcentaje": 13.64,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 13.64,
+     "rango": 1
+    },
+    {
+     "tema": "Espacios agrarios: sistemas de cultivo, parcelario, hábitat rural, ganadería y pesca",
+     "preguntas": 15,
+     "porcentaje": 17.05,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 7
+      }
+     ],
+     "acumulado": 30.69,
+     "rango": 2
+    },
+    {
+     "tema": "Población: transición demográfica, natalidad, fecundidad, mortalidad y pirámides",
+     "preguntas": 14,
+     "porcentaje": 15.91,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 46.6,
+     "rango": 3
+    },
+    {
+     "tema": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas",
+     "preguntas": 9,
+     "porcentaje": 10.23,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 56.83,
+     "rango": 4
+    },
+    {
+     "tema": "El espacio urbano: modelos de estructura y crecimiento de la ciudad",
+     "preguntas": 9,
+     "porcentaje": 10.23,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 67.06,
+     "rango": 5
+    },
+    {
+     "tema": "Relieve y geomorfología: rocas, modelado fluvial, kárstico y glaciar",
+     "preguntas": 7,
+     "porcentaje": 7.95,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 75.01,
+     "rango": 6
+    },
+    {
+     "tema": "Cartografía, SIG y representación gráfica",
+     "preguntas": 7,
+     "porcentaje": 7.95,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 82.96,
+     "rango": 7
+    },
+    {
+     "tema": "Migraciones: tipos, etapas y consecuencias",
+     "preguntas": 7,
+     "porcentaje": 7.95,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      },
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 90.91,
+     "rango": 8
+    },
+    {
+     "tema": "Industria: paisajes industriales, concentración empresarial e industrialización de Japón",
+     "preguntas": 5,
+     "porcentaje": 5.68,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.59,
+     "rango": 9
+    },
+    {
+     "tema": "La Tierra como planeta: movimientos y ecosfera",
+     "preguntas": 3,
+     "porcentaje": 3.41,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 10
+    }
+   ]
+  },
+  "uned-m25-historia-del-arte": {
+   "nombre": "Historia del Arte",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 28,
+   "temas": 13,
+   "pareto_temas": 10,
+   "ranking": [
+    {
+     "tema": "Vanguardias del siglo XX: cubismo, fauvismo, abstracción, expresionismo y surrealismo",
+     "preguntas": 4,
+     "porcentaje": 14.29,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 14.29,
+     "rango": 1
+    },
+    {
+     "tema": "Pintura del siglo XIX: de David al Romanticismo y el Realismo (1789-1848)",
+     "preguntas": 3,
+     "porcentaje": 10.71,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 25.0,
+     "rango": 2
+    },
+    {
+     "tema": "Arte griego: arquitectura y escultura",
+     "preguntas": 2,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 32.14,
+     "rango": 3
+    },
+    {
+     "tema": "Arquitectura del Renacimiento y del Barroco en Italia",
+     "preguntas": 3,
+     "porcentaje": 10.71,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 42.85,
+     "rango": 4
+    },
+    {
+     "tema": "Pintura del Renacimiento italiano: Leonardo, Rafael, Miguel Ángel y Tiziano",
+     "preguntas": 3,
+     "porcentaje": 10.71,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 53.56,
+     "rango": 5
+    },
+    {
+     "tema": "Arte islámico: la mezquita",
+     "preguntas": 2,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 60.7,
+     "rango": 6
+    },
+    {
+     "tema": "Barroco: pintura italiana del XVII y retrato de corte",
+     "preguntas": 2,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 67.84,
+     "rango": 7
+    },
+    {
+     "tema": "Arte de la Revolución soviética: artistas y movimientos",
+     "preguntas": 2,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 74.98,
+     "rango": 8
+    },
+    {
+     "tema": "Arte desde 1968: pop art, minimalismo y arte conceptual",
+     "preguntas": 1,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 78.55,
+     "rango": 9
+    },
+    {
+     "tema": "Arte romano: arquitectura, urbanismo y escultura al servicio del Imperio",
+     "preguntas": 2,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 85.69,
+     "rango": 10
+    },
+    {
+     "tema": "Arquitectura moderna: Werkbund, Bauhaus, Le Corbusier y Estilo Internacional",
+     "preguntas": 2,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 92.83,
+     "rango": 11
+    },
+    {
+     "tema": "Arte medieval: arquitectura románica y gótica",
+     "preguntas": 1,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.4,
+     "rango": 12
+    },
+    {
+     "tema": "Impresionismo y postimpresionismo",
+     "preguntas": 1,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.97,
+     "rango": 13
+    }
+   ]
+  },
+  "uned-m25-historia-del-mundo-contemporaneo": {
+   "nombre": "Historia del Mundo Contemporáneo",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 32,
+   "temas": 14,
+   "pareto_temas": 12,
+   "ranking": [
+    {
+     "tema": "La Transición española a la democracia (1975-1982)",
+     "preguntas": 5,
+     "porcentaje": 15.62,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 15.62,
+     "rango": 1
+    },
+    {
+     "tema": "La Segunda República española (1931-1936)",
+     "preguntas": 4,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 28.12,
+     "rango": 2
+    },
+    {
+     "tema": "La Guerra de la Independencia y las Cortes de Cádiz (1808-1814)",
+     "preguntas": 2,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 34.37,
+     "rango": 3
+    },
+    {
+     "tema": "La Revolución francesa (1789-1799)",
+     "preguntas": 2,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 40.62,
+     "rango": 4
+    },
+    {
+     "tema": "La Revolución americana y la independencia de Estados Unidos",
+     "preguntas": 2,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 46.87,
+     "rango": 5
+    },
+    {
+     "tema": "Europa tras Napoleón: la Restauración y el Congreso de Viena",
+     "preguntas": 2,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 53.12,
+     "rango": 6
+    },
+    {
+     "tema": "El imperialismo y las potencias coloniales",
+     "preguntas": 1,
+     "porcentaje": 3.12,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 56.24,
+     "rango": 7
+    },
+    {
+     "tema": "La Dictadura de Primo de Rivera (1923-1930)",
+     "preguntas": 1,
+     "porcentaje": 3.12,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 59.36,
+     "rango": 8
+    },
+    {
+     "tema": "Los tratados de paz tras la I Guerra Mundial y la Sociedad de Naciones",
+     "preguntas": 1,
+     "porcentaje": 3.12,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 62.48,
+     "rango": 9
+    },
+    {
+     "tema": "La URSS de Stalin",
+     "preguntas": 1,
+     "porcentaje": 3.12,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 65.6,
+     "rango": 10
+    },
+    {
+     "tema": "La Primera Revolución Industrial",
+     "preguntas": 4,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 78.1,
+     "rango": 11
+    },
+    {
+     "tema": "La Restauración borbónica y el reinado de Alfonso XIII (1874-1923)",
+     "preguntas": 3,
+     "porcentaje": 9.38,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 87.48,
+     "rango": 12
+    },
+    {
+     "tema": "La Gran Depresión de los años treinta y el New Deal",
+     "preguntas": 2,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.73,
+     "rango": 13
+    },
+    {
+     "tema": "El Sexenio Democrático (1868-1874)",
+     "preguntas": 2,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 99.98,
+     "rango": 14
+    }
+   ]
+  },
+  "uned-m25-ingles": {
+   "nombre": "Inglés",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 330,
+   "temas": 17,
+   "pareto_temas": 10,
+   "ranking": [
+    {
+     "tema": "Comprensión lectora: datos concretos, verdadero o falso",
+     "preguntas": 50,
+     "porcentaje": 15.15,
+     "porcentaje_recientes": 15.83,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 27
+      },
+      {
+       "s": "Septiembre",
+       "n": 23
+      }
+     ],
+     "acumulado": 15.15,
+     "rango": 1
+    },
+    {
+     "tema": "Vocabulario, ortografía y falsos amigos",
+     "preguntas": 52,
+     "porcentaje": 15.76,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 33
+      },
+      {
+       "s": "Junio",
+       "n": 19
+      }
+     ],
+     "acumulado": 30.91,
+     "rango": 2
+    },
+    {
+     "tema": "Tiempos verbales y formas del verbo (pasado simple y continuo, presente, futuro, there is/are)",
+     "preguntas": 37,
+     "porcentaje": 11.21,
+     "porcentaje_recientes": 10.83,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 19
+      },
+      {
+       "s": "Junio",
+       "n": 18
+      }
+     ],
+     "acumulado": 42.12,
+     "rango": 3
+    },
+    {
+     "tema": "Voz pasiva",
+     "preguntas": 27,
+     "porcentaje": 8.18,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 14
+      },
+      {
+       "s": "Septiembre",
+       "n": 13
+      }
+     ],
+     "acumulado": 50.3,
+     "rango": 4
+    },
+    {
+     "tema": "Comprensión lectora: significado de palabras y expresiones del texto",
+     "preguntas": 26,
+     "porcentaje": 7.88,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 14
+      },
+      {
+       "s": "Junio",
+       "n": 12
+      }
+     ],
+     "acumulado": 58.18,
+     "rango": 5
+    },
+    {
+     "tema": "Verbos modales (may, can, could, must, have to, should)",
+     "preguntas": 21,
+     "porcentaje": 6.36,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 11
+      },
+      {
+       "s": "Junio",
+       "n": 10
+      }
+     ],
+     "acumulado": 64.54,
+     "rango": 6
+    },
+    {
+     "tema": "Pronombres, posesivos y genitivo sajón ('s)",
+     "preguntas": 20,
+     "porcentaje": 6.06,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 11
+      },
+      {
+       "s": "Septiembre",
+       "n": 9
+      }
+     ],
+     "acumulado": 70.6,
+     "rango": 7
+    },
+    {
+     "tema": "Pronombres relativos (who, which, whose, where, whom)",
+     "preguntas": 15,
+     "porcentaje": 4.55,
+     "porcentaje_recientes": 5.83,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 7
+      }
+     ],
+     "acumulado": 75.15,
+     "rango": 8
+    },
+    {
+     "tema": "Comparativos y superlativos",
+     "preguntas": 14,
+     "porcentaje": 4.24,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 79.39,
+     "rango": 9
+    },
+    {
+     "tema": "Orden de palabras y formación de preguntas",
+     "preguntas": 14,
+     "porcentaje": 4.24,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 83.63,
+     "rango": 10
+    },
+    {
+     "tema": "Oraciones condicionales (primer y segundo tipo)",
+     "preguntas": 9,
+     "porcentaje": 2.73,
+     "porcentaje_recientes": 5.83,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 5
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 86.36,
+     "rango": 11
+    },
+    {
+     "tema": "Phrasal verbs",
+     "preguntas": 13,
+     "porcentaje": 3.94,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 90.3,
+     "rango": 12
+    },
+    {
+     "tema": "Cuantificadores y artículos (some, any, much, many, a few, no)",
+     "preguntas": 9,
+     "porcentaje": 2.73,
+     "porcentaje_recientes": 0.83,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 5
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 93.03,
+     "rango": 13
+    },
+    {
+     "tema": "Comprensión lectora: idea general, título o propósito",
+     "preguntas": 6,
+     "porcentaje": 1.82,
+     "porcentaje_recientes": 0.83,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 94.85,
+     "rango": 14
+    },
+    {
+     "tema": "Preposiciones de tiempo, lugar y medio",
+     "preguntas": 9,
+     "porcentaje": 2.73,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 97.58,
+     "rango": 15
+    },
+    {
+     "tema": "Conectores y oraciones de finalidad, causa o tiempo",
+     "preguntas": 5,
+     "porcentaje": 1.52,
+     "porcentaje_recientes": 0.83,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.1,
+     "rango": 16
+    },
+    {
+     "tema": "Funciones comunicativas: respuestas y sugerencias en diálogos",
+     "preguntas": 3,
+     "porcentaje": 0.91,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 17
+    }
+   ]
+  },
+  "uned-m25-lengua-castellana": {
+   "nombre": "Lengua Castellana",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 328,
+   "temas": 17,
+   "pareto_temas": 13,
+   "ranking": [
+    {
+     "tema": "Clases de palabras: sustantivo, adjetivo, pronombre, adverbio, preposición y conjunción",
+     "preguntas": 43,
+     "porcentaje": 13.11,
+     "porcentaje_recientes": 14.17,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 22
+      },
+      {
+       "s": "Septiembre",
+       "n": 21
+      }
+     ],
+     "acumulado": 13.11,
+     "rango": 1
+    },
+    {
+     "tema": "Acentuación y reglas de la tilde",
+     "preguntas": 32,
+     "porcentaje": 9.76,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 16
+      },
+      {
+       "s": "Septiembre",
+       "n": 16
+      }
+     ],
+     "acumulado": 22.87,
+     "rango": 2
+    },
+    {
+     "tema": "Puntuación, abreviaturas, símbolos y números",
+     "preguntas": 21,
+     "porcentaje": 6.4,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 11
+      },
+      {
+       "s": "Septiembre",
+       "n": 10
+      }
+     ],
+     "acumulado": 29.27,
+     "rango": 3
+    },
+    {
+     "tema": "Oración simple: funciones sintácticas (sujeto, CD, CI, atributo, predicativo, CRég) y modalidad",
+     "preguntas": 23,
+     "porcentaje": 7.01,
+     "porcentaje_recientes": 5.83,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 15
+      },
+      {
+       "s": "Junio",
+       "n": 8
+      }
+     ],
+     "acumulado": 36.28,
+     "rango": 4
+    },
+    {
+     "tema": "Oración compuesta: coordinación y subordinación",
+     "preguntas": 22,
+     "porcentaje": 6.71,
+     "porcentaje_recientes": 5.83,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 13
+      },
+      {
+       "s": "Septiembre",
+       "n": 9
+      }
+     ],
+     "acumulado": 42.99,
+     "rango": 5
+    },
+    {
+     "tema": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia",
+     "preguntas": 20,
+     "porcentaje": 6.1,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 10
+      },
+      {
+       "s": "Septiembre",
+       "n": 10
+      }
+     ],
+     "acumulado": 49.09,
+     "rango": 6
+    },
+    {
+     "tema": "Historia del español y lenguas de España",
+     "preguntas": 16,
+     "porcentaje": 4.88,
+     "porcentaje_recientes": 5.83,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 10
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 53.97,
+     "rango": 7
+    },
+    {
+     "tema": "Préstamos y origen del léxico (arabismos, galicismos, italianismos, anglicismos, helenismos)",
+     "preguntas": 18,
+     "porcentaje": 5.49,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 10
+      },
+      {
+       "s": "Junio",
+       "n": 8
+      }
+     ],
+     "acumulado": 59.46,
+     "rango": 8
+    },
+    {
+     "tema": "Morfología y formación de palabras (lexema, morfemas, prefijos, interfijos, parasíntesis)",
+     "preguntas": 14,
+     "porcentaje": 4.27,
+     "porcentaje_recientes": 5.83,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 63.73,
+     "rango": 9
+    },
+    {
+     "tema": "Impropiedades léxicas y parónimos de uso",
+     "preguntas": 16,
+     "porcentaje": 4.88,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 8
+      }
+     ],
+     "acumulado": 68.61,
+     "rango": 10
+    },
+    {
+     "tema": "Variedades del español: dialectos y español de América",
+     "preguntas": 16,
+     "porcentaje": 4.88,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 8
+      }
+     ],
+     "acumulado": 73.49,
+     "rango": 11
+    },
+    {
+     "tema": "Comunicación, signo lingüístico y niveles de la lengua (fonética, fonología, morfología, sintaxis)",
+     "preguntas": 16,
+     "porcentaje": 4.88,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 8
+      }
+     ],
+     "acumulado": 78.37,
+     "rango": 12
+    },
+    {
+     "tema": "Sintagmas: tipo y estructura",
+     "preguntas": 15,
+     "porcentaje": 4.57,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 7
+      }
+     ],
+     "acumulado": 82.94,
+     "rango": 13
+    },
+    {
+     "tema": "Corrección gramatical y normativa (dequeísmo, leísmo, laísmo, concordancias)",
+     "preguntas": 16,
+     "porcentaje": 4.88,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 7
+      }
+     ],
+     "acumulado": 87.82,
+     "rango": 14
+    },
+    {
+     "tema": "Registros, niveles de lengua y lengua oral frente a escrita",
+     "preguntas": 13,
+     "porcentaje": 3.96,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 91.78,
+     "rango": 15
+    },
+    {
+     "tema": "Tipos de textos y lenguajes: periodístico, científico, jurídico, publicitario y literario",
+     "preguntas": 13,
+     "porcentaje": 3.96,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 95.74,
+     "rango": 16
+    },
+    {
+     "tema": "El verbo: conjugación, irregulares, modos y perífrasis",
+     "preguntas": 14,
+     "porcentaje": 4.27,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 17
+    }
+   ]
+  },
+  "uned-m25-lengua-y-culturas-latinas": {
+   "nombre": "Lengua y culturas latinas",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2021,
+    2022,
+    2023
+   ],
+   "preguntas": 18,
+   "temas": 6,
+   "pareto_temas": 5,
+   "ranking": [
+    {
+     "tema": "Concordancia del adjetivo con el sustantivo (caso, género y número)",
+     "preguntas": 3,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 16.67,
+     "rango": 1
+    },
+    {
+     "tema": "Declinación: poner sintagmas en acusativo plural",
+     "preguntas": 3,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 33.34,
+     "rango": 2
+    },
+    {
+     "tema": "Completar oraciones latinas con el caso adecuado (genitivo, dativo, acusativo) y formas verbales",
+     "preguntas": 3,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 50.01,
+     "rango": 3
+    },
+    {
+     "tema": "Traducción y análisis morfosintáctico de una oración pasiva con complemento agente",
+     "preguntas": 3,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 66.68,
+     "rango": 4
+    },
+    {
+     "tema": "Oraciones de relativo: traducción, función del relativo y antecedente",
+     "preguntas": 3,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 83.35,
+     "rango": 5
+    },
+    {
+     "tema": "Cultura latina: espectáculos públicos, teatro y novela",
+     "preguntas": 3,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 100.02,
+     "rango": 6
+    }
+   ]
+  },
+  "uned-m25-literatura": {
+   "nombre": "Literatura",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 64,
+   "temas": 18,
+   "pareto_temas": 13,
+   "ranking": [
+    {
+     "tema": "Comentario: Lucía Etxebarria, Amor, curiosidad, prozac y dudas",
+     "preguntas": 8,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 12.5,
+     "rango": 1
+    },
+    {
+     "tema": "Guerra Civil, exilio y censura franquista",
+     "preguntas": 5,
+     "porcentaje": 7.81,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 20.31,
+     "rango": 2
+    },
+    {
+     "tema": "Transición y Movida madrileña: Umbral y las canciones de Sabina",
+     "preguntas": 4,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 26.56,
+     "rango": 3
+    },
+    {
+     "tema": "Federico García Lorca y La casa de Bernarda Alba",
+     "preguntas": 5,
+     "porcentaje": 7.81,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 34.37,
+     "rango": 4
+    },
+    {
+     "tema": "Juan Ramón Jiménez",
+     "preguntas": 4,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 40.62,
+     "rango": 5
+    },
+    {
+     "tema": "Unamuno y Valle-Inclán",
+     "preguntas": 4,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 46.87,
+     "rango": 6
+    },
+    {
+     "tema": "La Generación del 27 y Las Sinsombrero",
+     "preguntas": 4,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 53.12,
+     "rango": 7
+    },
+    {
+     "tema": "Fin de siglo: Modernismo y Generación del 98",
+     "preguntas": 4,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 59.37,
+     "rango": 8
+    },
+    {
+     "tema": "Antonio Buero Vallejo y el teatro de posguerra",
+     "preguntas": 3,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 64.06,
+     "rango": 9
+    },
+    {
+     "tema": "Poesía de la experiencia y Luis García Montero",
+     "preguntas": 3,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 68.75,
+     "rango": 10
+    },
+    {
+     "tema": "Almudena Grandes",
+     "preguntas": 3,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 73.44,
+     "rango": 11
+    },
+    {
+     "tema": "Teatro desde 1975: teatro de texto y teatro posdramático",
+     "preguntas": 3,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 78.13,
+     "rango": 12
+    },
+    {
+     "tema": "Novecentismo y vanguardias: Generación del 14, Ortega y Gómez de la Serna",
+     "preguntas": 3,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 82.82,
+     "rango": 13
+    },
+    {
+     "tema": "Poesía actual: las mujeres en la poesía de la era digital",
+     "preguntas": 1,
+     "porcentaje": 1.56,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 84.38,
+     "rango": 14
+    },
+    {
+     "tema": "Poesía de posguerra: poesía social y Gloria Fuertes",
+     "preguntas": 3,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 89.07,
+     "rango": 15
+    },
+    {
+     "tema": "Miguel Hernández",
+     "preguntas": 3,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 2
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.76,
+     "rango": 16
+    },
+    {
+     "tema": "Novela de posguerra: Cela y Delibes",
+     "preguntas": 2,
+     "porcentaje": 3.12,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.88,
+     "rango": 17
+    },
+    {
+     "tema": "Comentario: Antonio Machado, Soledades",
+     "preguntas": 2,
+     "porcentaje": 3.12,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 18
+    }
+   ]
+  },
+  "uned-m25-matematicas-aplicadas": {
+   "nombre": "Matemáticas aplicadas a las Ciencias Sociales",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 168,
+   "temas": 12,
+   "pareto_temas": 9,
+   "ranking": [
+    {
+     "tema": "Conjuntos y aplicaciones: operaciones, cardinales, inyectiva y sobreyectiva",
+     "preguntas": 21,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 12
+      },
+      {
+       "s": "Junio",
+       "n": 9
+      }
+     ],
+     "acumulado": 12.5,
+     "rango": 1
+    },
+    {
+     "tema": "Probabilidad: regla de Laplace, sucesos independientes y condicionada",
+     "preguntas": 18,
+     "porcentaje": 10.71,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 9
+      }
+     ],
+     "acumulado": 23.21,
+     "rango": 2
+    },
+    {
+     "tema": "Estadística descriptiva: media, desviación típica, coeficiente de variación y frecuencias",
+     "preguntas": 17,
+     "porcentaje": 10.12,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 8
+      }
+     ],
+     "acumulado": 33.33,
+     "rango": 3
+    },
+    {
+     "tema": "Geometría analítica: rectas (paralelas, perpendiculares, corte) y circunferencia",
+     "preguntas": 16,
+     "porcentaje": 9.52,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 7
+      }
+     ],
+     "acumulado": 42.85,
+     "rango": 4
+    },
+    {
+     "tema": "Geometría métrica: distancias, áreas y perímetros",
+     "preguntas": 15,
+     "porcentaje": 8.93,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 51.78,
+     "rango": 5
+    },
+    {
+     "tema": "Funciones: dominio, gráfica, límites y continuidad",
+     "preguntas": 15,
+     "porcentaje": 8.93,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 7
+      }
+     ],
+     "acumulado": 60.71,
+     "rango": 6
+    },
+    {
+     "tema": "Aritmética y números reales: fracciones, potencias, radicales, divisibilidad e intervalos",
+     "preguntas": 15,
+     "porcentaje": 8.93,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 69.64,
+     "rango": 7
+    },
+    {
+     "tema": "Derivadas: reglas de derivación y pendiente de la recta tangente",
+     "preguntas": 15,
+     "porcentaje": 8.93,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 7
+      }
+     ],
+     "acumulado": 78.57,
+     "rango": 8
+    },
+    {
+     "tema": "Lógica proposicional: proposiciones, conectivas y razonamientos",
+     "preguntas": 14,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 86.9,
+     "rango": 9
+    },
+    {
+     "tema": "Ecuaciones y problemas de planteamiento (edades, fracciones de un total)",
+     "preguntas": 10,
+     "porcentaje": 5.95,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 6
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 92.85,
+     "rango": 10
+    },
+    {
+     "tema": "Porcentajes y variaciones porcentuales",
+     "preguntas": 6,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      },
+      {
+       "s": "Septiembre",
+       "n": 2
+      }
+     ],
+     "acumulado": 96.42,
+     "rango": 11
+    },
+    {
+     "tema": "Sistemas de numeración: cambio de base",
+     "preguntas": 6,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 12
+    }
+   ]
+  },
+  "uned-m25-matematicas-avanzadas": {
+   "nombre": "Matemáticas avanzadas",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 116,
+   "temas": 10,
+   "pareto_temas": 7,
+   "ranking": [
+    {
+     "tema": "Funciones: dominio, continuidad, asíntotas, raíces e inversa",
+     "preguntas": 27,
+     "porcentaje": 23.28,
+     "porcentaje_recientes": 28.57,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 15
+      },
+      {
+       "s": "Junio",
+       "n": 12
+      }
+     ],
+     "acumulado": 23.28,
+     "rango": 1
+    },
+    {
+     "tema": "Álgebra: polinomios, binomio de Newton, fracciones simples y logaritmos",
+     "preguntas": 15,
+     "porcentaje": 12.93,
+     "porcentaje_recientes": 11.9,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 9
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 36.21,
+     "rango": 2
+    },
+    {
+     "tema": "Integrales definidas y áreas",
+     "preguntas": 12,
+     "porcentaje": 10.34,
+     "porcentaje_recientes": 11.9,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 7
+      },
+      {
+       "s": "Junio",
+       "n": 5
+      }
+     ],
+     "acumulado": 46.55,
+     "rango": 3
+    },
+    {
+     "tema": "Límites: indeterminaciones, número e y límites trigonométricos",
+     "preguntas": 11,
+     "porcentaje": 9.48,
+     "porcentaje_recientes": 9.52,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 7
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 56.03,
+     "rango": 4
+    },
+    {
+     "tema": "Derivadas y aplicaciones: tangente, crecimiento, máximos y mínimos",
+     "preguntas": 10,
+     "porcentaje": 8.62,
+     "porcentaje_recientes": 9.52,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      },
+      {
+       "s": "Junio",
+       "n": 5
+      }
+     ],
+     "acumulado": 64.65,
+     "rango": 5
+    },
+    {
+     "tema": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales",
+     "preguntas": 11,
+     "porcentaje": 9.48,
+     "porcentaje_recientes": 7.14,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 7
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 74.13,
+     "rango": 6
+    },
+    {
+     "tema": "Geometría analítica: rectas, planos y distancias",
+     "preguntas": 8,
+     "porcentaje": 6.9,
+     "porcentaje_recientes": 7.14,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 81.03,
+     "rango": 7
+    },
+    {
+     "tema": "Vectores: dependencia e independencia lineal",
+     "preguntas": 7,
+     "porcentaje": 6.03,
+     "porcentaje_recientes": 7.14,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 87.06,
+     "rango": 8
+    },
+    {
+     "tema": "Sistemas de ecuaciones lineales: resolución y discusión",
+     "preguntas": 8,
+     "porcentaje": 6.9,
+     "porcentaje_recientes": 4.76,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 93.96,
+     "rango": 9
+    },
+    {
+     "tema": "Trigonometría y triángulos rectángulos",
+     "preguntas": 7,
+     "porcentaje": 6.03,
+     "porcentaje_recientes": 2.38,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 10
+    }
+   ]
+  },
+  "uned-m25-politica-y-sociedad": {
+   "nombre": "Política y sociedad",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 36,
+   "temas": 14,
+   "pareto_temas": 9,
+   "ranking": [
+    {
+     "tema": "Sistemas parlamentarios y presidencialistas: la figura del jefe del Estado",
+     "preguntas": 4,
+     "porcentaje": 11.11,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 11.11,
+     "rango": 1
+    },
+    {
+     "tema": "Partidos políticos, grupos de interés y movimientos sociales",
+     "preguntas": 4,
+     "porcentaje": 11.11,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 22.22,
+     "rango": 2
+    },
+    {
+     "tema": "Conflicto social, desigualdad y estratificación",
+     "preguntas": 3,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 30.55,
+     "rango": 3
+    },
+    {
+     "tema": "Acción social y socialización",
+     "preguntas": 3,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 38.88,
+     "rango": 4
+    },
+    {
+     "tema": "Grupos sociales, roles e interacción: pertenencia, grupos de referencia y conflicto de roles",
+     "preguntas": 4,
+     "porcentaje": 11.11,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 49.99,
+     "rango": 5
+    },
+    {
+     "tema": "Cultura: definición, elementos y creencias",
+     "preguntas": 4,
+     "porcentaje": 11.11,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 61.1,
+     "rango": 6
+    },
+    {
+     "tema": "La sociología como ciencia: microsociología y macrosociología",
+     "preguntas": 3,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 69.43,
+     "rango": 7
+    },
+    {
+     "tema": "Estado y nación; Estados federales",
+     "preguntas": 2,
+     "porcentaje": 5.56,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 74.99,
+     "rango": 8
+    },
+    {
+     "tema": "Poder, obediencia y política como gestión del conflicto",
+     "preguntas": 2,
+     "porcentaje": 5.56,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 80.55,
+     "rango": 9
+    },
+    {
+     "tema": "Regímenes no democráticos: dictaduras, autoritarismo y totalitarismo",
+     "preguntas": 2,
+     "porcentaje": 5.56,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 86.11,
+     "rango": 10
+    },
+    {
+     "tema": "Ideologías políticas",
+     "preguntas": 2,
+     "porcentaje": 5.56,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 91.67,
+     "rango": 11
+    },
+    {
+     "tema": "El Parlamento: monocameral y bicameral",
+     "preguntas": 1,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 94.45,
+     "rango": 12
+    },
+    {
+     "tema": "Población: composición y distribución",
+     "preguntas": 1,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.23,
+     "rango": 13
+    },
+    {
+     "tema": "El Estado de bienestar",
+     "preguntas": 1,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 14
+    }
+   ]
+  },
+  "uned-m25-portugues": {
+   "nombre": "Portugués",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 168,
+   "temas": 15,
+   "pareto_temas": 10,
+   "ranking": [
+    {
+     "tema": "Vocabulario cotidiano y falsos amigos (taller, oficina, zumo, roto, cubiertos...)",
+     "preguntas": 37,
+     "porcentaje": 22.02,
+     "porcentaje_recientes": 26.67,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 21
+      },
+      {
+       "s": "Junio",
+       "n": 16
+      }
+     ],
+     "acumulado": 22.02,
+     "rango": 1
+    },
+    {
+     "tema": "Tiempos de indicativo: pretérito perfeito simples, imperfeito, mais-que-perfeito y futuro",
+     "preguntas": 21,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 14
+      },
+      {
+       "s": "Septiembre",
+       "n": 7
+      }
+     ],
+     "acumulado": 34.52,
+     "rango": 2
+    },
+    {
+     "tema": "Preposiciones y contracciones (gostar de, em, de carro, à, aos sábados)",
+     "preguntas": 13,
+     "porcentaje": 7.74,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 42.26,
+     "rango": 3
+    },
+    {
+     "tema": "Presente de subjuntivo (espero que, talvez, embora, caso)",
+     "preguntas": 13,
+     "porcentaje": 7.74,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 7
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 4
+    },
+    {
+     "tema": "Colocación de pronombres átonos (ênclise, próclise y mesóclise)",
+     "preguntas": 13,
+     "porcentaje": 7.74,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 6
+      }
+     ],
+     "acumulado": 57.74,
+     "rango": 5
+    },
+    {
+     "tema": "Días de la semana, horas y fechas",
+     "preguntas": 9,
+     "porcentaje": 5.36,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 63.1,
+     "rango": 6
+    },
+    {
+     "tema": "Imperativo afirmativo y negativo",
+     "preguntas": 12,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 6
+      }
+     ],
+     "acumulado": 70.24,
+     "rango": 7
+    },
+    {
+     "tema": "Tratamiento: 'vosotros' como vocês, vos y posesivos",
+     "preguntas": 9,
+     "porcentaje": 5.36,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 5
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 75.6,
+     "rango": 8
+    },
+    {
+     "tema": "Ortografía, acentos y pronunciación (avó/avô, homófonos, plurales)",
+     "preguntas": 6,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 79.17,
+     "rango": 9
+    },
+    {
+     "tema": "Futuro de subjuntivo (quando souberes, se souberem, quem souber)",
+     "preguntas": 5,
+     "porcentaje": 2.98,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 82.15,
+     "rango": 10
+    },
+    {
+     "tema": "Imperfecto de subjuntivo y oraciones condicionales",
+     "preguntas": 7,
+     "porcentaje": 4.17,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 86.32,
+     "rango": 11
+    },
+    {
+     "tema": "Determinantes, interrogativos, relativos y comparativos",
+     "preguntas": 6,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      },
+      {
+       "s": "Septiembre",
+       "n": 3
+      }
+     ],
+     "acumulado": 89.89,
+     "rango": 12
+    },
+    {
+     "tema": "Perífrasis verbales (estar a + infinitivo, ter de, ficar a)",
+     "preguntas": 7,
+     "porcentaje": 4.17,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      },
+      {
+       "s": "Junio",
+       "n": 2
+      }
+     ],
+     "acumulado": 94.06,
+     "rango": 13
+    },
+    {
+     "tema": "Redacción en portugués (temas personales y cotidianos)",
+     "preguntas": 8,
+     "porcentaje": 4.76,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 4
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 98.82,
+     "rango": 14
+    },
+    {
+     "tema": "Infinitivo personal o conjugado",
+     "preguntas": 2,
+     "porcentaje": 1.19,
+     "porcentaje_recientes": 1.67,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 15
+    }
+   ]
+  },
+  "uned-m25-psicologia": {
+   "nombre": "Psicología",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 330,
+   "temas": 11,
+   "pareto_temas": 8,
+   "ranking": [
+    {
+     "tema": "Conductismo y aprendizaje: condicionamiento y programas de refuerzo",
+     "preguntas": 52,
+     "porcentaje": 15.76,
+     "porcentaje_recientes": 15.83,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 28
+      },
+      {
+       "s": "Junio",
+       "n": 24
+      }
+     ],
+     "acumulado": 15.76,
+     "rango": 1
+    },
+    {
+     "tema": "La psicología como ciencia: método científico, experimental y correlacional",
+     "preguntas": 41,
+     "porcentaje": 12.42,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 23
+      },
+      {
+       "s": "Septiembre",
+       "n": 18
+      }
+     ],
+     "acumulado": 28.18,
+     "rango": 2
+    },
+    {
+     "tema": "Psicología humanista y existencial: Maslow, Rogers, May y Frankl",
+     "preguntas": 33,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 18
+      },
+      {
+       "s": "Septiembre",
+       "n": 15
+      }
+     ],
+     "acumulado": 38.18,
+     "rango": 3
+    },
+    {
+     "tema": "Psicoanálisis: Freud, Adler y Jung",
+     "preguntas": 43,
+     "porcentaje": 13.03,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 22
+      },
+      {
+       "s": "Junio",
+       "n": 21
+      }
+     ],
+     "acumulado": 51.21,
+     "rango": 4
+    },
+    {
+     "tema": "Psicología de la personalidad: modelos, rasgos y tipologías",
+     "preguntas": 29,
+     "porcentaje": 8.79,
+     "porcentaje_recientes": 9.17,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 15
+      },
+      {
+       "s": "Septiembre",
+       "n": 14
+      }
+     ],
+     "acumulado": 60.0,
+     "rango": 5
+    },
+    {
+     "tema": "Orígenes de la psicología científica: Wundt, Würzburgo, estructuralismo y funcionalismo",
+     "preguntas": 31,
+     "porcentaje": 9.39,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 16
+      },
+      {
+       "s": "Junio",
+       "n": 15
+      }
+     ],
+     "acumulado": 69.39,
+     "rango": 6
+    },
+    {
+     "tema": "Procesos psicológicos: memoria, percepción, pensamiento, emoción y motivación",
+     "preguntas": 24,
+     "porcentaje": 7.27,
+     "porcentaje_recientes": 9.17,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 15
+      },
+      {
+       "s": "Junio",
+       "n": 9
+      }
+     ],
+     "acumulado": 76.66,
+     "rango": 7
+    },
+    {
+     "tema": "Terapias psicológicas: de conducta, cognitivas y sistémicas",
+     "preguntas": 25,
+     "porcentaje": 7.58,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 14
+      },
+      {
+       "s": "Septiembre",
+       "n": 11
+      }
+     ],
+     "acumulado": 84.24,
+     "rango": 8
+    },
+    {
+     "tema": "Ramas de la psicología: básica, general y aplicada",
+     "preguntas": 22,
+     "porcentaje": 6.67,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 12
+      },
+      {
+       "s": "Junio",
+       "n": 10
+      }
+     ],
+     "acumulado": 90.91,
+     "rango": 9
+    },
+    {
+     "tema": "Psicología de las organizaciones",
+     "preguntas": 18,
+     "porcentaje": 5.45,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 10
+      },
+      {
+       "s": "Junio",
+       "n": 8
+      }
+     ],
+     "acumulado": 96.36,
+     "rango": 10
+    },
+    {
+     "tema": "Psicología de la educación",
+     "preguntas": 12,
+     "porcentaje": 3.64,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 8
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 11
+    }
+   ]
+  },
+  "uned-m25-quimica": {
+   "nombre": "Química",
+   "examen": "mayores-uned",
+   "fuente": "",
+   "convocatorias": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 86,
+   "temas": 11,
+   "pareto_temas": 7,
+   "ranking": [
+    {
+     "tema": "Ácidos y bases: pH, pOH y teorías de Arrhenius y Brønsted-Lowry",
+     "preguntas": 17,
+     "porcentaje": 19.77,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 8,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 9
+      },
+      {
+       "s": "Septiembre",
+       "n": 8
+      }
+     ],
+     "acumulado": 19.77,
+     "rango": 1
+    },
+    {
+     "tema": "Estructura atómica: configuración electrónica, números cuánticos e isótopos",
+     "preguntas": 13,
+     "porcentaje": 15.12,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 8
+      },
+      {
+       "s": "Junio",
+       "n": 5
+      }
+     ],
+     "acumulado": 34.89,
+     "rango": 2
+    },
+    {
+     "tema": "Equilibrio químico: constante Kc y concentraciones en el equilibrio",
+     "preguntas": 11,
+     "porcentaje": 12.79,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 8,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 4
+      }
+     ],
+     "acumulado": 47.68,
+     "rango": 3
+    },
+    {
+     "tema": "Estequiometría: mol, número de Avogadro, fórmula empírica y cálculos en reacciones",
+     "preguntas": 8,
+     "porcentaje": 9.3,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 4
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 56.98,
+     "rango": 4
+    },
+    {
+     "tema": "Oxidación-reducción: números de oxidación y ajuste por ion-electrón",
+     "preguntas": 10,
+     "porcentaje": 11.63,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 6
+      },
+      {
+       "s": "Junio",
+       "n": 4
+      }
+     ],
+     "acumulado": 68.61,
+     "rango": 5
+    },
+    {
+     "tema": "Química orgánica: formulación, grupos funcionales y reacciones",
+     "preguntas": 8,
+     "porcentaje": 9.3,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 7
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 77.91,
+     "rango": 6
+    },
+    {
+     "tema": "Leyes de los gases (Boyle, Charles, Gay-Lussac)",
+     "preguntas": 5,
+     "porcentaje": 5.81,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 5
+      }
+     ],
+     "acumulado": 83.72,
+     "rango": 7
+    },
+    {
+     "tema": "Termoquímica: entalpías de reacción y primer principio",
+     "preguntas": 4,
+     "porcentaje": 4.65,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 88.37,
+     "rango": 8
+    },
+    {
+     "tema": "Isomería: geométrica (cis-trans) y óptica",
+     "preguntas": 4,
+     "porcentaje": 4.65,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Septiembre",
+       "n": 3
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.02,
+     "rango": 9
+    },
+    {
+     "tema": "Disoluciones: concentración y propiedades coligativas",
+     "preguntas": 3,
+     "porcentaje": 3.49,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 2
+      },
+      {
+       "s": "Septiembre",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.51,
+     "rango": 10
+    },
+    {
+     "tema": "Cinética química: velocidad y ecuación de velocidad",
+     "preguntas": 3,
+     "porcentaje": 3.49,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 3
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 11
+    }
+   ]
+  }
+ }
 }

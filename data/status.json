@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 23:04 UTC",
+ "actualizado": "2026-11-30 17:22 UTC",
  "motores": [
   {
    "id": 1,
@@ -9,7 +9,7 @@
    "detalle": "Catálogo sin errores",
    "detalle_en": "Catalog clean",
    "cifra": 0,
-   "hora": "2026-11-29 23:04 UTC"
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
    "id": 2,
@@ -19,7 +19,7 @@
    "detalle": "190 exámenes de 23 países (98 España, 69 EE. UU.)",
    "detalle_en": "190 exams from 23 countries (98 Spain, 69 USA)",
    "cifra": 190,
-   "hora": "2026-11-29 23:04 UTC"
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
    "id": 3,
@@ -29,17 +29,17 @@
    "detalle": "476 enlaces comprobados, 22 sin respuesta",
    "detalle_en": "476 links checked, 22 not responding",
    "cifra": 454,
-   "hora": "2026-11-29 23:04 UTC"
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
    "id": 4,
    "es": "Motor estadístico de preguntas",
    "en": "Question statistics engine",
-   "estado": "espera",
-   "detalle": "Listo; esperando cuadernillos oficiales en data/preguntas",
-   "detalle_en": "Ready; waiting for official papers in data/preguntas",
-   "cifra": 0,
-   "hora": "2026-11-29 23:04 UTC"
+   "estado": "ok",
+   "detalle": "19 exámenes analizados, 2680 preguntas",
+   "detalle_en": "19 exams analysed, 2680 questions",
+   "cifra": 19,
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
    "id": 5,
@@ -49,17 +49,17 @@
    "detalle": "Mostrando periodos habituales; sin fechas nuevas publicadas",
    "detalle_en": "Showing usual periods; no new dates published",
    "cifra": 0,
-   "hora": "2026-11-29 23:04 UTC"
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
    "id": 6,
    "es": "Publicación diaria (Pinterest y Telegram)",
    "en": "Daily publishing (Pinterest & Telegram)",
    "estado": "ok",
-   "detalle": "Hoy: Examen teórico de piloto privado (FAA)",
-   "detalle_en": "Today: FAA Private Pilot Knowledge Test",
-   "cifra": 1,
-   "hora": "2026-11-29 23:04 UTC"
+   "detalle": "Hoy: Exámenes para la ciudadanía checa (checo B1 y realidades checas)",
+   "detalle_en": "Today: Czech citizenship exams (Czech B1 and Czech realities)",
+   "cifra": 2,
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
    "id": 7,
@@ -69,7 +69,7 @@
    "detalle": "Sitemap actualizado; Bing avisado",
    "detalle_en": "Sitemap updated; Bing notified",
    "cifra": 200,
-   "hora": "2026-11-29 23:04 UTC"
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
    "id": 8,
@@ -79,10 +79,10 @@
    "detalle": "Se activa al conectar el canal de Telegram",
    "detalle_en": "Starts once the Telegram channel is connected",
    "cifra": null,
-   "hora": "2026-11-29 23:04 UTC"
+   "hora": "2026-11-30 17:22 UTC"
   },
   {
-   "id": 10,
+   "id": 9,
    "es": "Motor de mejora diaria",
    "en": "Daily growth engine",
    "estado": "ok",
@@ -100,6 +100,16 @@
    "detalle_en": "7 checks · 1 automatic fixes",
    "cifra": 1,
    "hora": "2026-11-30 00:49 UTC"
+  },
+  {
+   "id": 11,
+   "es": "Motor resumidor con IA",
+   "en": "AI summary engine",
+   "estado": "ok",
+   "detalle": "19 asignaturas resumidas · 272 exámenes analizados · 0 PDF nuevos · IA lista (falta activar la clave gratuita)",
+   "detalle_en": "19 subjects summarised · 272 exams analysed · 0 new PDFs · AI ready (free key pending)",
+   "cifra": 272,
+   "hora": "2026-11-30 17:22 UTC"
   }
  ],
  "avisos": [
@@ -109,10 +119,11 @@
   "Enlace sin respuesta: https://miriadax.net/",
   "Enlace sin respuesta: https://nces.ed.gov/collegenavigator/",
   "Enlace sin respuesta: https://sede.comunidad.madrid/node/275642",
-  "Enlace sin respuesta: https://seras.uib.cat/orientacio/materials/pau/",
   "Enlace sin respuesta: https://studentaid.gov/",
   "Enlace sin respuesta: https://studentaid.gov/articles/fafsa-student-steps/",
   "Enlace sin respuesta: https://studentaid.gov/h/apply-for-aid/fafsa",
+  "Enlace sin respuesta: https://web.unican.es/admision",
+  "Enlace sin respuesta: https://web.unican.es/admision/acceso-a-estudios-de-grado/pruebas-de-acceso-a-la-universidad",
   "Enlace sin respuesta: https://www.babbel.com/",
   "Enlace sin respuesta: https://www.britishcouncil.es/",
   "Enlace sin respuesta: https://www.britishcouncil.es/en/exam/aptis/dates-fees-locations",
@@ -121,7 +132,6 @@
   "Enlace sin respuesta: https://www.fundae.es/",
   "Enlace sin respuesta: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras",
   "Enlace sin respuesta: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/provas",
-  "Enlace sin respuesta: https://www.institutfrancais.es/",
   "Enlace sin respuesta: https://www.udima.es/es/pruebas-acceso-mayores-25-40-45-udima.html",
   "Enlace sin respuesta: https://www.unistrapg.it/",
   "Enlace sin respuesta: https://www.universidadviu.com/sites/universidadviu.com/files/media_files/2016_11_24%20Normativa%20Acceso%2040%20a%C3%B1os%20(1).pdf"
