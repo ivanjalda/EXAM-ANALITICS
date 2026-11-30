@@ -30,6 +30,8 @@ jobs:
           restore-keys: examenes-
 
       - name: Motor resumidor con IA (exámenes oficiales -> resúmenes y porcentajes)
+        timeout-minutes: 15
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 -u scripts/resumidor.py || echo "resumidor con avisos"
