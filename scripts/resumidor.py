@@ -23,7 +23,10 @@ RES = os.path.join(DATA, "resumenes")
 CACHE = os.path.join(RAIZ, ".cache_examenes")  # no se publica (en .gitignore)
 UA = "Mozilla/5.0 (compatible; StudyAnalyticBot/1.0; +https://studyanalytic.com/)"
 HOY = dt.date.today().isoformat()
-MAX_PDF_POR_PASADA = 60
+MAX_PDF_POR_PASADA = 20
+LIMITE_SEGUNDOS = 8 * 60  # tiempo máximo de descargas por pasada (el resto, mañana)
+import time
+INICIO = time.time()
 
 
 def leer(ruta, defecto):
@@ -90,10 +93,10 @@ def a_texto(pdf):
     if len(texto.strip()) < 200:  # escaneado: OCR
         base = pdf[:-4] + "_p"
         try:
-            subprocess.run(["pdftoppm", "-r", "200", "-png", pdf, base], timeout=300, check=False)
+            subprocess.run(["pdftoppm", "-r", "150", "-l", "6", "-png", pdf, base], timeout=120, check=False)
             partes = []
             for img in sorted(glob.glob(base + "*.png")):
-                r = subprocess.run(["tesseract", img, "-", "-l", "spa+eng"], capture_output=True, text=True, timeout=300)
+                r = subprocess.run(["tesseract", img, "-", "-l", "spa+eng"], capture_output=True, text=True, timeout=90)
                 partes.append(r.stdout)
                 os.remove(img)
             texto = "\n".join(partes)
@@ -109,6 +112,8 @@ def recoger():
     vistos = set(leer(os.path.join(DATA, "resumidor_vistos.json"), []))
     nuevos, errores, bajados = {}, [], 0
     for fu in fuentes:
+        if time.time() - INICIO > LIMITE_SEGUNDOS:
+            break
         carpeta = os.path.join(CACHE, fu["id"])
         os.makedirs(carpeta, exist_ok=True)
         pdfs, err = buscar_pdfs(fu)
@@ -120,7 +125,7 @@ def recoger():
             if not nombre.lower().endswith(".pdf"):
                 nombre += ".pdf"
             ruta = os.path.join(carpeta, nombre)
-            if os.path.exists(ruta) or bajados >= MAX_PDF_POR_PASADA:
+            if os.path.exists(ruta) or bajados >= MAX_PDF_POR_PASADA or time.time() - INICIO > LIMITE_SEGUNDOS:
                 continue
             try:
                 datos = bajar(u, binario=True, timeout=60)
@@ -160,7 +165,7 @@ def gemini(prompt, clave):
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode()
     req = urllib.request.Request(url, data=cuerpo, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=240) as r:
+    with urllib.request.urlopen(req, timeout=150) as r:
         d = json.loads(r.read().decode())
     return json.loads(d["candidates"][0]["content"]["parts"][0]["text"])
 
@@ -171,6 +176,8 @@ def resumir_con_ia(fuentes, nuevos):
     if not clave:
         return hechos, fallos, False
     for fu in fuentes:
+        if len(hechos) + len(fallos) >= 4 or time.time() - INICIO > 12 * 60:
+            break  # el resto en la siguiente pasada
         destino = os.path.join(RES, fu["id"] + ".json")
         if fu["id"] not in nuevos and os.path.exists(destino):
             continue
