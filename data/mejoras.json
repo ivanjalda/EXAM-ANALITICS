@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-29",
- "calidad_media": 55.8,
+ "actualizado": "2026-11-30",
+ "calidad_media": 56.3,
  "fichas": [
   {
    "id": "aptis",
@@ -48,36 +48,6 @@
    "nota": 55
   },
   {
-   "id": "mayores-40",
-   "nombre": "Acceso a la universidad para mayores de 40 años (experiencia profesional)",
-   "nota": 55
-  },
-  {
-   "id": "mayores-45",
-   "nombre": "Prueba de acceso a la universidad para mayores de 45 años",
-   "nota": 55
-  },
-  {
-   "id": "homologacion-no-universitaria",
-   "nombre": "Homologación y convalidación de títulos extranjeros no universitarios",
-   "nota": 55
-  },
-  {
-   "id": "certacles",
-   "nombre": "CertAcles (certificado de idiomas de las universidades)",
-   "nota": 55
-  },
-  {
-   "id": "trinity-ise",
-   "nombre": "Trinity ISE (Integrated Skills in English)",
-   "nota": 55
-  },
-  {
-   "id": "oxford-test",
-   "nombre": "Oxford Test of English",
-   "nota": 55
-  },
-  {
    "id": "goethe",
    "nombre": "Goethe-Zertifikat (alemán)",
    "nota": 55
@@ -85,61 +55,6 @@
   {
    "id": "delf-dalf",
    "nombre": "DELF / DALF (francés)",
-   "nota": 55
-  },
-  {
-   "id": "cils",
-   "nombre": "CILS (italiano)",
-   "nota": 55
-  },
-  {
-   "id": "siele",
-   "nombre": "SIELE (español)",
-   "nota": 55
-  },
-  {
-   "id": "hsk",
-   "nombre": "HSK (chino)",
-   "nota": 55
-  },
-  {
-   "id": "permiso-a",
-   "nombre": "Permiso de conducir A (A1, A2 y A)",
-   "nota": 55
-  },
-  {
-   "id": "permiso-c",
-   "nombre": "Permiso de conducir C (camión)",
-   "nota": 55
-  },
-  {
-   "id": "cap-conductores",
-   "nombre": "CAP - Certificado de Aptitud Profesional para conductores profesionales",
-   "nota": 55
-  },
-  {
-   "id": "per-nautica",
-   "nombre": "Patrón de Embarcaciones de Recreo (PER)",
-   "nota": 55
-  },
-  {
-   "id": "gestor-administrativo",
-   "nombre": "Prueba de aptitud para Gestor Administrativo",
-   "nota": 55
-  },
-  {
-   "id": "psat-nmsqt",
-   "nombre": "PSAT/NMSQT",
-   "nota": 55
-  },
-  {
-   "id": "ap-exams",
-   "nombre": "Exámenes AP (Advanced Placement)",
-   "nota": 55
-  },
-  {
-   "id": "clep",
-   "nombre": "CLEP (créditos universitarios por examen)",
    "nota": 55
   },
   {
@@ -950,6 +865,91 @@
   {
    "id": "pruebas-libres-bachillerato",
    "nombre": "Pruebas libres para el título de Bachiller (mayores de 20)",
+   "nota": 60
+  },
+  {
+   "id": "mayores-40",
+   "nombre": "Acceso a la universidad para mayores de 40 años (experiencia profesional)",
+   "nota": 60
+  },
+  {
+   "id": "mayores-45",
+   "nombre": "Prueba de acceso a la universidad para mayores de 45 años",
+   "nota": 60
+  },
+  {
+   "id": "homologacion-no-universitaria",
+   "nombre": "Homologación y convalidación de títulos extranjeros no universitarios",
+   "nota": 60
+  },
+  {
+   "id": "certacles",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "nota": 60
+  },
+  {
+   "id": "trinity-ise",
+   "nombre": "Trinity ISE (Integrated Skills in English)",
+   "nota": 60
+  },
+  {
+   "id": "oxford-test",
+   "nombre": "Oxford Test of English",
+   "nota": 60
+  },
+  {
+   "id": "cils",
+   "nombre": "CILS (italiano)",
+   "nota": 60
+  },
+  {
+   "id": "siele",
+   "nombre": "SIELE (español)",
+   "nota": 60
+  },
+  {
+   "id": "hsk",
+   "nombre": "HSK (chino)",
+   "nota": 60
+  },
+  {
+   "id": "permiso-a",
+   "nombre": "Permiso de conducir A (A1, A2 y A)",
+   "nota": 60
+  },
+  {
+   "id": "permiso-c",
+   "nombre": "Permiso de conducir C (camión)",
+   "nota": 60
+  },
+  {
+   "id": "cap-conductores",
+   "nombre": "CAP - Certificado de Aptitud Profesional para conductores profesionales",
+   "nota": 60
+  },
+  {
+   "id": "per-nautica",
+   "nombre": "Patrón de Embarcaciones de Recreo (PER)",
+   "nota": 60
+  },
+  {
+   "id": "gestor-administrativo",
+   "nombre": "Prueba de aptitud para Gestor Administrativo",
+   "nota": 60
+  },
+  {
+   "id": "psat-nmsqt",
+   "nombre": "PSAT/NMSQT",
+   "nota": 60
+  },
+  {
+   "id": "ap-exams",
+   "nombre": "Exámenes AP (Advanced Placement)",
+   "nota": 60
+  },
+  {
+   "id": "clep",
+   "nombre": "CLEP (créditos universitarios por examen)",
    "nota": 60
   }
  ],
