@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-11-30",
- "calidad_media": 56.7,
+ "calidad_media": 57.0,
  "fichas": [
   {
    "id": "aptis",
@@ -31,6 +31,11 @@
    "id": "br-celpe-bras-naturalizacao",
    "nombre": "Celpe-Bras para la naturalización brasileña",
    "nota": 35
+  },
+  {
+   "id": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "nota": 40
   },
   {
    "id": "policia-nacional",
@@ -78,31 +83,6 @@
    "nota": 55
   },
   {
-   "id": "sie",
-   "nombre": "SIE (fundamentos de la industria de valores)",
-   "nota": 55
-  },
-  {
-   "id": "series-63",
-   "nombre": "Series 63 (agente de valores estatal)",
-   "nota": 55
-  },
-  {
-   "id": "series-65",
-   "nombre": "Series 65 (asesor de inversiones)",
-   "nota": 55
-  },
-  {
-   "id": "series-66",
-   "nombre": "Series 66 (agente y asesor combinado)",
-   "nota": 55
-  },
-  {
-   "id": "real-estate-license",
-   "nombre": "Examen de licencia inmobiliaria (por estado)",
-   "nota": 55
-  },
-  {
    "id": "cdl",
    "nombre": "Licencia de conducir comercial (CDL)",
    "nota": 55
@@ -113,68 +93,8 @@
    "nota": 55
   },
   {
-   "id": "patent-bar",
-   "nombre": "Examen de registro de patentes (Patent Bar)",
-   "nota": 55
-  },
-  {
-   "id": "mpre",
-   "nombre": "MPRE (ética profesional para abogados)",
-   "nota": 55
-  },
-  {
-   "id": "usps-vea",
-   "nombre": "Examen de acceso a Correos de EE. UU. (USPS)",
-   "nota": 55
-  },
-  {
-   "id": "asvab",
-   "nombre": "ASVAB (acceso a las Fuerzas Armadas)",
-   "nota": 55
-  },
-  {
-   "id": "fsot",
-   "nombre": "Examen de Funcionario del Servicio Exterior (FSOT)",
-   "nota": 55
-  },
-  {
-   "id": "pau-andalucia",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Andalucía)",
-   "nota": 55
-  },
-  {
-   "id": "pau-aragon",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
-   "nota": 55
-  },
-  {
-   "id": "pau-asturias",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
-   "nota": 55
-  },
-  {
-   "id": "pau-baleares",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Illes Balears)",
-   "nota": 55
-  },
-  {
-   "id": "pau-canarias",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Canarias)",
-   "nota": 55
-  },
-  {
-   "id": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "nota": 55
-  },
-  {
    "id": "pau-castilla-la-mancha",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla-La Mancha)",
-   "nota": 55
-  },
-  {
-   "id": "pau-castilla-y-leon",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla y León)",
    "nota": 55
   },
   {
@@ -951,6 +871,86 @@
    "id": "cfa",
    "nombre": "CFA (analista financiero)",
    "nota": 60
+  },
+  {
+   "id": "sie",
+   "nombre": "SIE (fundamentos de la industria de valores)",
+   "nota": 60
+  },
+  {
+   "id": "series-63",
+   "nombre": "Series 63 (agente de valores estatal)",
+   "nota": 60
+  },
+  {
+   "id": "series-65",
+   "nombre": "Series 65 (asesor de inversiones)",
+   "nota": 60
+  },
+  {
+   "id": "series-66",
+   "nombre": "Series 66 (agente y asesor combinado)",
+   "nota": 60
+  },
+  {
+   "id": "real-estate-license",
+   "nombre": "Examen de licencia inmobiliaria (por estado)",
+   "nota": 60
+  },
+  {
+   "id": "patent-bar",
+   "nombre": "Examen de registro de patentes (Patent Bar)",
+   "nota": 60
+  },
+  {
+   "id": "mpre",
+   "nombre": "MPRE (ética profesional para abogados)",
+   "nota": 60
+  },
+  {
+   "id": "usps-vea",
+   "nombre": "Examen de acceso a Correos de EE. UU. (USPS)",
+   "nota": 60
+  },
+  {
+   "id": "asvab",
+   "nombre": "ASVAB (acceso a las Fuerzas Armadas)",
+   "nota": 60
+  },
+  {
+   "id": "fsot",
+   "nombre": "Examen de Funcionario del Servicio Exterior (FSOT)",
+   "nota": 60
+  },
+  {
+   "id": "pau-andalucia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Andalucía)",
+   "nota": 60
+  },
+  {
+   "id": "pau-aragon",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
+   "nota": 60
+  },
+  {
+   "id": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
+   "nota": 60
+  },
+  {
+   "id": "pau-baleares",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Illes Balears)",
+   "nota": 60
+  },
+  {
+   "id": "pau-canarias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Canarias)",
+   "nota": 60
+  },
+  {
+   "id": "pau-castilla-y-leon",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla y León)",
+   "nota": 60
   }
  ],
  "tareas": [
@@ -1063,6 +1063,24 @@
    "prioridad": 260
   },
   {
+   "examen": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 240
+  },
+  {
+   "examen": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 240
+  },
+  {
+   "examen": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 240
+  },
+  {
    "examen": "policia-nacional",
    "nombre": "Policía Nacional – Escala Básica",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
@@ -1084,24 +1102,6 @@
    "examen": "naplex",
    "nombre": "NAPLEX – Farmacia",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "ayudante-penitenciarias",
-   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "ayudante-penitenciarias",
-   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "mpje",
-   "nombre": "MPJE (legislación farmacéutica por estado)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
    "prioridad": 225
   }
  ]
