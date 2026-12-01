@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30",
- "calidad_media": 57.0,
+ "actualizado": "2026-12-01",
+ "calidad_media": 57.4,
  "fichas": [
   {
    "id": "aptis",
@@ -18,11 +18,6 @@
    "nota": 35
   },
   {
-   "id": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "nota": 35
-  },
-  {
    "id": "us-fafsa",
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
    "nota": 35
@@ -35,6 +30,11 @@
   {
    "id": "pau-cantabria",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "nota": 40
+  },
+  {
+   "id": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "nota": 40
   },
   {
@@ -103,53 +103,8 @@
    "nota": 55
   },
   {
-   "id": "pau-comunitat-valenciana",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)",
-   "nota": 55
-  },
-  {
    "id": "pau-extremadura",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Extremadura)",
-   "nota": 55
-  },
-  {
-   "id": "pau-galicia",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Galicia)",
-   "nota": 55
-  },
-  {
-   "id": "pau-madrid",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid)",
-   "nota": 55
-  },
-  {
-   "id": "pau-murcia",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Región de Murcia)",
-   "nota": 55
-  },
-  {
-   "id": "pau-navarra",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad Foral de Navarra)",
-   "nota": 55
-  },
-  {
-   "id": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
-   "nota": 55
-  },
-  {
-   "id": "pau-la-rioja",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (La Rioja)",
-   "nota": 55
-  },
-  {
-   "id": "pau-ceuta-melilla",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Ceuta y Melilla)",
-   "nota": 55
-  },
-  {
-   "id": "mayores-uned",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UNED",
    "nota": 55
   },
   {
@@ -158,38 +113,8 @@
    "nota": 55
   },
   {
-   "id": "mayores-uoc",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UOC",
-   "nota": 55
-  },
-  {
-   "id": "mayores-viu",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – VIU",
-   "nota": 55
-  },
-  {
-   "id": "mayores-universidad-europea",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad Europea",
-   "nota": 55
-  },
-  {
-   "id": "mayores-ucm",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad Complutense de Madrid",
-   "nota": 55
-  },
-  {
    "id": "mayores-ub",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
-   "nota": 55
-  },
-  {
-   "id": "mayores-us",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad de Sevilla",
-   "nota": 55
-  },
-  {
-   "id": "admision-uned",
-   "nombre": "Admisión y preinscripción en grados – UNED",
    "nota": 55
   },
   {
@@ -951,6 +876,81 @@
    "id": "pau-castilla-y-leon",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla y León)",
    "nota": 60
+  },
+  {
+   "id": "pau-comunitat-valenciana",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)",
+   "nota": 60
+  },
+  {
+   "id": "pau-galicia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Galicia)",
+   "nota": 60
+  },
+  {
+   "id": "pau-madrid",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid)",
+   "nota": 60
+  },
+  {
+   "id": "pau-murcia",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Región de Murcia)",
+   "nota": 60
+  },
+  {
+   "id": "pau-navarra",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad Foral de Navarra)",
+   "nota": 60
+  },
+  {
+   "id": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "nota": 60
+  },
+  {
+   "id": "pau-la-rioja",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (La Rioja)",
+   "nota": 60
+  },
+  {
+   "id": "pau-ceuta-melilla",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Ceuta y Melilla)",
+   "nota": 60
+  },
+  {
+   "id": "mayores-uned",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UNED",
+   "nota": 60
+  },
+  {
+   "id": "mayores-uoc",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UOC",
+   "nota": 60
+  },
+  {
+   "id": "mayores-viu",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – VIU",
+   "nota": 60
+  },
+  {
+   "id": "mayores-universidad-europea",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad Europea",
+   "nota": 60
+  },
+  {
+   "id": "mayores-ucm",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad Complutense de Madrid",
+   "nota": 60
+  },
+  {
+   "id": "mayores-us",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universidad de Sevilla",
+   "nota": 60
+  },
+  {
+   "id": "admision-uned",
+   "nombre": "Admisión y preinscripción en grados – UNED",
+   "nota": 60
   }
  ],
  "tareas": [
@@ -1009,24 +1009,6 @@
    "prioridad": 260
   },
   {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
    "examen": "us-fafsa",
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
    "tarea": "revisar enlace oficial",
@@ -1077,6 +1059,24 @@
   {
    "examen": "pau-cantabria",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 240
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 240
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 240
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 240
   },
