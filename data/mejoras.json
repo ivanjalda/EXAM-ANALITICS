@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-01",
- "calidad_media": 57.4,
+ "actualizado": "2026-12-02",
+ "calidad_media": 57.8,
  "fichas": [
+  {
+   "id": "policia-nacional",
+   "nombre": "Policía Nacional – Escala Básica",
+   "nota": 35
+  },
   {
    "id": "aptis",
    "nombre": "Aptis – British Council",
@@ -18,29 +23,19 @@
    "nota": 35
   },
   {
+   "id": "mayores-ub",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
+   "nota": 35
+  },
+  {
    "id": "us-fafsa",
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
    "nota": 35
   },
   {
-   "id": "br-celpe-bras-naturalizacao",
-   "nombre": "Celpe-Bras para la naturalización brasileña",
-   "nota": 35
-  },
-  {
-   "id": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "nota": 40
-  },
-  {
    "id": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "nota": 40
-  },
-  {
-   "id": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
-   "nota": 55
   },
   {
    "id": "naplex",
@@ -113,63 +108,8 @@
    "nota": 55
   },
   {
-   "id": "mayores-ub",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
-   "nota": 55
-  },
-  {
-   "id": "admision-udima",
-   "nombre": "Admisión y preinscripción en grados – UDIMA",
-   "nota": 55
-  },
-  {
    "id": "admision-unir",
    "nombre": "Admisión y preinscripción en grados – UNIR",
-   "nota": 55
-  },
-  {
-   "id": "admision-uoc",
-   "nombre": "Admisión y preinscripción en grados – UOC",
-   "nota": 55
-  },
-  {
-   "id": "admision-viu",
-   "nombre": "Admisión y preinscripción en grados – VIU",
-   "nota": 55
-  },
-  {
-   "id": "admision-unie",
-   "nombre": "Admisión y preinscripción en grados – UNIE Universidad",
-   "nota": 55
-  },
-  {
-   "id": "admision-universidad-europea-online",
-   "nombre": "Admisión y preinscripción en grados – Universidad Europea (online)",
-   "nota": 55
-  },
-  {
-   "id": "fp-acceso-madrid",
-   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Comunidad de Madrid",
-   "nota": 55
-  },
-  {
-   "id": "fp-acceso-andalucia",
-   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Andalucía",
-   "nota": 55
-  },
-  {
-   "id": "fp-acceso-cataluna",
-   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Cataluña",
-   "nota": 55
-  },
-  {
-   "id": "fp-acceso-comunitat-valenciana",
-   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Comunitat Valenciana",
-   "nota": 55
-  },
-  {
-   "id": "fp-acceso-castilla-y-leon",
-   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Castilla y León",
    "nota": 55
   },
   {
@@ -178,33 +118,8 @@
    "nota": 55
   },
   {
-   "id": "fp-acceso-pais-vasco",
-   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – País Vasco",
-   "nota": 55
-  },
-  {
-   "id": "us-common-app",
-   "nombre": "Common App – solicitud única para universidades de EE. UU.",
-   "nota": 55
-  },
-  {
-   "id": "us-coalition-scoir",
-   "nombre": "Coalition Application en Scoir",
-   "nota": 55
-  },
-  {
    "id": "us-community-college",
    "nombre": "Admisión en community colleges (universidades comunitarias de 2 años)",
-   "nota": 55
-  },
-  {
-   "id": "us-university-of-california",
-   "nombre": "Admisión en la University of California (UC)",
-   "nota": 55
-  },
-  {
-   "id": "us-cal-state-apply",
-   "nombre": "Cal State Apply – Admisión en la California State University (CSU)",
    "nota": 55
   },
   {
@@ -325,6 +240,11 @@
   {
    "id": "co-examen-conocimientos-nacionalidad",
    "nombre": "Exámenes de conocimiento para la nacionalidad colombiana por adopción",
+   "nota": 55
+  },
+  {
+   "id": "br-celpe-bras-naturalizacao",
+   "nombre": "Celpe-Bras para la naturalización brasileña",
    "nota": 55
   },
   {
@@ -873,6 +793,11 @@
    "nota": 60
   },
   {
+   "id": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "nota": 60
+  },
+  {
    "id": "pau-castilla-y-leon",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla y León)",
    "nota": 60
@@ -951,146 +876,209 @@
    "id": "admision-uned",
    "nombre": "Admisión y preinscripción en grados – UNED",
    "nota": 60
+  },
+  {
+   "id": "admision-udima",
+   "nombre": "Admisión y preinscripción en grados – UDIMA",
+   "nota": 60
+  },
+  {
+   "id": "admision-uoc",
+   "nombre": "Admisión y preinscripción en grados – UOC",
+   "nota": 60
+  },
+  {
+   "id": "admision-viu",
+   "nombre": "Admisión y preinscripción en grados – VIU",
+   "nota": 60
+  },
+  {
+   "id": "admision-unie",
+   "nombre": "Admisión y preinscripción en grados – UNIE Universidad",
+   "nota": 60
+  },
+  {
+   "id": "admision-universidad-europea-online",
+   "nombre": "Admisión y preinscripción en grados – Universidad Europea (online)",
+   "nota": 60
+  },
+  {
+   "id": "fp-acceso-madrid",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Comunidad de Madrid",
+   "nota": 60
+  },
+  {
+   "id": "fp-acceso-andalucia",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Andalucía",
+   "nota": 60
+  },
+  {
+   "id": "fp-acceso-cataluna",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Cataluña",
+   "nota": 60
+  },
+  {
+   "id": "fp-acceso-comunitat-valenciana",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Comunitat Valenciana",
+   "nota": 60
+  },
+  {
+   "id": "fp-acceso-castilla-y-leon",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – Castilla y León",
+   "nota": 60
+  },
+  {
+   "id": "fp-acceso-pais-vasco",
+   "nombre": "Pruebas de acceso a ciclos de FP de grado medio y superior – País Vasco",
+   "nota": 60
+  },
+  {
+   "id": "us-common-app",
+   "nombre": "Common App – solicitud única para universidades de EE. UU.",
+   "nota": 60
+  },
+  {
+   "id": "us-coalition-scoir",
+   "nombre": "Coalition Application en Scoir",
+   "nota": 60
+  },
+  {
+   "id": "us-university-of-california",
+   "nombre": "Admisión en la University of California (UC)",
+   "nota": 60
+  },
+  {
+   "id": "us-cal-state-apply",
+   "nombre": "Cal State Apply – Admisión en la California State University (CSU)",
+   "nota": 60
   }
  ],
  "tareas": [
   {
-   "examen": "aptis",
-   "nombre": "Aptis – British Council",
+   "examen": "policia-nacional",
+   "nombre": "Policía Nacional – Escala Básica",
    "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "aptis",
-   "nombre": "Aptis – British Council",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "aptis",
-   "nombre": "Aptis – British Council",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
-   "examen": "ged",
-   "nombre": "GED – Título de secundaria",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "ged",
-   "nombre": "GED – Título de secundaria",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "ged",
-   "nombre": "GED – Título de secundaria",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
-   "examen": "celi",
-   "nombre": "CELI (italiano)",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "celi",
-   "nombre": "CELI (italiano)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "celi",
-   "nombre": "CELI (italiano)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
-   "examen": "us-fafsa",
-   "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "us-fafsa",
-   "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "us-fafsa",
-   "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
-   "examen": "br-celpe-bras-naturalizacao",
-   "nombre": "Celpe-Bras para la naturalización brasileña",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "br-celpe-bras-naturalizacao",
-   "nombre": "Celpe-Bras para la naturalización brasileña",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "br-celpe-bras-naturalizacao",
-   "nombre": "Celpe-Bras para la naturalización brasileña",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
-   "examen": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 240
-  },
-  {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 240
-  },
-  {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 240
-  },
-  {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 240
+   "prioridad": 325
   },
   {
    "examen": "policia-nacional",
    "nombre": "Policía Nacional – Escala Básica",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
+   "prioridad": 325
   },
   {
    "examen": "policia-nacional",
    "nombre": "Policía Nacional – Escala Básica",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
+   "prioridad": 325
+  },
+  {
+   "examen": "aptis",
+   "nombre": "Aptis – British Council",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "aptis",
+   "nombre": "Aptis – British Council",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 260
+  },
+  {
+   "examen": "aptis",
+   "nombre": "Aptis – British Council",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 260
+  },
+  {
+   "examen": "ged",
+   "nombre": "GED – Título de secundaria",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "ged",
+   "nombre": "GED – Título de secundaria",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 260
+  },
+  {
+   "examen": "ged",
+   "nombre": "GED – Título de secundaria",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 260
+  },
+  {
+   "examen": "celi",
+   "nombre": "CELI (italiano)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "celi",
+   "nombre": "CELI (italiano)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 260
+  },
+  {
+   "examen": "celi",
+   "nombre": "CELI (italiano)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 260
+  },
+  {
+   "examen": "mayores-ub",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "mayores-ub",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 260
+  },
+  {
+   "examen": "mayores-ub",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 260
+  },
+  {
+   "examen": "us-fafsa",
+   "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "us-fafsa",
+   "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 260
+  },
+  {
+   "examen": "us-fafsa",
+   "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 260
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 240
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 240
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 240
   },
   {
    "examen": "naplex",
@@ -1101,6 +1089,18 @@
   {
    "examen": "naplex",
    "nombre": "NAPLEX – Farmacia",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 225
   }
