@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-02",
- "calidad_media": 57.8,
+ "actualizado": "2026-12-03",
+ "calidad_media": 58.3,
  "fichas": [
   {
    "id": "policia-nacional",
@@ -20,11 +20,6 @@
   {
    "id": "celi",
    "nombre": "CELI (italiano)",
-   "nota": 35
-  },
-  {
-   "id": "mayores-ub",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
    "nota": 35
   },
   {
@@ -108,6 +103,11 @@
    "nota": 55
   },
   {
+   "id": "mayores-ub",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
+   "nota": 55
+  },
+  {
    "id": "admision-unir",
    "nombre": "Admisión y preinscripción en grados – UNIR",
    "nota": 55
@@ -128,18 +128,8 @@
    "nota": 55
   },
   {
-   "id": "us-cuny",
-   "nombre": "Solicitud CUNY – Universidad de la Ciudad de Nueva York",
-   "nota": 55
-  },
-  {
    "id": "us-applytexas",
    "nombre": "ApplyTexas – Solicitud para universidades públicas de Texas (incluye UT Austin)",
-   "nota": 55
-  },
-  {
-   "id": "us-florida-sus",
-   "nombre": "Admisión en el sistema de universidades estatales de Florida",
    "nota": 55
   },
   {
@@ -148,43 +138,8 @@
    "nota": 55
   },
   {
-   "id": "ccse-nacionalidad",
-   "nombre": "Prueba CCSE para la nacionalidad española",
-   "nota": 55
-  },
-  {
-   "id": "dele-a2-nacionalidad",
-   "nombre": "DELE A2 para la nacionalidad española",
-   "nota": 55
-  },
-  {
-   "id": "us-naturalization-test",
-   "nombre": "Examen de naturalización: cívica e inglés",
-   "nota": 55
-  },
-  {
-   "id": "life-in-the-uk-test",
-   "nombre": "Life in the UK Test (examen de ciudadanía británica)",
-   "nota": 55
-  },
-  {
-   "id": "uk-english-b1-ciudadania",
-   "nombre": "Requisito de inglés B1 para la ciudadanía británica",
-   "nota": 55
-  },
-  {
-   "id": "canada-citizenship-test",
-   "nombre": "Examen de ciudadanía canadiense",
-   "nota": 55
-  },
-  {
    "id": "australia-citizenship-test",
    "nombre": "Examen de ciudadanía australiana",
-   "nota": 55
-  },
-  {
-   "id": "einbuergerungstest",
-   "nombre": "Examen de naturalización alemán (Einbürgerungstest)",
    "nota": 55
   },
   {
@@ -193,38 +148,13 @@
    "nota": 55
   },
   {
-   "id": "suiza-naturalizacion",
-   "nombre": "Naturalización suiza: pruebas de idioma y conocimientos (cantonales)",
-   "nota": 55
-  },
-  {
-   "id": "examen-civique-naturalisation",
-   "nombre": "Examen cívico para la naturalización francesa",
-   "nota": 55
-  },
-  {
    "id": "italia-b1-cittadinanza",
    "nombre": "Certificado de italiano B1 para la ciudadanía",
    "nota": 55
   },
   {
-   "id": "portugal-ciple-nacionalidade",
-   "nombre": "Prueba de portugués para la nacionalidad (CIPLE y otros CAPLE)",
-   "nota": 55
-  },
-  {
-   "id": "nl-inburgeringsexamen-naturalisatie",
-   "nombre": "Examen de integración para la naturalización neerlandesa",
-   "nota": 55
-  },
-  {
    "id": "indfodsretsproven",
    "nombre": "Examen de ciudadanía danesa (Indfødsretsprøven)",
-   "nota": 55
-  },
-  {
-   "id": "statsborgerproven",
-   "nombre": "Examen de ciudadanía noruega (Statsborgerprøven)",
    "nota": 55
   },
   {
@@ -951,6 +881,76 @@
    "id": "us-cal-state-apply",
    "nombre": "Cal State Apply – Admisión en la California State University (CSU)",
    "nota": 60
+  },
+  {
+   "id": "us-cuny",
+   "nombre": "Solicitud CUNY – Universidad de la Ciudad de Nueva York",
+   "nota": 60
+  },
+  {
+   "id": "us-florida-sus",
+   "nombre": "Admisión en el sistema de universidades estatales de Florida",
+   "nota": 60
+  },
+  {
+   "id": "ccse-nacionalidad",
+   "nombre": "Prueba CCSE para la nacionalidad española",
+   "nota": 60
+  },
+  {
+   "id": "dele-a2-nacionalidad",
+   "nombre": "DELE A2 para la nacionalidad española",
+   "nota": 60
+  },
+  {
+   "id": "us-naturalization-test",
+   "nombre": "Examen de naturalización: cívica e inglés",
+   "nota": 60
+  },
+  {
+   "id": "life-in-the-uk-test",
+   "nombre": "Life in the UK Test (examen de ciudadanía británica)",
+   "nota": 60
+  },
+  {
+   "id": "uk-english-b1-ciudadania",
+   "nombre": "Requisito de inglés B1 para la ciudadanía británica",
+   "nota": 60
+  },
+  {
+   "id": "canada-citizenship-test",
+   "nombre": "Examen de ciudadanía canadiense",
+   "nota": 60
+  },
+  {
+   "id": "einbuergerungstest",
+   "nombre": "Examen de naturalización alemán (Einbürgerungstest)",
+   "nota": 60
+  },
+  {
+   "id": "suiza-naturalizacion",
+   "nombre": "Naturalización suiza: pruebas de idioma y conocimientos (cantonales)",
+   "nota": 60
+  },
+  {
+   "id": "examen-civique-naturalisation",
+   "nombre": "Examen cívico para la naturalización francesa",
+   "nota": 60
+  },
+  {
+   "id": "portugal-ciple-nacionalidade",
+   "nombre": "Prueba de portugués para la nacionalidad (CIPLE y otros CAPLE)",
+   "nota": 60
+  },
+  {
+   "id": "nl-inburgeringsexamen-naturalisatie",
+   "nombre": "Examen de integración para la naturalización neerlandesa",
+   "nota": 60
+  },
+  {
+   "id": "statsborgerproven",
+   "nombre": "Examen de ciudadanía noruega (Statsborgerprøven)",
+   "nota": 60
   }
  ],
  "tareas": [
@@ -1027,24 +1027,6 @@
    "prioridad": 260
   },
   {
-   "examen": "mayores-ub",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "mayores-ub",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "mayores-ub",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – Universitat de Barcelona",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
    "examen": "us-fafsa",
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
    "tarea": "revisar enlace oficial",
@@ -1103,6 +1085,24 @@
    "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 225
+  },
+  {
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "mir",
+   "nombre": "MIR – Médico Interno Residente",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 200
   }
  ]
 }
