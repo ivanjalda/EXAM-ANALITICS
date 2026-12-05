@@ -1,12 +1,7 @@
 {
- "actualizado": "2026-12-04",
- "calidad_media": 58.5,
+ "actualizado": "2026-12-05",
+ "calidad_media": 58.6,
  "fichas": [
-  {
-   "id": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
-   "nota": 35
-  },
   {
    "id": "aptis",
    "nombre": "Aptis – British Council",
@@ -31,6 +26,11 @@
    "id": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "nota": 40
+  },
+  {
+   "id": "policia-nacional",
+   "nombre": "Policía Nacional – Escala Básica",
+   "nota": 55
   },
   {
    "id": "naplex",
@@ -955,24 +955,6 @@
  ],
  "tareas": [
   {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 325
-  },
-  {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 325
-  },
-  {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 325
-  },
-  {
    "examen": "aptis",
    "nombre": "Aptis – British Council",
    "tarea": "revisar enlace oficial",
@@ -1061,6 +1043,18 @@
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 240
+  },
+  {
+   "examen": "policia-nacional",
+   "nombre": "Policía Nacional – Escala Básica",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "policia-nacional",
+   "nombre": "Policía Nacional – Escala Básica",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
   },
   {
    "examen": "naplex",
@@ -1102,6 +1096,12 @@
    "examen": "mir",
    "nombre": "MIR – Médico Interno Residente",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 200
+  },
+  {
+   "examen": "mir",
+   "nombre": "MIR – Médico Interno Residente",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 200
   }
  ]
