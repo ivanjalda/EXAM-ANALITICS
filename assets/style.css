@@ -137,3 +137,8 @@ body.menu-abierto #bot-btn{display:none!important}
 html{padding-top:env(safe-area-inset-top)}header.top{top:env(safe-area-inset-top)}body{overflow-x:hidden;-webkit-text-size-adjust:100%}
 @media(min-width:1241px) and (max-width:1600px){.brand span{display:none}nav.menu a,.mas summary{padding:8px 6px;font-size:13px}.bar{gap:8px}.selpais{max-width:150px}}
 @media(min-width:1241px) and (max-width:1280px){nav.menu a,.mas summary{padding:7px 5px;font-size:12.5px}}
+
+.ops.practica{list-style:none;padding:0}.ops.practica li{margin:6px 0}
+.opcion{width:100%;text-align:left;background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:12px 14px;font:inherit;cursor:pointer}
+.opcion:hover:not([disabled]){border-color:var(--teal)}.opcion.ok{border-color:var(--green);background:rgba(74,222,128,.14)}.opcion.mal{border-color:#f87171;background:rgba(248,113,113,.14)}
+.bien{color:var(--green);font-weight:700}.malmsg{color:#f87171;font-weight:700}
