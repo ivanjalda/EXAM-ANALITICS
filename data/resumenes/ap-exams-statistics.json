@@ -1,0 +1,2151 @@
+{
+ "id": "ap-exams-statistics",
+ "examen": "ap-exams",
+ "institucion": "College Board",
+ "pais": "US",
+ "prueba_es": "AP Estadística – preguntas de respuesta libre",
+ "prueba_en": "AP Statistics – Free-Response Questions",
+ "asignatura_es": "AP Estadística – preguntas de respuesta libre",
+ "asignatura_en": "AP Statistics – Free-Response Questions",
+ "fase": "unica",
+ "fuente": "https://apcentral.collegeboard.org/courses/ap-statistics/exam/past-exam-questions",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo",
+  "2025 Mayo",
+  "2026 Mayo"
+ ],
+ "estructura_es": "Examen de desarrollo: 4 convocatorias oficiales analizadas; de media se tocan 52 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Exploración de datos de una variable",
+   "tema_en": "Exploración de datos de una variable",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 34.3,
+   "preguntas": 72,
+   "media_por_examen": 18.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "mean",
+    "standard deviation",
+    "boxplot",
+    "median"
+   ]
+  },
+  {
+   "tema_es": "Probabilidad y variables aleatorias",
+   "tema_en": "Probabilidad y variables aleatorias",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 20.0,
+   "preguntas": 42,
+   "media_por_examen": 10.5,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "probability",
+    "random variable",
+    "expected value",
+    "independent"
+   ]
+  },
+  {
+   "tema_es": "Recogida de datos",
+   "tema_en": "Recogida de datos",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 15.7,
+   "preguntas": 33,
+   "media_por_examen": 8.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "sample",
+    "experiment",
+    "observational study"
+   ]
+  },
+  {
+   "tema_es": "Distribuciones muestrales",
+   "tema_en": "Distribuciones muestrales",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 11.0,
+   "preguntas": 23,
+   "media_por_examen": 5.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "standard error",
+    "sampling distribution",
+    "sample mean"
+   ]
+  },
+  {
+   "tema_es": "Exploración de datos de dos variables",
+   "tema_en": "Exploración de datos de dos variables",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 9.5,
+   "preguntas": 20,
+   "media_por_examen": 5.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "regression",
+    "two-way table",
+    "least-squares",
+    "scatterplot"
+   ]
+  },
+  {
+   "tema_es": "Inferencia de proporciones",
+   "tema_en": "Inferencia de proporciones",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 7.6,
+   "preguntas": 16,
+   "media_por_examen": 4.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "proportion",
+    "confidence interval",
+    "p-value",
+    "type i error"
+   ]
+  },
+  {
+   "tema_es": "Inferencia de medias",
+   "tema_en": "Inferencia de medias",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 1.4,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "two-sample",
+    "t-test",
+    "degrees of freedom",
+    "mean difference"
+   ]
+  },
+  {
+   "tema_es": "Chi-cuadrado e inferencia de pendientes",
+   "tema_en": "Chi-cuadrado e inferencia de pendientes",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 0.5,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "independence",
+    "chi-square"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 1,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 2,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 3,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 4,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 5,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 6,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 7,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 8,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 9,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 10,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 11,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 12,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 13,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 14,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 15,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 16,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 17,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 18,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 19,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 20,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 21,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 22,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 23,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 24,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 25,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 26,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 27,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 28,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 29,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 30,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 31,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 32,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 33,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 34,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 35,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 36,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 37,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 38,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 39,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 40,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 41,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 42,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 43,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 44,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 45,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 46,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 47,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 48,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 49,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 50,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 51,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 52,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 53,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 54,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 55,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 56,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 57,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 58,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 59,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 60,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 61,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 62,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 1,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 2,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 3,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 4,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 5,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 6,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 7,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 8,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 9,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 10,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 11,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 12,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 13,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 14,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 15,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 16,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 17,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 18,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 19,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 20,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 21,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 22,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 23,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 24,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 25,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 26,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 27,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 28,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 29,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 30,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 31,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 32,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 33,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 34,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 35,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 36,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 37,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 38,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 39,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 40,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 41,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 42,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 43,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 44,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 1,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 2,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 3,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 4,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 5,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 6,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 7,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 8,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 9,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 10,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 11,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 12,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 13,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 14,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 15,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 16,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 17,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 18,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 19,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 20,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 21,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 22,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 23,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 24,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 25,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 26,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 27,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 28,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 29,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 30,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 31,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 32,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 33,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 34,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 35,
+   "tema": "Inferencia de medias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 36,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 37,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 38,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 39,
+   "tema": "Inferencia de medias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 40,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 41,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 42,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 43,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 44,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 45,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 46,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 47,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 48,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 49,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 1,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 2,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 3,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 4,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 5,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 6,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 7,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 8,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 9,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 10,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 11,
+   "tema": "Recogida de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 12,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 13,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 14,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 15,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 16,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 17,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 18,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 19,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 20,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 21,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 22,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 23,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 24,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 25,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 26,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 27,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 28,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 29,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 30,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 31,
+   "tema": "Probabilidad y variables aleatorias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 32,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 33,
+   "tema": "Chi-cuadrado e inferencia de pendientes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 34,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 35,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 36,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 37,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 38,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 39,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 40,
+   "tema": "Exploración de datos de una variable"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 41,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 42,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 43,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 44,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 45,
+   "tema": "Inferencia de medias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 46,
+   "tema": "Exploración de datos de dos variables"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 47,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 48,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 49,
+   "tema": "Inferencia de proporciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 50,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 51,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 52,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 53,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 54,
+   "tema": "Distribuciones muestrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 55,
+   "tema": "Distribuciones muestrales"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "mean",
+   "tema": "Exploración de datos de una variable",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 39,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "probability",
+   "tema": "Probabilidad y variables aleatorias",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 26,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "standard deviation",
+   "tema": "Exploración de datos de una variable",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 25,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "sample",
+   "tema": "Recogida de datos",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 25,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "random variable",
+   "tema": "Probabilidad y variables aleatorias",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 15,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "median",
+   "tema": "Exploración de datos de una variable",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "standard error",
+   "tema": "Distribuciones muestrales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 15,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "boxplot",
+   "tema": "Exploración de datos de una variable",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 9,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "experiment",
+   "tema": "Recogida de datos",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 8,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "sampling distribution",
+   "tema": "Distribuciones muestrales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 14,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "regression",
+   "tema": "Exploración de datos de dos variables",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 11,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "proportion",
+   "tema": "Inferencia de proporciones",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 7,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "confidence interval",
+   "tema": "Inferencia de proporciones",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "two-way table",
+   "tema": "Exploración de datos de dos variables",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "least-squares",
+   "tema": "Exploración de datos de dos variables",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "outlier",
+   "tema": "Exploración de datos de una variable",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "expected value",
+   "tema": "Probabilidad y variables aleatorias",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "scatterplot",
+   "tema": "Exploración de datos de dos variables",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "normal distribution",
+   "tema": "Exploración de datos de una variable",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "sample mean",
+   "tema": "Distribuciones muestrales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "independent",
+   "tema": "Probabilidad y variables aleatorias",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "binomial",
+   "tema": "Probabilidad y variables aleatorias",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "p-value",
+   "tema": "Inferencia de proporciones",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Exploración de datos de dos variables",
+   "texto": "AP STATISTICS 2026 n FREE-RESPONSE QUESTIONS Part B A mosaic plot was constructed using the information in the two-way table",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "Calculate the standard deviation of Y",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Probabilidad y variables aleatorias",
+   "texto": "AP® Statistics 2024 Free-Response Questions Formulas for AP Statistics Descriptive Statistics x = ∑ xi ∑ xi = II. ∑ ( xi − x )2 n −1 y= a + bx ŷ= a + bx ∑ ( xi − x )= n −1 x − x   yi − y  ∑ i n − 1  s x  s y  b=r Probability and Distributions P ( A | B) = P ( A ∪ B )= P ( A ) + P ( B ) − P ( A ∩ B ) Probability Distribution Mean Discrete random variable, X µ X = E ( X ) = ∑ xi P ( xi ) If 𝑋𝑋 has a binomial distribution with parameters n and p, then:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "Sampling Distributions and Inferential Statistics Standardized test statistic: statistic − parameter standard error of the statistic Confidence interval: statistic ± ( critical value )( standard error of statistic ) Chi-square statistic: χ 2 = ( observed − expected )2 expected © 2024 College Board",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "For two populations: p̂1 − ˆp2 Standard Error* of Sample Statistic Parameters of Sampling Distribution µ p̂ = p µ p̂ − p̂= p1 − p2 σ p̂ = s p̂ = p̂ (1 − p̂ ) p̂1 (1 − p̂1 ) p̂2 (1 − p̂2 ) p̂1 − p̂2 p1 (1 − p1 ) p2 (1 − p2 ) s p̂ − p̂ p (1 − p ) When p1 = p2 is assumed:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "P( X = x= )   p x (1 − p )n − x  x P ( A ∩ B) P ( B) Standard Deviation µ X = np σ X = ∑ ( xi − µ X ) P ( xi ) np (1 − p ) where x = 0, 1, 2, 3,  , n If 𝑋𝑋 has a geometric distribution with parameter p, then:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "If the standard deviation of the statistic is assumed to be known, then the standard deviation should be used instead of the standard error. © 2024 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "1  s p̂ − p̂ = p̂c (1 − p̂c )  +  n1 n2  where p̂c = X1 + X 2 n1 + n2 Sampling distributions for means:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "Sampling Distributions and Inferential Statistics (continued) Sampling distributions for proportions:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de dos variables",
+   "texto": "Her results are displayed in a two-way table",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Exploración de datos de dos variables",
+   "texto": "AP STATISTICS 2026 n FREE-RESPONSE QUESTIONS Part B A mosaic plot was constructed using the information in the two-way table",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "Calculate the standard deviation of Y",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Probabilidad y variables aleatorias",
+   "texto": "AP® Statistics 2024 Free-Response Questions Formulas for AP Statistics Descriptive Statistics x = ∑ xi ∑ xi = II. ∑ ( xi − x )2 n −1 y= a + bx ŷ= a + bx ∑ ( xi − x )= n −1 x − x   yi − y  ∑ i n − 1  s x  s y  b=r Probability and Distributions P ( A | B) = P ( A ∪ B )= P ( A ) + P ( B ) − P ( A ∩ B ) Probability Distribution Mean Discrete random variable, X µ X = E ( X ) = ∑ xi P ( xi ) If 𝑋𝑋 has a binomial distribution with parameters n and p, then:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "Sampling Distributions and Inferential Statistics Standardized test statistic: statistic − parameter standard error of the statistic Confidence interval: statistic ± ( critical value )( standard error of statistic ) Chi-square statistic: χ 2 = ( observed − expected )2 expected © 2024 College Board",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "For two populations: p̂1 − ˆp2 Standard Error* of Sample Statistic Parameters of Sampling Distribution µ p̂ = p µ p̂ − p̂= p1 − p2 σ p̂ = s p̂ = p̂ (1 − p̂ ) p̂1 (1 − p̂1 ) p̂2 (1 − p̂2 ) p̂1 − p̂2 p1 (1 − p1 ) p2 (1 − p2 ) s p̂ − p̂ p (1 − p ) When p1 = p2 is assumed:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "P( X = x= )   p x (1 − p )n − x  x P ( A ∩ B) P ( B) Standard Deviation µ X = np σ X = ∑ ( xi − µ X ) P ( xi ) np (1 − p ) where x = 0, 1, 2, 3,  , n If 𝑋𝑋 has a geometric distribution with parameter p, then:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "If the standard deviation of the statistic is assumed to be known, then the standard deviation should be used instead of the standard error. © 2024 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "1  s p̂ − p̂ = p̂c (1 − p̂c )  +  n1 n2  where p̂c = X1 + X 2 n1 + n2 Sampling distributions for means:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "Sampling Distributions and Inferential Statistics (continued) Sampling distributions for proportions:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Exploración de datos de dos variables",
+   "texto": "Her results are displayed in a two-way table",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Recogida de datos",
+   "texto": "The manager selected a random sample of 100 cars manufactured in Country A and a random sample of 100 cars manufactured in Country B",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "sample"
+  },
+  {
+   "tema": "Recogida de datos",
+   "texto": "Compare the distributions of gas mileage for the sample of cars manufactured in Country A and the sample of cars manufactured in Country B",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "sample"
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "Part B The distribution of weight for Breed J goats is displayed in the boxplot",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "boxplot"
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "The gas mileages for each sample, in miles per gallon (mpg), are summarized in the boxplots",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "boxplot"
+  },
+  {
+   "tema": "Exploración de datos de una variable",
+   "texto": "Boxplots of Gas Mileage for Each Country A",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "boxplot"
+  },
+  {
+   "tema": "Inferencia de proporciones",
+   "texto": "The farmer would like to estimate the proportion of cabbage plants in the field that are affected by aphids and believes that the extent of aphid damage is greater for the regions in the cabbage field closer to the river",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "proportion"
+  },
+  {
+   "tema": "Distribuciones muestrales",
+   "texto": "Sampling Distributions and Inferential Statistics Standardized test statistic: statistic − parameter standard error of the statistic Confidence interval: statistic ± ( critical value )( standard error of statistic ) Chi-square statistic: χ 2 = ( observed − expected )2 expected III",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "sampling distribution"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-statistics.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-statistics.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-statistics.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-statistics.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-statistics.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-statistics.pdf"
+  },
+  {
+   "anio": 2026,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-statistics.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-statistics.pdf"
+  }
+ ],
+ "n_preguntas": 210,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Exploración de datos de una variable, Probabilidad y variables aleatorias, Recogida de datos, Distribuciones muestrales, Exploración de datos de dos variables) suman el 90 % de todas las preguntas: empieza por ellos.",
+  "9 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 72 % de las preguntas.",
+  "Hemos encontrado 10 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Inferencia de proporciones está subiendo en los últimos años (4.0 preguntas de media por examen).",
+  "Inferencia de medias está subiendo en los últimos años (0.8 preguntas de media por examen).",
+  "Chi-cuadrado e inferencia de pendientes está subiendo en los últimos años (0.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 100 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-8",
+   "tarea": "Exploración de datos de una variable: conceptos que más salen (mean, standard deviation, boxplot) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-13",
+   "tarea": "Probabilidad y variables aleatorias: conceptos que más salen (probability, random variable, expected value) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-17",
+   "tarea": "Recogida de datos: conceptos que más salen (sample, experiment, observational study) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-20",
+   "tarea": "Distribuciones muestrales: conceptos que más salen (standard error, sampling distribution, sample mean) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Exploración de datos de dos variables: conceptos que más salen (regression, two-way table, least-squares) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 23-24",
+   "tarea": "Inferencia de proporciones: conceptos que más salen (proportion, confidence interval, p-value) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+}

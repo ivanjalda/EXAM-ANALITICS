@@ -1,0 +1,4014 @@
+{
+ "id": "pau-canarias-matematicas-ccss",
+ "examen": "pau-canarias",
+ "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+ "pais": "ES",
+ "prueba_es": "PAU Canarias – Matemáticas Aplicadas a las CCSS II",
+ "prueba_en": "University Entrance Exam Canary Islands – Mathematics Applied to Social Sciences II",
+ "asignatura_es": "PAU Canarias – Matemáticas Aplicadas a las CCSS II",
+ "asignatura_en": "University Entrance Exam Canary Islands – Mathematics Applied to Social Sciences II",
+ "fase": "unica",
+ "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2017 Junio",
+  "2018 Junio",
+  "2019 Julio",
+  "2019 Junio",
+  "2020 Julio",
+  "2020 Septiembre",
+  "2021 Julio",
+  "2021 Junio",
+  "2022 Julio",
+  "2022 Junio",
+  "2023 Julio",
+  "2023 Junio",
+  "2024 Julio",
+  "2024 Junio",
+  "2025 Julio",
+  "2025 Junio",
+  "2026 Julio",
+  "2026 Junio"
+ ],
+ "estructura_es": "Examen de desarrollo: 18 convocatorias oficiales analizadas; de media se tocan 21 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Inferencia: muestreo e intervalos",
+   "tema_en": "Inferencia: muestreo e intervalos",
+   "convocatorias_con_tema": 18,
+   "porcentaje": 100,
+   "peso": 24.7,
+   "preguntas": 95,
+   "media_por_examen": 5.3,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "muestra",
+    "proporcion",
+    "intervalo de confianza",
+    "nivel de confianza"
+   ]
+  },
+  {
+   "tema_es": "Programacion lineal",
+   "tema_en": "Programacion lineal",
+   "convocatorias_con_tema": 18,
+   "porcentaje": 100,
+   "peso": 19.3,
+   "preguntas": 74,
+   "media_por_examen": 4.1,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "beneficio",
+    "region factible",
+    "maximizar",
+    "programacion lineal"
+   ]
+  },
+  {
+   "tema_es": "Derivadas y optimizacion",
+   "tema_en": "Derivadas y optimizacion",
+   "convocatorias_con_tema": 17,
+   "porcentaje": 94,
+   "peso": 16.7,
+   "preguntas": 64,
+   "media_por_examen": 3.6,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "maximo",
+    "coste",
+    "minimo",
+    "crecimiento"
+   ]
+  },
+  {
+   "tema_es": "Probabilidad",
+   "tema_en": "Probabilidad",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 78,
+   "peso": 15.9,
+   "preguntas": 61,
+   "media_por_examen": 3.4,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "probabilidad",
+    "diagrama de arbol"
+   ]
+  },
+  {
+   "tema_es": "Distribuciones binomial y normal",
+   "tema_en": "Distribuciones binomial y normal",
+   "convocatorias_con_tema": 17,
+   "porcentaje": 94,
+   "peso": 9.9,
+   "preguntas": 38,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "desviacion tipica",
+    "media",
+    "normal"
+   ]
+  },
+  {
+   "tema_es": "Funciones y limites",
+   "tema_en": "Funciones y limites",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 83,
+   "peso": 7.0,
+   "preguntas": 27,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "funcion",
+    "continuidad"
+   ]
+  },
+  {
+   "tema_es": "Sistemas de ecuaciones",
+   "tema_en": "Sistemas de ecuaciones",
+   "convocatorias_con_tema": 17,
+   "porcentaje": 94,
+   "peso": 6.0,
+   "preguntas": 23,
+   "media_por_examen": 1.3,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "sistema",
+    "ecuaciones"
+   ]
+  },
+  {
+   "tema_es": "Integrales",
+   "tema_en": "Integrales",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 11,
+   "peso": 0.5,
+   "preguntas": 2,
+   "media_por_examen": 0.1,
+   "ultima": "2022 Julio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "area"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 1,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 3,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 4,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 8,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 9,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 10,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 11,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 12,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 13,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 15,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 16,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 17,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 18,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 1,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 2,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 3,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 4,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 9,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 10,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 11,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 12,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 13,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 14,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 15,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 16,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 17,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 6,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 7,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 9,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 10,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 11,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 12,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 13,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 14,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 15,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 16,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 17,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 18,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 19,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 20,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 21,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 22,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 23,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 24,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 25,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 1,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 2,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 3,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 4,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 9,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 10,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 11,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 12,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 13,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 14,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 15,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 16,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 17,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 18,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 19,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 20,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 21,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 2,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 7,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 9,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 10,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 11,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 12,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 13,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 14,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 15,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 16,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 17,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 18,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 19,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 20,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 21,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 22,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 23,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 24,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 25,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 26,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 27,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 2,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 9,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 10,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 11,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 12,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 13,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 14,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 15,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 16,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 17,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 18,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 19,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 20,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 21,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 22,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 23,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 24,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 25,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 26,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 16,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 17,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 18,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 19,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 20,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 21,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 7,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 8,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 9,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 10,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 11,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 12,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 13,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 14,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 15,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 16,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 17,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 18,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 19,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 20,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 21,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 22,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 23,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 24,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 25,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 26,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 13,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 14,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 15,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 16,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 17,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 18,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 19,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 20,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 21,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 22,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 23,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 24,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 25,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 26,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 7,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 9,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 10,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 11,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 12,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 13,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 14,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 15,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 16,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 17,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 18,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 19,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 20,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 21,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 22,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 11,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 13,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 15,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 16,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 17,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 18,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 19,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 20,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 21,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 22,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 23,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 24,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 25,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 26,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 2,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 9,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 10,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 11,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 12,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 13,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 14,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 15,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 16,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 17,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 18,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 19,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 20,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 21,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 22,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 23,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 24,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 25,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 26,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 27,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 28,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 29,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 30,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 31,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 32,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 33,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 2,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 3,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 4,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 5,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 6,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 7,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 9,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 10,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 11,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 12,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 13,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 14,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 15,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 7,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 9,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 10,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 11,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 12,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 13,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 14,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 15,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 16,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 17,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 18,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 19,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 20,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 1,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 2,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 3,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 4,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 5,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 6,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 8,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 9,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 10,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 11,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 12,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 13,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 14,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 15,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 16,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 17,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 4,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 7,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 8,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 9,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 10,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 11,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 12,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 13,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 14,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 15,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 16,
+   "tema": "Programacion lineal"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "muestra",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 18,
+   "de": 18,
+   "pct": 100,
+   "preguntas": 52,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "desviacion tipica",
+   "tema": "Distribuciones binomial y normal",
+   "salio": 17,
+   "de": 18,
+   "pct": 94,
+   "preguntas": 28,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "sistema",
+   "tema": "Sistemas de ecuaciones",
+   "salio": 17,
+   "de": 18,
+   "pct": 94,
+   "preguntas": 23,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "region factible",
+   "tema": "Programacion lineal",
+   "salio": 17,
+   "de": 18,
+   "pct": 94,
+   "preguntas": 17,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "proporcion",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 16,
+   "de": 18,
+   "pct": 89,
+   "preguntas": 39,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "maximo",
+   "tema": "Derivadas y optimizacion",
+   "salio": 16,
+   "de": 18,
+   "pct": 89,
+   "preguntas": 38,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "intervalo de confianza",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 16,
+   "de": 18,
+   "pct": 89,
+   "preguntas": 30,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "funcion",
+   "tema": "Funciones y limites",
+   "salio": 15,
+   "de": 18,
+   "pct": 83,
+   "preguntas": 25,
+   "anios": [
+    "2017 Junio",
+    "2019 Julio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "media",
+   "tema": "Distribuciones binomial y normal",
+   "salio": 15,
+   "de": 18,
+   "pct": 83,
+   "preguntas": 23,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ecuaciones",
+   "tema": "Sistemas de ecuaciones",
+   "salio": 15,
+   "de": 18,
+   "pct": 83,
+   "preguntas": 15,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "probabilidad",
+   "tema": "Probabilidad",
+   "salio": 14,
+   "de": 18,
+   "pct": 78,
+   "preguntas": 59,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "maximizar",
+   "tema": "Programacion lineal",
+   "salio": 14,
+   "de": 18,
+   "pct": 78,
+   "preguntas": 16,
+   "anios": [
+    "2017 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "normal",
+   "tema": "Distribuciones binomial y normal",
+   "salio": 13,
+   "de": 18,
+   "pct": 72,
+   "preguntas": 19,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "beneficio",
+   "tema": "Programacion lineal",
+   "salio": 12,
+   "de": 18,
+   "pct": 67,
+   "preguntas": 44,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "nivel de confianza",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 12,
+   "de": 18,
+   "pct": 67,
+   "preguntas": 23,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "coste",
+   "tema": "Derivadas y optimizacion",
+   "salio": 12,
+   "de": 18,
+   "pct": 67,
+   "preguntas": 16,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "minimo",
+   "tema": "Derivadas y optimizacion",
+   "salio": 10,
+   "de": 18,
+   "pct": 56,
+   "preguntas": 12,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "estimacion",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 8,
+   "de": 18,
+   "pct": 44,
+   "preguntas": 11,
+   "anios": [
+    "2019 Junio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "programacion lineal",
+   "tema": "Programacion lineal",
+   "salio": 8,
+   "de": 18,
+   "pct": 44,
+   "preguntas": 8,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "vertices",
+   "tema": "Programacion lineal",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "decrecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2020 Septiembre",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "crecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2020 Septiembre",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "error maximo",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "media muestral",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "concepto": "tamano muestral",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2019 Julio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "diagrama de arbol",
+   "tema": "Probabilidad",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2020 Julio",
+    "2020 Septiembre",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "derivada",
+   "tema": "Derivadas y optimizacion",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "area",
+   "tema": "Integrales",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "concepto": "continuidad",
+   "tema": "Funciones y limites",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Sistemas de ecuaciones",
+   "texto": "(1,5 puntos) Plantea el correspondiente sistema de ecuaciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 15,
+   "de": 18,
+   "pct": 83,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Se deberá además resolver un máximo de 3 preguntas eligiendo UNA entre 2A y 2B, UNA entre 3A y 3B y UNA entre 4A y 4B",
+   "opciones": {},
+   "correcta": null,
+   "salio": 9,
+   "de": 18,
+   "pct": 50,
+   "anios": [
+    "2020 Julio",
+    "2020 Septiembre",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Formular el correspondiente problema de programación lineal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 9,
+   "de": 18,
+   "pct": 50,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Representar la región factible e indicar cuáles son sus vértices. (0,75 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Usando como valor de la media la estimación puntual obtenida en el apartado (a), y tomando una muestra de 576 hogares, ¿cuál es la probabilidad de que el gasto medio en electricidad de dichos hogares sea mayor que 130 €?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio",
+    "2021 Junio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Estudios recientes indican que en Canarias el salario mensual de los jóvenes de entre 25 y 35 años sigue aproximadamente una distribución normal con una media de 1236€ y una desviación típica de 254€",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2024 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Suponiendo que esta variable es normal:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Además, el coste de instalación es de 5 euros por metro cuadrado de lona adquirida",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2018 Junio",
+    "2019 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Para maximizar la recaudación, ¿cuántos lotes se han de vender de cada tipo?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Si se admite un error máximo de 3,5 g/km, para estimar la cantidad media de CO2 emitida por vehículo, con un nivel de confianza igual a 0,9 y manteniendo la desviación típica inicial, ¿a cuántos vehículos es necesario medir la cantidad de CO2? (1 punto)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Si la medición se realizara a 75 vehículos y se obtuviera la misma media de 150 g/km y el mismo intervalo del apartado a), con una confianza del 86%, ¿cuál debería ser la desviación típica? (0,75 puntos) A3",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Si, en otra muestra, la proporción de votantes ha sido 0,3 y el error cometido en la estimación ha sido inferior a 0,05, con un nivel de confianza del 99%, calcular el tamaño de dicha muestra",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Para ello, se selecciona una muestra aleatoria de 100 vehículos y se encuentra que la cantidad media de CO2 emitida por vehículo es de 150 g/km, con una desviación típica de 25 g/km",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "MATEMÁTICAS APLICADAS A LAS CIENCIAS SOCIALES Convocatoria: (3) Julio Elegir un MÁXIMO de CUATRO preguntas de las OPCIONES A y B de la siguiente manera:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "La fábrica obtiene un beneficio de 160 € por la producción de cada mesa, y de 225 € por cada estantería",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Si poseyéramos un vehículo modelo Ancer, ¿cuál es la probabilidad de que haya sido fabricado en España?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2020 Julio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Determinar un intervalo de confianza al 80% para el número medio de botellines consumidos a la semana",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2022 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "¿Cuántos aparatos de cada tipo se deben reparar para maximizar el beneficio?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Suponiendo hipótesis de normalidad, con una desviación típica de 5 horas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "¿Cuál es la probabilidad de que su salario medio supere los 1300€?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "¿Cuáles fueron los valores máximos y mínimos absolutos?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "¿Cuándo alcanzó 𝐶(𝑡) el máximo y el mínimo absolutos?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Dibujar el correspondiente árbol de probabilidades",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "¿Es continua la función de rentabilidad?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Determinar el árbol de probabilidades",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "a) Estudiar la continuidad de 𝑓(𝑡)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Sistemas de ecuaciones",
+   "texto": "(1,5 puntos) Plantea el correspondiente sistema de ecuaciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 15,
+   "de": 18,
+   "pct": 83,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Se deberá además resolver un máximo de 3 preguntas eligiendo UNA entre 2A y 2B, UNA entre 3A y 3B y UNA entre 4A y 4B",
+   "opciones": {},
+   "correcta": null,
+   "salio": 9,
+   "de": 18,
+   "pct": 50,
+   "anios": [
+    "2020 Julio",
+    "2020 Septiembre",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Formular el correspondiente problema de programación lineal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 9,
+   "de": 18,
+   "pct": 50,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Representar la región factible e indicar cuáles son sus vértices. (0,75 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Usando como valor de la media la estimación puntual obtenida en el apartado (a), y tomando una muestra de 576 hogares, ¿cuál es la probabilidad de que el gasto medio en electricidad de dichos hogares sea mayor que 130 €?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio",
+    "2021 Junio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Estudios recientes indican que en Canarias el salario mensual de los jóvenes de entre 25 y 35 años sigue aproximadamente una distribución normal con una media de 1236€ y una desviación típica de 254€",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2024 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Suponiendo que esta variable es normal:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Además, el coste de instalación es de 5 euros por metro cuadrado de lona adquirida",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2018 Junio",
+    "2019 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Para maximizar la recaudación, ¿cuántos lotes se han de vender de cada tipo?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Si se admite un error máximo de 3,5 g/km, para estimar la cantidad media de CO2 emitida por vehículo, con un nivel de confianza igual a 0,9 y manteniendo la desviación típica inicial, ¿a cuántos vehículos es necesario medir la cantidad de CO2? (1 punto)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Si la medición se realizara a 75 vehículos y se obtuviera la misma media de 150 g/km y el mismo intervalo del apartado a), con una confianza del 86%, ¿cuál debería ser la desviación típica? (0,75 puntos) A3",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Si, en otra muestra, la proporción de votantes ha sido 0,3 y el error cometido en la estimación ha sido inferior a 0,05, con un nivel de confianza del 99%, calcular el tamaño de dicha muestra",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Para ello, se selecciona una muestra aleatoria de 100 vehículos y se encuentra que la cantidad media de CO2 emitida por vehículo es de 150 g/km, con una desviación típica de 25 g/km",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "MATEMÁTICAS APLICADAS A LAS CIENCIAS SOCIALES Convocatoria: (3) Julio Elegir un MÁXIMO de CUATRO preguntas de las OPCIONES A y B de la siguiente manera:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "La fábrica obtiene un beneficio de 160 € por la producción de cada mesa, y de 225 € por cada estantería",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Si poseyéramos un vehículo modelo Ancer, ¿cuál es la probabilidad de que haya sido fabricado en España?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2020 Julio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Determinar un intervalo de confianza al 80% para el número medio de botellines consumidos a la semana",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2022 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "¿Cuántos aparatos de cada tipo se deben reparar para maximizar el beneficio?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Suponiendo hipótesis de normalidad, con una desviación típica de 5 horas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "¿Cuál es la probabilidad de que su salario medio supere los 1300€?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "¿Cuáles fueron los valores máximos y mínimos absolutos?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "¿Cuándo alcanzó 𝐶(𝑡) el máximo y el mínimo absolutos?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Dibujar el correspondiente árbol de probabilidades",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "¿Es continua la función de rentabilidad?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Determinar el árbol de probabilidades",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "a) Estudiar la continuidad de 𝑓(𝑡)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2017,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-18/examen_macs_julio_2017_enunciados.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2017,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-junio-2017/matematicas_aplicadas_ccss_ii_jun_17.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2018,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-julio-2018/examen_macs_ebau_julio_2018.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-junio-2018/macs_2018_examen_1.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2019,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-19/mat_aplic_cs__julio_2019.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-19/macs_ii_junio_2019.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau_20/examenes-ebau-julio-2020/mat-aplic-ccss-julio-2020.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau_20/examenes-ebau-septiembre-2020/mat-acs-ebsa-sep-2020.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-21/examenes-ebau-julio-2021/exemen-matematicas-cs-ebau-julio-21.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-21/examenes-ebau-junio-2021/examen-ebau-matematicas-cs-junio-21.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-22/examenes-ebau-julio-2022/examen-matematicas-cs-ebau-julio-22.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-22/examenes-ebau-junio-2022/examen-matematicas-sc-ebau-junio-22.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-23/examenes-ebau-julio-2023/examen-macs-ebau-julio-23.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-23/examenes-ebau-junio-2023/examen-macs-ebau-junio.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2024/examenes-pau-julio-2024/examen-matsc-ii-pau-julio-24.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2024/examenes-pau-junio/examen-matematicas-aplicadas-ciencias-sociales-pau-junio-24.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2025/examenes-pau-julio-2025/examen-matematicas-aplicadas-ccss-pau-julio-25.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2025/examenes-PAU-junio-2025/examen-matematicas-aplicadas-ccss-pau-junio-25.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2026/examenes-pau-julio-2026/examen-matematicas-aplicadas-ccss-pau-julio-26.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2026/examenes-PAU-junio-2026/examen-matematicas-aplicadas-ccss-ii-pau-junio-26.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 384,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Inferencia: muestreo e intervalos, Programacion lineal, Derivadas y optimizacion, Probabilidad, Distribuciones binomial y normal) suman el 86 % de todas las preguntas: empieza por ellos.",
+  "16 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 93 % de las preguntas.",
+  "Hemos encontrado 26 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Funciones y limites está subiendo en los últimos años (1.5 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-6",
+   "tarea": "Inferencia: muestreo e intervalos: conceptos que más salen (muestra, proporcion, intervalo de confianza) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-11",
+   "tarea": "Programacion lineal: conceptos que más salen (beneficio, region factible, maximizar) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-15",
+   "tarea": "Derivadas y optimizacion: conceptos que más salen (maximo, coste, minimo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-19",
+   "tarea": "Probabilidad: conceptos que más salen (probabilidad, diagrama de arbol) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Distribuciones binomial y normal: conceptos que más salen (desviacion tipica, media, normal) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 22-23",
+   "tarea": "Funciones y limites: conceptos que más salen (funcion, continuidad) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Sistemas de ecuaciones: conceptos que más salen (sistema, ecuaciones) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Enlaces sacados de la página oficial de cada materia (sección Exámenes). El verificador automático no pudo abrir los PDF (robots.txt), por eso figuran como no verificados; el motor debe probarlos. En junio puede haber dos exámenes (modalidad Ciencias y modalidad HCCSS/Artes/General). 2017-2019 EBAU (LOMCE), 2020 julio+septiembre por la pandemia."
+}

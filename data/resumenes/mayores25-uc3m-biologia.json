@@ -1,0 +1,1334 @@
+{
+ "id": "mayores25-uc3m-biologia",
+ "examen": "mayores-25",
+ "institucion": "Universidad Carlos III de Madrid",
+ "pais": "ES",
+ "prueba_es": "Acceso mayores de 25 (UC3M) – Biología",
+ "prueba_en": "University access for over-25s (UC3M) – Biology",
+ "asignatura_es": "Acceso mayores de 25 (UC3M) – Biología",
+ "asignatura_en": "University access for over-25s (UC3M) – Biology",
+ "fase": "unica",
+ "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2026 Prueba (examen 1)",
+  "2026 Prueba (examen 2)"
+ ],
+ "estructura_es": "Examen de desarrollo: 2 convocatorias oficiales analizadas; de media se tocan 54 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Metabolismo: catabolismo",
+   "tema_en": "Metabolismo: catabolismo",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 13.9,
+   "preguntas": 15,
+   "media_por_examen": 7.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "atp",
+    "ciclo de krebs",
+    "metabolismo",
+    "fermentacion"
+   ]
+  },
+  {
+   "tema_es": "Celula y membrana",
+   "tema_en": "Celula y membrana",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 13.0,
+   "preguntas": 14,
+   "media_por_examen": 7.0,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "celula",
+    "eucariota",
+    "procariota",
+    "pared celular"
+   ]
+  },
+  {
+   "tema_es": "Acidos nucleicos",
+   "tema_en": "Acidos nucleicos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 10.2,
+   "preguntas": 11,
+   "media_por_examen": 5.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "arn",
+    "adn",
+    "doble helice",
+    "arn mensajero"
+   ]
+  },
+  {
+   "tema_es": "Glucidos",
+   "tema_en": "Glucidos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 10.2,
+   "preguntas": 11,
+   "media_por_examen": 5.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "glucosa",
+    "glucogeno",
+    "almidon",
+    "celulosa"
+   ]
+  },
+  {
+   "tema_es": "Inmunologia",
+   "tema_en": "Inmunologia",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 10.2,
+   "preguntas": 11,
+   "media_por_examen": 5.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "antigeno",
+    "inmunidad",
+    "anticuerpo",
+    "inmunidad humoral"
+   ]
+  },
+  {
+   "tema_es": "Genetica molecular",
+   "tema_en": "Genetica molecular",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 8.3,
+   "preguntas": 9,
+   "media_por_examen": 4.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "gen",
+    "codigo genetico",
+    "codon",
+    "traduccion"
+   ]
+  },
+  {
+   "tema_es": "Ciclo celular, mitosis y meiosis",
+   "tema_en": "Ciclo celular, mitosis y meiosis",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 8.3,
+   "preguntas": 9,
+   "media_por_examen": 4.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "cromosomas",
+    "meiosis",
+    "metafase",
+    "mitosis"
+   ]
+  },
+  {
+   "tema_es": "Lipidos",
+   "tema_en": "Lipidos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 8.3,
+   "preguntas": 9,
+   "media_por_examen": 4.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "lipidos",
+    "acidos grasos",
+    "fosfolipidos",
+    "colesterol"
+   ]
+  },
+  {
+   "tema_es": "Proteinas y enzimas",
+   "tema_en": "Proteinas y enzimas",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 7.4,
+   "preguntas": 8,
+   "media_por_examen": 4.0,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "enzima",
+    "proteinas",
+    "cofactor",
+    "centro activo"
+   ]
+  },
+  {
+   "tema_es": "Organulos celulares",
+   "tema_en": "Organulos celulares",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 3.7,
+   "preguntas": 4,
+   "media_por_examen": 2.0,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "mitocondria",
+    "cloroplasto",
+    "ribosoma",
+    "reticulo endoplasmatico"
+   ]
+  },
+  {
+   "tema_es": "Biotecnologia e ingenieria genetica",
+   "tema_en": "Biotecnologia e ingenieria genetica",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 2.8,
+   "preguntas": 3,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "biotecnologia"
+   ]
+  },
+  {
+   "tema_es": "Metabolismo: anabolismo y fotosintesis",
+   "tema_en": "Metabolismo: anabolismo y fotosintesis",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 1.9,
+   "preguntas": 2,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Prueba (examen 1)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "ciclo de calvin",
+    "fotosintesis"
+   ]
+  },
+  {
+   "tema_es": "Bioelementos, agua y sales",
+   "tema_en": "Bioelementos, agua y sales",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 0.9,
+   "preguntas": 1,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Prueba (examen 1)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "agua"
+   ]
+  },
+  {
+   "tema_es": "Microbiologia",
+   "tema_en": "Microbiologia",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 0.9,
+   "preguntas": 1,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Prueba (examen 1)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "bacterias",
+    "hongos"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 3,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 4,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 5,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 6,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 7,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 9,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 10,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 11,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 12,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 13,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 14,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 15,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 16,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 17,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 18,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 19,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 20,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 21,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 22,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 23,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 24,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 25,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 26,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 27,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 28,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 30,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 31,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 32,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 33,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 34,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 35,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 36,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 37,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 38,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 39,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 40,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 41,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 42,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 43,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 44,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 45,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 46,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 47,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 48,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 49,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 1,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 2,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 3,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 4,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 5,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 6,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 7,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 8,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 9,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 10,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 11,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 12,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 13,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 14,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 15,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 17,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 18,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 19,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 20,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 21,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 22,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 23,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 24,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 25,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 26,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 27,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 28,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 29,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 30,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 31,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 32,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 33,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 34,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 35,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 38,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 39,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 40,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 41,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 42,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 43,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 44,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 45,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 46,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 47,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 48,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 49,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 50,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 51,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 52,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 53,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 54,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 55,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 56,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 57,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 58,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 59,
+   "tema": "Inmunologia"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "celula",
+   "tema": "Celula y membrana",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 9,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "arn",
+   "tema": "Acidos nucleicos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "adn",
+   "tema": "Acidos nucleicos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "gen",
+   "tema": "Genetica molecular",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "eucariota",
+   "tema": "Celula y membrana",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "cromosomas",
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "glucosa",
+   "tema": "Glucidos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "antigeno",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "lipidos",
+   "tema": "Lipidos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "inmunidad",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "anticuerpo",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "procariota",
+   "tema": "Celula y membrana",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "biotecnologia",
+   "tema": "Biotecnologia e ingenieria genetica",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "fosfolipidos",
+   "tema": "Lipidos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "atp",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "ciclo de krebs",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "sistema inmunitario",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "doble helice",
+   "tema": "Acidos nucleicos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "metabolismo",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "traduccion",
+   "tema": "Genetica molecular",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "metafase",
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "fosforilacion oxidativa",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "cadena respiratoria",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "fermentacion",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Metabolismo: catabolismo",
+   "texto": "Cadena respiratoria/cadena transporte electrónico,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Metabolismo: catabolismo",
+   "texto": "ciclo de Krebs/ciclo ácidos tricarboxílicos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Metabolismo: catabolismo",
+   "texto": "Cadena respiratoria/cadena transporte electrónico,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Metabolismo: catabolismo",
+   "texto": "ciclo de Krebs/ciclo ácidos tricarboxílicos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2026,
+   "conv": "Prueba (examen 1)",
+   "examen": "https://drive.google.com/uc?export=download&id=1DdZHvb_hTun1WeqKAecc5Cbb36YruK13",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Prueba (examen 2)",
+   "examen": "https://drive.google.com/uc?export=download&id=1xew8XuKJSBcyHhEiuXshOPm2UIli0ZDk",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 108,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Metabolismo: catabolismo, Celula y membrana, Acidos nucleicos, Glucidos, Inmunologia) suman el 58 % de todas las preguntas: empieza por ellos.",
+  "24 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 71 % de las preguntas.",
+  "Hemos encontrado 2 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, ciclo de krebs, metabolismo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 4-6",
+   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, procariota) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-8",
+   "tarea": "Acidos nucleicos: conceptos que más salen (arn, adn, doble helice) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-10",
+   "tarea": "Glucidos: conceptos que más salen (glucosa, glucogeno, almidon) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-12",
+   "tarea": "Inmunologia: conceptos que más salen (antigeno, inmunidad, anticuerpo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-14",
+   "tarea": "Genetica molecular: conceptos que más salen (gen, codigo genetico, codon) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 15-16",
+   "tarea": "Ciclo celular, mitosis y meiosis: conceptos que más salen (cromosomas, meiosis, metafase) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Lipidos: conceptos que más salen (lipidos, acidos grasos, fosfolipidos) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Proteinas y enzimas: conceptos que más salen (enzima, proteinas, cofactor) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Organulos celulares: conceptos que más salen (mitocondria, cloroplasto, ribosoma) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Biotecnologia e ingenieria genetica: conceptos que más salen (biotecnologia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Metabolismo: anabolismo y fotosintesis: conceptos que más salen (ciclo de calvin, fotosintesis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes de la prueba de acceso para mayores de 25 de la UC3M (válida en Madrid). Faltan algunos años (2024 no publicado en la web). Enlace de descarga directa de Google Drive: uc?export=download&id=..."
+}

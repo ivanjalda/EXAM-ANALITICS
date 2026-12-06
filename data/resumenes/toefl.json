@@ -1,0 +1,929 @@
+{
+ "id": "toefl",
+ "examen": "toefl",
+ "institucion": "ETS",
+ "pais": "US",
+ "prueba_es": "TOEFL iBT",
+ "prueba_en": "TOEFL iBT",
+ "asignatura_es": "TOEFL iBT",
+ "asignatura_en": "TOEFL iBT",
+ "fase": "unica",
+ "fuente": "https://www.ets.org/toefl/test-takers/ibt/prepare/practice-tests.html",
+ "tipo": "test",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2026 Practice Test 1 (formato 2026)",
+  "2026 Practice Test 2 (formato 2026)",
+  "2026 Teacher Resources – Practice Test 2",
+  "2026 Teacher Resources – Practice Test 4",
+  "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+ ],
+ "estructura_es": "Examen de desarrollo: 5 convocatorias oficiales analizadas; de media se tocan 17 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Listening: conversaciones",
+   "tema_en": "Listening: conversaciones",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 100,
+   "peso": 38.4,
+   "preguntas": 33,
+   "media_por_examen": 6.6,
+   "ultima": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "woman",
+    "conversation",
+    "student",
+    "professor"
+   ]
+  },
+  {
+   "tema_es": "Listening: elegir la respuesta",
+   "tema_en": "Listening: elegir la respuesta",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 100,
+   "peso": 16.3,
+   "preguntas": 14,
+   "media_por_examen": 2.8,
+   "ultima": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "speaker",
+    "response"
+   ]
+  },
+  {
+   "tema_es": "Listening: anuncios y charlas académicas",
+   "tema_en": "Listening: anuncios y charlas académicas",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 100,
+   "peso": 12.8,
+   "preguntas": 11,
+   "media_por_examen": 2.2,
+   "ultima": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "talk",
+    "main topic",
+    "announcement",
+    "lecture"
+   ]
+  },
+  {
+   "tema_es": "Reading: lectura de la vida diaria",
+   "tema_en": "Reading: lectura de la vida diaria",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 60,
+   "peso": 4.7,
+   "preguntas": 4,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Teacher Resources – Practice Test 4",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "schedule"
+   ]
+  },
+  {
+   "tema_es": "Reading: textos académicos",
+   "tema_en": "Reading: textos académicos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 40,
+   "peso": 2.3,
+   "preguntas": 2,
+   "media_por_examen": 0.4,
+   "ultima": "2026 Teacher Resources – Practice Test 2",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "infer",
+    "author"
+   ]
+  },
+  {
+   "tema_es": "Writing: correo electrónico",
+   "tema_en": "Writing: correo electrónico",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 40,
+   "peso": 2.3,
+   "preguntas": 2,
+   "media_por_examen": 0.4,
+   "ultima": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "email",
+    "write an email"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 100,
+   "peso": 23.3,
+   "preguntas": 20,
+   "media_por_examen": 4.0,
+   "ultima": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 1,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 3,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 4,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 5,
+   "tema": "Reading: lectura de la vida diaria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 6,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 7,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 8,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 9,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 10,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 11,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 12,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 13,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 14,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 15,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 16,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 17,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 1 (formato 2026)",
+   "n": 18,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 2,
+   "tema": "Reading: lectura de la vida diaria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 5,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 6,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 8,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 10,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 12,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 13,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 14,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 15,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 16,
+   "tema": "Reading: textos académicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 17,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Practice Test 2 (formato 2026)",
+   "n": 18,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 1,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 3,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 6,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 8,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 9,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 10,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 11,
+   "tema": "Reading: textos académicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 12,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 14,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 15,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 16,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 17,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 2",
+   "n": 18,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 2,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 4,
+   "tema": "Reading: lectura de la vida diaria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 6,
+   "tema": "Reading: lectura de la vida diaria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 8,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 10,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 11,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 12,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 13,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 14,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 15,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 4",
+   "n": 16,
+   "tema": "Writing: correo electrónico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 1,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 2,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 5,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 6,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 8,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 9,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 10,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 11,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 12,
+   "tema": "Listening: conversaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 13,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 14,
+   "tema": "Listening: anuncios y charlas académicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 15,
+   "tema": "Listening: elegir la respuesta"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Teacher Resources – Practice Test 5 (formato 2026)",
+   "n": 16,
+   "tema": "Writing: correo electrónico"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "woman",
+   "tema": "Listening: conversaciones",
+   "salio": 5,
+   "de": 5,
+   "pct": 100,
+   "preguntas": 29,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Practice Test 2 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2",
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "speaker",
+   "tema": "Listening: elegir la respuesta",
+   "salio": 5,
+   "de": 5,
+   "pct": 100,
+   "preguntas": 13,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Practice Test 2 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2",
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "conversation",
+   "tema": "Listening: conversaciones",
+   "salio": 5,
+   "de": 5,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Practice Test 2 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2",
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "talk",
+   "tema": "Listening: anuncios y charlas académicas",
+   "salio": 5,
+   "de": 5,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Practice Test 2 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2",
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "student",
+   "tema": "Listening: conversaciones",
+   "salio": 4,
+   "de": 5,
+   "pct": 80,
+   "preguntas": 5,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2",
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "main topic",
+   "tema": "Listening: anuncios y charlas académicas",
+   "salio": 4,
+   "de": 5,
+   "pct": 80,
+   "preguntas": 5,
+   "anios": [
+    "2026 Practice Test 2 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2",
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "schedule",
+   "tema": "Reading: lectura de la vida diaria",
+   "salio": 3,
+   "de": 5,
+   "pct": 60,
+   "preguntas": 4,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Practice Test 2 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 4"
+   ]
+  },
+  {
+   "concepto": "response",
+   "tema": "Listening: elegir la respuesta",
+   "salio": 3,
+   "de": 5,
+   "pct": 60,
+   "preguntas": 3,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Practice Test 2 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2"
+   ]
+  },
+  {
+   "concepto": "professor",
+   "tema": "Listening: conversaciones",
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "preguntas": 3,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 2"
+   ]
+  },
+  {
+   "concepto": "announcement",
+   "tema": "Listening: anuncios y charlas académicas",
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "preguntas": 3,
+   "anios": [
+    "2026 Practice Test 1 (formato 2026)",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "email",
+   "tema": "Writing: correo electrónico",
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "preguntas": 2,
+   "anios": [
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  },
+  {
+   "concepto": "write an email",
+   "tema": "Writing: correo electrónico",
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "preguntas": 2,
+   "anios": [
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Writing: correo electrónico",
+   "texto": "What is one cause of resource depletion that the speaker mentions? (A) Environmental policies (B) Food consumption (C) Generation of waste (D) Carbon emissions TOEFL iBT® Practice Test 4 Listening Section, Module 1 Answer Key TOEFL iBT® Practice Test 4 Question Number Answer Listening Section, Module 2 Answer Key TOEFL iBT® Practice Test 4 Question Number Answer Writing Section In the writing section, you will answer up to 12 questions to demonstrate how well you can write in English. There are three types of tasks. Type of Task Description Build a Sentence Create a grammatical sentence. Write an Email Write an email using information provided. Write for an Academic Discussion Participate in an online discussion. TOEFL iBT® Practice Test 4 Writing Section Build a Sentence Move the words in the boxes to create grammatical sentences. A clock will show you how much time you have to complete",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Writing: correo electrónico",
+   "texto": "What is one cause of resource depletion that the speaker mentions? (A) Environmental policies (B) Food consumption (C) Generation of waste (D) Carbon emissions TOEFL iBT® Practice Test 4 Listening Section, Module 1 Answer Key TOEFL iBT® Practice Test 4 Question Number Answer Listening Section, Module 2 Answer Key TOEFL iBT® Practice Test 4 Question Number Answer Writing Section In the writing section, you will answer up to 12 questions to demonstrate how well you can write in English. There are three types of tasks. Type of Task Description Build a Sentence Create a grammatical sentence. Write an Email Write an email using information provided. Write for an Academic Discussion Participate in an online discussion. TOEFL iBT® Practice Test 4 Writing Section Build a Sentence Move the words in the boxes to create grammatical sentences. A clock will show you how much time you have to complete",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2026 Teacher Resources – Practice Test 4",
+    "2026 Teacher Resources – Practice Test 5 (formato 2026)"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2026,
+   "conv": "Practice Test 1 (formato 2026)",
+   "examen": "https://www.ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-1.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Practice Test 2 (formato 2026)",
+   "examen": "https://www.ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-2.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Teacher Resources – Practice Test 2",
+   "examen": "https://www.ets.org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-2.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Teacher Resources – Practice Test 4",
+   "examen": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-4.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Teacher Resources – Practice Test 5 (formato 2026)",
+   "examen": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-5.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 86,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Listening: conversaciones, Listening: elegir la respuesta, Listening: anuncios y charlas académicas, Reading: lectura de la vida diaria, Reading: textos académicos) suman el 74 % de todas las preguntas: empieza por ellos.",
+  "8 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 70 % de las preguntas.",
+  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Writing: correo electrónico está subiendo en los últimos años (0.4 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-9",
+   "tarea": "Listening: conversaciones: conceptos que más salen (woman, conversation, student) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-13",
+   "tarea": "Listening: elegir la respuesta: conceptos que más salen (speaker, response) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Listening: anuncios y charlas académicas: conceptos que más salen (talk, main topic, announcement) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 17",
+   "tarea": "Reading: lectura de la vida diaria: conceptos que más salen (schedule) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 18",
+   "tarea": "Reading: textos académicos: conceptos que más salen (infer, author) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Writing: correo electrónico: conceptos que más salen (email, write an email) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-24",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "muestra oficial. Formato nuevo desde el 21-01-2026 (módulos adaptativos). Los audios de Listening no están en el PDF (solo transcripciones o preguntas). Speaking sin clave."
+}

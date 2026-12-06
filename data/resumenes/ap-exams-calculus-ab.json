@@ -1,0 +1,1768 @@
+{
+ "id": "ap-exams-calculus-ab",
+ "examen": "ap-exams",
+ "institucion": "College Board",
+ "pais": "US",
+ "prueba_es": "AP Cálculo AB – preguntas de respuesta libre",
+ "prueba_en": "AP Calculus AB – Free-Response Questions",
+ "asignatura_es": "AP Cálculo AB – preguntas de respuesta libre",
+ "asignatura_en": "AP Calculus AB – Free-Response Questions",
+ "fase": "unica",
+ "fuente": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo",
+  "2025 Mayo",
+  "2026 Mayo"
+ ],
+ "estructura_es": "Examen de desarrollo: 4 convocatorias oficiales analizadas; de media se tocan 22 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "tema_en": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 37.2,
+   "preguntas": 32,
+   "media_por_examen": 8.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "particle",
+    "position",
+    "rate of change",
+    "velocity"
+   ]
+  },
+  {
+   "tema_es": "Definición y reglas de la derivada",
+   "tema_en": "Definición y reglas de la derivada",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 15.1,
+   "preguntas": 13,
+   "media_por_examen": 3.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "differentiable",
+    "derivative"
+   ]
+  },
+  {
+   "tema_es": "Integración y acumulación",
+   "tema_en": "Integración y acumulación",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 15.1,
+   "preguntas": 13,
+   "media_por_examen": 3.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "integral",
+    "riemann sum",
+    "definite integral",
+    "trapezoidal"
+   ]
+  },
+  {
+   "tema_es": "Análisis de funciones con derivadas",
+   "tema_en": "Análisis de funciones con derivadas",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 14.0,
+   "preguntas": 12,
+   "media_por_examen": 3.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "increasing",
+    "decreasing",
+    "concave",
+    "point of inflection"
+   ]
+  },
+  {
+   "tema_es": "Ecuaciones diferenciales",
+   "tema_en": "Ecuaciones diferenciales",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 10.5,
+   "preguntas": 9,
+   "media_por_examen": 2.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "differential equation",
+    "separation of variables",
+    "slope field"
+   ]
+  },
+  {
+   "tema_es": "Aplicaciones de la integral",
+   "tema_en": "Aplicaciones de la integral",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 4.7,
+   "preguntas": 4,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "total distance",
+    "volume"
+   ]
+  },
+  {
+   "tema_es": "Límites y continuidad",
+   "tema_en": "Límites y continuidad",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 3.5,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "limit",
+    "continuous"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 1,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 2,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 3,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 4,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 5,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 6,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 7,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 8,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 9,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 10,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 11,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 12,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 13,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 14,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 15,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 16,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 17,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 18,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 19,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 20,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 1,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 2,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 3,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 4,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 5,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 6,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 7,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 8,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 9,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 10,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 11,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 12,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 13,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 14,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 15,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 16,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 17,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 18,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 19,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 20,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 21,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 22,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 23,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 1,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 2,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 3,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 4,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 5,
+   "tema": "Límites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 6,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 7,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 8,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 9,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 10,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 11,
+   "tema": "Límites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 12,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 13,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 14,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 15,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 16,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 17,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 18,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 19,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 20,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 21,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 22,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 1,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 2,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 3,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 4,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 5,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 6,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 7,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 8,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 9,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 10,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 11,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 12,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 13,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 14,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 15,
+   "tema": "Análisis de funciones con derivadas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 16,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 17,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 18,
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 19,
+   "tema": "Definición y reglas de la derivada"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 20,
+   "tema": "Límites y continuidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 21,
+   "tema": "Definición y reglas de la derivada"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "differentiable",
+   "tema": "Definición y reglas de la derivada",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 11,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "rate of change",
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "velocity",
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "increasing",
+   "tema": "Análisis de funciones con derivadas",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "particle",
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 20,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "position",
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 9,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "differential equation",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 9,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "integral",
+   "tema": "Integración y acumulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 9,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "decreasing",
+   "tema": "Análisis de funciones con derivadas",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 4,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "riemann sum",
+   "tema": "Integración y acumulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "acceleration",
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "slope field",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "particular solution",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "initial condition",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "separation of variables",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "concave",
+   "tema": "Análisis de funciones con derivadas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "total distance",
+   "tema": "Aplicaciones de la integral",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "relative maximum",
+   "tema": "Análisis de funciones con derivadas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "relative minimum",
+   "tema": "Análisis de funciones con derivadas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "derivative",
+   "tema": "Definición y reglas de la derivada",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "volume",
+   "tema": "Aplicaciones de la integral",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "definite integral",
+   "tema": "Integración y acumulación",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "limit",
+   "tema": "Límites y continuidad",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "point of inflection",
+   "tema": "Análisis de funciones con derivadas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "It can be shown that Part D Use separation of variables to find an expression for H ^ t h , the particular solution to the given differential equation with initial condition H ^0 h =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Your calculator should be in radian mode.) Part A Approximate M l ^7.5h using the average rate of change of M over the interval 5 # t # 10",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "Part A Explain why the following could not be a slope field for the differential equation dH =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "At that instant, what is the rate of change of the x -coordinate of the particle’s position with respect to time? __________________________________________________________ Write your responses to this question only on the designated pages in the separate Free Response booklet",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Show the work that leads to your answer and include units of measure. (b) Use a left Riemann sum with the three subintervals indicated by the data in the table to approximate the value of ∫0 C(t) dt",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "You are permitted to use your calculator to solve an equation, find the derivative of a function at a point, or calculate the value of a definite integral",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Definición y reglas de la derivada",
+   "texto": "The temperature of coffee in a cup at time t minutes is modeled by a decreasing differentiable function C , where C(t) is measured in degrees Celsius",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Write, but do not evaluate, an integral expression for the volume of the solid generated when the region R is rotated about the horizontal line y =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Write, but do not evaluate, an integral expression that gives the volume of the solid generated when region T is revolved about the y-axis",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Find the time t when the instantaneous rate of change of C equals the average rate of change of C over the time interval 0 # t # 4",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "However, you must clearly indicate the setup of your question, namely the equation, function, or integral you are using",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la integral",
+   "texto": "Show the setup for your calculations. (d) Find the total distance traveled by the particle over the interval 1 £ t £ 4",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Análisis de funciones con derivadas",
+   "texto": "Part C For -4 # x # 4 , on what open intervals, if any, is the graph of f both increasing and concave down?",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Give a reason for your answer. (b) Find the acceleration of the particle at time t = 1.5",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "At the instant when the particle is at the point _ 4, 1 i , leads to your answer. dt =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Definición y reglas de la derivada",
+   "texto": "Let f be a twice-differentiable function on the closed interval 6-4, 4@ with f ^2 h =",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "For 0 # t # 5, the position of particle H at time t is given by x H _ t i = et",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Análisis de funciones con derivadas",
+   "texto": "Is the speed of particle J increasing, decreasing, or neither at time t = 2 ?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "A particle moves along the curve H defined by the equation 2xy + ln y = 8",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Find the velocity of particle H at time t =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "It can be shown that Part D Use separation of variables to find an expression for H ^ t h , the particular solution to the given differential equation with initial condition H ^0 h =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Your calculator should be in radian mode.) Part A Approximate M l ^7.5h using the average rate of change of M over the interval 5 # t # 10",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "Part A Explain why the following could not be a slope field for the differential equation dH =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "At that instant, what is the rate of change of the x -coordinate of the particle’s position with respect to time? __________________________________________________________ Write your responses to this question only on the designated pages in the separate Free Response booklet",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Show the work that leads to your answer and include units of measure. (b) Use a left Riemann sum with the three subintervals indicated by the data in the table to approximate the value of ∫0 C(t) dt",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "You are permitted to use your calculator to solve an equation, find the derivative of a function at a point, or calculate the value of a definite integral",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Definición y reglas de la derivada",
+   "texto": "The temperature of coffee in a cup at time t minutes is modeled by a decreasing differentiable function C , where C(t) is measured in degrees Celsius",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Write, but do not evaluate, an integral expression for the volume of the solid generated when the region R is rotated about the horizontal line y =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Write, but do not evaluate, an integral expression that gives the volume of the solid generated when region T is revolved about the y-axis",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Find the time t when the instantaneous rate of change of C equals the average rate of change of C over the time interval 0 # t # 4",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "However, you must clearly indicate the setup of your question, namely the equation, function, or integral you are using",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la integral",
+   "texto": "Show the setup for your calculations. (d) Find the total distance traveled by the particle over the interval 1 £ t £ 4",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Análisis de funciones con derivadas",
+   "texto": "Part C For -4 # x # 4 , on what open intervals, if any, is the graph of f both increasing and concave down?",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Give a reason for your answer. (b) Find the acceleration of the particle at time t = 1.5",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "At the instant when the particle is at the point _ 4, 1 i , leads to your answer. dt =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Definición y reglas de la derivada",
+   "texto": "Let f be a twice-differentiable function on the closed interval 6-4, 4@ with f ^2 h =",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "For 0 # t # 5, the position of particle H at time t is given by x H _ t i = et",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Análisis de funciones con derivadas",
+   "texto": "Is the speed of particle J increasing, decreasing, or neither at time t = 2 ?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "A particle moves along the curve H defined by the equation 2xy + ln y = 8",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Find the velocity of particle H at time t =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Definición y reglas de la derivada",
+   "texto": "The rate at which the male birds arrive at the nesting area at time t days is modeled by a differentiable function M, where M ^ t h is measured in number of birds per day",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "differentiable"
+  },
+  {
+   "tema": "Definición y reglas de la derivada",
+   "texto": "Part D On the interval 15 < t < 30 , the difference in the rates at which male and female birds of this species arrive at the nesting area can be modeled by the differentiable function D ^ t h = M ^ t h",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "differentiable"
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Write a limit expression that describes the end behavior of the rate of change in the number of acres affected by the species",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "rate of change"
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "For 0 £ t £ 12, selected values of C(t) are given in the table shown. (a) Approximate C ¢(5) using the average rate of change of C over the interval 3 £ t £",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "rate of change"
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Interpret the meaning of 12 ∫0 C(t) dt in the context of the problem. (c) For 12 £ t £ 20 , the rate of change of the temperature of the coffee is modeled by C ¢(t) = −24.55e0.01t where C ¢(t) is measured in degrees Celsius per minute",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "rate of change"
+  },
+  {
+   "tema": "Análisis de funciones con derivadas",
+   "texto": "For 12 < t < 20 , determine whether the temperature of the coffee is changing at a decreasing rate or at an increasing rate",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "increasing"
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "A particle moves along the x -axis so that its velocity at time t ≥ 0 is given by v(t) = ln t 2 − 4t + 5 − 0.2t . (a) There is one time, t = tR , in the interval 0 < t < 2 when the particle is at rest (not moving)",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "velocity"
+  },
+  {
+   "tema": "Definición y reglas de la derivada",
+   "texto": "The rate of flow of gasoline is modeled by a differentiable function f , where f (t) is measured in gallons per second and t is measured in seconds since pumping began",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "differentiable"
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "Stephen’s velocity ( 56p t), where t is measured in seconds and v(t) is measured in meters per is modeled by v(t) = 2.38e−0.02t sin second. (a) Find all times t in the interval 0 < t < 90 at which Stephen changes direction",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "velocity"
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Use a midpoint Riemann sum with the three subintervals 60, 10@ , 610, 20@ , and 620, 30@ to y0 M ^ t hdt",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "riemann sum"
+  },
+  {
+   "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
+   "texto": "For 0 < t < tR , is the particle moving to the right or to the left?",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "particle"
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Use a right Riemann sum with the three subintervals [60, 90], [90, 120], and [120, 135] to approximate the value of 135 ∫60 f (t) dt . (b) Must there exist a value of c , for 60 < c < 120, such that f ¢(c) = 0 ?",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "riemann sum"
+  },
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "M satisfies the differential equation = (40 − M)",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "differential equation"
+  },
+  {
+   "tema": "Aplicaciones de la integral",
+   "texto": "Find the volume of the solid",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "volume"
+  },
+  {
+   "tema": "Aplicaciones de la integral",
+   "texto": "Show the setup for your calculations. (d) Find the total distance Stephen swims over the time interval 0 £ t £ 90 seconds",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "total distance"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-calculus-ab.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-calculus-ab.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-calculus-ab.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-calculus-ab.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-calculus-ab.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-calculus-ab.pdf"
+  },
+  {
+   "anio": 2026,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-calculus-ab.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-calculus-ab.pdf"
+  }
+ ],
+ "n_preguntas": 86,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Derivadas en contexto (tasas relacionadas, movimiento), Definición y reglas de la derivada, Integración y acumulación, Análisis de funciones con derivadas, Ecuaciones diferenciales) suman el 92 % de todas las preguntas: empieza por ellos.",
+  "15 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 81 % de las preguntas.",
+  "Hemos encontrado 20 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Integración y acumulación está subiendo en los últimos años (3.2 preguntas de media por examen).",
+  "Límites y continuidad está subiendo en los últimos años (0.8 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: C → 22 %, D → 4 %, F → 41 %, G → 15 %, H → 19 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-9",
+   "tarea": "Derivadas en contexto (tasas relacionadas, movimiento): conceptos que más salen (particle, position, rate of change) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-13",
+   "tarea": "Definición y reglas de la derivada: conceptos que más salen (differentiable, derivative) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-17",
+   "tarea": "Integración y acumulación: conceptos que más salen (integral, riemann sum, definite integral) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-20",
+   "tarea": "Análisis de funciones con derivadas: conceptos que más salen (increasing, decreasing, concave) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-23",
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Aplicaciones de la integral: conceptos que más salen (total distance, volume) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+}

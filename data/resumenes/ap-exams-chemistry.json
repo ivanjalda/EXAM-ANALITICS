@@ -1,0 +1,2993 @@
+{
+ "id": "ap-exams-chemistry",
+ "examen": "ap-exams",
+ "institucion": "College Board",
+ "pais": "US",
+ "prueba_es": "AP Química – preguntas de respuesta libre",
+ "prueba_en": "AP Chemistry – Free-Response Questions",
+ "asignatura_es": "AP Química – preguntas de respuesta libre",
+ "asignatura_en": "AP Chemistry – Free-Response Questions",
+ "fase": "unica",
+ "fuente": "https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo",
+  "2025 Mayo",
+  "2026 Mayo"
+ ],
+ "estructura_es": "Examen de desarrollo: 4 convocatorias oficiales analizadas; de media se tocan 61 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Fuerzas intermoleculares y propiedades",
+   "tema_en": "Fuerzas intermoleculares y propiedades",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 25.9,
+   "preguntas": 63,
+   "media_por_examen": 15.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "solution",
+    "molarity",
+    "intermolecular",
+    "chromatography"
+   ]
+  },
+  {
+   "tema_es": "Ácidos y bases",
+   "tema_en": "Ácidos y bases",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 14.0,
+   "preguntas": 34,
+   "media_por_examen": 8.5,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "acid",
+    "base",
+    "titration curve",
+    "buffer"
+   ]
+  },
+  {
+   "tema_es": "Estructura y propiedades atómicas",
+   "tema_en": "Estructura y propiedades atómicas",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 13.6,
+   "preguntas": 33,
+   "media_por_examen": 8.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "mole",
+    "electron configuration",
+    "mass spectrum",
+    "atomic radius"
+   ]
+  },
+  {
+   "tema_es": "Termodinámica",
+   "tema_en": "Termodinámica",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 13.6,
+   "preguntas": 33,
+   "media_por_examen": 8.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "heat",
+    "enthalpy",
+    "specific heat",
+    "endothermic"
+   ]
+  },
+  {
+   "tema_es": "Estructura molecular e iónica",
+   "tema_en": "Estructura molecular e iónica",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 10.3,
+   "preguntas": 25,
+   "media_por_examen": 6.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "lewis diagram",
+    "bond",
+    "vsepr",
+    "formal charge"
+   ]
+  },
+  {
+   "tema_es": "Equilibrio",
+   "tema_en": "Equilibrio",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 22,
+   "media_por_examen": 5.5,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "equilibrium",
+    "reaction quotient",
+    "ksp",
+    "solubility"
+   ]
+  },
+  {
+   "tema_es": "Reacciones químicas",
+   "tema_en": "Reacciones químicas",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 5.8,
+   "preguntas": 14,
+   "media_por_examen": 3.5,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "net ionic",
+    "balanced equation",
+    "titration",
+    "limiting reactant"
+   ]
+  },
+  {
+   "tema_es": "Cinética",
+   "tema_en": "Cinética",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 4.9,
+   "preguntas": 12,
+   "media_por_examen": 3.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "order",
+    "rate constant",
+    "mechanism",
+    "rate law"
+   ]
+  },
+  {
+   "tema_es": "Aplicaciones de la termodinámica y electroquímica",
+   "tema_en": "Aplicaciones de la termodinámica y electroquímica",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 2.9,
+   "preguntas": 7,
+   "media_por_examen": 1.8,
+   "ultima": "2025 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "entropy",
+    "galvanic",
+    "gibbs free energy"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 1,
+   "tema": "Aplicaciones de la termodinámica y electroquímica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 2,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 3,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 4,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 5,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 6,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 7,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 8,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 9,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 10,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 11,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 12,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 13,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 14,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 15,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 16,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 17,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 18,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 19,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 20,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 21,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 22,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 23,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 24,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 25,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 26,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 27,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 28,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 29,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 30,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 31,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 32,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 33,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 34,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 35,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 36,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 37,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 38,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 39,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 40,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 41,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 42,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 43,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 44,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 45,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 46,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 47,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 1,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 2,
+   "tema": "Aplicaciones de la termodinámica y electroquímica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 3,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 4,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 5,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 6,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 7,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 8,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 9,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 10,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 11,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 12,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 13,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 14,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 15,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 16,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 17,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 18,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 19,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 20,
+   "tema": "Aplicaciones de la termodinámica y electroquímica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 21,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 22,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 23,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 24,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 25,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 26,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 27,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 28,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 29,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 30,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 31,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 32,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 33,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 34,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 35,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 36,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 37,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 38,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 39,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 40,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 41,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 42,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 43,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 44,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 45,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 46,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 47,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 48,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 49,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 50,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 51,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 52,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 53,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 54,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 1,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 2,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 3,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 4,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 5,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 6,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 7,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 8,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 9,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 10,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 11,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 12,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 13,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 14,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 15,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 16,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 17,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 18,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 19,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 20,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 21,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 22,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 23,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 24,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 25,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 26,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 27,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 28,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 29,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 30,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 31,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 32,
+   "tema": "Aplicaciones de la termodinámica y electroquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 33,
+   "tema": "Aplicaciones de la termodinámica y electroquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 34,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 35,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 36,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 37,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 38,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 39,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 40,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 41,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 42,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 43,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 44,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 45,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 46,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 47,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 48,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 49,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 50,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 51,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 52,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 53,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 54,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 55,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 56,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 57,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 58,
+   "tema": "Aplicaciones de la termodinámica y electroquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 59,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 60,
+   "tema": "Aplicaciones de la termodinámica y electroquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 61,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 62,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 63,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 64,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 65,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 66,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 67,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 68,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 69,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 70,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 1,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 2,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 3,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 4,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 5,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 6,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 7,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 8,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 9,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 10,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 11,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 12,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 13,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 14,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 15,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 16,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 17,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 18,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 19,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 20,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 21,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 22,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 23,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 24,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 25,
+   "tema": "Cinética"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 26,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 27,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 28,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 29,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 30,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 31,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 32,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 33,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 34,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 35,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 36,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 37,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 38,
+   "tema": "Reacciones químicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 39,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 40,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 41,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 42,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 43,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 44,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 45,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 46,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 47,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 48,
+   "tema": "Equilibrio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 49,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 50,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 51,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 52,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 53,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 54,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 55,
+   "tema": "Estructura molecular e iónica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 56,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 57,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 58,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 59,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 60,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 61,
+   "tema": "Estructura y propiedades atómicas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 62,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 63,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 64,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 65,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 66,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 67,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 68,
+   "tema": "Fuerzas intermoleculares y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 69,
+   "tema": "Ácidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 70,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 71,
+   "tema": "Termodinámica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 72,
+   "tema": "Termodinámica"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "solution",
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 49,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "mole",
+   "tema": "Estructura y propiedades atómicas",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 28,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "acid",
+   "tema": "Ácidos y bases",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 21,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "heat",
+   "tema": "Termodinámica",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 16,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "lewis diagram",
+   "tema": "Estructura molecular e iónica",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 16,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "equilibrium",
+   "tema": "Equilibrio",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 16,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "enthalpy",
+   "tema": "Termodinámica",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 11,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "base",
+   "tema": "Ácidos y bases",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "bond",
+   "tema": "Estructura molecular e iónica",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 9,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "specific heat",
+   "tema": "Termodinámica",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "net ionic",
+   "tema": "Reacciones químicas",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "order",
+   "tema": "Cinética",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "molarity",
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 7,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "intermolecular",
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "entropy",
+   "tema": "Aplicaciones de la termodinámica y electroquímica",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "endothermic",
+   "tema": "Termodinámica",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 4,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "vsepr",
+   "tema": "Estructura molecular e iónica",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "exothermic",
+   "tema": "Termodinámica",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "rate constant",
+   "tema": "Cinética",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "titration curve",
+   "tema": "Ácidos y bases",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "balanced equation",
+   "tema": "Reacciones químicas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "ksp",
+   "tema": "Equilibrio",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "reaction quotient",
+   "tema": "Equilibrio",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "calorimetry",
+   "tema": "Termodinámica",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "faraday",
+   "tema": "Aplicaciones de la termodinámica y electroquímica",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "gibbs free energy",
+   "tema": "Aplicaciones de la termodinámica y electroquímica",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "electron configuration",
+   "tema": "Estructura y propiedades atómicas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "formal charge",
+   "tema": "Estructura molecular e iónica",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "pka",
+   "tema": "Ácidos y bases",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "limiting reactant",
+   "tema": "Reacciones químicas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "rate law",
+   "tema": "Cinética",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "solubility",
+   "tema": "Equilibrio",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "weak acid",
+   "tema": "Ácidos y bases",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Reacciones químicas",
+   "texto": "Write the balanced net ionic equation for the overall reaction that occurs in the galvanic cell",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Equilibrio",
+   "texto": "Calculate the value of the equilibrium constant, K p , for the reaction at 1600",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Ácidos y bases",
+   "texto": "Justify your answer based on the oxidation number of Cr",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la termodinámica y electroquímica",
+   "texto": "Â DGf reactants G = H  TS =  RT ln K =  nF E  I = Ecell = Ecell q = heat m = mass c = specific heat capacity T = temperature S = standard entropy H = standard enthalpy G = standard Gibbs free energy n = number of moles E = standard reduction potential I = current (amperes) q = charge (coulombs) t = time (seconds) Q = reaction quotient Faraday’s constant, F = 96,485 coulombs per mole of electrons 1 joule 1 volt = 1 coulomb lnQ AP® Chemistry 2023 Free-Response Questions Begin your response to QUESTION 1 on this page",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "AP® Chemistry 2024 Free-Response Questions Continue your response to QUESTION 4 on this page. (c) Assuming the metal transfers 2940 J of thermal energy to the water, calculate the specific heat of the metal in J/(g·°C) . (d) In a second experiment, 2940 J of thermal energy is transferred from 98.1 g of aluminum, which has a specific heat capacity of 0.897 J / ( g·° C)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "The student notices that the temperature of the reaction mixture decreases as the reaction takes place and correctly determines that the reaction is endothermic. (e) The student claims that the reaction is thermodynamically favorable at all temperatures because ΔSrxn > 0 and the reaction is endothermic",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "H2 C4 H2 O4 + H2 O  HC4 H2 O4− + H3 O+ K a1 = 1.5 ¥ 10− 2 HC4 H2 O4− + H2 O  C4 H2 O4 2 − + H3 O+ K a 2 = 8.5 ¥ 10− 7 (f) Calculate the pK a 2 value for the HC4 H2 O4− ion. (g) A buffer solution with a pH of 7.00 is prepared using C4 H2 O4 2− and HC4 H2 O4−",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "In the circle in Figure 3, draw the correct number of V 2+ ions to represent the concentration of a solution with an absorbance of 0.08. (Water molecules have been omitted for clarity",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "The student then determines that [Sr 2+] = 0.043 M in the solution. (i) Calculate the value of [OH−] in the solution. (ii) Calculate the value of Ksp for Sr(OH)2",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "AP® Chemistry 2024 Free-Response Questions Continue your response to QUESTION 1 on this page. (ii) Calculate the molar enthalpy of reaction, in kJ / molrxn",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Cinética",
+   "texto": "Figure 3 Explain how the data in Figure 3 support the conclusion that the reaction is first order with respect to Cr2 O72- . © 2026 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "AP® Chemistry 2024 Free-Response Questions Continue your response to QUESTION 5 on this page. (ii) A student monitors the number of moles of HI(",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Reacciones químicas",
+   "texto": "Given that P4 O10 is the limiting reactant, would TT for the second trial be greater than, less than, or equal to the value in the first trial?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Equilibrio",
+   "texto": "Will the molar solubility of RbCl in 1.0 M KCl (aq) be greater than, less than, or equal to the molar solubility calculated in part F (ii)?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la termodinámica y electroquímica",
+   "texto": "Using particle-level reasoning, explain why the entropy decreases as the reaction progresses. ii",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "A student performs an experiment to determine the enthalpy of solution, DHsoln , of KCl",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "Calculate the total amount of heat, in kilojoules, released during this process",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Cinética",
+   "texto": "Figure 4 Part F Calculate the value of the rate constant, k, for the reaction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "Based on VSEPR theory, predict the molecular geometry of the CrO 42- ion. ii",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura molecular e iónica",
+   "texto": "Formula CBr4 CBrClF2 463 K 269 K Lewis diagram Boiling point i",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Cinética",
+   "texto": "A student claims that H3 O + is a catalyst for the reaction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Reacciones químicas",
+   "texto": "Write the balanced net ionic equation for the overall reaction that occurs in the galvanic cell",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Equilibrio",
+   "texto": "Calculate the value of the equilibrium constant, K p , for the reaction at 1600",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Ácidos y bases",
+   "texto": "Justify your answer based on the oxidation number of Cr",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la termodinámica y electroquímica",
+   "texto": "Â DGf reactants G = H  TS =  RT ln K =  nF E  I = Ecell = Ecell q = heat m = mass c = specific heat capacity T = temperature S = standard entropy H = standard enthalpy G = standard Gibbs free energy n = number of moles E = standard reduction potential I = current (amperes) q = charge (coulombs) t = time (seconds) Q = reaction quotient Faraday’s constant, F = 96,485 coulombs per mole of electrons 1 joule 1 volt = 1 coulomb lnQ AP® Chemistry 2023 Free-Response Questions Begin your response to QUESTION 1 on this page",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "AP® Chemistry 2024 Free-Response Questions Continue your response to QUESTION 4 on this page. (c) Assuming the metal transfers 2940 J of thermal energy to the water, calculate the specific heat of the metal in J/(g·°C) . (d) In a second experiment, 2940 J of thermal energy is transferred from 98.1 g of aluminum, which has a specific heat capacity of 0.897 J / ( g·° C)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "The student notices that the temperature of the reaction mixture decreases as the reaction takes place and correctly determines that the reaction is endothermic. (e) The student claims that the reaction is thermodynamically favorable at all temperatures because ΔSrxn > 0 and the reaction is endothermic",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "H2 C4 H2 O4 + H2 O  HC4 H2 O4− + H3 O+ K a1 = 1.5 ¥ 10− 2 HC4 H2 O4− + H2 O  C4 H2 O4 2 − + H3 O+ K a 2 = 8.5 ¥ 10− 7 (f) Calculate the pK a 2 value for the HC4 H2 O4− ion. (g) A buffer solution with a pH of 7.00 is prepared using C4 H2 O4 2− and HC4 H2 O4−",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "In the circle in Figure 3, draw the correct number of V 2+ ions to represent the concentration of a solution with an absorbance of 0.08. (Water molecules have been omitted for clarity",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "The student then determines that [Sr 2+] = 0.043 M in the solution. (i) Calculate the value of [OH−] in the solution. (ii) Calculate the value of Ksp for Sr(OH)2",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "AP® Chemistry 2024 Free-Response Questions Continue your response to QUESTION 1 on this page. (ii) Calculate the molar enthalpy of reaction, in kJ / molrxn",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Cinética",
+   "texto": "Figure 3 Explain how the data in Figure 3 support the conclusion that the reaction is first order with respect to Cr2 O72- . © 2026 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "AP® Chemistry 2024 Free-Response Questions Continue your response to QUESTION 5 on this page. (ii) A student monitors the number of moles of HI(",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Reacciones químicas",
+   "texto": "Given that P4 O10 is the limiting reactant, would TT for the second trial be greater than, less than, or equal to the value in the first trial?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Equilibrio",
+   "texto": "Will the molar solubility of RbCl in 1.0 M KCl (aq) be greater than, less than, or equal to the molar solubility calculated in part F (ii)?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la termodinámica y electroquímica",
+   "texto": "Using particle-level reasoning, explain why the entropy decreases as the reaction progresses. ii",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "A student performs an experiment to determine the enthalpy of solution, DHsoln , of KCl",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "Calculate the total amount of heat, in kilojoules, released during this process",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Cinética",
+   "texto": "Figure 4 Part F Calculate the value of the rate constant, k, for the reaction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "Based on VSEPR theory, predict the molecular geometry of the CrO 42- ion. ii",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura molecular e iónica",
+   "texto": "Formula CBr4 CBrClF2 463 K 269 K Lewis diagram Boiling point i",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Cinética",
+   "texto": "A student claims that H3 O + is a catalyst for the reaction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "Mass of water 97.5 g Mass of KCl (s) 6.80 g Initial temperature of water 24.5cC Final temperature of solution 21.1cC Part B Describe how the student can use the temperature readings during the experiment to determine when the dissolution is complete",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "Calculate the magnitude of the thermal energy, q, in joules, transferred during the dissolution",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "The magnitude of the molar enthalpy of solution, DHsoln , of RbCl is approximately equal to that of KCl",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "In acidic solutions, Cr2 O72- ^aqh reacts to form CrO3 ^aqh according to Equation",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "Visit College Board on the web: collegeboard.org AP CHEMISTRY 2025 n FREE-RESPONSE QUESTIONS A student prepares a 1.85×10 -3 M solution of Mg (NO3) 2 (aq) in beaker 1 and a 2.80×10 -4 M solution of NaOH (aq) in beaker 2, as shown",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "Calculate the pH of the solution in beaker",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "After the two solutions are combined in beaker 3 as described in part D, but before any reaction takes place, 7OH -A = 1.65×10 -4 M",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "The student uses the sodium hydroxide solution from part (b), a buret, a pH meter, and a 100 mL Erlenmeyer flask to titrate a 25.0 mL sample of lactic acid solution",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "Already shown on graph 20.44 500. (iii) The student repeats the experiment but uses a solution of NaOH(aq) with twice the concentration, as shown in the preceding table",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Fuerzas intermoleculares y propiedades",
+   "texto": "The student combines 100.0 mL of a 0.500 M lactic acid solution at 20.0°C with 100.0 mL of a 0.500 M NaOH solution at 20.0°C in a calorimeter",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "solution"
+  },
+  {
+   "tema": "Ácidos y bases",
+   "texto": "Next, the student investigates the acid-base behavior of maleic acid",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "acid"
+  },
+  {
+   "tema": "Equilibrio",
+   "texto": "to the system. (iii) After equilibrium is established, the mixture is transferred to a larger container at constant temperature",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "equilibrium"
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "The student heats the resulting mixture until only Mn x Cl y (s) remains in the beaker",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "heat"
+  },
+  {
+   "tema": "Cinética",
+   "texto": "] pH = pKa + log [HA] pKa =  log Ka , pKb =  log Kb KINETICS [A] t  [A] 0 =  kt k = rate constant t = time t ½ = half-life ln[A] t  ln[A] 0 =  kt [ A ]t [ A ]0 = kt t ½ = 0.693 © 2024 College Board",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "rate constant"
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "A student performs a calorimetry experiment with KCl",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "calorimetry"
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "Write the complete ground-state electron configuration for the potassium ion, K . ii",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "electron configuration"
+  },
+  {
+   "tema": "Termodinámica",
+   "texto": "The chemist carries out the calorimetry experiment and records the following information",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "calorimetry"
+  },
+  {
+   "tema": "Ácidos y bases",
+   "texto": "The student’s data are shown in the following graph. (c) Use the information in the graph to determine the approximate pKa of lactic acid. ____________ (d) The preceding diagram represents the relative amounts of major species in a sample of the solution in the flask at one point during the titration. (Note that water molecules are omitted.) (i) Draw an X on the preceding titration curve at a point in the titration where the reaction mixture would be represented by this diagram. (ii) Justify your answer",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "titration curve"
+  },
+  {
+   "tema": "Ácidos y bases",
+   "texto": "Experiment Mass of NaOH(s) (grams) Volume of Solution (mL ) Titration Curve 10.22 500",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "titration curve"
+  },
+  {
+   "tema": "Estructura y propiedades atómicas",
+   "texto": "Answer the following questions related to manganese compounds. (a) Manganese has several common oxidation states. (i) Write the complete electron configuration for an Mn atom in the ground state. (ii) When manganese forms cations, electrons are lost from which subshell first?",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "electron configuration"
+  },
+  {
+   "tema": "Reacciones químicas",
+   "texto": "A reaction of gaseous AlCl3 at high temperature is represented by the following balanced equation",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "balanced equation"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-chemistry.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-chemistry.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-chemistry.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-chemistry.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-chemistry.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-chemistry.pdf"
+  },
+  {
+   "anio": 2026,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-chemistry.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-chemistry.pdf"
+  }
+ ],
+ "n_preguntas": 243,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Fuerzas intermoleculares y propiedades, Ácidos y bases, Estructura y propiedades atómicas, Termodinámica, Estructura molecular e iónica) suman el 77 % de todas las preguntas: empieza por ellos.",
+  "19 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 84 % de las preguntas.",
+  "Hemos encontrado 21 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Fuerzas intermoleculares y propiedades está subiendo en los últimos años (15.8 preguntas de media por examen).",
+  "Termodinámica está subiendo en los últimos años (8.2 preguntas de media por examen).",
+  "Estructura molecular e iónica está subiendo en los últimos años (6.2 preguntas de media por examen).",
+  "Equilibrio está subiendo en los últimos años (5.5 preguntas de media por examen).",
+  "Cinética está subiendo en los últimos años (3.0 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 3 %, B → 3 %, C → 9 %, D → 3 %, E → 3 %, G → 59 %, H → 19 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-6",
+   "tarea": "Fuerzas intermoleculares y propiedades: conceptos que más salen (solution, molarity, intermolecular) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-9",
+   "tarea": "Ácidos y bases: conceptos que más salen (acid, base, titration curve) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-12",
+   "tarea": "Estructura y propiedades atómicas: conceptos que más salen (mole, electron configuration, mass spectrum) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Termodinámica: conceptos que más salen (heat, enthalpy, specific heat) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Estructura molecular e iónica: conceptos que más salen (lewis diagram, bond, vsepr) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Equilibrio: conceptos que más salen (equilibrium, reaction quotient, ksp) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Reacciones químicas: conceptos que más salen (net ionic, balanced equation, titration) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Cinética: conceptos que más salen (order, rate constant, mechanism) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Aplicaciones de la termodinámica y electroquímica: conceptos que más salen (entropy, galvanic, gibbs free energy) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+}

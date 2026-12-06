@@ -21,23 +21,56 @@
   "2025 Julio (extraordinaria)",
   "2025 Junio (ordinaria)"
  ],
- "estructura_es": "Unas 7 preguntas por examen (media de 7 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 7 convocatorias oficiales analizadas; de media se tocan 107 puntos del temario en cada examen.",
  "temas": [
   {
    "tema_es": "Geometria: vectores, rectas y planos",
    "tema_en": "Geometria: vectores, rectas y planos",
    "convocatorias_con_tema": 7,
    "porcentaje": 100,
-   "peso": 33.3,
-   "preguntas": 16,
-   "media_por_examen": 2.3,
+   "peso": 27.7,
+   "preguntas": 208,
+   "media_por_examen": 29.7,
    "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "baja",
+   "tendencia": "estable",
    "ejemplos_es": [
     "recta",
     "plano",
-    "posicion relativa",
-    "perpendicular"
+    "perpendicular",
+    "posicion relativa"
+   ]
+  },
+  {
+   "tema_es": "Probabilidad",
+   "tema_en": "Probabilidad",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 20.5,
+   "preguntas": 154,
+   "media_por_examen": 22.0,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "probabilidad",
+    "suceso",
+    "independientes"
+   ]
+  },
+  {
+   "tema_es": "Sistemas de ecuaciones lineales",
+   "tema_en": "Sistemas de ecuaciones lineales",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 16.1,
+   "preguntas": 121,
+   "media_por_examen": 17.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "sistema",
+    "compatible",
+    "incompatible",
+    "parametro"
    ]
   },
   {
@@ -45,111 +78,113 @@
    "tema_en": "Matrices y determinantes",
    "convocatorias_con_tema": 7,
    "porcentaje": 100,
-   "peso": 18.8,
-   "preguntas": 9,
-   "media_por_examen": 1.3,
+   "peso": 10.1,
+   "preguntas": 76,
+   "media_por_examen": 10.9,
    "ultima": "2025 Junio (ordinaria)",
    "tendencia": "baja",
    "ejemplos_es": [
     "matriz",
     "identidad",
-    "matrices",
-    "inversa"
-   ]
-  },
-  {
-   "tema_es": "Sistemas de ecuaciones lineales",
-   "tema_en": "Sistemas de ecuaciones lineales",
-   "convocatorias_con_tema": 5,
-   "porcentaje": 71,
-   "peso": 14.6,
-   "preguntas": 7,
-   "media_por_examen": 1.0,
-   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "sistema",
-    "parametro",
-    "compatible",
-    "incompatible"
-   ]
-  },
-  {
-   "tema_es": "Probabilidad",
-   "tema_en": "Probabilidad",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 57,
-   "peso": 8.3,
-   "preguntas": 4,
-   "media_por_examen": 0.6,
-   "ultima": "2025 Julio (extraordinaria)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "probabilidad",
-    "suceso"
-   ]
-  },
-  {
-   "tema_es": "Distribuciones de probabilidad",
-   "tema_en": "Distribuciones de probabilidad",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 57,
-   "peso": 8.3,
-   "preguntas": 4,
-   "media_por_examen": 0.6,
-   "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "distribucion",
-    "normal",
-    "desviacion tipica"
-   ]
-  },
-  {
-   "tema_es": "Limites y continuidad",
-   "tema_en": "Limites y continuidad",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 43,
-   "peso": 8.3,
-   "preguntas": 4,
-   "media_por_examen": 0.6,
-   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "continua",
-    "limite",
-    "bolzano"
+    "inversa",
+    "matrices"
    ]
   },
   {
    "tema_es": "Derivadas y aplicaciones",
    "tema_en": "Derivadas y aplicaciones",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 43,
-   "peso": 6.2,
-   "preguntas": 3,
-   "media_por_examen": 0.4,
-   "ultima": "2025 Julio (extraordinaria)",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 7.8,
+   "preguntas": 59,
+   "media_por_examen": 8.4,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "baja",
    "ejemplos_es": [
-    "extremos",
+    "derivable",
     "valor medio",
-    "maximo",
-    "minimo"
+    "rolle",
+    "maximo"
+   ]
+  },
+  {
+   "tema_es": "Limites y continuidad",
+   "tema_en": "Limites y continuidad",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 6.8,
+   "preguntas": 51,
+   "media_por_examen": 7.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "continua",
+    "limite",
+    "bolzano",
+    "continuidad"
+   ]
+  },
+  {
+   "tema_es": "Distribuciones de probabilidad",
+   "tema_en": "Distribuciones de probabilidad",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 5.9,
+   "preguntas": 44,
+   "media_por_examen": 6.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "normal",
+    "distribucion",
+    "media",
+    "desviacion tipica"
    ]
   },
   {
    "tema_es": "Geometria metrica",
    "tema_en": "Geometria metrica",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 14,
-   "peso": 2.1,
-   "preguntas": 1,
-   "media_por_examen": 0.1,
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 2.8,
+   "preguntas": 21,
+   "media_por_examen": 3.0,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "area",
+    "distancia"
+   ]
+  },
+  {
+   "tema_es": "Integrales",
+   "tema_en": "Integrales",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 2.0,
+   "preguntas": 15,
+   "media_por_examen": 2.1,
    "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "area"
+    "integracion por partes",
+    "cambio de variable",
+    "integral",
+    "primitiva"
+   ]
+  },
+  {
+   "tema_es": "Representacion de funciones",
+   "tema_en": "Representacion de funciones",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 0.4,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "grafica"
    ]
   }
  ],
@@ -164,42 +199,828 @@
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 2,
-   "tema": "Sistemas de ecuaciones lineales"
+   "tema": "Matrices y determinantes"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 3,
-   "tema": "Derivadas y aplicaciones"
+   "tema": "Sistemas de ecuaciones lineales"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 4,
-   "tema": "Limites y continuidad"
+   "tema": "Derivadas y aplicaciones"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 5,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Derivadas y aplicaciones"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 6,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Limites y continuidad"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 7,
-   "tema": "Probabilidad"
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 66,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 67,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 68,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 69,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 70,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 71,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 72,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 73,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 74,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 75,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 76,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 77,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 78,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 79,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 80,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 81,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 82,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 83,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 84,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 85,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 86,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 87,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 88,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 89,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 90,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 91,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 92,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 93,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 94,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 95,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 96,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 97,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 98,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 99,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 100,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 101,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 102,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 103,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 104,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 105,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 106,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 107,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 108,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 109,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 110,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 111,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 112,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 113,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 114,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 115,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 116,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 117,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 118,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 119,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 120,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 121,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 122,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 123,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 124,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 125,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 126,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 127,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 128,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 129,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 130,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 131,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 132,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 133,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 134,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 135,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 136,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 137,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 138,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 139,
    "tema": "Distribuciones de probabilidad"
   },
   {
@@ -242,13 +1063,511 @@
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 7,
-   "tema": "Probabilidad"
+   "tema": "Sistemas de ecuaciones lineales"
   },
   {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
    "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 66,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 67,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 68,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 69,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 70,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 71,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 72,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 73,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 74,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 75,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 76,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 77,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 78,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 79,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 80,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 81,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 82,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 83,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 84,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 85,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 86,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 87,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 88,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 89,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 90,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 91,
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2022,
@@ -272,7 +1591,7 @@
    "anio": 2022,
    "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
    "n": 4,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Limites y continuidad"
   },
   {
    "anio": 2022,
@@ -290,13 +1609,1039 @@
    "anio": 2022,
    "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
    "n": 7,
-   "tema": "Sistemas de ecuaciones lineales"
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2022,
    "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
    "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
    "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 66,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 67,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 68,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 69,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 70,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 71,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 72,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 73,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 74,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 75,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 76,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 77,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 78,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 79,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 80,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 81,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 82,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 83,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 84,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 85,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 86,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 87,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 88,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 89,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 90,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 91,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 92,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 93,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 94,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 95,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 96,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 97,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 98,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 99,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 100,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 101,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 102,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 103,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 104,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 105,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 106,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 107,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 108,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 109,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 110,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 111,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 112,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 113,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 114,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 115,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 116,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 117,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 118,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 119,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 120,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 121,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 122,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 123,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 124,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 125,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 126,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 127,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 128,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 129,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 130,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 131,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 132,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 133,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 134,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 135,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 136,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 137,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 138,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 139,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 140,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 141,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 142,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 143,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 144,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 145,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 146,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 147,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 148,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 149,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 150,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 151,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 152,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 153,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 154,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 155,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 156,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 157,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 158,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 159,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 160,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 161,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 162,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 163,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 164,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 165,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 166,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 167,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 168,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 169,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 170,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 171,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 172,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 173,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 174,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 175,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 176,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 177,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 178,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 179,
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2023,
@@ -308,13 +2653,13 @@
    "anio": 2023,
    "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "n": 2,
-   "tema": "Sistemas de ecuaciones lineales"
+   "tema": "Matrices y determinantes"
   },
   {
    "anio": 2023,
    "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "n": 3,
-   "tema": "Derivadas y aplicaciones"
+   "tema": "Sistemas de ecuaciones lineales"
   },
   {
    "anio": 2023,
@@ -338,12 +2683,1122 @@
    "anio": 2023,
    "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "n": 7,
-   "tema": "Probabilidad"
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2023,
    "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 66,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 67,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 68,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 69,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 70,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 71,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 72,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 73,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 74,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 75,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 76,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 77,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 78,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 79,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 80,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 81,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 82,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 83,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 84,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 85,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 86,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 87,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 88,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 89,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 90,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 91,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 92,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 93,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 94,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 95,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 96,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 97,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 98,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 99,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 100,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 101,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 102,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 103,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 104,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 105,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 106,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 107,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 108,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 109,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 110,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 111,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 112,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 113,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 114,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 115,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 116,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 117,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 118,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 119,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 120,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 121,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 122,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 123,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 124,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 125,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 126,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 127,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 128,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 129,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 130,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 131,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 132,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 133,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 134,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 135,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 136,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 137,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 138,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 139,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 140,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 141,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 142,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 143,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 144,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 145,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 146,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 147,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 148,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 149,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 150,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 151,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 152,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 153,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 154,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 155,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 156,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 157,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 158,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 159,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 160,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 161,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 162,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 163,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 164,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 165,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 166,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 167,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 168,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 169,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 170,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 171,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 172,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 173,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 174,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 175,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 176,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 177,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 178,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 179,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 180,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 181,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 182,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 183,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 184,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 185,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 186,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 187,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 188,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 189,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 190,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 191,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 192,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 193,
    "tema": "Distribuciones de probabilidad"
   },
   {
@@ -368,13 +3823,13 @@
    "anio": 2024,
    "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "n": 4,
-   "tema": "Limites y continuidad"
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2024,
    "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "n": 5,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Sistemas de ecuaciones lineales"
   },
   {
    "anio": 2024,
@@ -386,13 +3841,517 @@
    "anio": 2024,
    "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "n": 7,
-   "tema": "Sistemas de ecuaciones lineales"
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2024,
    "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
    "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 66,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 67,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 68,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 69,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 70,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 71,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 72,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 73,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 74,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 75,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 76,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 77,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 78,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 79,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 80,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 81,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 82,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 83,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 84,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 85,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 86,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 87,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 88,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 89,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 90,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 91,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 92,
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2025,
@@ -404,18 +4363,174 @@
    "anio": 2025,
    "conv": "2025 Julio (extraordinaria)",
    "n": 2,
-   "tema": "Matrices y determinantes"
+   "tema": "Probabilidad"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio (extraordinaria)",
    "n": 3,
-   "tema": "Derivadas y aplicaciones"
+   "tema": "Probabilidad"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio (extraordinaria)",
    "n": 4,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 5,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 6,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 7,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 8,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 9,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 11,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 12,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 13,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 14,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 15,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 16,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 17,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 18,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 19,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 20,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 21,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 22,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 23,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 24,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 25,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 26,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 27,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 28,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 29,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 30,
    "tema": "Geometria: vectores, rectas y planos"
   },
   {
@@ -428,29 +4543,190 @@
    "anio": 2025,
    "conv": "2025 Junio (ordinaria)",
    "n": 2,
-   "tema": "Matrices y determinantes"
+   "tema": "Probabilidad"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (ordinaria)",
    "n": 3,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Matrices y determinantes"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (ordinaria)",
    "n": 4,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 5,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 6,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 7,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 9,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 11,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 12,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 13,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 14,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 15,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 16,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 17,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 18,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 19,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 20,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 21,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 22,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 23,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 24,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 25,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 26,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 27,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 28,
    "tema": "Geometria: vectores, rectas y planos"
   }
  ],
  "subtemas": [
+  {
+   "concepto": "probabilidad",
+   "tema": "Probabilidad",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "preguntas": 139,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
   {
    "concepto": "recta",
    "tema": "Geometria: vectores, rectas y planos",
    "salio": 7,
    "de": 7,
    "pct": 100,
-   "preguntas": 15,
+   "preguntas": 116,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -467,7 +4743,24 @@
    "salio": 7,
    "de": 7,
    "pct": 100,
-   "preguntas": 10,
+   "preguntas": 105,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "sistema",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "preguntas": 94,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -484,7 +4777,7 @@
    "salio": 7,
    "de": 7,
    "pct": 100,
-   "preguntas": 9,
+   "preguntas": 53,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -496,12 +4789,109 @@
    ]
   },
   {
+   "concepto": "parametro",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "preguntas": 35,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "perpendicular",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 44,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "posicion relativa",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 38,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "normal",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 37,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "distribucion",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 36,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "media",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 35,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
    "concepto": "identidad",
    "tema": "Matrices y determinantes",
    "salio": 6,
    "de": 7,
    "pct": 86,
-   "preguntas": 8,
+   "preguntas": 23,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -514,168 +4904,135 @@
   {
    "concepto": "matrices",
    "tema": "Matrices y determinantes",
-   "salio": 5,
+   "salio": 6,
    "de": 7,
-   "pct": 71,
-   "preguntas": 5,
+   "pct": 86,
+   "preguntas": 16,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
-   "concepto": "sistema",
-   "tema": "Sistemas de ecuaciones lineales",
-   "salio": 5,
-   "de": 7,
-   "pct": 71,
-   "preguntas": 5,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ]
-  },
-  {
-   "concepto": "posicion relativa",
-   "tema": "Geometria: vectores, rectas y planos",
-   "salio": 5,
-   "de": 7,
-   "pct": 71,
-   "preguntas": 5,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Julio (extraordinaria)"
-   ]
-  },
-  {
-   "concepto": "parametro",
-   "tema": "Sistemas de ecuaciones lineales",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 4,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ]
-  },
-  {
-   "concepto": "perpendicular",
-   "tema": "Geometria: vectores, rectas y planos",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 4,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
-   "concepto": "probabilidad",
-   "tema": "Probabilidad",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 4,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Julio (extraordinaria)"
-   ]
-  },
-  {
-   "concepto": "distribucion",
-   "tema": "Distribuciones de probabilidad",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 4,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
-   "concepto": "media",
-   "tema": "Distribuciones de probabilidad",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 4,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
-   "concepto": "normal",
-   "tema": "Distribuciones de probabilidad",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 4,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Junio (ordinaria)"
    ]
   },
   {
    "concepto": "paralelo",
    "tema": "Geometria: vectores, rectas y planos",
-   "salio": 4,
+   "salio": 6,
    "de": 7,
-   "pct": 57,
-   "preguntas": 4,
+   "pct": 86,
+   "preguntas": 16,
    "anios": [
     "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Julio (extraordinaria)",
     "2025 Junio (ordinaria)"
    ]
   },
   {
-   "concepto": "punto de corte",
-   "tema": "Geometria: vectores, rectas y planos",
-   "salio": 3,
+   "concepto": "compatible",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 5,
    "de": 7,
-   "pct": 43,
-   "preguntas": 3,
+   "pct": 71,
+   "preguntas": 65,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)"
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "incompatible",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 40,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
    "concepto": "desviacion tipica",
    "tema": "Distribuciones de probabilidad",
-   "salio": 3,
+   "salio": 5,
    "de": 7,
-   "pct": 43,
-   "preguntas": 3,
+   "pct": 71,
+   "preguntas": 32,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "determinado",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 32,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "continua",
+   "tema": "Limites y continuidad",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 26,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "derivable",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 22,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "vector",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 23,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
@@ -683,72 +5040,289 @@
   {
    "concepto": "inversa",
    "tema": "Matrices y determinantes",
-   "salio": 2,
+   "salio": 4,
    "de": 7,
-   "pct": 29,
-   "preguntas": 4,
+   "pct": 57,
+   "preguntas": 20,
    "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)"
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "concepto": "continua",
-   "tema": "Limites y continuidad",
-   "salio": 2,
+   "concepto": "area",
+   "tema": "Geometria metrica",
+   "salio": 4,
    "de": 7,
-   "pct": 29,
-   "preguntas": 2,
+   "pct": 57,
+   "preguntas": 17,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)"
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "punto de corte",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 13,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "indeterminado",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 13,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
    "concepto": "suceso",
    "tema": "Probabilidad",
-   "salio": 2,
+   "salio": 4,
    "de": 7,
-   "pct": 29,
-   "preguntas": 2,
+   "pct": 57,
+   "preguntas": 13,
    "anios": [
     "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)"
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
    ]
   },
   {
    "concepto": "limite",
    "tema": "Limites y continuidad",
-   "salio": 2,
+   "salio": 4,
    "de": 7,
-   "pct": 29,
-   "preguntas": 2,
+   "pct": 57,
+   "preguntas": 11,
    "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "coplanarios",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 9,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "continuidad",
+   "tema": "Limites y continuidad",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "independientes",
+   "tema": "Probabilidad",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 5,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "rolle",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 10,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "extremos",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 9,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "ecuacion matricial",
+   "tema": "Matrices y determinantes",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 9,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "integral",
+   "tema": "Integrales",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 5,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "indeterminacion",
+   "tema": "Limites y continuidad",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 4,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "concepto": "compatible",
-   "tema": "Sistemas de ecuaciones lineales",
-   "salio": 2,
+   "concepto": "distancia",
+   "tema": "Geometria metrica",
+   "salio": 3,
    "de": 7,
-   "pct": 29,
-   "preguntas": 2,
+   "pct": 43,
+   "preguntas": 4,
    "anios": [
     "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "concepto": "incompatible",
-   "tema": "Sistemas de ecuaciones lineales",
+   "concepto": "traspuesta",
+   "tema": "Matrices y determinantes",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "valor medio",
+   "tema": "Derivadas y aplicaciones",
    "salio": 2,
    "de": 7,
    "pct": 29,
-   "preguntas": 2,
+   "preguntas": 13,
    "anios": [
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "maximo",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 10,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "minimo",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 7,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "integracion por partes",
+   "tema": "Integrales",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "cambio de variable",
+   "tema": "Integrales",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "bolzano",
+   "tema": "Limites y continuidad",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
@@ -758,19 +5332,115 @@
    "salio": 2,
    "de": 7,
    "pct": 29,
-   "preguntas": 2,
+   "preguntas": 5,
    "anios": [
     "2024 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "teorema de bolzano",
+   "tema": "Limites y continuidad",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "gauss",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "grafica",
+   "tema": "Representacion de funciones",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "recta tangente",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "binomial",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   }
  ],
  "repetidas": [
   {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría. (2 puntos) a) Considérense os puntos 𝑄𝑄(−1,3, −5), 𝑅𝑅(3,1,0) e 𝑆𝑆(0,1,2). Obteña a ecuación implícita ou xeral do plano 𝜋𝜋 que contén a 𝑄𝑄, 𝑅𝑅 e 𝑆𝑆. b) Obteña as ecuacións paramétricas e a ecuación continua da recta que pasa polo punto 𝑃𝑃(3, −1, −1) e sexa perpendicular ao plano 𝜋𝜋: 4𝑥𝑥 + 23𝑦𝑦 + 6𝑧𝑧 − 35 = 0.",
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Números e Álxebra. (2 puntos) 𝑚𝑚𝑚𝑚 Discuta, segundo os valores do parámetro 𝑚𝑚, o seguinte sistema: �2𝑚𝑚𝑚𝑚 PREGUNTA",
    "opciones": {},
    "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Números y Álgebra: 𝑚𝑚𝑚𝑚 Discuta, según los valores del parámetro 𝑚𝑚, el siguiente sistema: � 𝑥𝑥",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Se 𝒎𝒎 ∈ ℝ ∖ {𝟎𝟎, 𝟒𝟒}, entón o sistema é compatible determinado, xa que a súa única solución 𝑚𝑚 + 1 3 − 𝑧𝑧 − (𝑚𝑚 + 2)𝑦𝑦 𝑧𝑧 = , 𝑦𝑦 = − , 𝑥𝑥 = 𝑚𝑚 − 4 Se 𝒎𝒎 = 𝟎𝟎, o sistema é incompatible, porque a terceira ecuación queda 0 =",
+   "opciones": {},
+   "correcta": null,
    "salio": 5,
    "de": 7,
    "pct": 71,
@@ -784,9 +5454,9 @@
   },
   {
    "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Números e Álxebra. (2 puntos) 𝑚𝑚𝑚𝑚 Discuta, segundo os valores do parámetro 𝑚𝑚, o seguinte sistema: �2𝑚𝑚𝑚𝑚",
+   "texto": "Ao ser � 0 2 5� = −20 + 24 = 4 ≠ 0, 0 −4 0 0 −4 0 0 tense que rank 𝐴𝐴∗ = 3 > rank 𝐴𝐴, situación na que o sistema é incompatible",
    "opciones": {},
-   "correcta": "A",
+   "correcta": null,
    "salio": 5,
    "de": 7,
    "pct": 71,
@@ -799,24 +5469,84 @@
    ]
   },
   {
-   "tema": "Distribuciones de probabilidad",
-   "texto": "Estatística e Probabilidade. (2 puntos) Unha máquina que distribúe auga en botellas bota unha cantidade de auga que segue unha distribución normal con media igual a 500 mililitros e desviación típica igual a 4 mililitros. a) Se eliximos ao azar unha das botellas, cal é a probabilidade de que leve entre 499 e 502 mililitros? b) Cal é a cantidade de auga, en mililitros, excedida polo 97,5% destas botellas? ABAU Convocatoria ordinaria 2024 MATEMÁTICAS II CÓDIGO 20 El examen consta de 8 preguntas de 2 puntos, de las que puede responder un MÁXIMO DE 5, combinadas como quiera. Si responde más preguntas de las permitidas, solo serán corregidas las 5 primeras respondidas. PREGUNTA 1. Números y Álgebra. (2 puntos) 6 −3 4 −1 Sean 𝐴𝐴 y 𝐵𝐵 dos matrices tales que 𝐴𝐴 + 2𝐵𝐵 = � � y 𝐴𝐴 + 𝐵𝐵 = � 0 3 0 2 a) Calcule 𝐴𝐴 . b) Calcule la matriz 𝑋𝑋 que satisface la igualdad 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, si",
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Discusión: • Caso 𝒎𝒎 ∈ ℝ ∖ {𝟎𝟎, 𝟒𝟒}: rank 𝐴𝐴 = rank 𝐴𝐴∗ = 3 = n.o de incógnitas, polo que o sistema é compatible determinado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Ao ser �0 −1 1� = −10 + 2 + 8 = 0, 0 2 −4 5 2 −4 5 tense que rank 𝐴𝐴∗ = 2 = rank 𝐴𝐴 < 3 = n.o de incógnitas, polo que o sistema é compatible indeterminado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "Calcule os valores de 𝑏𝑏 e 𝑐𝑐 para que a función 𝑓𝑓(𝑥𝑥) = � 2 𝑥𝑥 + 𝑏𝑏𝑏𝑏 + 𝑐𝑐 logo derivable en 𝑥𝑥 =",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "• Ecuacións paramétricas da recta 𝑟𝑟 que pasa por 𝑃𝑃(2, −1,0) e é perpendicular a 𝜋𝜋: 𝑥𝑥 = 2 + 𝜆𝜆, 𝑑𝑑⃗𝑟𝑟 = 𝑛𝑛�⃗𝜋𝜋 (1,0,1), co cal 𝑟𝑟: �𝑦𝑦 = −1, 𝜆𝜆 ∈ ℝ. 𝑧𝑧 = 𝜆𝜆, • Corte de 𝑟𝑟 con 𝜋𝜋: (2 + 𝜆𝜆) + 𝜆𝜆 + 2 = 2𝜆𝜆 + 4 = 0 ⇔ 𝜆𝜆 = −2",
    "opciones": {},
    "correcta": null,
    "salio": 3,
    "de": 7,
    "pct": 43,
    "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría: a) Calcule o punto simétrico de 𝑃(2, −1,0) con respecto ao plano 𝜋: 𝑥 + 𝑧 + 2 = 0. 𝑥−2 𝑦+1 𝑥−2 𝑦+2 𝑧+1 b) Estude a posición relativa das rectas 𝑟: 1 = 1 = 0 e 𝑠: 2 = 1 = −1 . Se se cortan, calcule o punto de corte.",
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "20 MATEMÁTICAS II 𝑚𝑚 + 1 �𝑚𝑚 + 1 𝑚𝑚 + 1 1 𝐹𝐹2 − 𝐹𝐹1 𝑚𝑚 + 1 0 1� 𝑚𝑚 + 1� ⟶ � 0 1 𝑚𝑚 𝑚𝑚 − 1 𝑚𝑚 3 0 𝑚𝑚 𝐹𝐹3 − 𝑚𝑚𝑚𝑚2 � 𝑚𝑚 + 1 Sistema triangular equivalente: (𝑚𝑚 + 1)𝑥𝑥 Discusión: 𝑚𝑚�",
    "opciones": {},
-   "correcta": "E",
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "As puntuacións parciais que seguen están ligadas a un determinado xeito de resolver os exercicios, pero, nalgúns casos, pode haber outras formas correctas de solucionalos",
+   "opciones": {},
+   "correcta": null,
    "salio": 3,
    "de": 7,
    "pct": 43,
@@ -827,64 +5557,502 @@
    ]
   },
   {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "XEOMETRÍA. (2,5 puntos) Responda un destes dous apartados: 4.1. ou 4.2. 4.1. Considérense os planos 𝜋: 2𝑥 + 3 𝑦 + 𝑧 + 1 = 0 e 𝜋 ′ : 𝑥 + 𝑧 − 1 = 0 e os puntos 𝐴(2,1,0) e 𝐵(−1, −2,3). 4.1.1. Calcule a distancia do punto 𝐴 ao plano paralelo a 𝜋 que pasa por 𝐵. 4.1.2. Obteña as ecuacións paramétricas da recta intersección dos planos 𝜋 e 𝜋′. 4.2. Dadas as rectas 𝑟: 𝑥−1 𝑦−2 𝑧−1 e 𝑠: 𝑥−2 𝑦−1 𝑧−1 4.2.1. Calcule a posición relativa das rectas 𝑟 e 𝑠. 4.2.2. Obteña a ecuación do plano que contén ás rectas 𝑟 e 𝑠. PAU CONVOCATORIA EXTRAORDINARIA 2025 MATEMÁTICAS II CÓDIGO 20 El examen consta de 4 preguntas de respuesta obligatoria, puntuadas cada una con 2,5 puntos: la primera sin apartados optativos y las tres siguientes con posibilidad de elección entre apartados. PREGUNTA 1. ESTADÍSTICA Y PROBABILIDAD. (2,5 puntos) CONTEXTO En los últimos años, hay una tendencia que sigue en aumento: emplear calza",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
    "tema": "Matrices y determinantes",
-   "texto": "NÚMEROS E ÁLXEBRA. (2,5 puntos) Responda un destes dous apartados: 2.1. ou 2.2. 2.1. Dadas as matrices 𝐴 = (2 1 ) e 𝐵 = (1 0) . 2.1.1. Que condición ten que cumprir 𝑘 para que 𝐴 sexa invertible? Calcule 𝐴−1 cando sexa posible. 2.1.2. Para 𝑘 = 0, calcule a matriz 𝑋 que satisfai a igualdade 𝐴𝑋 − 𝐴 = 𝐵2 + 𝐴𝑇 sendo 𝐴𝑇 a trasposta de A. 2.2. Discuta, segundo os valores do parámetro 𝑚, o sistema { 𝑥 (3 − 𝑚)𝑧 = 2𝑚, = 3𝑚.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Números e Álxebra. (2 puntos) 6 −3 4 −1 Sexan 𝐴𝐴 e 𝐵𝐵 dúas matrices tales que 𝐴𝐴 + 2𝐵𝐵 = � � e 𝐴𝐴 + 𝐵𝐵 = � 0 3 0 2 a) Calcule 𝐴𝐴 . b) Calcule a matriz 𝑋𝑋 que satisfai a igualdade 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, sendo 𝐼𝐼 a matriz identidade de orde 2 e (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 a trasposta de (𝐴𝐴 + 𝐵𝐵).",
+   "texto": "Calcule a matriz 𝑋𝑋 que satisfai a igualdade 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, sendo 𝐼𝐼 a matriz identidade de orde 2 e (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 a trasposta de (𝐴𝐴 + 𝐵𝐵)",
    "opciones": {},
    "correcta": "E",
-   "salio": 2,
+   "salio": 3,
    "de": 7,
-   "pct": 29,
+   "pct": 43,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "𝑚𝑚 1 1 𝐹𝐹 𝑚𝑚 − 𝑚𝑚� 1� 2 2(𝑚𝑚2 − 𝑚𝑚) 0 Se 𝒎𝒎 ∈ ℝ ∖ {𝟎𝟎, 𝟏𝟏, 𝟑𝟑}, o sistema é compatible determinado, xa que a súa única solución é 𝑧𝑧 = 0, 𝑦𝑦 = , 𝑥𝑥 =",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Caso 𝒎𝒎 ∈ ℝ ∖ {−𝟏𝟏, 𝟐𝟐}: rank 𝐴𝐴 = rank 𝐴𝐴∗ = 3 = n.o de incógnitas, polo que o sistema é compatible determinado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obtenga la ecuación implícita o general del plano 𝜋𝜋 que contiene a la recta 𝑟𝑟: y pasa por el punto 𝑃𝑃(0,1,0)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
    "tema": "Matrices y determinantes",
-   "texto": "Números e Álxebra: Despexe a matriz 𝑋 da ecuación 𝑋𝐴 = 𝐴 + 𝑋𝐵, se 𝐴 e 𝐵 son matrices cadradas tales que 𝐴 − 𝐵 é invertible. 1 2 Logo, calcule 𝑋 se 𝐴 = ( ) e 𝐵 = (𝐴2 − 𝐴 − 𝐼)−1 , onde 𝐼 é a matriz identidade de orde 2. 0 0",
+   "texto": "Despexe a matriz 𝑋 da ecuación 𝑋𝐴 = 𝐴 + 𝑋𝐵, se 𝐴 e 𝐵 son matrices cadradas tales que 𝐴 − 𝐵 é invertible",
    "opciones": {},
    "correcta": "B",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Dibuje la región encerrada por la gráfica de 𝑓(𝑥) = √2𝑥 + 1, el eje 𝑋 y las rectas 𝑥 = 0 , 𝑥 =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "5.b) O vector normal ao plano 𝜋𝜋 é un vector director de 𝑟𝑟: 𝑑𝑑⃗𝑟𝑟 = 𝑛𝑛�⃗𝜋𝜋 (4,2, −3)",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "3 − 𝑚𝑚 Se 𝒎𝒎 = 𝟑𝟑, o sistema é incompatible, porque a terceira ecuación queda 0 = −6",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "se 𝑋𝑋 segue unha distribución normal de media 1 e desviación típica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Estudie la posición relativa de las rectas 𝑟:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Enuncie os teoremas de Rolle e de Bolzano",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Estude a posición relativa das rectas 𝑟:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Unha expresión do tipo 𝐹𝐹𝑖𝑖 + 𝛼𝛼𝐹𝐹𝑗𝑗 (na que 𝛼𝛼 ∈ ℝ e 𝑖𝑖 é maior que 𝑗𝑗) quererá dicir que no seguinte paso vaise cambiar a fila 𝑖𝑖 da matriz polo resultado da operación 𝐹𝐹𝑖𝑖 + 𝛼𝛼𝐹𝐹𝑗𝑗",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Estadística y Probabilidad. (2 puntos) La durabilidad de un determinado aparato electrónico sigue una distribución normal de media 20000 horas y desviación típica 2500 horas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Calcule la matriz 𝑋𝑋 que satisface la igualdad 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, siendo 𝐼𝐼 la matriz identidad de orden 2 y (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 la traspuesta de (𝐴𝐴 + 𝐵𝐵)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Análise: 𝑥𝑥 2 − 𝑥𝑥 − 1 se 𝑥𝑥 ≤ 0, calcule a área da rexión encerrada pola gráfica de 𝑓𝑓 e as −𝑥𝑥 2 − 𝑥𝑥 − 1 se 𝑥𝑥 > 0, rectas 𝑦𝑦 = 4𝑥𝑥 − 7 e 𝑦𝑦 =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Se 𝑓𝑓: [𝑎𝑎, 𝑏𝑏] → ℝ é continua en [𝑎𝑎, 𝑏𝑏] e derivable en (𝑎𝑎, 𝑏𝑏), e tal que 𝑓𝑓(𝑎𝑎) = 𝑓𝑓(𝑏𝑏), entón existe algún 𝑐𝑐 ∈ (𝑎𝑎, 𝑏𝑏) tal que 𝑓𝑓´(𝑐𝑐) =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "b) Calcule el valor de 𝛼𝛼 que hace que 𝑃𝑃(𝜇𝜇 − 𝛼𝛼 ≤ 𝑋𝑋 ≤ 𝜇𝜇 + 𝛼𝛼) = 0.8064 si 𝑋𝑋 sigue una distribución normal de media 𝜇𝜇 y desviación típica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Despeje la matriz 𝑋 de la ecuación 𝑋𝐴 = 𝐴 + 𝑋𝐵, si 𝐴 y 𝐵 son matrices cuadradas tales que 𝐴 − 𝐵 es 1 2 invertible",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Se chamamos 𝜋𝜋 ∗ ao plano pedido, 𝜋𝜋 ∗ pasa por 𝐴𝐴(2,1,2) e está xerado por 𝑛𝑛�⃗𝜋𝜋 (1,2, −2) e por 𝑑𝑑⃗𝑟𝑟 (2,0,1)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "17.8 17.8 Indo á táboa da normal vese que de onde 123.6 − 𝑡𝑡 ≈ 0.44, 17.8 𝒕𝒕 ≈ 123.6 − 17.8 ∙ 0.44 = 𝟏𝟏𝟏𝟏𝟏𝟏",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Se o resolve por Gauss, 1.25 por chegar ao sistema triangular equivalente, 0.25 por cada un dos tres casos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "lim = lim x→0 x→0 onde L´H indica o uso da regra de L´Hôpital para tratar indeterminacións do tipo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Falando con rigor, o que asegura a regra de L´Hôpital é que o primeiro límite existe e vale ½ (ou",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "20 • A recta 𝑟𝑟 pasa por 𝐴𝐴(−1,3, −5), e o seu vector director é 𝑑𝑑⃗𝑟𝑟 = �����⃗ 𝐴𝐴𝐴𝐴 (2, −1,0)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "3.b) A función 𝑓𝑓: [0,1] → ℝ, 𝑓𝑓(𝑥𝑥) = √1 − 𝑥𝑥 2 , é claramente continua en [0,1]",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "ABAU 2024 MATEMÁTICAS II Convocatoria ordinaria 2024 CÓDIGO 20 Teorema de Rolle:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obteña a ecuación implícita ou xeral do plano 𝜋𝜋 que contén a 𝑄𝑄, 𝑅𝑅 e 𝑆𝑆",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "0.25 por cada unha das catro probabilidades que se piden",
+   "opciones": {},
+   "correcta": null,
    "salio": 2,
    "de": 7,
    "pct": 29,
    "anios": [
     "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "0.5 por cada unha das dúas probabilidades que se piden",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obteña a ecuación implícita do plano 𝜋𝜋 que os contén",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Calcule a posición relativa das rectas 𝑟 e 𝑠",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Estude a posición relativa dos planos 𝜋𝜋1 :",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Teorema de Bolzano:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   }
  ],
  "simulacro": [
   {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría. (2 puntos) a) Considérense os puntos 𝑄𝑄(−1,3, −5), 𝑅𝑅(3,1,0) e 𝑆𝑆(0,1,2). Obteña a ecuación implícita ou xeral do plano 𝜋𝜋 que contén a 𝑄𝑄, 𝑅𝑅 e 𝑆𝑆. b) Obteña as ecuacións paramétricas e a ecuación continua da recta que pasa polo punto 𝑃𝑃(3, −1, −1) e sexa perpendicular ao plano 𝜋𝜋: 4𝑥𝑥 + 23𝑦𝑦 + 6𝑧𝑧 − 35 = 0.",
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Números e Álxebra. (2 puntos) 𝑚𝑚𝑚𝑚 Discuta, segundo os valores do parámetro 𝑚𝑚, o seguinte sistema: �2𝑚𝑚𝑚𝑚 PREGUNTA",
    "opciones": {},
    "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Números y Álgebra: 𝑚𝑚𝑚𝑚 Discuta, según los valores del parámetro 𝑚𝑚, el siguiente sistema: � 𝑥𝑥",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Se 𝒎𝒎 ∈ ℝ ∖ {𝟎𝟎, 𝟒𝟒}, entón o sistema é compatible determinado, xa que a súa única solución 𝑚𝑚 + 1 3 − 𝑧𝑧 − (𝑚𝑚 + 2)𝑦𝑦 𝑧𝑧 = , 𝑦𝑦 = − , 𝑥𝑥 = 𝑚𝑚 − 4 Se 𝒎𝒎 = 𝟎𝟎, o sistema é incompatible, porque a terceira ecuación queda 0 =",
+   "opciones": {},
+   "correcta": null,
    "salio": 5,
    "de": 7,
    "pct": 71,
@@ -898,15 +6066,215 @@
   },
   {
    "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Números e Álxebra. (2 puntos) 𝑚𝑚𝑚𝑚 Discuta, segundo os valores do parámetro 𝑚𝑚, o seguinte sistema: �2𝑚𝑚𝑚𝑚",
+   "texto": "Ao ser � 0 2 5� = −20 + 24 = 4 ≠ 0, 0 −4 0 0 −4 0 0 tense que rank 𝐴𝐴∗ = 3 > rank 𝐴𝐴, situación na que o sistema é incompatible",
    "opciones": {},
-   "correcta": "A",
+   "correcta": null,
    "salio": 5,
    "de": 7,
    "pct": 71,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Discusión: • Caso 𝒎𝒎 ∈ ℝ ∖ {𝟎𝟎, 𝟒𝟒}: rank 𝐴𝐴 = rank 𝐴𝐴∗ = 3 = n.o de incógnitas, polo que o sistema é compatible determinado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Ao ser �0 −1 1� = −10 + 2 + 8 = 0, 0 2 −4 5 2 −4 5 tense que rank 𝐴𝐴∗ = 2 = rank 𝐴𝐴 < 3 = n.o de incógnitas, polo que o sistema é compatible indeterminado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "Calcule os valores de 𝑏𝑏 e 𝑐𝑐 para que a función 𝑓𝑓(𝑥𝑥) = � 2 𝑥𝑥 + 𝑏𝑏𝑏𝑏 + 𝑐𝑐 logo derivable en 𝑥𝑥 =",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "• Ecuacións paramétricas da recta 𝑟𝑟 que pasa por 𝑃𝑃(2, −1,0) e é perpendicular a 𝜋𝜋: 𝑥𝑥 = 2 + 𝜆𝜆, 𝑑𝑑⃗𝑟𝑟 = 𝑛𝑛�⃗𝜋𝜋 (1,0,1), co cal 𝑟𝑟: �𝑦𝑦 = −1, 𝜆𝜆 ∈ ℝ. 𝑧𝑧 = 𝜆𝜆, • Corte de 𝑟𝑟 con 𝜋𝜋: (2 + 𝜆𝜆) + 𝜆𝜆 + 2 = 2𝜆𝜆 + 4 = 0 ⇔ 𝜆𝜆 = −2",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "20 MATEMÁTICAS II 𝑚𝑚 + 1 �𝑚𝑚 + 1 𝑚𝑚 + 1 1 𝐹𝐹2 − 𝐹𝐹1 𝑚𝑚 + 1 0 1� 𝑚𝑚 + 1� ⟶ � 0 1 𝑚𝑚 𝑚𝑚 − 1 𝑚𝑚 3 0 𝑚𝑚 𝐹𝐹3 − 𝑚𝑚𝑚𝑚2 � 𝑚𝑚 + 1 Sistema triangular equivalente: (𝑚𝑚 + 1)𝑥𝑥 Discusión: 𝑚𝑚�",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "As puntuacións parciais que seguen están ligadas a un determinado xeito de resolver os exercicios, pero, nalgúns casos, pode haber outras formas correctas de solucionalos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Calcule a matriz 𝑋𝑋 que satisfai a igualdade 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, sendo 𝐼𝐼 a matriz identidade de orde 2 e (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 a trasposta de (𝐴𝐴 + 𝐵𝐵)",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "𝑚𝑚 1 1 𝐹𝐹 𝑚𝑚 − 𝑚𝑚� 1� 2 2(𝑚𝑚2 − 𝑚𝑚) 0 Se 𝒎𝒎 ∈ ℝ ∖ {𝟎𝟎, 𝟏𝟏, 𝟑𝟑}, o sistema é compatible determinado, xa que a súa única solución é 𝑧𝑧 = 0, 𝑦𝑦 = , 𝑥𝑥 =",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Caso 𝒎𝒎 ∈ ℝ ∖ {−𝟏𝟏, 𝟐𝟐}: rank 𝐴𝐴 = rank 𝐴𝐴∗ = 3 = n.o de incógnitas, polo que o sistema é compatible determinado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obtenga la ecuación implícita o general del plano 𝜋𝜋 que contiene a la recta 𝑟𝑟: y pasa por el punto 𝑃𝑃(0,1,0)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Despexe a matriz 𝑋 da ecuación 𝑋𝐴 = 𝐴 + 𝑋𝐵, se 𝐴 e 𝐵 son matrices cadradas tales que 𝐴 − 𝐵 é invertible",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Dibuje la región encerrada por la gráfica de 𝑓(𝑥) = √2𝑥 + 1, el eje 𝑋 y las rectas 𝑥 = 0 , 𝑥 =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "5.b) O vector normal ao plano 𝜋𝜋 é un vector director de 𝑟𝑟: 𝑑𝑑⃗𝑟𝑟 = 𝑛𝑛�⃗𝜋𝜋 (4,2, −3)",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "3 − 𝑚𝑚 Se 𝒎𝒎 = 𝟑𝟑, o sistema é incompatible, porque a terceira ecuación queda 0 = −6",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
     "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
@@ -914,7 +6282,49 @@
   },
   {
    "tema": "Distribuciones de probabilidad",
-   "texto": "Estatística e Probabilidade. (2 puntos) Unha máquina que distribúe auga en botellas bota unha cantidade de auga que segue unha distribución normal con media igual a 500 mililitros e desviación típica igual a 4 mililitros. a) Se eliximos ao azar unha das botellas, cal é a probabilidade de que leve entre 499 e 502 mililitros? b) Cal é a cantidade de auga, en mililitros, excedida polo 97,5% destas botellas? ABAU Convocatoria ordinaria 2024 MATEMÁTICAS II CÓDIGO 20 El examen consta de 8 preguntas de 2 puntos, de las que puede responder un MÁXIMO DE 5, combinadas como quiera. Si responde más preguntas de las permitidas, solo serán corregidas las 5 primeras respondidas. PREGUNTA 1. Números y Álgebra. (2 puntos) 6 −3 4 −1 Sean 𝐴𝐴 y 𝐵𝐵 dos matrices tales que 𝐴𝐴 + 2𝐵𝐵 = � � y 𝐴𝐴 + 𝐵𝐵 = � 0 3 0 2 a) Calcule 𝐴𝐴 . b) Calcule la matriz 𝑋𝑋 que satisface la igualdad 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, si",
+   "texto": "se 𝑋𝑋 segue unha distribución normal de media 1 e desviación típica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Estudie la posición relativa de las rectas 𝑟:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Enuncie os teoremas de Rolle e de Bolzano",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Estude a posición relativa das rectas 𝑟:",
    "opciones": {},
    "correcta": null,
    "salio": 3,
@@ -923,54 +6333,40 @@
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ]
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría: a) Calcule o punto simétrico de 𝑃(2, −1,0) con respecto ao plano 𝜋: 𝑥 + 𝑧 + 2 = 0. 𝑥−2 𝑦+1 𝑥−2 𝑦+2 𝑧+1 b) Estude a posición relativa das rectas 𝑟: 1 = 1 = 0 e 𝑠: 2 = 1 = −1 . Se se cortan, calcule o punto de corte.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 3,
-   "de": 7,
-   "pct": 43,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "XEOMETRÍA. (2,5 puntos) Responda un destes dous apartados: 4.1. ou 4.2. 4.1. Considérense os planos 𝜋: 2𝑥 + 3 𝑦 + 𝑧 + 1 = 0 e 𝜋 ′ : 𝑥 + 𝑧 − 1 = 0 e os puntos 𝐴(2,1,0) e 𝐵(−1, −2,3). 4.1.1. Calcule a distancia do punto 𝐴 ao plano paralelo a 𝜋 que pasa por 𝐵. 4.1.2. Obteña as ecuacións paramétricas da recta intersección dos planos 𝜋 e 𝜋′. 4.2. Dadas as rectas 𝑟: 𝑥−1 𝑦−2 𝑧−1 e 𝑠: 𝑥−2 𝑦−1 𝑧−1 4.2.1. Calcule a posición relativa das rectas 𝑟 e 𝑠. 4.2.2. Obteña a ecuación do plano que contén ás rectas 𝑟 e 𝑠. PAU CONVOCATORIA EXTRAORDINARIA 2025 MATEMÁTICAS II CÓDIGO 20 El examen consta de 4 preguntas de respuesta obligatoria, puntuadas cada una con 2,5 puntos: la primera sin apartados optativos y las tres siguientes con posibilidad de elección entre apartados. PREGUNTA 1. ESTADÍSTICA Y PROBABILIDAD. (2,5 puntos) CONTEXTO En los últimos años, hay una tendencia que sigue en aumento: emplear calza",
+   "tema": "Matrices y determinantes",
+   "texto": "Unha expresión do tipo 𝐹𝐹𝑖𝑖 + 𝛼𝛼𝐹𝐹𝑗𝑗 (na que 𝛼𝛼 ∈ ℝ e 𝑖𝑖 é maior que 𝑗𝑗) quererá dicir que no seguinte paso vaise cambiar a fila 𝑖𝑖 da matriz polo resultado da operación 𝐹𝐹𝑖𝑖 + 𝛼𝛼𝐹𝐹𝑗𝑗",
    "opciones": {},
    "correcta": null,
    "salio": 2,
    "de": 7,
    "pct": 29,
    "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "tema": "Matrices y determinantes",
-   "texto": "NÚMEROS E ÁLXEBRA. (2,5 puntos) Responda un destes dous apartados: 2.1. ou 2.2. 2.1. Dadas as matrices 𝐴 = (2 1 ) e 𝐵 = (1 0) . 2.1.1. Que condición ten que cumprir 𝑘 para que 𝐴 sexa invertible? Calcule 𝐴−1 cando sexa posible. 2.1.2. Para 𝑘 = 0, calcule a matriz 𝑋 que satisfai a igualdade 𝐴𝑋 − 𝐴 = 𝐵2 + 𝐴𝑇 sendo 𝐴𝑇 a trasposta de A. 2.2. Discuta, segundo os valores do parámetro 𝑚, o sistema { 𝑥 (3 − 𝑚)𝑧 = 2𝑚, = 3𝑚.",
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Estadística y Probabilidad. (2 puntos) La durabilidad de un determinado aparato electrónico sigue una distribución normal de media 20000 horas y desviación típica 2500 horas",
    "opciones": {},
    "correcta": null,
    "salio": 2,
    "de": 7,
    "pct": 29,
    "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
    "tema": "Matrices y determinantes",
-   "texto": "Números e Álxebra. (2 puntos) 6 −3 4 −1 Sexan 𝐴𝐴 e 𝐵𝐵 dúas matrices tales que 𝐴𝐴 + 2𝐵𝐵 = � � e 𝐴𝐴 + 𝐵𝐵 = � 0 3 0 2 a) Calcule 𝐴𝐴 . b) Calcule a matriz 𝑋𝑋 que satisfai a igualdade 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, sendo 𝐼𝐼 a matriz identidade de orde 2 e (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 a trasposta de (𝐴𝐴 + 𝐵𝐵).",
+   "texto": "Calcule la matriz 𝑋𝑋 que satisface la igualdad 𝐴𝐴2 𝑋𝑋 − (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 3𝐼𝐼 − 2𝑋𝑋, siendo 𝐼𝐼 la matriz identidad de orden 2 y (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 la traspuesta de (𝐴𝐴 + 𝐵𝐵)",
    "opciones": {},
-   "correcta": "E",
+   "correcta": null,
    "salio": 2,
    "de": 7,
    "pct": 29,
@@ -980,10 +6376,192 @@
    ]
   },
   {
-   "tema": "Matrices y determinantes",
-   "texto": "Números e Álxebra: Despexe a matriz 𝑋 da ecuación 𝑋𝐴 = 𝐴 + 𝑋𝐵, se 𝐴 e 𝐵 son matrices cadradas tales que 𝐴 − 𝐵 é invertible. 1 2 Logo, calcule 𝑋 se 𝐴 = ( ) e 𝐵 = (𝐴2 − 𝐴 − 𝐼)−1 , onde 𝐼 é a matriz identidade de orde 2. 0 0",
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Análise: 𝑥𝑥 2 − 𝑥𝑥 − 1 se 𝑥𝑥 ≤ 0, calcule a área da rexión encerrada pola gráfica de 𝑓𝑓 e as −𝑥𝑥 2 − 𝑥𝑥 − 1 se 𝑥𝑥 > 0, rectas 𝑦𝑦 = 4𝑥𝑥 − 7 e 𝑦𝑦 =",
    "opciones": {},
-   "correcta": "B",
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Se 𝑓𝑓: [𝑎𝑎, 𝑏𝑏] → ℝ é continua en [𝑎𝑎, 𝑏𝑏] e derivable en (𝑎𝑎, 𝑏𝑏), e tal que 𝑓𝑓(𝑎𝑎) = 𝑓𝑓(𝑏𝑏), entón existe algún 𝑐𝑐 ∈ (𝑎𝑎, 𝑏𝑏) tal que 𝑓𝑓´(𝑐𝑐) =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "b) Calcule el valor de 𝛼𝛼 que hace que 𝑃𝑃(𝜇𝜇 − 𝛼𝛼 ≤ 𝑋𝑋 ≤ 𝜇𝜇 + 𝛼𝛼) = 0.8064 si 𝑋𝑋 sigue una distribución normal de media 𝜇𝜇 y desviación típica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Despeje la matriz 𝑋 de la ecuación 𝑋𝐴 = 𝐴 + 𝑋𝐵, si 𝐴 y 𝐵 son matrices cuadradas tales que 𝐴 − 𝐵 es 1 2 invertible",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Se chamamos 𝜋𝜋 ∗ ao plano pedido, 𝜋𝜋 ∗ pasa por 𝐴𝐴(2,1,2) e está xerado por 𝑛𝑛�⃗𝜋𝜋 (1,2, −2) e por 𝑑𝑑⃗𝑟𝑟 (2,0,1)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "17.8 17.8 Indo á táboa da normal vese que de onde 123.6 − 𝑡𝑡 ≈ 0.44, 17.8 𝒕𝒕 ≈ 123.6 − 17.8 ∙ 0.44 = 𝟏𝟏𝟏𝟏𝟏𝟏",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Se o resolve por Gauss, 1.25 por chegar ao sistema triangular equivalente, 0.25 por cada un dos tres casos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "lim = lim x→0 x→0 onde L´H indica o uso da regra de L´Hôpital para tratar indeterminacións do tipo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Falando con rigor, o que asegura a regra de L´Hôpital é que o primeiro límite existe e vale ½ (ou",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "20 • A recta 𝑟𝑟 pasa por 𝐴𝐴(−1,3, −5), e o seu vector director é 𝑑𝑑⃗𝑟𝑟 = �����⃗ 𝐴𝐴𝐴𝐴 (2, −1,0)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "3.b) A función 𝑓𝑓: [0,1] → ℝ, 𝑓𝑓(𝑥𝑥) = √1 − 𝑥𝑥 2 , é claramente continua en [0,1]",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "ABAU 2024 MATEMÁTICAS II Convocatoria ordinaria 2024 CÓDIGO 20 Teorema de Rolle:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obteña a ecuación implícita ou xeral do plano 𝜋𝜋 que contén a 𝑄𝑄, 𝑅𝑅 e 𝑆𝑆",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "0.25 por cada unha das catro probabilidades que se piden",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "0.5 por cada unha das dúas probabilidades que se piden",
+   "opciones": {},
+   "correcta": null,
    "salio": 2,
    "de": 7,
    "pct": 29,
@@ -994,302 +6572,55 @@
   },
   {
    "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría. (2 puntos) 𝑥𝑥−2 𝑦𝑦−𝑐𝑐 𝑧𝑧−3 a) Considérese o plano 𝜋𝜋: 4𝑥𝑥 + 2𝑦𝑦 + b𝑧𝑧 = 2 e a recta 𝑟𝑟: , onde 𝑏𝑏 e 𝑐𝑐 son parámetros reais. Calcule os valores que teñen que tomar 𝑏𝑏 e 𝑐𝑐 para que a recta 𝑟𝑟 estea contida en 𝜋𝜋. b) Calcule a distancia do punto 𝑃𝑃(1,3,1) ao plano 𝜋𝜋 ′ : 4𝑥𝑥 + 2𝑦𝑦 − 4𝑧𝑧 = 2.",
+   "texto": "Obteña a ecuación implícita do plano 𝜋𝜋 que os contén",
    "opciones": {},
-   "correcta": "A",
-   "salio": 7,
+   "correcta": null,
+   "salio": 2,
    "de": 7,
-   "pct": 100,
+   "pct": 29,
    "anios": [
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "recta"
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
   },
   {
    "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Análise Obteña a función 𝑓𝑓, sabendo que 𝑓𝑓 ′′ (𝑥𝑥) = 2𝑥𝑥 − e−𝑥𝑥 e que a ecuación da recta tanxente á gráfica de 𝑓𝑓 no punto de abscisa 𝑥𝑥 = 0 é 𝑦𝑦 = 3𝑥𝑥 − 1.",
+   "texto": "Calcule a posición relativa das rectas 𝑟 e 𝑠",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Estude a posición relativa dos planos 𝜋𝜋1 :",
    "opciones": {},
    "correcta": "E",
-   "salio": 7,
+   "salio": 2,
    "de": 7,
-   "pct": 100,
+   "pct": 29,
    "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "recta"
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Análise: De entre tódolos rectángulos situados no primeiro cuadrante que teñen dous lados sobre os eixes de coordenadas e un vértice sobre a recta 𝑥𝑥 + 2𝑦𝑦 = 4, determine os vértices do que ten maior área.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 7,
-   "de": 7,
-   "pct": 100,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "recta"
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría: a) Obteña a ecuación implícita do plano 𝜋𝜋 que pasa polos puntos 𝐴𝐴(1,0,0), 𝐵𝐵(0,2,0) e 𝐶𝐶(0,0,3). b) Calcule o punto simétrico de 𝑃𝑃(10, −5,5) con respecto ao plano 𝜋𝜋: 6𝑥𝑥 + 3𝑦𝑦 + 2𝑧𝑧 − 6 = 0.",
-   "opciones": {},
-   "correcta": "A",
-   "salio": 7,
-   "de": 7,
-   "pct": 100,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "plano"
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Números e Álxebra Despexe 𝑋𝑋 da ecuación matricial 𝐴𝐴𝐴𝐴(𝑋𝑋 − 𝐼𝐼) = 𝐶𝐶, onde 𝐼𝐼 é a matriz identidade (asuma que o produto 𝐴𝐴𝐴𝐴 ten inversa). Logo, calcule 𝑋𝑋 se 1 2 3 1 2 0 2 2 4 𝐴𝐴 = �0 1 0�, 𝐵𝐵 = �0 1 0� 𝐶𝐶 = �0 0 1�. 0 0 1 1 0 2 0 1 0",
-   "opciones": {},
-   "correcta": "B",
-   "salio": 6,
-   "de": 7,
-   "pct": 86,
-   "anios": [
-    "2022 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "identidad"
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Números e Álxebra: se 𝑖𝑖 = 2, Explique se 𝐴𝐴 e (−1)𝑗𝑗 (𝑖𝑖 − 1) se 𝑖𝑖 ≠ 2. 𝐴𝐴 + 𝐼𝐼 son ou non invertibles e calcule as inversas cando existan. (Nota: 𝑎𝑎𝑖𝑖𝑖𝑖 é o elemento de 𝐴𝐴 que está na fila 𝑖𝑖 e na columna 𝑗𝑗, e 𝐼𝐼 é a matriz identidade.) Sexa 𝐴𝐴 = �𝑎𝑎𝑖𝑖𝑖𝑖 � a matriz de dimensión 3 × 3 definida por 𝑎𝑎𝑖𝑖𝑖𝑖 = �",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 6,
-   "de": 7,
-   "pct": 86,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "identidad"
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Estatística e Probabilidade: O portador dunha certa enfermidade ten un 10% de probabilidades de contaxiala a quen non estivo exposto a ela. Se entra en contacto con 8 persoas que non estiveron expostas, calcule: a) A probabilidade de que contaxie a un máximo de 2 persoas. b) A probabilidade de que contaxie a 2 persoas polo menos. Proba de Avaliación do Bacharelato para o Acceso á Universidade Código: 20 2021 - ordinaria MATEMÁTICAS II El examen consta de 8 preguntas de 2 puntos, de las que puede responder un MÁXIMO DE 5, combinadas como quiera. 1. Números y Álgebra: si 𝑖𝑖 = 2, Sea 𝐴𝐴 = �𝑎𝑎𝑖𝑖𝑖𝑖 � la matriz de dimensión 3 × 3 definida por 𝑎𝑎𝑖𝑖𝑖𝑖 = � Explique si 𝐴𝐴 y (−1)𝑗𝑗 (𝑖𝑖 − 1) si 𝑖𝑖 ≠ 2. 𝐴𝐴 + 𝐼𝐼 son o no invertibles y calcule las inversas cuando existan. (Nota: 𝑎𝑎𝑖𝑖𝑖𝑖 es el elemento de 𝐴𝐴 que está en la fila 𝑖𝑖 y en la columna 𝑗𝑗, e 𝐼𝐼 es la matriz identidad.) 2. Números y Álgebra: Di",
-   "opciones": {},
-   "correcta": "B",
-   "salio": 6,
-   "de": 7,
-   "pct": 86,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "identidad"
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Números e Álxebra: 2 4 0 −4 Sexan 𝐴𝐴 e 𝐵𝐵 as dúas matrices que cumpren 𝐴𝐴 + 𝐵𝐵 = � � e 𝐴𝐴 − 𝐵𝐵 = � �. Pídese: 0 0 4 −2 a) Calcular 𝐴𝐴 − 𝐵𝐵 . (Advertencia: neste caso, 𝐴𝐴 − 𝐵𝐵 ≠ (𝐴𝐴 + 𝐵𝐵)(𝐴𝐴 − 𝐵𝐵).) b) Calcular a matriz 𝑋𝑋 que cumpre a igualdade 𝑋𝑋𝑋𝑋 + (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 = 2𝐼𝐼 + 𝑋𝑋𝑋𝑋, sendo 𝐼𝐼 a matriz identidade de orde 2 e (𝐴𝐴 + 𝐵𝐵)𝑇𝑇 a trasposta de 𝐴𝐴 + 𝐵𝐵.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 6,
-   "de": 7,
-   "pct": 86,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "identidad"
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Números e Álxebra: Discuta, segundo os valores de 𝑚, o sistema { (2 + 𝑚2 )𝑦 (2𝑚 − 4)𝑧 1 + 𝑚,",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 5,
-   "de": 7,
-   "pct": 71,
-   "anios": [
-    "2023 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "sistema"
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría: 𝑥𝑥 = 1 + 𝜆𝜆, a) Ache o valor de 𝑎𝑎 se o plano 𝜋𝜋: 𝑎𝑎𝑎𝑎 + 𝑦𝑦 + 𝑧𝑧 = 0 é paralelo á recta 𝑟𝑟: �𝑦𝑦 = 1 + 𝜆𝜆, 𝜆𝜆 ∈ ℝ. 𝑧𝑧 = 2 + 𝜆𝜆, b) Estude a posición relativa dos planos 𝜋𝜋1 : 2𝑥𝑥 + 𝑦𝑦 + 𝑚𝑚𝑧𝑧 + 𝑚𝑚 = 0 e 𝜋𝜋2 : (𝑚𝑚 − 1)𝑥𝑥 + 𝑦𝑦 + 3𝑧𝑧 = 0 en función do parámetro 𝑚𝑚.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 5,
-   "de": 7,
-   "pct": 71,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "posicion relativa"
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría: 𝑥𝑥−3 𝑧𝑧+1 𝑦𝑦+3 𝑧𝑧+2 Estude a posición relativa das rectas 𝑟𝑟 e 𝑠𝑠 definidas polas ecuacións 𝑟𝑟: = = e 𝑠𝑠: = . Se se cortan, calcule o punto de corte.",
-   "opciones": {},
-   "correcta": "A",
-   "salio": 5,
-   "de": 7,
-   "pct": 71,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "posicion relativa"
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría: a) Obteña as ecuacións paramétricas da recta 𝑟 que pasa polos puntos 𝑃(2, −1,0) e 𝑄(3,0,0) e a ecuación implícita ou xeral do plano 𝜋 que pasa polo punto 𝑅(0,4, −2) e é paralelo aos vectores ⃗𝑢(1,0, −1) e 𝑣 (2,1, −2). 𝑥−2 𝑦+1 b) Calcule o ángulo agudo que forma a recta 𝑟: 1 = 1 = 0 co plano 𝜋: 𝑥 + 𝑧 + 2 = 0.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2023 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "paralelo"
-  },
-  {
-   "tema": "Probabilidad",
-   "texto": "Estatística e Probabilidade: a) Calcule as catro probabilidades 𝑃(𝐴), 𝑃(A ∩ 𝐵̅), 𝑃(𝐴|𝐵) e 𝑃(𝐵|𝐴) sabendo que 𝑃(𝐴 ∪ 𝐵) = 0.8, 𝑃(𝐴 ∩ 𝐵) = 0.2 e 𝑃(𝐴) = 2𝑃(𝐵). Nota: 𝐵̅ é o suceso contrario ou complementario de 𝐵. b) Nun coñecido congreso, o 60% dos científicos inscritos participan online e o resto asisten en persoa. Ademais, o 65% dos inscritos son europeos e o 80% dos que asisten en persoa tamén o son. Se se elixe ao azar a un dos inscritos, calcule a probabilidade de que sexa europeo e, á vez, participe online; logo, a de que participe online se se sabe que é europeo.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2023 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "probabilidad"
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Números e Álxebra Discuta, segundo os valores do parámetro 𝑚𝑚, o sistema � (𝑚𝑚 − 3)𝑦𝑦 (𝑚𝑚 − 3)𝑦𝑦 𝑚𝑚𝑚𝑚 (𝑚𝑚2 − 𝑚𝑚)𝑧𝑧 𝑚𝑚2 𝑧𝑧",
-   "opciones": {},
-   "correcta": "A",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2022 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "parametro"
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría a) Obteña a ecuación implícita ou xeral do plano 𝜋𝜋 que pasa polo punto 𝑃𝑃(1, −1,0) e é perpendicular á recta 𝑥𝑥 = 1 + 𝜆𝜆, 𝑟𝑟: �𝑦𝑦 = −1, 𝜆𝜆 ∈ ℝ. 𝑧𝑧 = 0, 𝑥𝑥 = 𝜆𝜆, b) Calcule os dous puntos da recta 𝑟𝑟: �𝑦𝑦 = 𝜆𝜆, 𝜆𝜆 ∈ ℝ, cuxa distancia ao plano 𝜋𝜋: 𝑥𝑥 − 1 = 0 é igual a 2. 𝑧𝑧 = 𝜆𝜆,",
-   "opciones": {},
-   "correcta": "A",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2022 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "perpendicular"
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Números e Álxebra: Discuta, segundo os valores do parámetro 𝑚𝑚, o sistema � 2𝑦𝑦 𝑚𝑚𝑚𝑚 (𝑚𝑚 + 2)𝑦𝑦 3𝑧𝑧 (𝑚𝑚 + 1)𝑧𝑧 𝑚𝑚, = 𝑚𝑚 + 1.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "parametro"
-  },
-  {
-   "tema": "Probabilidad",
-   "texto": "Estatística e Probabilidade: a) Sexan 𝐴𝐴 e 𝐵𝐵 dous sucesos dun mesmo espazo mostral. Calcule 𝑃𝑃(𝐴𝐴) sabendo que 𝑃𝑃(𝐵𝐵) = 2𝑃𝑃(𝐴𝐴), 𝑃𝑃(𝐴𝐴 ∩ 𝐵𝐵) = 0.1 e 𝑃𝑃(𝐴𝐴 ∪ 𝐵𝐵) = 0.8. b) Diga se os sucesos 𝐴𝐴 e 𝐵𝐵 son ou non independentes, se se sabe que 𝑃𝑃(𝐴𝐴) = 0.6, 𝑃𝑃(𝐵𝐵) = 0.3 𝑃𝑃(𝐴𝐴̅ ∪ 𝐵𝐵�) = 0.82.",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "probabilidad"
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Números e Álxebra: 𝑚𝑚𝑚𝑚 Discuta, segundo os valores do parámetro 𝑚𝑚, o seguinte sistema: � 𝑥𝑥",
-   "opciones": {},
-   "correcta": "A",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "parametro"
-  },
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "Xeometría: a) Obteña a ecuación implícita ou xeral do plano que pasa polos puntos 𝐴𝐴(3,0, −1), 𝐵𝐵(4,1,1) e 𝐶𝐶(7,1,5). b) Obteña as ecuacións paramétricas da recta 𝑟𝑟 que é perpendicular ao plano 𝜋𝜋: 4𝑥𝑥 + 2𝑦𝑦 − 3𝑧𝑧 − 15 = 0 e que pasa polo punto 𝑃𝑃(−1, −2,2).",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "perpendicular"
+   ]
   },
   {
    "tema": "Limites y continuidad",
-   "texto": "Análise. (2 puntos) Calcule os seguintes límites: a) lim 𝑥𝑥→0 sin 𝑥𝑥−ln(1+𝑥𝑥) 𝑥𝑥 sin 𝑥𝑥 b) lim 𝑥𝑥→0 𝑒𝑒 sin 𝑥𝑥 −𝑒𝑒 𝑥𝑥 𝑥𝑥 2",
+   "texto": "Teorema de Bolzano:",
    "opciones": {},
-   "correcta": "A",
+   "correcta": null,
    "salio": 2,
    "de": 7,
    "pct": 29,
    "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "limite"
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Estatística e Probabilidade. (2 puntos) Sabendo que 𝑃𝑃(𝐴𝐴) = e 𝑃𝑃(𝐵𝐵) = . a) Supostos que 𝐴𝐴 e 𝐵𝐵 son sucesos independentes, calcule 𝑃𝑃(𝐴𝐴 ∪ 𝐵𝐵) e 𝑃𝑃(𝐴𝐴̅|(𝐴𝐴̅ ∪ 𝐵𝐵�)). b) Supostos que 𝐴𝐴 e 𝐵𝐵 son sucesos incompatibles, calcule 𝑃𝑃(𝐴𝐴 ∪ 𝐵𝐵) e 𝑃𝑃(𝐴𝐴̅|(𝐴𝐴̅ ∪ 𝐵𝐵�)). (Nota: 𝐴𝐴̅ e 𝐵𝐵� son os sucesos contrarios ou complementarios de 𝐴𝐴 e 𝐵𝐵, respectivamente).",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "anios": [
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "incompatible"
-  },
-  {
-   "tema": "Limites y continuidad",
-   "texto": "Análise 𝑥𝑥 cos 𝑥𝑥 a) Calcule os límites lim e lim+ 𝑥𝑥 ln 𝑥𝑥, onde ln 𝑥𝑥 é o logaritmo neperiano de 𝑥𝑥. 𝑥𝑥→0 sin 𝑥𝑥 = 1, = 1, = 0. 𝑥𝑥→0 b) Debuxe a gráfica dunha función 𝑓𝑓 continua e non negativa no intervalo [0,3] tal que: 𝑓𝑓(0) = 0, 𝑓𝑓(3) = 0, 𝑓𝑓 ′′ > 0 no intervalo (0,1), 𝑓𝑓 ′′ < 0 no intervalo (2,3) e 𝑓𝑓 é constante no intervalo (1,2).",
-   "opciones": {},
-   "correcta": "B",
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "anios": [
-    "2022 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "continua"
-  },
-  {
-   "tema": "Limites y continuidad",
-   "texto": "Análise: e2𝑥𝑥 a) Calcule os valores de 𝑏𝑏 e 𝑐𝑐 para que a función 𝑓𝑓(𝑥𝑥) = � 2 𝑥𝑥 + 𝑏𝑏𝑏𝑏 + 𝑐𝑐 logo derivable en 𝑥𝑥 = 0. b) Calcule ∫1 𝑥𝑥(ln 𝑥𝑥 − 1)𝑑𝑑𝑑𝑑 . se 𝑥𝑥 ≤ 0, sexa, primeiro continua, e se 𝑥𝑥 > 0",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)"
-   ],
-   "concepto": "continua"
+   ]
   }
  ],
  "oficiales": [
@@ -1336,26 +6667,15 @@
    "respuestas": "https://www.ciug.gal/link/Za4mB7kmttbd4s4h"
   }
  ],
- "n_preguntas": 48,
- "datos": {
-  "negativas_pct": 0,
-  "reparto_correctas": {
-   "A": 32,
-   "B": 13,
-   "E": 55
-  },
-  "media_preguntas": 7,
-  "cobertura_conceptos_60": 62
- },
+ "n_preguntas": 752,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Geometria: vectores, rectas y planos, Matrices y determinantes, Sistemas de ecuaciones lineales, Probabilidad, Distribuciones de probabilidad) suman el 83 % de todas las preguntas: empieza por ellos.",
-  "7 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 62 % de las preguntas.",
-  "Hemos encontrado 8 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Distribuciones de probabilidad está subiendo en los últimos años (0.6 preguntas de media por examen).",
-  "Geometria metrica está subiendo en los últimos años (0.1 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Geometria: vectores, rectas y planos, Probabilidad, Sistemas de ecuaciones lineales, Matrices y determinantes, Derivadas y aplicaciones) suman el 82 % de todas las preguntas: empieza por ellos.",
+  "20 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 80 % de las preguntas.",
+  "Hemos encontrado 44 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
  ],
  "trampas_es": [
-  "Reparto real de respuestas correctas: A → 32 %, B → 13 %, E → 55 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "Reparto real de respuestas correctas: A → 25 %, B → 11 %, E → 64 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -1364,32 +6684,36 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-8",
-   "tarea": "Geometria: vectores, rectas y planos: conceptos que más salen (recta, plano, posicion relativa) y sus preguntas repetidas."
+   "dias": "Días 1-7",
+   "tarea": "Geometria: vectores, rectas y planos: conceptos que más salen (recta, plano, perpendicular) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 9-13",
-   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, identidad, matrices) y sus preguntas repetidas."
+   "dias": "Días 8-12",
+   "tarea": "Probabilidad: conceptos que más salen (probabilidad, suceso, independientes) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 14-17",
-   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, parametro, compatible) y sus preguntas repetidas."
+   "dias": "Días 13-16",
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, compatible, incompatible) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 18-19",
-   "tarea": "Probabilidad: conceptos que más salen (probabilidad, suceso) y sus preguntas repetidas."
+   "dias": "Días 17-18",
+   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, identidad, inversa) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 20-21",
-   "tarea": "Distribuciones de probabilidad: conceptos que más salen (distribucion, normal, desviacion tipica) y sus preguntas repetidas."
+   "dias": "Días 19-20",
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivable, valor medio, rolle) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 22-23",
+   "dias": "Días 21-22",
    "tarea": "Limites y continuidad: conceptos que más salen (continua, limite, bolzano) y sus preguntas repetidas."
   },
   {
+   "dias": "Día 23",
+   "tarea": "Distribuciones de probabilidad: conceptos que más salen (normal, distribucion, media) y sus preguntas repetidas."
+  },
+  {
    "dias": "Día 24",
-   "tarea": "Derivadas y aplicaciones: conceptos que más salen (extremos, valor medio, maximo) y sus preguntas repetidas."
+   "tarea": "Geometria metrica: conceptos que más salen (area, distancia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

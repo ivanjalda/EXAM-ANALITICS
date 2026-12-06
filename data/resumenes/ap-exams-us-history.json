@@ -1,0 +1,2214 @@
+{
+ "id": "ap-exams-us-history",
+ "examen": "ap-exams",
+ "institucion": "College Board",
+ "pais": "US",
+ "prueba_es": "AP Historia de EE. UU. – preguntas de respuesta libre",
+ "prueba_en": "AP United States History – Free-Response Questions",
+ "asignatura_es": "AP Historia de EE. UU. – preguntas de respuesta libre",
+ "asignatura_en": "AP United States History – Free-Response Questions",
+ "fase": "unica",
+ "fuente": "https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2023 Mayo (set 1)",
+  "2023 Mayo (set 2)",
+  "2024 Mayo (set 1)",
+  "2024 Mayo (set 2)",
+  "2025 Mayo (set 1)",
+  "2025 Mayo (set 2)",
+  "2026 Mayo"
+ ],
+ "estructura_es": "Examen de desarrollo: 7 convocatorias oficiales analizadas; de media se tocan 28 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Habilidades históricas (DBQ, ensayo largo)",
+   "tema_en": "Habilidades históricas (DBQ, ensayo largo)",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 53.5,
+   "preguntas": 106,
+   "media_por_examen": 15.1,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "document",
+    "evidence",
+    "historical context",
+    "thesis"
+   ]
+  },
+  {
+   "tema_es": "Periodo 3: 1754-1800 (independencia y Constitución)",
+   "tema_en": "Periodo 3: 1754-1800 (independencia y Constitución)",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 13.1,
+   "preguntas": 26,
+   "media_por_examen": 3.7,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "revolution",
+    "constitution",
+    "federalist",
+    "declaration of independence"
+   ]
+  },
+  {
+   "tema_es": "Periodo 2: 1607-1754 (colonias)",
+   "tema_en": "Periodo 2: 1607-1754 (colonias)",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 7.1,
+   "preguntas": 14,
+   "media_por_examen": 2.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "slavery",
+    "colonies"
+   ]
+  },
+  {
+   "tema_es": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)",
+   "tema_en": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 6.6,
+   "preguntas": 13,
+   "media_por_examen": 1.9,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "cold war",
+    "civil rights"
+   ]
+  },
+  {
+   "tema_es": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "tema_en": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 6.6,
+   "preguntas": 13,
+   "media_por_examen": 1.9,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "reconstruction",
+    "emancipation",
+    "civil war"
+   ]
+  },
+  {
+   "tema_es": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)",
+   "tema_en": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 5.1,
+   "preguntas": 10,
+   "media_por_examen": 1.4,
+   "ultima": "2025 Mayo (set 2)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "new deal",
+    "world war i",
+    "world war ii",
+    "progressive"
+   ]
+  },
+  {
+   "tema_es": "Periodo 4: 1800-1848 (república temprana)",
+   "tema_en": "Periodo 4: 1800-1848 (república temprana)",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 3.5,
+   "preguntas": 7,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Mayo (set 2)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "reform",
+    "jefferson"
+   ]
+  },
+  {
+   "tema_es": "Periodo 6: 1865-1898 (Edad Dorada)",
+   "tema_en": "Periodo 6: 1865-1898 (Edad Dorada)",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 3.0,
+   "preguntas": 6,
+   "media_por_examen": 0.9,
+   "ultima": "2025 Mayo (set 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "railroad",
+    "immigration",
+    "industrialization",
+    "labor union"
+   ]
+  },
+  {
+   "tema_es": "Periodo 1: 1491-1607",
+   "tema_en": "Periodo 1: 1491-1607",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 1.5,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "native american"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 1,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 2,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 3,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 4,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 5,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 6,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 7,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 8,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 9,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 10,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 11,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 12,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 13,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 14,
+   "tema": "Periodo 6: 1865-1898 (Edad Dorada)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 15,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 16,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 17,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 18,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 19,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 20,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 21,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 1)",
+   "n": 22,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 1,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 2,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 3,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 4,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 5,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 6,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 7,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 8,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 9,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 10,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 11,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 12,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 13,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 14,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 15,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 16,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 17,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 18,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 19,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 20,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 21,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 22,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 23,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 24,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 25,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo (set 2)",
+   "n": 26,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 1,
+   "tema": "Periodo 4: 1800-1848 (república temprana)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 2,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 3,
+   "tema": "Periodo 6: 1865-1898 (Edad Dorada)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 4,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 5,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 6,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 7,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 8,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 9,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 10,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 11,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 12,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 13,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 14,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 15,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 16,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 17,
+   "tema": "Periodo 4: 1800-1848 (república temprana)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 18,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 19,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 20,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 21,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 22,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 23,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 24,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 25,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 26,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 27,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 28,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 29,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 1)",
+   "n": 30,
+   "tema": "Periodo 1: 1491-1607"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 1,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 2,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 3,
+   "tema": "Periodo 4: 1800-1848 (república temprana)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 4,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 5,
+   "tema": "Periodo 4: 1800-1848 (república temprana)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 6,
+   "tema": "Periodo 4: 1800-1848 (república temprana)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 7,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 8,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 9,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 10,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 11,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 12,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 13,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 14,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 15,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 16,
+   "tema": "Periodo 6: 1865-1898 (Edad Dorada)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 17,
+   "tema": "Periodo 6: 1865-1898 (Edad Dorada)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 18,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 19,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 20,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 21,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 22,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo (set 2)",
+   "n": 23,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 1,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 2,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 3,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 4,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 5,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 6,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 7,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 8,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 9,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 10,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 11,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 12,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 13,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 14,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 15,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 16,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 17,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 18,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 19,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 20,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 21,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 22,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 23,
+   "tema": "Periodo 6: 1865-1898 (Edad Dorada)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 24,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 25,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 26,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 27,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 28,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 29,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 30,
+   "tema": "Periodo 1: 1491-1607"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 1)",
+   "n": 31,
+   "tema": "Periodo 4: 1800-1848 (república temprana)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 1,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 2,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 3,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 4,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 5,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 6,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 7,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 8,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 9,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 10,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 11,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 12,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 13,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 14,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 15,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 16,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 17,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 18,
+   "tema": "Periodo 6: 1865-1898 (Edad Dorada)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 19,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 20,
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 21,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 22,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 23,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 24,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 25,
+   "tema": "Periodo 4: 1800-1848 (república temprana)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 26,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 27,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 28,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 29,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 30,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 31,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo (set 2)",
+   "n": 32,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 1,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 2,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 3,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 4,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 5,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 6,
+   "tema": "Periodo 2: 1607-1754 (colonias)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 7,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 8,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 9,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 10,
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 11,
+   "tema": "Periodo 1: 1491-1607"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 12,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 13,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 14,
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 15,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 16,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 17,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 18,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 19,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 20,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 21,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 22,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 23,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 24,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 25,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 26,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 27,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 28,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 29,
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 30,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 31,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 32,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 33,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 34,
+   "tema": "Habilidades históricas (DBQ, ensayo largo)"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "document",
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "preguntas": 79,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "revolution",
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 15,
+   "anios": [
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "historical context",
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 9,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "constitution",
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 9,
+   "anios": [
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "evidence",
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 14,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "thesis",
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 8,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "causation",
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "comparison",
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "slavery",
+   "tema": "Periodo 2: 1607-1754 (colonias)",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 12,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "reform",
+   "tema": "Periodo 4: 1800-1848 (república temprana)",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 6,
+   "anios": [
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  },
+  {
+   "concepto": "civil rights",
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "native american",
+   "tema": "Periodo 1: 1491-1607",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2024 Mayo (set 1)",
+    "2025 Mayo (set 1)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "reconstruction",
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 10,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "new deal",
+   "tema": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 8,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  },
+  {
+   "concepto": "cold war",
+   "tema": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 8,
+   "anios": [
+    "2024 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  },
+  {
+   "concepto": "railroad",
+   "tema": "Periodo 6: 1865-1898 (Edad Dorada)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  },
+  {
+   "concepto": "emancipation",
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "AP UNITED STATES HISTORY 2026 n FREE-RESPONSE QUESTIONS Document 6 Source: “The Sphere of Woman,” published in the magazine Godey’s Lady Book, 1850 Document 7 Source:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Use historical reasoning (e.g., comparison, causation, continuity or change over time) to frame or structure an argument that addresses the prompt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "AP UNITED STATES HISTORY 2026 n FREE-RESPONSE QUESTIONS Document 2 Source:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "texto": "Briefly describe one major difference between Ferrell’s and Summers’s historical interpretations of Reconstruction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "1 hour It is suggested that you spend 15 minutes reading the documents and 45 minutes writing your response",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "The documents have been edited for the purpose of this exercise",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Question 1 is based on the accompanying documents",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Demonstrate a complex understanding of a historical development related to the prompt through sophisticated argumentation and/or effective use of evidence",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "For at least two documents, explain how or why the document’s point of view, purpose, historical situation, and/or audience is relevant to an argument",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Use at least one additional piece of specific historical evidence (beyond that found in the documents) relevant to an argument about the prompt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Section II has 1 document-based question (DBQ) and 1 long essay question, and lasts 1 hour and 40 minutes",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Respond to the prompt with a historically defensible thesis or claim that establishes a line of reasoning",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Support an argument in response to the prompt using at least four documents",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Describe a broader historical context relevant to the prompt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "texto": "Briefly explain how one event or development from 1861 to 1900 not directly mentioned in the excerpts could be used to support Ferrell’s argument about Reconstruction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)",
+   "texto": "Briefly describe one effect of the ratification of the United States Constitution from 1789 to 1800",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2024 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "texto": "Briefly describe one effect of the end of Reconstruction from 1877 to 1900",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "AP UNITED STATES HISTORY 2026 n FREE-RESPONSE QUESTIONS Document 6 Source: “The Sphere of Woman,” published in the magazine Godey’s Lady Book, 1850 Document 7 Source:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Use historical reasoning (e.g., comparison, causation, continuity or change over time) to frame or structure an argument that addresses the prompt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "AP UNITED STATES HISTORY 2026 n FREE-RESPONSE QUESTIONS Document 2 Source:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "texto": "Briefly describe one major difference between Ferrell’s and Summers’s historical interpretations of Reconstruction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "1 hour It is suggested that you spend 15 minutes reading the documents and 45 minutes writing your response",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "The documents have been edited for the purpose of this exercise",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Question 1 is based on the accompanying documents",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Mayo (set 1)",
+    "2023 Mayo (set 2)",
+    "2024 Mayo (set 1)",
+    "2024 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Demonstrate a complex understanding of a historical development related to the prompt through sophisticated argumentation and/or effective use of evidence",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "For at least two documents, explain how or why the document’s point of view, purpose, historical situation, and/or audience is relevant to an argument",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Use at least one additional piece of specific historical evidence (beyond that found in the documents) relevant to an argument about the prompt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Section II has 1 document-based question (DBQ) and 1 long essay question, and lasts 1 hour and 40 minutes",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Respond to the prompt with a historically defensible thesis or claim that establishes a line of reasoning",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Support an argument in response to the prompt using at least four documents",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Habilidades históricas (DBQ, ensayo largo)",
+   "texto": "Describe a broader historical context relevant to the prompt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "texto": "Briefly explain how one event or development from 1861 to 1900 not directly mentioned in the excerpts could be used to support Ferrell’s argument about Reconstruction",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Mayo (set 2)",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)",
+   "texto": "Briefly describe one effect of the ratification of the United States Constitution from 1789 to 1800",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2024 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+   "texto": "Briefly describe one effect of the end of Reconstruction from 1877 to 1900",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Mayo (set 1)",
+    "2025 Mayo (set 2)"
+   ]
+  },
+  {
+   "tema": "Periodo 3: 1754-1800 (independencia y Constitución)",
+   "texto": "Constitution",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2024 Mayo (set 2)"
+   ],
+   "concepto": "constitution"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2023,
+   "conv": "Mayo (set 1)",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-us-history-set-1.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-us-history-set-1.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo (set 2)",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-us-history-set-2.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-us-history-set-2.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo (set 1)",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-us-history-set-1.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-us-history-set-1.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo (set 2)",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-us-history-set-2.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-us-history-set-2.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Mayo (set 1)",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-us-history-set-1.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-us-history-set-1.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Mayo (set 2)",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-us-history-set-2.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-us-history-set-2.pdf"
+  },
+  {
+   "anio": 2026,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-us-history.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-us-history.pdf"
+  }
+ ],
+ "n_preguntas": 198,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Habilidades históricas (DBQ, ensayo largo), Periodo 3: 1754-1800 (independencia y Constitución), Periodo 2: 1607-1754 (colonias), Periodo 8: 1945-1980 (Guerra Fría y derechos civiles), Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)) suman el 87 % de todas las preguntas: empieza por ellos.",
+  "8 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 65 % de las preguntas.",
+  "Hemos encontrado 17 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Habilidades históricas (DBQ, ensayo largo) está subiendo en los últimos años (15.1 preguntas de media por examen).",
+  "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles) está subiendo en los últimos años (1.9 preguntas de media por examen).",
+  "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción) está subiendo en los últimos años (1.9 preguntas de media por examen).",
+  "Periodo 4: 1800-1848 (república temprana) está subiendo en los últimos años (1.0 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 100 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-13",
+   "tarea": "Habilidades históricas (DBQ, ensayo largo): conceptos que más salen (document, evidence, historical context) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Periodo 3: 1754-1800 (independencia y Constitución): conceptos que más salen (revolution, constitution, federalist) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Periodo 2: 1607-1754 (colonias): conceptos que más salen (slavery, colonies) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles): conceptos que más salen (cold war, civil rights) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción): conceptos que más salen (reconstruction, emancipation, civil war) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Periodo 7: 1890-1945 (progresismo, guerras y New Deal): conceptos que más salen (new deal, world war i, world war ii) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Periodo 4: 1800-1848 (república temprana): conceptos que más salen (reform, jefferson) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+}

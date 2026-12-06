@@ -21,159 +21,205 @@
   "2025 Julio (extraordinaria)",
   "2025 Junio (ordinaria)"
  ],
- "estructura_es": "Unas 7 preguntas por examen (media de 7 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 7 convocatorias oficiales analizadas; de media se tocan 46 puntos del temario en cada examen.",
  "temas": [
   {
    "tema_es": "Comprension y comentario de texto",
    "tema_en": "Comprension y comentario de texto",
    "convocatorias_con_tema": 7,
    "porcentaje": 100,
-   "peso": 25.0,
-   "preguntas": 12,
-   "media_por_examen": 1.7,
+   "peso": 15.7,
+   "preguntas": 50,
+   "media_por_examen": 7.1,
    "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "comentario critico",
-    "resumen"
-   ]
-  },
-  {
-   "tema_es": "Otros",
-   "tema_en": "Otros",
-   "convocatorias_con_tema": 6,
-   "porcentaje": 86,
-   "peso": 25.0,
-   "preguntas": 12,
-   "media_por_examen": 1.7,
-   "ultima": "2025 Julio (extraordinaria)",
    "tendencia": "baja",
-   "ejemplos_es": []
-  },
-  {
-   "tema_es": "Literatura hispanoamericana y actual",
-   "tema_en": "Literatura hispanoamericana y actual",
-   "convocatorias_con_tema": 5,
-   "porcentaje": 71,
-   "peso": 10.4,
-   "preguntas": 5,
-   "media_por_examen": 0.7,
-   "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "estable",
    "ejemplos_es": [
-    "cronica de una muerte anunciada",
-    "vargas llosa",
-    "realismo magico"
-   ]
-  },
-  {
-   "tema_es": "Literatura: poesia del siglo XX",
-   "tema_en": "Literatura: poesia del siglo XX",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 57,
-   "peso": 8.3,
-   "preguntas": 4,
-   "media_por_examen": 0.6,
-   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "modernismo",
-    "poesia",
-    "ruben dario",
-    "machado"
-   ]
-  },
-  {
-   "tema_es": "Oracion compuesta y subordinacion",
-   "tema_en": "Oracion compuesta y subordinacion",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 57,
-   "peso": 8.3,
-   "preguntas": 4,
-   "media_por_examen": 0.6,
-   "ultima": "2025 Julio (extraordinaria)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "subordinada sustantiva",
-    "condicional",
-    "consecutiva",
-    "subordinada adjetiva"
-   ]
-  },
-  {
-   "tema_es": "Literatura: teatro del siglo XX",
-   "tema_en": "Literatura: teatro del siglo XX",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 57,
-   "peso": 8.3,
-   "preguntas": 4,
-   "media_por_examen": 0.6,
-   "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "teatro",
-    "buero vallejo",
-    "esperpento",
-    "valle-inclan"
+    "resumen",
+    "argumentos",
+    "comentario critico",
+    "argumentacion"
    ]
   },
   {
    "tema_es": "Literatura: novela del siglo XX",
    "tema_en": "Literatura: novela del siglo XX",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 29,
-   "peso": 6.2,
-   "preguntas": 3,
-   "media_por_examen": 0.4,
-   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 13.5,
+   "preguntas": 43,
+   "media_por_examen": 6.1,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "novela",
+    "nada",
+    "martin santos",
+    "delibes"
+   ]
+  },
+  {
+   "tema_es": "Oracion compuesta y subordinacion",
+   "tema_en": "Oracion compuesta y subordinacion",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 13.2,
+   "preguntas": 42,
+   "media_por_examen": 6.0,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "final",
+    "condicional",
+    "consecutiva",
+    "subordinada sustantiva"
+   ]
+  },
+  {
+   "tema_es": "Literatura: teatro del siglo XX",
+   "tema_en": "Literatura: teatro del siglo XX",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 11.6,
+   "preguntas": 37,
+   "media_por_examen": 5.3,
+   "ultima": "2025 Junio (ordinaria)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "nada",
-    "carmen laforet",
-    "novela"
+    "teatro",
+    "buero vallejo",
+    "teatro de posguerra",
+    "historia de una escalera"
+   ]
+  },
+  {
+   "tema_es": "Literatura: poesia del siglo XX",
+   "tema_en": "Literatura: poesia del siglo XX",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 11.0,
+   "preguntas": 35,
+   "media_por_examen": 5.0,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "poesia",
+    "modernismo",
+    "poesia social",
+    "ruben dario"
+   ]
+  },
+  {
+   "tema_es": "Coherencia, cohesion y adecuacion",
+   "tema_en": "Coherencia, cohesion y adecuacion",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 11.0,
+   "preguntas": 35,
+   "media_por_examen": 5.0,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "adecuacion",
+    "anafora",
+    "cohesion",
+    "conectores"
    ]
   },
   {
    "tema_es": "Sintaxis de la oracion simple",
    "tema_en": "Sintaxis de la oracion simple",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 29,
-   "peso": 4.2,
-   "preguntas": 2,
-   "media_por_examen": 0.3,
-   "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 7.5,
+   "preguntas": 24,
+   "media_por_examen": 3.4,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "baja",
    "ejemplos_es": [
-    "funcion sintactica"
+    "sujeto",
+    "funcion sintactica",
+    "complemento directo",
+    "complemento agente"
+   ]
+  },
+  {
+   "tema_es": "Lexico y semantica",
+   "tema_en": "Lexico y semantica",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 5.3,
+   "preguntas": 17,
+   "media_por_examen": 2.4,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "significado",
+    "antonimia",
+    "sinonimia",
+    "polisemia"
    ]
   },
   {
    "tema_es": "Valores de se y que",
    "tema_en": "Valores de se y que",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 14,
-   "peso": 2.1,
-   "preguntas": 1,
-   "media_por_examen": 0.1,
-   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 4.1,
+   "preguntas": 13,
+   "media_por_examen": 1.9,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "tendencia": "baja",
    "ejemplos_es": [
+    "pronombre relativo",
     "impersonal",
-    "pronombre relativo"
+    "pasiva refleja"
+   ]
+  },
+  {
+   "tema_es": "Literatura hispanoamericana y actual",
+   "tema_en": "Literatura hispanoamericana y actual",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 3.4,
+   "preguntas": 11,
+   "media_por_examen": 1.6,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "realismo magico",
+    "cronica de una muerte anunciada",
+    "boom",
+    "vargas llosa"
    ]
   },
   {
    "tema_es": "Modalidad y subjetividad",
    "tema_en": "Modalidad y subjetividad",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 14,
-   "peso": 2.1,
-   "preguntas": 1,
-   "media_por_examen": 0.1,
-   "ultima": "2025 Julio (extraordinaria)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 3.4,
+   "preguntas": 11,
+   "media_por_examen": 1.6,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "tendencia": "sube",
    "ejemplos_es": [
+    "objetividad",
+    "registro",
     "ironia"
+   ]
+  },
+  {
+   "tema_es": "Variedades del espanol",
+   "tema_en": "Variedades del espanol",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 0.3,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "andaluz"
    ]
   }
  ],
@@ -188,19 +234,19 @@
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 2,
-   "tema": "Otros"
+   "tema": "Oracion compuesta y subordinacion"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Lexico y semantica"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 4,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2020,
@@ -212,13 +258,13 @@
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 6,
-   "tema": "Otros"
+   "tema": "Oracion compuesta y subordinacion"
   },
   {
    "anio": 2020,
    "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
    "n": 7,
-   "tema": "Literatura: poesia del siglo XX"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2020,
@@ -227,34 +273,310 @@
    "tema": "Literatura hispanoamericana y actual"
   },
   {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Coherencia, cohesion y adecuacion"
   },
   {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 2,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 4,
-   "tema": "Oracion compuesta y subordinacion"
+   "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2021,
@@ -266,13 +588,283 @@
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 7,
-   "tema": "Literatura: novela del siglo XX"
+   "tema": "Coherencia, cohesion y adecuacion"
   },
   {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 8,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
    "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2022,
@@ -284,186 +876,1266 @@
    "anio": 2022,
    "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
    "n": 2,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Coherencia, cohesion y adecuacion"
   },
   {
    "anio": 2022,
    "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
    "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2022,
-   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 4,
    "tema": "Valores de se y que"
   },
   {
    "anio": 2022,
    "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
    "n": 5,
-   "tema": "Literatura hispanoamericana y actual"
-  },
-  {
-   "anio": 2022,
-   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 6,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2022,
-   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 7,
    "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2022,
    "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 8,
+   "n": 6,
    "tema": "Literatura: teatro del siglo XX"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 1,
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
    "tema": "Comprension y comentario de texto"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 2,
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
    "tema": "Comprension y comentario de texto"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2023,
-   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 4,
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
    "tema": "Oracion compuesta y subordinacion"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 5,
-   "tema": "Otros"
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Sintaxis de la oracion simple"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 6,
-   "tema": "Literatura hispanoamericana y actual"
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Sintaxis de la oracion simple"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 7,
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Variedades del espanol"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 66,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 67,
    "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2023,
    "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 8,
-   "tema": "Literatura: teatro del siglo XX"
-  },
-  {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Coherencia, cohesion y adecuacion"
   },
   {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "n": 2,
-   "tema": "Comprension y comentario de texto"
-  },
-  {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 4,
    "tema": "Oracion compuesta y subordinacion"
   },
   {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 5,
-   "tema": "Otros"
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Literatura: teatro del siglo XX"
   },
   {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "n": 6,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
    "tema": "Literatura hispanoamericana y actual"
   },
   {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 7,
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
    "tema": "Literatura: poesia del siglo XX"
   },
   {
-   "anio": 2024,
-   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
-   "n": 8,
-   "tema": "Literatura: teatro del siglo XX"
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Literatura: novela del siglo XX"
   },
   {
-   "anio": 2025,
-   "conv": "2025 Julio (extraordinaria)",
-   "n": 1,
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
    "tema": "Comprension y comentario de texto"
   },
   {
-   "anio": 2025,
-   "conv": "2025 Julio (extraordinaria)",
-   "n": 2,
-   "tema": "Oracion compuesta y subordinacion"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Julio (extraordinaria)",
-   "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Julio (extraordinaria)",
-   "n": 4,
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
    "tema": "Modalidad y subjetividad"
   },
   {
-   "anio": 2025,
-   "conv": "2025 Junio (ordinaria)",
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "n": 1,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 9,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 10,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 11,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 12,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 13,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 14,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 15,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 16,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 17,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 18,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 19,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 20,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 21,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 22,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 23,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 24,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 25,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 26,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 27,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 28,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 29,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 30,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 31,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 32,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 33,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 34,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 35,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 36,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 37,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 38,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 39,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 40,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 41,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 42,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 43,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 44,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 45,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 46,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 47,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 48,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 49,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 50,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 51,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 52,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 53,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 54,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 55,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 56,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 57,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 58,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 59,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 60,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 61,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 62,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 63,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 64,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 65,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 66,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 67,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 68,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 69,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 70,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 71,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 72,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 73,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 2,
    "tema": "Comprension y comentario de texto"
   },
   {
    "anio": 2025,
-   "conv": "2025 Junio (ordinaria)",
-   "n": 2,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 3,
    "tema": "Sintaxis de la oracion simple"
   },
   {
    "anio": 2025,
-   "conv": "2025 Junio (ordinaria)",
-   "n": 3,
-   "tema": "Literatura hispanoamericana y actual"
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 4,
+   "tema": "Oracion compuesta y subordinacion"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (ordinaria)",
-   "n": 4,
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 2,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 3,
    "tema": "Literatura: teatro del siglo XX"
   }
  ],
@@ -471,61 +2143,222 @@
   {
    "concepto": "comentario critico",
    "tema": "Comprension y comentario de texto",
-   "salio": 7,
-   "de": 7,
-   "pct": 100,
-   "preguntas": 9,
-   "anios": [
-    "2020 Ordinaria y extraordinaria (mismo PDF)",
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
-   "concepto": "resumen",
-   "tema": "Comprension y comentario de texto",
    "salio": 6,
    "de": 7,
    "pct": 86,
-   "preguntas": 6,
+   "preguntas": 12,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Julio (extraordinaria)",
     "2025 Junio (ordinaria)"
    ]
   },
   {
-   "concepto": "cronica de una muerte anunciada",
-   "tema": "Literatura hispanoamericana y actual",
-   "salio": 4,
+   "concepto": "teatro",
+   "tema": "Literatura: teatro del siglo XX",
+   "salio": 5,
    "de": 7,
-   "pct": 57,
-   "preguntas": 4,
+   "pct": 71,
+   "preguntas": 28,
    "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Junio (ordinaria)"
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "adecuacion",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 25,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "novela",
+   "tema": "Literatura: novela del siglo XX",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 22,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
    "concepto": "poesia",
    "tema": "Literatura: poesia del siglo XX",
-   "salio": 3,
+   "salio": 5,
    "de": 7,
-   "pct": 43,
-   "preguntas": 3,
+   "pct": 71,
+   "preguntas": 21,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "final",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 19,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "resumen",
+   "tema": "Comprension y comentario de texto",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 15,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "nada",
+   "tema": "Literatura: novela del siglo XX",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 14,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "condicional",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 13,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "pronombre relativo",
+   "tema": "Valores de se y que",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 10,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "significado",
+   "tema": "Lexico y semantica",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 8,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "sujeto",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 9,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "tesis",
+   "tema": "Comprension y comentario de texto",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "teatro de posguerra",
+   "tema": "Literatura: teatro del siglo XX",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "argumentos",
+   "tema": "Comprension y comentario de texto",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 13,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
@@ -534,7 +2367,7 @@
    "salio": 3,
    "de": 7,
    "pct": 43,
-   "preguntas": 3,
+   "preguntas": 8,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -542,14 +2375,102 @@
    ]
   },
   {
-   "concepto": "teatro",
+   "concepto": "argumentacion",
+   "tema": "Comprension y comentario de texto",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 8,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "buero vallejo",
    "tema": "Literatura: teatro del siglo XX",
    "salio": 3,
    "de": 7,
    "pct": 43,
-   "preguntas": 3,
+   "preguntas": 8,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "funcion sintactica",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 8,
    "anios": [
     "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "poesia social",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 7,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "complemento directo",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 5,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "realismo magico",
+   "tema": "Literatura hispanoamericana y actual",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 7,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "ruben dario",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "consecutiva",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
     "2023 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
@@ -560,15 +2481,123 @@
    "salio": 2,
    "de": 7,
    "pct": 29,
-   "preguntas": 2,
+   "preguntas": 5,
    "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Julio (extraordinaria)"
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "concepto": "nada",
-   "tema": "Literatura: novela del siglo XX",
+   "concepto": "objetividad",
+   "tema": "Modalidad y subjetividad",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 5,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "antonimia",
+   "tema": "Lexico y semantica",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "sinonimia",
+   "tema": "Lexico y semantica",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "registro",
+   "tema": "Modalidad y subjetividad",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "cronica de una muerte anunciada",
+   "tema": "Literatura hispanoamericana y actual",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "complemento agente",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "anafora",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "concesiva",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "ironia",
+   "tema": "Modalidad y subjetividad",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "cohesion",
+   "tema": "Coherencia, cohesion y adecuacion",
    "salio": 2,
    "de": 7,
    "pct": 29,
@@ -579,31 +2608,7 @@
    ]
   },
   {
-   "concepto": "ruben dario",
-   "tema": "Literatura: poesia del siglo XX",
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "preguntas": 2,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ]
-  },
-  {
-   "concepto": "funcion sintactica",
-   "tema": "Sintaxis de la oracion simple",
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "preguntas": 2,
-   "anios": [
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
-   "concepto": "buero vallejo",
+   "concepto": "historia de una escalera",
    "tema": "Literatura: teatro del siglo XX",
    "salio": 2,
    "de": 7,
@@ -615,20 +2620,8 @@
    ]
   },
   {
-   "concepto": "condicional",
-   "tema": "Oracion compuesta y subordinacion",
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "preguntas": 2,
-   "anios": [
-    "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
-   ]
-  },
-  {
-   "concepto": "consecutiva",
-   "tema": "Oracion compuesta y subordinacion",
+   "concepto": "novela de posguerra",
+   "tema": "Literatura: novela del siglo XX",
    "salio": 2,
    "de": 7,
    "pct": 29,
@@ -641,26 +2634,54 @@
  ],
  "repetidas": [
   {
-   "tema": "Comprension y comentario de texto",
-   "texto": "COMPRENSIÓN Y EXPRESIÓN ESCRITAS: COMENTARIO DE TEXTO. (3,5 puntos) Responda los dos apartados siguientes: 1.1. Lea detenidamente el texto y resúmalo sintetizando las ideas principales. Si lo prefiere, en vez del resumen, puede realizar un esquema. (1 punto) 1.2. Redacte un comentario crítico sobre el contenido del texto, manifestando acuerdo o desacuerdo con las ideas que refleja, y relaciónelo con su contexto. Recuerde que debe elaborar un texto propio, argumentativo, bien organizado, redactado con corrección y adecuación. (2,5 puntos)",
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "El tema debe finalizar explicando la renovación que se produce en el teatro a partir de 1965 y que supone el abandono del realismo social, gracias a las aportaciones de algunos autores —como Francisco Nieva o Fernando Arrabal, por ejemplo— y a la aparición de los grupos de teatro independiente",
    "opciones": {},
-   "correcta": "E",
-   "salio": 7,
+   "correcta": null,
+   "salio": 5,
    "de": 7,
-   "pct": 100,
+   "pct": 71,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Para obtener la puntuación completa, el alumnado debe haber elaborado un tema adecuado, coherente y cohesionado, que debe comenzar con una introducción que sirva para contextualizar a Buero en el teatro de posguerra y, a continuación, deben centrarse en la trayectoria de este autor, señalando las características de cada etapa y citando las obras más representativas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Redacte un comentario crítico sobre el contenido del texto, manifestando acuerdo o desacuerdo con las ideas que refleja, y relaciónelo con su contexto",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Julio (extraordinaria)",
     "2025 Junio (ordinaria)"
    ]
   },
   {
-   "tema": "Comprension y comentario de texto",
-   "texto": "(2 PUNTOS) 1.1. Resuma el texto. Si lo prefiere, en vez del resumen, puede realizar un esquema en el que aparezcan reflejadas las ideas del texto. (1 punto) 1.2. Indique la clase de palabra o de unidad a la que pertenecen los segmentos destacados en negrita en el texto (lo, donde, eso, su, ello). Señale también el referente de cada una de ellas. (1 punto)",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "texto": "Recuerde que debe elaborar un texto propio, argumentativo, bien organizado, redactado con corrección y adecuación",
    "opciones": {},
    "correcta": "A",
    "salio": 4,
@@ -674,21 +2695,149 @@
    ]
   },
   {
-   "tema": "Oracion compuesta y subordinacion",
-   "texto": "REFLEXIÓN SOBRE LA LENGUA. (2,5 puntos) Responda dos de estos cuatro apartados: 2.1. Indique la clase de palabra o de unidad a la que pertenecen las marcadas en negrita en el texto: ellas (l. 1), estas (l. 7), lo (l. 11), que (l. 16), lo (l. 18). Señale, cuando corresponda, el referente intratextual de la palabra. (1,25 puntos) 2.2. Escriba un texto de unas seis líneas, que tenga sentido, en el que utilice las siguientes estructuras: a) una subordinada sustantiva en función de objeto o complemento directo, b) una subordinada adjetiva o de relativo, c) un verbo en voz pasiva y d) una construcción causal. Identifíquelas. (1,25 puntos) 2.3. Muestre, con ejemplos que proporcionen un contexto suficiente, la diferencia de uso entre las siguientes parejas de términos: actitud / aptitud; adición / adicción; sino / si no; desecho / deshecho; porque / por qué (1,25 puntos) 2.4. Construya una oraci",
+   "tema": "Comprension y comentario de texto",
+   "texto": "El comentario crítico debería centrarse en varios de los siguientes aspectos:",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
+   "salio": 4,
    "de": 7,
-   "pct": 29,
+   "pct": 57,
    "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "tema": "Oracion compuesta y subordinacion",
-   "texto": "(2 PUNTOS) 4.1. Escriba un texto de unas seis líneas, que tenga sentido, en el que utilice las siguientes estructuras: a) una oración condicional, b) una causal, c) una consecutiva y d) una concesiva. Identifíquelas. 4.2. Construya una oración que tenga sentido con cada una de las siguientes formas verbales: a) presente de subjuntivo de conducir; b) condicional simple (condicional imperfecto) de convenir; c) pretérito perfecto simple (pretérito indefinido) de indicativo de andar; d) futuro simple (futuro imperfecto) de indicativo de salir. (1 punto)",
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "Para obtener la puntuación completa, los estudiantes deben haber elaborado un tema adecuado, coherente y cohesionado en el que expliquen, al menos, los rasgos generales de las principales tendencias de la novela de los años 40, 50 y 60 (el existencialismo, el realismo social y el experimentalismo), centrándose en la narrativa de Luis Martín Santos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberás manexar os recursos lingüísticos axeitados: verbos de pensamento, de dúbida… adverbios e conectores que faciliten a exposición de argumentos, fórmulas que impliquen ao receptor, etc",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberías ser capaz de engadir exemplos que ilustren os teus argumentos ou contraargumentos e deberías ser capaz de chegar a conclusións, aínda que sexan provisionais",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Non se trata de realizar unha análise formal do texto, aínda que poderás referirte a algún trazo formal se estimas que contribúe a reforzar a túa argumentación",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberás organizar o teu texto debidamente; podes estruturalo en partes (sen indicalas) como, por exemplo, tesis, argumentación e conclusión",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Coherencia, cohesion y adecuacion",
+   "texto": "Valoraremos a corrección e a adecuación da linguaxe ao que se solicita, preferindo sempre a sinxeleza aos tópicos e ás fórmulas de recheo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "RESUMEN O ESQUEMA Observacións sobre o resumo e esquema Resumo ou esquema",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "una subordinada sustantiva en función de objeto o complemento directo,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberás tratar de convencer con argumentos e contraargumentos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Para obtener la puntuación completa, los estudiantes deben haber elaborado un tema adecuado, coherente y cohesionado, en el que expliquen las principales tendencias de la poesía de posguerra (poesía arraigada, desarraigada, postismo… en los años cuarenta; poesía social en la década de los cincuenta y grupo de los cincuenta en los años sesenta) centrándose en la trayectoria de Jaime Gil de Biedma",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -697,31 +2846,176 @@
    "anios": [
     "2023 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "De entre las tendencias principales, es posible aludir, por ejemplo, a aquellos textos narrativos que se sitúan en la línea del realismo renovado (la novela negra, la novela histórica, la novela autobiográfica, etc.) y las que continúan la del experimentalismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "En cuanto a los símbolos presentes en el fragmento, cabe señalar, por ejemplo, la presencia de elementos del paisaje natural o del mundo animal (noche, cristales, laureles, peces), también personificados (el viento, el mar), cuyo significado deberían explicar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Modalidad y subjetividad",
+   "texto": "La ausencia de valoraciones y el uso de la objetividad (3.ª persona, uso del se, expresiones del tipo «En el texto se analiza», «el autor critica»…)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "El alumnado también puede señalar los rasgos de la primera etapa de la trayectoria de Buero, a la que pertenece Historia de una escalera",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "En el aspecto formal se aprecia la búsqueda de la belleza y de la perfección propia del modernismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Valores de se y que",
+   "texto": "Función: complemento (u objeto) indirecto. que: pronombre relativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Características generales a través de la figura de Rubén Darío»",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Trayectoria literaria de Buero Vallejo:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Valores de se y que",
+   "texto": "Tipo de unidad: pronombre relativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
    ]
   }
  ],
  "simulacro": [
   {
-   "tema": "Comprension y comentario de texto",
-   "texto": "COMPRENSIÓN Y EXPRESIÓN ESCRITAS: COMENTARIO DE TEXTO. (3,5 puntos) Responda los dos apartados siguientes: 1.1. Lea detenidamente el texto y resúmalo sintetizando las ideas principales. Si lo prefiere, en vez del resumen, puede realizar un esquema. (1 punto) 1.2. Redacte un comentario crítico sobre el contenido del texto, manifestando acuerdo o desacuerdo con las ideas que refleja, y relaciónelo con su contexto. Recuerde que debe elaborar un texto propio, argumentativo, bien organizado, redactado con corrección y adecuación. (2,5 puntos)",
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "El tema debe finalizar explicando la renovación que se produce en el teatro a partir de 1965 y que supone el abandono del realismo social, gracias a las aportaciones de algunos autores —como Francisco Nieva o Fernando Arrabal, por ejemplo— y a la aparición de los grupos de teatro independiente",
    "opciones": {},
-   "correcta": "E",
-   "salio": 7,
+   "correcta": null,
+   "salio": 5,
    "de": 7,
-   "pct": 100,
+   "pct": 71,
    "anios": [
     "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Para obtener la puntuación completa, el alumnado debe haber elaborado un tema adecuado, coherente y cohesionado, que debe comenzar con una introducción que sirva para contextualizar a Buero en el teatro de posguerra y, a continuación, deben centrarse en la trayectoria de este autor, señalando las características de cada etapa y citando las obras más representativas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Redacte un comentario crítico sobre el contenido del texto, manifestando acuerdo o desacuerdo con las ideas que refleja, y relaciónelo con su contexto",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Julio (extraordinaria)",
     "2025 Junio (ordinaria)"
    ]
   },
   {
-   "tema": "Comprension y comentario de texto",
-   "texto": "(2 PUNTOS) 1.1. Resuma el texto. Si lo prefiere, en vez del resumen, puede realizar un esquema en el que aparezcan reflejadas las ideas del texto. (1 punto) 1.2. Indique la clase de palabra o de unidad a la que pertenecen los segmentos destacados en negrita en el texto (lo, donde, eso, su, ello). Señale también el referente de cada una de ellas. (1 punto)",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "texto": "Recuerde que debe elaborar un texto propio, argumentativo, bien organizado, redactado con corrección y adecuación",
    "opciones": {},
    "correcta": "A",
    "salio": 4,
@@ -735,21 +3029,149 @@
    ]
   },
   {
-   "tema": "Oracion compuesta y subordinacion",
-   "texto": "REFLEXIÓN SOBRE LA LENGUA. (2,5 puntos) Responda dos de estos cuatro apartados: 2.1. Indique la clase de palabra o de unidad a la que pertenecen las marcadas en negrita en el texto: ellas (l. 1), estas (l. 7), lo (l. 11), que (l. 16), lo (l. 18). Señale, cuando corresponda, el referente intratextual de la palabra. (1,25 puntos) 2.2. Escriba un texto de unas seis líneas, que tenga sentido, en el que utilice las siguientes estructuras: a) una subordinada sustantiva en función de objeto o complemento directo, b) una subordinada adjetiva o de relativo, c) un verbo en voz pasiva y d) una construcción causal. Identifíquelas. (1,25 puntos) 2.3. Muestre, con ejemplos que proporcionen un contexto suficiente, la diferencia de uso entre las siguientes parejas de términos: actitud / aptitud; adición / adicción; sino / si no; desecho / deshecho; porque / por qué (1,25 puntos) 2.4. Construya una oraci",
+   "tema": "Comprension y comentario de texto",
+   "texto": "El comentario crítico debería centrarse en varios de los siguientes aspectos:",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
+   "salio": 4,
    "de": 7,
-   "pct": 29,
+   "pct": 57,
    "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "tema": "Oracion compuesta y subordinacion",
-   "texto": "(2 PUNTOS) 4.1. Escriba un texto de unas seis líneas, que tenga sentido, en el que utilice las siguientes estructuras: a) una oración condicional, b) una causal, c) una consecutiva y d) una concesiva. Identifíquelas. 4.2. Construya una oración que tenga sentido con cada una de las siguientes formas verbales: a) presente de subjuntivo de conducir; b) condicional simple (condicional imperfecto) de convenir; c) pretérito perfecto simple (pretérito indefinido) de indicativo de andar; d) futuro simple (futuro imperfecto) de indicativo de salir. (1 punto)",
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "Para obtener la puntuación completa, los estudiantes deben haber elaborado un tema adecuado, coherente y cohesionado en el que expliquen, al menos, los rasgos generales de las principales tendencias de la novela de los años 40, 50 y 60 (el existencialismo, el realismo social y el experimentalismo), centrándose en la narrativa de Luis Martín Santos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberás manexar os recursos lingüísticos axeitados: verbos de pensamento, de dúbida… adverbios e conectores que faciliten a exposición de argumentos, fórmulas que impliquen ao receptor, etc",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberías ser capaz de engadir exemplos que ilustren os teus argumentos ou contraargumentos e deberías ser capaz de chegar a conclusións, aínda que sexan provisionais",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Non se trata de realizar unha análise formal do texto, aínda que poderás referirte a algún trazo formal se estimas que contribúe a reforzar a túa argumentación",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberás organizar o teu texto debidamente; podes estruturalo en partes (sen indicalas) como, por exemplo, tesis, argumentación e conclusión",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Coherencia, cohesion y adecuacion",
+   "texto": "Valoraremos a corrección e a adecuación da linguaxe ao que se solicita, preferindo sempre a sinxeleza aos tópicos e ás fórmulas de recheo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "RESUMEN O ESQUEMA Observacións sobre o resumo e esquema Resumo ou esquema",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "una subordinada sustantiva en función de objeto o complemento directo,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Deberás tratar de convencer con argumentos e contraargumentos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Para obtener la puntuación completa, los estudiantes deben haber elaborado un tema adecuado, coherente y cohesionado, en el que expliquen las principales tendencias de la poesía de posguerra (poesía arraigada, desarraigada, postismo… en los años cuarenta; poesía social en la década de los cincuenta y grupo de los cincuenta en los años sesenta) centrándose en la trayectoria de Jaime Gil de Biedma",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -761,17 +3183,147 @@
    ]
   },
   {
-   "tema": "Comprension y comentario de texto",
-   "texto": "(2 PUNTOS) 1.1. Resuma el texto. Si lo prefiere, en vez del resumen, puede realizar un esquema en el que aparezcan reflejadas las ideas del texto. (1 punto) 1.2. Indique la clase de palabra o de unidad a la que pertenecen las marcadas en negrita en el texto (su, los, que, que, que). Señale también, cuando corresponda, el referente intratextual de la palabra. (1 punto)",
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "De entre las tendencias principales, es posible aludir, por ejemplo, a aquellos textos narrativos que se sitúan en la línea del realismo renovado (la novela negra, la novela histórica, la novela autobiográfica, etc.) y las que continúan la del experimentalismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "En cuanto a los símbolos presentes en el fragmento, cabe señalar, por ejemplo, la presencia de elementos del paisaje natural o del mundo animal (noche, cristales, laureles, peces), también personificados (el viento, el mar), cuyo significado deberían explicar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Modalidad y subjetividad",
+   "texto": "La ausencia de valoraciones y el uso de la objetividad (3.ª persona, uso del se, expresiones del tipo «En el texto se analiza», «el autor critica»…)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "El alumnado también puede señalar los rasgos de la primera etapa de la trayectoria de Buero, a la que pertenece Historia de una escalera",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "En el aspecto formal se aprecia la búsqueda de la belleza y de la perfección propia del modernismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Valores de se y que",
+   "texto": "Función: complemento (u objeto) indirecto. que: pronombre relativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Características generales a través de la figura de Rubén Darío»",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Trayectoria literaria de Buero Vallejo:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Valores de se y que",
+   "texto": "Tipo de unidad: pronombre relativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "Muchos lamentan que la cumbre no ha servido para nada, como me decía el jueves una de las asistentes",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2025 Julio (extraordinaria)"
+   ],
+   "concepto": "nada"
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "La renovación del teatro”",
    "opciones": {},
    "correcta": "A",
-   "salio": 6,
+   "salio": 5,
    "de": 7,
-   "pct": 86,
+   "pct": 71,
    "anios": [
     "2021 Ordinaria y extraordinaria (mismo PDF)"
    ],
-   "concepto": "resumen"
+   "concepto": "teatro"
   }
  ],
  "oficiales": [
@@ -818,26 +3370,16 @@
    "respuestas": "https://www.ciug.gal/link/CcmHR7FsUMcuAUEX"
   }
  ],
- "n_preguntas": 48,
- "datos": {
-  "negativas_pct": 6,
-  "reparto_correctas": {
-   "A": 50,
-   "E": 50
-  },
-  "media_preguntas": 7,
-  "cobertura_conceptos_60": 25
- },
+ "n_preguntas": 319,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Comprension y comentario de texto, Otros, Literatura hispanoamericana y actual, Literatura: poesia del siglo XX, Oracion compuesta y subordinacion) suman el 77 % de todas las preguntas: empieza por ellos.",
-  "2 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 25 % de las preguntas.",
-  "Hemos encontrado 4 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Oracion compuesta y subordinacion está subiendo en los últimos años (0.6 preguntas de media por examen).",
-  "Literatura: teatro del siglo XX está subiendo en los últimos años (0.6 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Comprension y comentario de texto, Literatura: novela del siglo XX, Oracion compuesta y subordinacion, Literatura: teatro del siglo XX, Literatura: poesia del siglo XX) suman el 65 % de todas las preguntas: empieza por ellos.",
+  "11 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 58 % de las preguntas.",
+  "Hemos encontrado 24 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Oracion compuesta y subordinacion está subiendo en los últimos años (6.0 preguntas de media por examen)."
  ],
  "trampas_es": [
-  "El 6 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
-  "Reparto real de respuestas correctas: A → 50 %, E → 50 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "Reparto real de respuestas correctas: A → 60 %, E → 40 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -846,44 +3388,44 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-6",
-   "tarea": "Comprension y comentario de texto: conceptos que más salen (comentario critico, resumen) y sus preguntas repetidas."
+   "dias": "Días 1-4",
+   "tarea": "Comprension y comentario de texto: conceptos que más salen (resumen, argumentos, comentario critico) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 7-12",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+   "dias": "Días 5-7",
+   "tarea": "Literatura: novela del siglo XX: conceptos que más salen (novela, nada, martin santos) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 13-14",
-   "tarea": "Literatura hispanoamericana y actual: conceptos que más salen (cronica de una muerte anunciada, vargas llosa, realismo magico) y sus preguntas repetidas."
+   "dias": "Días 8-10",
+   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (final, condicional, consecutiva) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 15-16",
-   "tarea": "Literatura: poesia del siglo XX: conceptos que más salen (modernismo, poesia, ruben dario) y sus preguntas repetidas."
+   "dias": "Días 11-13",
+   "tarea": "Literatura: teatro del siglo XX: conceptos que más salen (teatro, buero vallejo, teatro de posguerra) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 17-18",
-   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (subordinada sustantiva, condicional, consecutiva) y sus preguntas repetidas."
+   "dias": "Días 14-16",
+   "tarea": "Literatura: poesia del siglo XX: conceptos que más salen (poesia, modernismo, poesia social) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 19-20",
-   "tarea": "Literatura: teatro del siglo XX: conceptos que más salen (teatro, buero vallejo, esperpento) y sus preguntas repetidas."
+   "dias": "Días 17-19",
+   "tarea": "Coherencia, cohesion y adecuacion: conceptos que más salen (adecuacion, anafora, cohesion) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 21",
-   "tarea": "Literatura: novela del siglo XX: conceptos que más salen (nada, carmen laforet, novela) y sus preguntas repetidas."
+   "dias": "Días 20-21",
+   "tarea": "Sintaxis de la oracion simple: conceptos que más salen (sujeto, funcion sintactica, complemento directo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Sintaxis de la oracion simple: conceptos que más salen (funcion sintactica) y sus preguntas repetidas."
+   "tarea": "Lexico y semantica: conceptos que más salen (significado, antonimia, sinonimia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Valores de se y que: conceptos que más salen (impersonal, pronombre relativo) y sus preguntas repetidas."
+   "tarea": "Valores de se y que: conceptos que más salen (pronombre relativo, impersonal, pasiva refleja) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Modalidad y subjetividad: conceptos que más salen (ironia) y sus preguntas repetidas."
+   "tarea": "Literatura hispanoamericana y actual: conceptos que más salen (realismo magico, cronica de una muerte anunciada, boom) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -895,6 +3437,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 2,
+ "previsibilidad": 4,
  "nota_es": "2020-2024: un único PDF por año con convocatoria ordinaria y extraordinaria en gallego y castellano más criterios. 2025: examen y criterios por separado. Enlaces cortos ciug.gal/link/ que redirigen al PDF."
 }

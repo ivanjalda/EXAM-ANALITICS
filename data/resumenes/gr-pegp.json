@@ -1,0 +1,1190 @@
+{
+ "id": "gr-pegp",
+ "examen": "gr-pegp",
+ "institucion": "Υπουργείο Εσωτερικών – Γενική Γραμματεία Ιθαγένειας",
+ "pais": "GR",
+ "prueba_es": "Certificado de conocimientos para la naturalización griega (ΠΕΓΠ)",
+ "prueba_en": "Greek Certificate of Adequate Knowledge for Naturalisation (PEGP)",
+ "asignatura_es": "Certificado de conocimientos para la naturalización griega (ΠΕΓΠ)",
+ "asignatura_en": "Greek Certificate of Adequate Knowledge for Naturalisation (PEGP)",
+ "fase": "unica",
+ "fuente": "https://exetaseis-ithageneia.ypes.gr/",
+ "tipo": "banco",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+  "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+  "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+  "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)"
+ ],
+ "estructura_es": "Todas las preguntas del examen salen de la lista oficial (124 preguntas analizadas).",
+ "temas": [
+  {
+   "tema_es": "Geografía humana y económica",
+   "tema_en": "Geografía humana y económica",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 23.4,
+   "preguntas": 29,
+   "media_por_examen": 7.2,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "περιφέρεια",
+    "σύνορα",
+    "λιμάνι"
+   ]
+  },
+  {
+   "tema_es": "Geografía física",
+   "tema_en": "Geografía física",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 17.7,
+   "preguntas": 22,
+   "media_por_examen": 5.5,
+   "ultima": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "ποταμός",
+    "ιόνιο",
+    "αιγαίο",
+    "νησί"
+   ]
+  },
+  {
+   "tema_es": "Historia: Antigüedad",
+   "tema_en": "Historia: Antigüedad",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 12.9,
+   "preguntas": 16,
+   "media_por_examen": 4.0,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "αθήνα",
+    "αρχαία",
+    "δημοκρατία",
+    "σπάρτη"
+   ]
+  },
+  {
+   "tema_es": "Cultura: patrimonio y monumentos",
+   "tema_en": "Cultura: patrimonio y monumentos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 9.7,
+   "preguntas": 12,
+   "media_por_examen": 3.0,
+   "ultima": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "μουσείο",
+    "ολυμπία",
+    "δελφοί"
+   ]
+  },
+  {
+   "tema_es": "Historia: Bizancio y dominación otomana",
+   "tema_en": "Historia: Bizancio y dominación otomana",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 8.9,
+   "preguntas": 11,
+   "media_por_examen": 2.8,
+   "ultima": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "κωνσταντινούπολη",
+    "1453",
+    "ιουστινιανός",
+    "βυζάντιο"
+   ]
+  },
+  {
+   "tema_es": "Lengua griega",
+   "tema_en": "Lengua griega",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 7.3,
+   "preguntas": 9,
+   "media_por_examen": 2.2,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "λάθος"
+   ]
+  },
+  {
+   "tema_es": "Cultura: costumbres, fiestas y cultura contemporánea",
+   "tema_en": "Cultura: costumbres, fiestas y cultura contemporánea",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 5.6,
+   "preguntas": 7,
+   "media_por_examen": 1.8,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "μουσική",
+    "ποίηση",
+    "αθλητισμός"
+   ]
+  },
+  {
+   "tema_es": "Historia: Revolución de 1821 y Estado moderno",
+   "tema_en": "Historia: Revolución de 1821 y Estado moderno",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 4.0,
+   "preguntas": 5,
+   "media_por_examen": 1.2,
+   "ultima": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "καποδίστριας",
+    "επανάσταση",
+    "όθωνας",
+    "1821"
+   ]
+  },
+  {
+   "tema_es": "Instituciones: Constitución y Estado",
+   "tema_en": "Instituciones: Constitución y Estado",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 4.0,
+   "preguntas": 5,
+   "media_por_examen": 1.2,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "βουλή",
+    "πρωθυπουργός",
+    "κυβέρνηση"
+   ]
+  },
+  {
+   "tema_es": "Instituciones: Unión Europea",
+   "tema_en": "Instituciones: Unión Europea",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 3.2,
+   "preguntas": 4,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "ευρώ"
+   ]
+  },
+  {
+   "tema_es": "Historia: siglo XX",
+   "tema_en": "Historia: siglo XX",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 2.4,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "μικρασιατική καταστροφή",
+    "κατοχή",
+    "1940"
+   ]
+  },
+  {
+   "tema_es": "Instituciones: elecciones, derechos y administración",
+   "tema_en": "Instituciones: elecciones, derechos y administración",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 0.8,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "φορολογία"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 1,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 2,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 3,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 4,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 5,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 6,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 7,
+   "tema": "Cultura: costumbres, fiestas y cultura contemporánea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 8,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 9,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 10,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 11,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 12,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 13,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 14,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 15,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 16,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 17,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 18,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 19,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 20,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 21,
+   "tema": "Cultura: costumbres, fiestas y cultura contemporánea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 22,
+   "tema": "Cultura: costumbres, fiestas y cultura contemporánea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 23,
+   "tema": "Cultura: costumbres, fiestas y cultura contemporánea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 24,
+   "tema": "Cultura: costumbres, fiestas y cultura contemporánea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 25,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 26,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 27,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 28,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 29,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 30,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 31,
+   "tema": "Cultura: costumbres, fiestas y cultura contemporánea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "n": 32,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 1,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 2,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 3,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 4,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 5,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 6,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 7,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 8,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 9,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 10,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 11,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 12,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 13,
+   "tema": "Instituciones: Unión Europea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 14,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 15,
+   "tema": "Instituciones: Unión Europea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 16,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 17,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 18,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 19,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 20,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 21,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 22,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 23,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 24,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 25,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 26,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 27,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 28,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 29,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 30,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 31,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 32,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 33,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 34,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 35,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 36,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 37,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 38,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 39,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 40,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 41,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 42,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 43,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 44,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 45,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 46,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 47,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 48,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "n": 49,
+   "tema": "Geografía física"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 1,
+   "tema": "Historia: siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 2,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 3,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 4,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 5,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 6,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 7,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 8,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 9,
+   "tema": "Historia: Revolución de 1821 y Estado moderno"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 10,
+   "tema": "Historia: Revolución de 1821 y Estado moderno"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 11,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 12,
+   "tema": "Cultura: patrimonio y monumentos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 13,
+   "tema": "Historia: Revolución de 1821 y Estado moderno"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 14,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 15,
+   "tema": "Historia: siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 16,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 17,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 18,
+   "tema": "Historia: Revolución de 1821 y Estado moderno"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 19,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 20,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 21,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 22,
+   "tema": "Historia: Bizancio y dominación otomana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 23,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 24,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 25,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+   "n": 26,
+   "tema": "Historia: Revolución de 1821 y Estado moderno"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 1,
+   "tema": "Instituciones: Constitución y Estado"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 2,
+   "tema": "Historia: siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 3,
+   "tema": "Cultura: costumbres, fiestas y cultura contemporánea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 4,
+   "tema": "Lengua griega"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 5,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 6,
+   "tema": "Instituciones: Unión Europea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 7,
+   "tema": "Instituciones: elecciones, derechos y administración"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 8,
+   "tema": "Instituciones: Constitución y Estado"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 9,
+   "tema": "Instituciones: Constitución y Estado"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 10,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 11,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 12,
+   "tema": "Instituciones: Constitución y Estado"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 13,
+   "tema": "Instituciones: Constitución y Estado"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 14,
+   "tema": "Instituciones: Unión Europea"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 15,
+   "tema": "Historia: Antigüedad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 16,
+   "tema": "Geografía humana y económica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "n": 17,
+   "tema": "Geografía humana y económica"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "λάθος",
+   "tema": "Lengua griega",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 9,
+   "anios": [
+    "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+    "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+    "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+    "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "περιφέρεια",
+   "tema": "Geografía humana y económica",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 26,
+   "anios": [
+    "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+    "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "αθήνα",
+   "tema": "Historia: Antigüedad",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 7,
+   "anios": [
+    "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+    "2026 Banco de temas – Historia (≈80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "ολυμπία",
+   "tema": "Cultura: patrimonio y monumentos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+    "2026 Banco de temas – Historia (≈80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "κωνσταντινούπολη",
+   "tema": "Historia: Bizancio y dominación otomana",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+    "2026 Banco de temas – Historia (≈80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "ευρώ",
+   "tema": "Instituciones: Unión Europea",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+    "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "δημοκρατία",
+   "tema": "Historia: Antigüedad",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+    "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "κρήτη",
+   "tema": "Geografía física",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+    "2026 Banco de temas – Geografía (≈70 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "σύνορα",
+   "tema": "Geografía humana y económica",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+    "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)"
+   ]
+  },
+  {
+   "concepto": "ιουστινιανός",
+   "tema": "Historia: Bizancio y dominación otomana",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+    "2026 Banco de temas – Historia (≈80 temas, con respuestas)"
+   ]
+  }
+ ],
+ "repetidas": [],
+ "simulacro": [],
+ "oficiales": [
+  {
+   "anio": 2026,
+   "conv": "Banco de temas – Cultura (70 preguntas, con respuestas)",
+   "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057885",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Banco de temas – Geografía (≈70 temas, con respuestas)",
+   "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057886",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Banco de temas – Historia (≈80 temas, con respuestas)",
+   "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057888",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+   "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057887",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Banco de temas – Lengua griega, comprensión y expresión escrita (100 temas, respuestas)",
+   "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057901",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 124,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Geografía humana y económica, Geografía física, Historia: Antigüedad, Cultura: patrimonio y monumentos, Historia: Bizancio y dominación otomana) suman el 73 % de todas las preguntas: empieza por ellos.",
+  "1 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 7 % de las preguntas.",
+  "Historia: Antigüedad está subiendo en los últimos años (4.0 preguntas de media por examen).",
+  "Historia: Bizancio y dominación otomana está subiendo en los últimos años (2.8 preguntas de media por examen).",
+  "Historia: Revolución de 1821 y Estado moderno está subiendo en los últimos años (1.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-6",
+   "tarea": "Geografía humana y económica: conceptos que más salen (περιφέρεια, σύνορα, λιμάνι) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-10",
+   "tarea": "Geografía física: conceptos que más salen (ποταμός, ιόνιο, αιγαίο) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-13",
+   "tarea": "Historia: Antigüedad: conceptos que más salen (αθήνα, αρχαία, δημοκρατία) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Cultura: patrimonio y monumentos: conceptos que más salen (μουσείο, ολυμπία, δελφοί) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Historia: Bizancio y dominación otomana: conceptos que más salen (κωνσταντινούπολη, 1453, ιουστινιανός) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Lengua griega: conceptos que más salen (λάθος) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Cultura: costumbres, fiestas y cultura contemporánea: conceptos que más salen (μουσική, ποίηση, αθλητισμός) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Historia: Revolución de 1821 y Estado moderno: conceptos que más salen (καποδίστριας, επανάσταση, όθωνας) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Instituciones: Constitución y Estado: conceptos que más salen (βουλή, πρωθυπουργός, κυβέρνηση) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Instituciones: Unión Europea: conceptos que más salen (ευρώ) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Historia: siglo XX: conceptos que más salen (μικρασιατική καταστροφή, κατοχή, 1940) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Banco oficial de temas (Τράπεζα Θεμάτων) con respuestas, del que salen las preguntas del examen. Las versiones comprobadas son las de noviembre 2026 para candidatos orales (mayores de 62 o con dificultades), que estudian el mismo material que los escritos. Los enlaces son de un servicio que entrega PDF por número (getExamTopic/<id>); los números cambian con cada versión del banco. Formato variado: opción múltiple, verdadero/falso (Σ/Λ), emparejar y rellenar huecos."
+}

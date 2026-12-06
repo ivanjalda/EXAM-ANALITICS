@@ -13,135 +13,300 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Julio (ordinaria)",
+  "2020 Septiembre (extraordinaria)",
   "2021 Julio",
   "2021 Junio",
+  "2022 Julio",
+  "2022 Junio",
+  "2023 Julio",
+  "2023 Junio",
+  "2024 Julio",
+  "2024 Junio (día 3)",
+  "2024 Junio (día 4)",
   "2025 Julio",
+  "2025 Julio (coincidentes)",
   "2025 Junio",
-  "2025 Junio (coincidentes)"
+  "2025 Junio (coincidentes)",
+  "2026 Junio"
  ],
- "estructura_es": "Unas 3 preguntas por examen (media de 5 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 16 convocatorias oficiales analizadas; de media se tocan 22 puntos del temario en cada examen.",
  "temas": [
-  {
-   "tema_es": "Otros",
-   "tema_en": "Otros",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 80,
-   "peso": 35.3,
-   "preguntas": 6,
-   "media_por_examen": 1.2,
-   "ultima": "2025 Junio (coincidentes)",
-   "tendencia": "sube",
-   "ejemplos_es": []
-  },
   {
    "tema_es": "Empirismo: Hume y Locke",
    "tema_en": "Empirismo: Hume y Locke",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 60,
-   "peso": 17.6,
-   "preguntas": 3,
-   "media_por_examen": 0.6,
-   "ultima": "2025 Junio (coincidentes)",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 94,
+   "peso": 28.6,
+   "preguntas": 101,
+   "media_por_examen": 6.3,
+   "ultima": "2026 Junio",
    "tendencia": "baja",
    "ejemplos_es": [
     "ideas",
-    "locke",
-    "empirismo"
+    "hume",
+    "habito",
+    "causalidad"
    ]
   },
   {
    "tema_es": "Aristoteles",
    "tema_en": "Aristoteles",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 40,
-   "peso": 17.6,
-   "preguntas": 3,
-   "media_por_examen": 0.6,
-   "ultima": "2025 Junio",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 100,
+   "peso": 24.1,
+   "preguntas": 85,
+   "media_por_examen": 5.3,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
    "ejemplos_es": [
     "politica",
-    "felicidad"
+    "termino medio",
+    "sustancia",
+    "virtud"
    ]
   },
   {
-   "tema_es": "Racionalismo: Descartes",
-   "tema_en": "Racionalismo: Descartes",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 40,
-   "peso": 11.8,
-   "preguntas": 2,
-   "media_por_examen": 0.4,
-   "ultima": "2025 Julio",
+   "tema_es": "Ilustracion y Kant",
+   "tema_en": "Ilustracion y Kant",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 69,
+   "peso": 10.5,
+   "preguntas": 37,
+   "media_por_examen": 2.3,
+   "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "descartes",
-    "res extensa",
-    "res cogitans"
+    "rousseau",
+    "deber",
+    "kant",
+    "contrato social"
    ]
   },
   {
    "tema_es": "Platon",
    "tema_en": "Platon",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 5.9,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2021 Julio",
-   "tendencia": "baja",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
+   "peso": 8.8,
+   "preguntas": 31,
+   "media_por_examen": 1.9,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
    "ejemplos_es": [
-    "republica"
+    "platon",
+    "alma",
+    "republica",
+    "reminiscencia"
+   ]
+  },
+  {
+   "tema_es": "Racionalismo: Descartes",
+   "tema_en": "Racionalismo: Descartes",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 31,
+   "peso": 8.2,
+   "preguntas": 29,
+   "media_por_examen": 1.8,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "descartes",
+    "ideas innatas",
+    "cogito",
+    "metodo"
+   ]
+  },
+  {
+   "tema_es": "Nietzsche",
+   "tema_en": "Nietzsche",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 25,
+   "peso": 6.8,
+   "preguntas": 24,
+   "media_por_examen": 1.5,
+   "ultima": "2025 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "nietzsche",
+    "nihilismo",
+    "voluntad de poder",
+    "muerte de dios"
    ]
   },
   {
    "tema_es": "Filosofia medieval",
    "tema_en": "Filosofia medieval",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
+   "convocatorias_con_tema": 7,
+   "porcentaje": 44,
    "peso": 5.9,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2021 Julio",
+   "preguntas": 21,
+   "media_por_examen": 1.3,
+   "ultima": "2025 Junio (coincidentes)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "existencia de dios"
+    "existencia de dios",
+    "tomas de aquino",
+    "agustin de hipona"
    ]
   },
   {
    "tema_es": "Marx",
    "tema_en": "Marx",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 5.9,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2021 Junio",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "peso": 4.0,
+   "preguntas": 14,
+   "media_por_examen": 0.9,
+   "ultima": "2024 Junio (día 4)",
    "tendencia": "baja",
    "ejemplos_es": [
+    "comunismo",
     "marx",
     "ideologia"
+   ]
+  },
+  {
+   "tema_es": "Filosofia contemporanea",
+   "tema_en": "Filosofia contemporanea",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "peso": 2.3,
+   "preguntas": 8,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "arendt",
+    "habermas",
+    "sartre",
+    "escuela de frankfurt"
+   ]
+  },
+  {
+   "tema_es": "Filosofia antigua: presocraticos y sofistas",
+   "tema_en": "Filosofia antigua: presocraticos y sofistas",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 19,
+   "peso": 0.8,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Julio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "socrates",
+    "relativismo"
    ]
   }
  ],
  "preguntas": [
   {
-   "anio": 2021,
-   "conv": "2021 Julio",
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
    "n": 1,
-   "tema": "Platon"
+   "tema": "Racionalismo: Descartes"
   },
   {
-   "anio": 2021,
-   "conv": "2021 Julio",
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
    "n": 2,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 3,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 4,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 5,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 6,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 7,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 7,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 8,
    "tema": "Empirismo: Hume y Locke"
   },
   {
    "anio": 2021,
    "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Empirismo: Hume y Locke"
   },
   {
    "anio": 2021,
@@ -151,9 +316,135 @@
   },
   {
    "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 16,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 17,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 18,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 19,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 20,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 21,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 22,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 23,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 24,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 25,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
    "conv": "2021 Junio",
    "n": 1,
-   "tema": "Racionalismo: Descartes"
+   "tema": "Empirismo: Hume y Locke"
   },
   {
    "anio": 2021,
@@ -165,37 +456,1429 @@
    "anio": 2021,
    "conv": "2021 Junio",
    "n": 3,
-   "tema": "Aristoteles"
+   "tema": "Empirismo: Hume y Locke"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio",
    "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 5,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 6,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 7,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 8,
    "tema": "Marx"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 9,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 10,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 11,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 12,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 13,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 14,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 15,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 16,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 17,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 18,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 19,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 20,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 21,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 22,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 23,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 24,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 25,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 26,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 27,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 28,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 29,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 13,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 14,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 15,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 16,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 17,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 18,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 19,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 20,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 21,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 22,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 23,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 24,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 25,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 26,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 6,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 7,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 8,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 9,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 10,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 11,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 12,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 13,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 14,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 15,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 16,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 17,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 18,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 19,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 20,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 21,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 22,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 23,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 24,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 25,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 26,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 27,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 28,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 29,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 30,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 31,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 11,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 13,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 14,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 15,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 16,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 17,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 18,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 19,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 20,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 21,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 22,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 23,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 24,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 25,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 1,
+   "tema": "Filosofia antigua: presocraticos y sofistas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 2,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 3,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 5,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 6,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 7,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 8,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 9,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Filosofia antigua: presocraticos y sofistas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 15,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 16,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 17,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 18,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 19,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 20,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 21,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 22,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 1,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 2,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 3,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 5,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 6,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 1,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 2,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 3,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 4,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 5,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 6,
+   "tema": "Aristoteles"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 1,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Julio",
-   "n": 2,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Julio",
-   "n": 3,
    "tema": "Racionalismo: Descartes"
   },
   {
    "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 21,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 22,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 23,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 24,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 25,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 26,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 27,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 28,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 29,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 30,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 31,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 32,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 33,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 34,
+   "tema": "Filosofia antigua: presocraticos y sofistas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 35,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 36,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 37,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 38,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 39,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 40,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 41,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 42,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 43,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 44,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 45,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 46,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 47,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 48,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 49,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 50,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 51,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 52,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 53,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 54,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 1,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 2,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 3,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 4,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 5,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 6,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 7,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 8,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 9,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 10,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 11,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 12,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 13,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 14,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 15,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 16,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 17,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 18,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 19,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 20,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 21,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 22,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 23,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 24,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 25,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 26,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 27,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 28,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 29,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 30,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 31,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
    "conv": "2025 Junio",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Ilustracion y Kant"
   },
   {
    "anio": 2025,
@@ -207,201 +1890,1272 @@
    "anio": 2025,
    "conv": "2025 Junio",
    "n": 3,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 5,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 6,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 7,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 8,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 9,
+   "tema": "Nietzsche"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 10,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 11,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 12,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 13,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 14,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 15,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 16,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 17,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 18,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 19,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 20,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 21,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 22,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 23,
+   "tema": "Filosofia contemporanea"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 24,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 25,
    "tema": "Aristoteles"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Platon"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 2,
-   "tema": "Otros"
+   "tema": "Empirismo: Hume y Locke"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 3,
    "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 5,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 6,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 7,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 8,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 9,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 10,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 11,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 12,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 13,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 14,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 15,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 16,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 17,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 18,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 19,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 20,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 21,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 4,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 5,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 6,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 7,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 8,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 9,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 10,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 11,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 12,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 13,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 14,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 15,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 16,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 17,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 18,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 19,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 20,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 21,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 22,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 23,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 24,
+   "tema": "Ilustracion y Kant"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 25,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 26,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 27,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 28,
+   "tema": "Aristoteles"
   }
  ],
  "subtemas": [
   {
+   "concepto": "politica",
+   "tema": "Aristoteles",
+   "salio": 16,
+   "de": 16,
+   "pct": 100,
+   "preguntas": 48,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
    "concepto": "ideas",
    "tema": "Empirismo: Hume y Locke",
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
-   "preguntas": 2,
+   "salio": 13,
+   "de": 16,
+   "pct": 81,
+   "preguntas": 73,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "termino medio",
+   "tema": "Aristoteles",
+   "salio": 11,
+   "de": 16,
+   "pct": 69,
+   "preguntas": 17,
    "anios": [
     "2021 Julio",
-    "2021 Junio"
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "hume",
+   "tema": "Empirismo: Hume y Locke",
+   "salio": 6,
+   "de": 16,
+   "pct": 38,
+   "preguntas": 17,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "existencia de dios",
+   "tema": "Filosofia medieval",
+   "salio": 6,
+   "de": 16,
+   "pct": 38,
+   "preguntas": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Junio (coincidentes)"
    ]
   },
   {
    "concepto": "descartes",
    "tema": "Racionalismo: Descartes",
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
-   "preguntas": 2,
+   "salio": 5,
+   "de": 16,
+   "pct": 31,
+   "preguntas": 25,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "platon",
+   "tema": "Platon",
+   "salio": 5,
+   "de": 16,
+   "pct": 31,
+   "preguntas": 16,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "rousseau",
+   "tema": "Ilustracion y Kant",
+   "salio": 5,
+   "de": 16,
+   "pct": 31,
+   "preguntas": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2024 Junio (día 3)",
+    "2025 Julio (coincidentes)",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "deber",
+   "tema": "Ilustracion y Kant",
+   "salio": 5,
+   "de": 16,
+   "pct": 31,
+   "preguntas": 10,
+   "anios": [
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "kant",
+   "tema": "Ilustracion y Kant",
+   "salio": 5,
+   "de": 16,
+   "pct": 31,
+   "preguntas": 9,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "contrato social",
+   "tema": "Ilustracion y Kant",
+   "salio": 5,
+   "de": 16,
+   "pct": 31,
+   "preguntas": 7,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2024 Junio (día 3)",
+    "2025 Julio (coincidentes)",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "nietzsche",
+   "tema": "Nietzsche",
+   "salio": 4,
+   "de": 16,
+   "pct": 25,
+   "preguntas": 16,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "alma",
+   "tema": "Platon",
+   "salio": 4,
+   "de": 16,
+   "pct": 25,
+   "preguntas": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "tomas de aquino",
+   "tema": "Filosofia medieval",
+   "salio": 4,
+   "de": 16,
+   "pct": 25,
+   "preguntas": 9,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "virtud",
+   "tema": "Aristoteles",
+   "salio": 4,
+   "de": 16,
+   "pct": 25,
+   "preguntas": 7,
    "anios": [
     "2021 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "sustancia",
+   "tema": "Aristoteles",
+   "salio": 3,
+   "de": 16,
+   "pct": 19,
+   "preguntas": 10,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "marx",
+   "tema": "Marx",
+   "salio": 3,
+   "de": 16,
+   "pct": 19,
+   "preguntas": 9,
+   "anios": [
+    "2021 Junio",
+    "2022 Junio",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "habito",
+   "tema": "Empirismo: Hume y Locke",
+   "salio": 3,
+   "de": 16,
+   "pct": 19,
+   "preguntas": 6,
+   "anios": [
+    "2022 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ideologia",
+   "tema": "Marx",
+   "salio": 3,
+   "de": 16,
+   "pct": 19,
+   "preguntas": 4,
+   "anios": [
+    "2021 Junio",
+    "2022 Junio",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "impresiones",
+   "tema": "Empirismo: Hume y Locke",
+   "salio": 3,
+   "de": 16,
+   "pct": 19,
+   "preguntas": 3,
+   "anios": [
+    "2022 Junio",
+    "2025 Julio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "felicidad",
+   "tema": "Aristoteles",
+   "salio": 3,
+   "de": 16,
+   "pct": 19,
+   "preguntas": 3,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "nihilismo",
+   "tema": "Nietzsche",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 6,
+   "anios": [
+    "2020 Julio (ordinaria)",
     "2025 Julio"
    ]
   },
   {
-   "concepto": "politica",
-   "tema": "Aristoteles",
+   "concepto": "republica",
+   "tema": "Platon",
    "salio": 2,
-   "de": 5,
-   "pct": 40,
-   "preguntas": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 5,
+   "anios": [
+    "2021 Julio",
+    "2025 Julio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "autonomia",
+   "tema": "Ilustracion y Kant",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 5,
+   "anios": [
+    "2022 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "causalidad",
+   "tema": "Empirismo: Hume y Locke",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 5,
+   "anios": [
+    "2022 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "locke",
+   "tema": "Empirismo: Hume y Locke",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 5,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "ideas innatas",
+   "tema": "Racionalismo: Descartes",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 4,
    "anios": [
     "2021 Junio",
+    "2025 Julio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "aristoteles",
+   "tema": "Aristoteles",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 4,
+   "anios": [
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "voluntad de poder",
+   "tema": "Nietzsche",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 4,
+   "anios": [
+    "2025 Julio",
     "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "habermas",
+   "tema": "Filosofia contemporanea",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2025 Julio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "critica de la razon pura",
+   "tema": "Ilustracion y Kant",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 2,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "socrates",
+   "tema": "Filosofia antigua: presocraticos y sofistas",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 2,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "relativismo",
+   "tema": "Filosofia antigua: presocraticos y sofistas",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "empirismo",
+   "tema": "Empirismo: Hume y Locke",
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
    ]
   }
  ],
  "repetidas": [
   {
-   "tema": "Otros",
-   "texto": "Mediante un pequeño texto justificativo ponga en diálogo con algún otro autor, autora o corriente filosófica perteneciente a la misma o diferente época la cuestión discutida en el texto. 2: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época antigua o medieval. B. Exponga el problema de Dios en un autor, autora o corriente filosófica de la época antigua o medieval. 3: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema del ser humano en un autor, autora o corriente filosófica de la época moderna. B. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época moderna. 4: Responda solamente a una de las dos preguntas que se le plantean a continua",
+   "tema": "Aristoteles",
+   "texto": "Exponga el problema de la sociedad y/o política en un autor, autora o corriente filosófica de la época moderna",
    "opciones": {},
    "correcta": null,
-   "salio": 3,
-   "de": 5,
-   "pct": 60,
+   "salio": 15,
+   "de": 16,
+   "pct": 94,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
+    "2025 Julio (coincidentes)",
     "2025 Junio",
-    "2025 Junio (coincidentes)"
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Identifique y explique la tesis principal defendida en el texto propuesto.",
+   "tema": "Aristoteles",
+   "texto": "A saber, que el estudiante con el texto de su ejercicio haya demostrado conocer qué se pide que se presuponga y que se exprese (sabiendo que en filosofía hay que encontrar un término medio entre lo dicho y lo presupuesto",
    "opciones": {},
    "correcta": null,
-   "salio": 3,
-   "de": 5,
-   "pct": 60,
+   "salio": 11,
+   "de": 16,
+   "pct": 69,
    "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
     "2025 Julio",
+    "2025 Julio (coincidentes)",
     "2025 Junio",
-    "2025 Junio (coincidentes)"
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Aristoteles",
+   "texto": "En esta pregunta el corrector valorará la destreza del estudiante para explicar bien el problema de Dios o el problema de la sociedad y/o política en un autor, autora o corriente filosófica que pertenezca a la época moderna",
+   "opciones": {},
+   "correcta": null,
+   "salio": 9,
+   "de": 16,
+   "pct": 56,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio",
+    "2026 Junio"
    ]
   },
   {
    "tema": "Empirismo: Hume y Locke",
-   "texto": "Exponga el problema del ser humano en un autor o corriente filosófica de la época medieval. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del ser humano en un autor o una corriente filosófica de la época medieval. ASPECTOS LINGÜÍSTICOS Desde el punto de vista lingüístico, el corrector tendrá en cuenta las capacidades demostradas por el alumno en su escritura, atendiendo a tres aspectos: la cohesión, la coherencia y la adecuación del texto. A saber: a) La cohesión, entendida como la capacidad de mantener la conexión entre una proposición y la siguiente. b) La coherencia, entendida en tres niveles b.1) coherencia general y comprensibilidad del texto: que el corrector como lector del escrito perciba que el alumno sabe qué está diciendo con el texto y demuestre una comprensión de las ideas que maneja. b.2) coherencia secuencial de las pa",
+   "texto": "A- viendo si hay una progresión que siga el esquema “introducción-desarrollo-conclusión”, B- comprobando si el alumno distingue bien las ideas principales de las secundarias y de los ejemplos, C- evaluando si el escrito se atiene a una argumentación caracterizada por la progresión temática). b.3) coherencia local de cada parte del texto: que el corrector compruebe la ausencia de contradicciones, y el buen manejo de los supuestos implícitos por parte del alumno",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 6,
+   "de": 16,
+   "pct": 38,
    "anios": [
     "2021 Julio",
-    "2021 Junio"
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Empirismo: Hume y Locke",
+   "texto": "La coherencia, entendida en tres niveles: b.1) coherencia general y comprensibilidad detexto: que el corrector como lector del escrito perciba que el alumno sabe qué está diciendo con el texto y demuestre una comprensión de las ideas que maneja. b.2) coherencia secuencial de las partes del texto: que el corrector discrimine si el alumno es capaz de mantener un hilo conductor en su escritura (eso puede distinguirse atendiendo a tres aspectos:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 16,
+   "pct": 38,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio"
    ]
   },
   {
    "tema": "Filosofia medieval",
-   "texto": "Exponga el problema de la ética y/o moral en un autor o corriente filosófica de la época contemporánea. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema de la ética y/o moral en un autor o una corriente filosófica que pertenezca a la época contemporánea. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2. TEXTO B «Toda demostración […] nos encontramos» 1. Exponga las ideas fundamentales del texto propuesto y la relación que existe entre ellas. Una primera idea del texto es que la existencia de Dios no es evidente para nosotros [“no se nos presenta como evidente”]. Esto plantea, entonces, la necesidad de demostrar que Dios existe, lo que estaría de más si su existencia fuera evidente de suyo para el ser humano. Ahora bien, la necesidad de demostrar que Dios existe p",
+   "texto": "Le llamamos Dios.» (TOMÁS DE AQUINO, Suma Teológica) En este texto, Santo Tomás reflexiona sobre la existencia de Dios",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 4,
+   "de": 16,
+   "pct": 25,
    "anios": [
     "2021 Julio",
-    "2021 Junio"
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Junio (día 3)"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Exponga el problema del conocimiento y/o realidad en un autor o corriente filosófica de la época moderna. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del conocimiento y/o realidad en un autor o una corriente filosófica de la época moderna. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2.",
+   "tema": "Filosofia medieval",
+   "texto": "En este texto, Tomás de Aquino reflexiona sobre la existencia de Dios",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "de": 16,
+   "pct": 12,
    "anios": [
     "2021 Julio",
-    "2021 Junio"
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Empirismo: Hume y Locke",
+   "texto": "Hume, Investigación sobre el entendimiento humano, Sección VII, parte",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "anios": [
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Nietzsche",
+   "texto": "NIETZSCHE, La Gaya Ciencia, V, § 343",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2025 Julio"
    ]
   }
  ],
  "simulacro": [
   {
-   "tema": "Otros",
-   "texto": "Mediante un pequeño texto justificativo ponga en diálogo con algún otro autor, autora o corriente filosófica perteneciente a la misma o diferente época la cuestión discutida en el texto. 2: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época antigua o medieval. B. Exponga el problema de Dios en un autor, autora o corriente filosófica de la época antigua o medieval. 3: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema del ser humano en un autor, autora o corriente filosófica de la época moderna. B. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época moderna. 4: Responda solamente a una de las dos preguntas que se le plantean a continua",
+   "tema": "Aristoteles",
+   "texto": "Exponga el problema de la sociedad y/o política en un autor, autora o corriente filosófica de la época moderna",
    "opciones": {},
    "correcta": null,
-   "salio": 3,
-   "de": 5,
-   "pct": 60,
+   "salio": 15,
+   "de": 16,
+   "pct": 94,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
+    "2025 Julio (coincidentes)",
     "2025 Junio",
-    "2025 Junio (coincidentes)"
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Identifique y explique la tesis principal defendida en el texto propuesto.",
+   "tema": "Aristoteles",
+   "texto": "A saber, que el estudiante con el texto de su ejercicio haya demostrado conocer qué se pide que se presuponga y que se exprese (sabiendo que en filosofía hay que encontrar un término medio entre lo dicho y lo presupuesto",
    "opciones": {},
    "correcta": null,
-   "salio": 3,
-   "de": 5,
-   "pct": 60,
+   "salio": 11,
+   "de": 16,
+   "pct": 69,
    "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
     "2025 Julio",
+    "2025 Julio (coincidentes)",
     "2025 Junio",
-    "2025 Junio (coincidentes)"
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Aristoteles",
+   "texto": "En esta pregunta el corrector valorará la destreza del estudiante para explicar bien el problema de Dios o el problema de la sociedad y/o política en un autor, autora o corriente filosófica que pertenezca a la época moderna",
+   "opciones": {},
+   "correcta": null,
+   "salio": 9,
+   "de": 16,
+   "pct": 56,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio",
+    "2026 Junio"
    ]
   },
   {
    "tema": "Empirismo: Hume y Locke",
-   "texto": "Exponga el problema del ser humano en un autor o corriente filosófica de la época medieval. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del ser humano en un autor o una corriente filosófica de la época medieval. ASPECTOS LINGÜÍSTICOS Desde el punto de vista lingüístico, el corrector tendrá en cuenta las capacidades demostradas por el alumno en su escritura, atendiendo a tres aspectos: la cohesión, la coherencia y la adecuación del texto. A saber: a) La cohesión, entendida como la capacidad de mantener la conexión entre una proposición y la siguiente. b) La coherencia, entendida en tres niveles b.1) coherencia general y comprensibilidad del texto: que el corrector como lector del escrito perciba que el alumno sabe qué está diciendo con el texto y demuestre una comprensión de las ideas que maneja. b.2) coherencia secuencial de las pa",
+   "texto": "A- viendo si hay una progresión que siga el esquema “introducción-desarrollo-conclusión”, B- comprobando si el alumno distingue bien las ideas principales de las secundarias y de los ejemplos, C- evaluando si el escrito se atiene a una argumentación caracterizada por la progresión temática). b.3) coherencia local de cada parte del texto: que el corrector compruebe la ausencia de contradicciones, y el buen manejo de los supuestos implícitos por parte del alumno",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 6,
+   "de": 16,
+   "pct": 38,
    "anios": [
     "2021 Julio",
-    "2021 Junio"
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Empirismo: Hume y Locke",
+   "texto": "La coherencia, entendida en tres niveles: b.1) coherencia general y comprensibilidad detexto: que el corrector como lector del escrito perciba que el alumno sabe qué está diciendo con el texto y demuestre una comprensión de las ideas que maneja. b.2) coherencia secuencial de las partes del texto: que el corrector discrimine si el alumno es capaz de mantener un hilo conductor en su escritura (eso puede distinguirse atendiendo a tres aspectos:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 16,
+   "pct": 38,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio"
    ]
   },
   {
    "tema": "Filosofia medieval",
-   "texto": "Exponga el problema de la ética y/o moral en un autor o corriente filosófica de la época contemporánea. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema de la ética y/o moral en un autor o una corriente filosófica que pertenezca a la época contemporánea. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2. TEXTO B «Toda demostración […] nos encontramos» 1. Exponga las ideas fundamentales del texto propuesto y la relación que existe entre ellas. Una primera idea del texto es que la existencia de Dios no es evidente para nosotros [“no se nos presenta como evidente”]. Esto plantea, entonces, la necesidad de demostrar que Dios existe, lo que estaría de más si su existencia fuera evidente de suyo para el ser humano. Ahora bien, la necesidad de demostrar que Dios existe p",
+   "texto": "Le llamamos Dios.» (TOMÁS DE AQUINO, Suma Teológica) En este texto, Santo Tomás reflexiona sobre la existencia de Dios",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 4,
+   "de": 16,
+   "pct": 25,
    "anios": [
     "2021 Julio",
-    "2021 Junio"
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Junio (día 3)"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Exponga el problema del conocimiento y/o realidad en un autor o corriente filosófica de la época moderna. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del conocimiento y/o realidad en un autor o una corriente filosófica de la época moderna. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2.",
+   "tema": "Filosofia medieval",
+   "texto": "En este texto, Tomás de Aquino reflexiona sobre la existencia de Dios",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "de": 16,
+   "pct": 12,
    "anios": [
     "2021 Julio",
-    "2021 Junio"
+    "2023 Julio"
    ]
+  },
+  {
+   "tema": "Empirismo: Hume y Locke",
+   "texto": "Hume, Investigación sobre el entendimiento humano, Sección VII, parte",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "anios": [
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Nietzsche",
+   "texto": "NIETZSCHE, La Gaya Ciencia, V, § 343",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 16,
+   "pct": 12,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Empirismo: Hume y Locke",
+   "texto": "Exponga las ideas fundamentales del texto propuesto y la relación que existe entre ellas",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 13,
+   "de": 16,
+   "pct": 81,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "ideas"
+  },
+  {
+   "tema": "Filosofia medieval",
+   "texto": "El texto trata de la existencia de Dios",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 16,
+   "pct": 38,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "existencia de dios"
+  },
+  {
+   "tema": "Ilustracion y Kant",
+   "texto": "En este texto, Kant reflexiona sobre el problema del conocimiento",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 5,
+   "de": 16,
+   "pct": 31,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "kant"
   }
  ],
  "oficiales": [
@@ -502,20 +3256,19 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 17,
- "datos": {
-  "negativas_pct": 12,
-  "reparto_correctas": {},
-  "media_preguntas": 3,
-  "cobertura_conceptos_60": 0
- },
+ "n_preguntas": 353,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Otros, Empirismo: Hume y Locke, Aristoteles, Racionalismo: Descartes, Platon) suman el 88 % de todas las preguntas: empieza por ellos.",
-  "Hemos encontrado 5 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Otros está subiendo en los últimos años (1.2 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Empirismo: Hume y Locke, Aristoteles, Ilustracion y Kant, Platon, Racionalismo: Descartes) suman el 80 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 39 % de las preguntas.",
+  "Hemos encontrado 9 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Aristoteles está subiendo en los últimos años (5.3 preguntas de media por examen).",
+  "Platon está subiendo en los últimos años (1.9 preguntas de media por examen).",
+  "Racionalismo: Descartes está subiendo en los últimos años (1.8 preguntas de media por examen).",
+  "Nietzsche está subiendo en los últimos años (1.5 preguntas de media por examen)."
  ],
  "trampas_es": [
-  "El 12 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+  "Reparto real de respuestas correctas: A → 75 %, B → 25 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -524,32 +3277,36 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-8",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+   "dias": "Días 1-7",
+   "tarea": "Empirismo: Hume y Locke: conceptos que más salen (ideas, hume, habito) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 9-12",
-   "tarea": "Empirismo: Hume y Locke: conceptos que más salen (ideas, locke, empirismo) y sus preguntas repetidas."
+   "dias": "Días 8-13",
+   "tarea": "Aristoteles: conceptos que más salen (politica, termino medio, sustancia) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 13-16",
-   "tarea": "Aristoteles: conceptos que más salen (politica, felicidad) y sus preguntas repetidas."
+   "dias": "Días 14-16",
+   "tarea": "Ilustracion y Kant: conceptos que más salen (rousseau, deber, kant) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 17-19",
-   "tarea": "Racionalismo: Descartes: conceptos que más salen (descartes, res extensa, res cogitans) y sus preguntas repetidas."
+   "dias": "Días 17-18",
+   "tarea": "Platon: conceptos que más salen (platon, alma, republica) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 20",
-   "tarea": "Platon: conceptos que más salen (republica) y sus preguntas repetidas."
+   "dias": "Días 19-20",
+   "tarea": "Racionalismo: Descartes: conceptos que más salen (descartes, ideas innatas, cogito) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 21",
-   "tarea": "Filosofia medieval: conceptos que más salen (existencia de dios) y sus preguntas repetidas."
+   "dias": "Días 21-22",
+   "tarea": "Nietzsche: conceptos que más salen (nietzsche, nihilismo, voluntad de poder) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 22",
-   "tarea": "Marx: conceptos que más salen (marx, ideologia) y sus preguntas repetidas."
+   "dias": "Día 23",
+   "tarea": "Filosofia medieval: conceptos que más salen (existencia de dios, tomas de aquino, agustin de hipona) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Marx: conceptos que más salen (comunismo, marx, ideologia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -561,6 +3318,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 2,
+ "previsibilidad": 3,
  "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
 }

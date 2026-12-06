@@ -13,9 +13,21 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Julio (ordinaria, día 6)",
+  "2020 Julio (ordinaria, día 7)",
+  "2020 Septiembre (extraordinaria)",
   "2021 Julio",
   "2021 Junio (día 7)",
   "2021 Junio (día 8)",
+  "2022 Julio",
+  "2022 Junio (día 6)",
+  "2022 Junio (día 7)",
+  "2023 Julio",
+  "2023 Junio (día 5)",
+  "2023 Junio (día 6)",
+  "2024 Julio",
+  "2024 Junio (día 3)",
+  "2024 Junio (día 4)",
   "2025 Julio",
   "2025 Julio (coincidentes)",
   "2025 Junio (12:00)",
@@ -24,292 +36,2278 @@
   "2026 Junio (12:00)",
   "2026 Junio (9:30)"
  ],
- "estructura_es": "Unas 3 preguntas por examen (media de 10 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 22 convocatorias oficiales analizadas; de media se tocan 15 puntos del temario en cada examen.",
  "temas": [
   {
    "tema_es": "Comprension y comentario de texto",
    "tema_en": "Comprension y comentario de texto",
-   "convocatorias_con_tema": 10,
+   "convocatorias_con_tema": 22,
    "porcentaje": 100,
-   "peso": 43.3,
-   "preguntas": 13,
-   "media_por_examen": 1.3,
+   "peso": 22.9,
+   "preguntas": 74,
+   "media_por_examen": 3.4,
    "ultima": "2026 Junio (9:30)",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "tema del texto",
-    "resumen"
-   ]
-  },
-  {
-   "tema_es": "Morfologia y formacion de palabras",
-   "tema_en": "Morfologia y formacion de palabras",
-   "convocatorias_con_tema": 6,
-   "porcentaje": 60,
-   "peso": 20.0,
-   "preguntas": 6,
-   "media_por_examen": 0.6,
-   "ultima": "2026 Junio (12:00)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "categoria gramatical"
-   ]
-  },
-  {
-   "tema_es": "Literatura: poesia del siglo XX",
-   "tema_en": "Literatura: poesia del siglo XX",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 40,
-   "peso": 13.3,
-   "preguntas": 4,
-   "media_por_examen": 0.4,
-   "ultima": "2026 Junio (9:30)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "generacion del 27",
-    "vanguardias",
-    "poesia",
-    "juan ramon jimenez"
-   ]
-  },
-  {
-   "tema_es": "Tipologia textual y generos",
-   "tema_en": "Tipologia textual y generos",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 30,
-   "peso": 10.0,
-   "preguntas": 3,
-   "media_por_examen": 0.3,
-   "ultima": "2021 Junio (día 8)",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "texto argumentativo"
-   ]
-  },
-  {
-   "tema_es": "Literatura: novela del siglo XX",
-   "tema_en": "Literatura: novela del siglo XX",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 30,
-   "peso": 10.0,
-   "preguntas": 3,
-   "media_por_examen": 0.3,
-   "ultima": "2025 Junio (coincidentes)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "novela",
-    "generacion del 98"
+    "argumentacion",
+    "argumentos",
+    "resumen",
+    "tesis"
+   ]
+  },
+  {
+   "tema_es": "Lexico y semantica",
+   "tema_en": "Lexico y semantica",
+   "convocatorias_con_tema": 22,
+   "porcentaje": 100,
+   "peso": 14.9,
+   "preguntas": 48,
+   "media_por_examen": 2.2,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "significado",
+    "polisemia",
+    "sinonimia",
+    "prestamo"
    ]
   },
   {
    "tema_es": "Sintaxis de la oracion simple",
    "tema_en": "Sintaxis de la oracion simple",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 10,
-   "peso": 3.3,
-   "preguntas": 1,
-   "media_por_examen": 0.1,
+   "convocatorias_con_tema": 15,
+   "porcentaje": 68,
+   "peso": 13.9,
+   "preguntas": 45,
+   "media_por_examen": 2.0,
    "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "sujeto",
+    "predicado",
+    "complemento de regimen",
+    "complemento directo"
+   ]
+  },
+  {
+   "tema_es": "Literatura: novela del siglo XX",
+   "tema_en": "Literatura: novela del siglo XX",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 59,
+   "peso": 10.5,
+   "preguntas": 34,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "novela",
+    "nada",
+    "generacion del 98",
+    "delibes"
+   ]
+  },
+  {
+   "tema_es": "Coherencia, cohesion y adecuacion",
+   "tema_en": "Coherencia, cohesion y adecuacion",
+   "convocatorias_con_tema": 22,
+   "porcentaje": 100,
+   "peso": 9.0,
+   "preguntas": 29,
+   "media_por_examen": 1.3,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "coherencia",
+    "cohesion"
+   ]
+  },
+  {
+   "tema_es": "Literatura: poesia del siglo XX",
+   "tema_en": "Literatura: poesia del siglo XX",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 59,
+   "peso": 7.4,
+   "preguntas": 24,
+   "media_por_examen": 1.1,
+   "ultima": "2026 Junio (12:00)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "poesia",
+    "juan ramon jimenez",
+    "modernismo",
+    "vanguardias"
+   ]
+  },
+  {
+   "tema_es": "Morfologia y formacion de palabras",
+   "tema_en": "Morfologia y formacion de palabras",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 55,
+   "peso": 7.1,
+   "preguntas": 23,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Junio (12:00)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "complemento de regimen"
+    "prefijo",
+    "sufijo",
+    "derivacion",
+    "morfema"
+   ]
+  },
+  {
+   "tema_es": "Oracion compuesta y subordinacion",
+   "tema_en": "Oracion compuesta y subordinacion",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 64,
+   "peso": 5.6,
+   "preguntas": 18,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "subordinada sustantiva",
+    "subordinada adjetiva",
+    "final",
+    "condicional"
+   ]
+  },
+  {
+   "tema_es": "Tipologia textual y generos",
+   "tema_en": "Tipologia textual y generos",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 32,
+   "peso": 3.1,
+   "preguntas": 10,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "texto expositivo",
+    "articulo de opinion",
+    "ensayo",
+    "texto humanistico"
+   ]
+  },
+  {
+   "tema_es": "Literatura: teatro del siglo XX",
+   "tema_en": "Literatura: teatro del siglo XX",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 32,
+   "peso": 2.8,
+   "preguntas": 9,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "teatro"
+   ]
+  },
+  {
+   "tema_es": "Valores de se y que",
+   "tema_en": "Valores de se y que",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 14,
+   "peso": 1.2,
+   "preguntas": 4,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "pronombre relativo",
+    "impersonal"
+   ]
+  },
+  {
+   "tema_es": "Literatura hispanoamericana y actual",
+   "tema_en": "Literatura hispanoamericana y actual",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 9,
+   "peso": 1.2,
+   "preguntas": 4,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "literatura hispanoamericana",
+    "boom"
+   ]
+  },
+  {
+   "tema_es": "Variedades del espanol",
+   "tema_en": "Variedades del espanol",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 5,
+   "peso": 0.3,
+   "preguntas": 1,
+   "media_por_examen": 0.0,
+   "ultima": "2026 Junio (12:00)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "voseo"
    ]
   }
  ],
  "preguntas": [
   {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 2,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 1,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 3,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 6,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 9,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 10,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 11,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 12,
+   "tema": "Lexico y semantica"
+  },
+  {
    "anio": 2021,
    "conv": "2021 Julio",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Oracion compuesta y subordinacion"
   },
   {
    "anio": 2021,
    "conv": "2021 Julio",
    "n": 2,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
    "tema": "Comprension y comentario de texto"
   },
   {
    "anio": 2021,
    "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 2,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
    "n": 3,
    "tema": "Tipologia textual y generos"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio (día 7)",
-   "n": 1,
+   "n": 4,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 5,
    "tema": "Comprension y comentario de texto"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio (día 7)",
-   "n": 2,
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 7,
    "tema": "Comprension y comentario de texto"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio (día 7)",
-   "n": 3,
-   "tema": "Tipologia textual y generos"
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 9,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 10,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 11,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 12,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 13,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 14,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 15,
+   "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio (día 8)",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio (día 8)",
    "n": 2,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Oracion compuesta y subordinacion"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio (día 8)",
    "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 8,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 9,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 10,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 11,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 12,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 2,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 8,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 9,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 10,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 11,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 12,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 13,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 14,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 15,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 16,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 2,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 4,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 9,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 10,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 11,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 12,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 13,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 14,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 15,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 11,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 1,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 3,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 6,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 1,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 2,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 1,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 2,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 8,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 1,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 2,
    "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 4,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 5,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 6,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 9,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 10,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 11,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 12,
+   "tema": "Lexico y semantica"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 2,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
    "tema": "Morfologia y formacion de palabras"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 3,
+   "n": 16,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 1,
    "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio (coincidentes)",
-   "n": 1,
-   "tema": "Comprension y comentario de texto"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Julio (coincidentes)",
    "n": 2,
-   "tema": "Morfologia y formacion de palabras"
+   "tema": "Lexico y semantica"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio (coincidentes)",
    "n": 3,
-   "tema": "Literatura: novela del siglo XX"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Junio (12:00)",
-   "n": 1,
    "tema": "Comprension y comentario de texto"
   },
   {
    "anio": 2025,
-   "conv": "2025 Junio (12:00)",
-   "n": 2,
-   "tema": "Morfologia y formacion de palabras"
+   "conv": "2025 Julio (coincidentes)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
   },
   {
    "anio": 2025,
-   "conv": "2025 Junio (12:00)",
-   "n": 3,
-   "tema": "Literatura: novela del siglo XX"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Junio (9:30)",
-   "n": 1,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 5,
    "tema": "Comprension y comentario de texto"
   },
   {
    "anio": 2025,
-   "conv": "2025 Junio (9:30)",
-   "n": 2,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 8,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 9,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 10,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 11,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 12,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 13,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 14,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 15,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 16,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 17,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 18,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 19,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 20,
    "tema": "Morfologia y formacion de palabras"
   },
   {
    "anio": 2025,
-   "conv": "2025 Junio (9:30)",
-   "n": 3,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 21,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 22,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 23,
    "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 24,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 2,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 8,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 9,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 10,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 11,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 12,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 13,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 14,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 15,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 16,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 17,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 18,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 19,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 20,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 1,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 2,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 3,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 4,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 5,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 7,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 9,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 10,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 11,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 12,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 13,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 14,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 15,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 16,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 17,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 18,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 19,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 20,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 21,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 22,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 23,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 24,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 25,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 26,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 2,
-   "tema": "Morfologia y formacion de palabras"
+   "tema": "Lexico y semantica"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 8,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 9,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 10,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 11,
+   "tema": "Valores de se y que"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 12,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 13,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 14,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 15,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 16,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 17,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 18,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 19,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 20,
    "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (12:00)",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (12:00)",
    "n": 2,
-   "tema": "Morfologia y formacion de palabras"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (12:00)",
    "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 4,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 5,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 6,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 7,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 8,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 9,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 10,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 11,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 12,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 13,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 14,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 15,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 16,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 17,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 18,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 19,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 20,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 21,
+   "tema": "Variedades del espanol"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 22,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 23,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 24,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 25,
    "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
    "n": 1,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Literatura: novela del siglo XX"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
    "n": 2,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 3,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 4,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 5,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 7,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 9,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 10,
    "tema": "Sintaxis de la oracion simple"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
-   "n": 3,
-   "tema": "Literatura: poesia del siglo XX"
+   "n": 11,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 12,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 13,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 14,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 15,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 16,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 17,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 18,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 19,
+   "tema": "Literatura hispanoamericana y actual"
   }
  ],
  "subtemas": [
   {
-   "concepto": "tema del texto",
-   "tema": "Comprension y comentario de texto",
-   "salio": 10,
-   "de": 10,
+   "concepto": "significado",
+   "tema": "Lexico y semantica",
+   "salio": 22,
+   "de": 22,
    "pct": 100,
-   "preguntas": 10,
+   "preguntas": 47,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio (día 7)",
     "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "coherencia",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
+   "preguntas": 29,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "argumentacion",
+   "tema": "Comprension y comentario de texto",
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
+   "preguntas": 28,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "argumentos",
+   "tema": "Comprension y comentario de texto",
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
+   "preguntas": 23,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
     "2025 Julio (coincidentes)",
     "2025 Junio (12:00)",
@@ -322,14 +2320,26 @@
   {
    "concepto": "resumen",
    "tema": "Comprension y comentario de texto",
-   "salio": 10,
-   "de": 10,
+   "salio": 22,
+   "de": 22,
    "pct": 100,
-   "preguntas": 10,
+   "preguntas": 22,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio (día 7)",
     "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
     "2025 Julio (coincidentes)",
     "2025 Junio (12:00)",
@@ -340,65 +2350,585 @@
    ]
   },
   {
-   "concepto": "categoria gramatical",
-   "tema": "Morfologia y formacion de palabras",
-   "salio": 6,
-   "de": 10,
-   "pct": 60,
-   "preguntas": 6,
+   "concepto": "polisemia",
+   "tema": "Lexico y semantica",
+   "salio": 20,
+   "de": 22,
+   "pct": 91,
+   "preguntas": 22,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "antonimia",
+   "tema": "Lexico y semantica",
+   "salio": 20,
+   "de": 22,
+   "pct": 91,
+   "preguntas": 20,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "homonimia",
+   "tema": "Lexico y semantica",
+   "salio": 20,
+   "de": 22,
+   "pct": 91,
+   "preguntas": 20,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "sinonimia",
+   "tema": "Lexico y semantica",
+   "salio": 20,
+   "de": 22,
+   "pct": 91,
+   "preguntas": 20,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "sujeto",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 14,
+   "de": 22,
+   "pct": 64,
+   "preguntas": 27,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "predicado",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 14,
+   "de": 22,
+   "pct": 64,
+   "preguntas": 26,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "novela",
+   "tema": "Literatura: novela del siglo XX",
+   "salio": 10,
+   "de": 22,
+   "pct": 45,
+   "preguntas": 17,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "nada",
+   "tema": "Literatura: novela del siglo XX",
+   "salio": 9,
+   "de": 22,
+   "pct": 41,
+   "preguntas": 15,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2024 Julio",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "complemento de regimen",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 8,
+   "de": 22,
+   "pct": 36,
+   "preguntas": 12,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "poesia",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 8,
+   "de": 22,
+   "pct": 36,
+   "preguntas": 10,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "atributo",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 7,
+   "de": 22,
+   "pct": 32,
+   "preguntas": 9,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "teatro",
+   "tema": "Literatura: teatro del siglo XX",
+   "salio": 7,
+   "de": 22,
+   "pct": 32,
+   "preguntas": 9,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Junio (día 6)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "cohesion",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 7,
+   "de": 22,
+   "pct": 32,
+   "preguntas": 7,
    "anios": [
     "2025 Julio",
     "2025 Julio (coincidentes)",
     "2025 Junio (12:00)",
     "2025 Junio (9:30)",
     "2025 Junio (coincidentes)",
-    "2026 Junio (12:00)"
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
    ]
   },
   {
-   "concepto": "texto argumentativo",
-   "tema": "Tipologia textual y generos",
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
-   "preguntas": 3,
+   "concepto": "complemento directo",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 6,
+   "de": 22,
+   "pct": 27,
+   "preguntas": 11,
    "anios": [
-    "2021 Julio",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)"
-   ]
-  },
-  {
-   "concepto": "novela",
-   "tema": "Literatura: novela del siglo XX",
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
-   "preguntas": 3,
-   "anios": [
+    "2021 Junio (día 8)",
+    "2023 Julio",
+    "2025 Julio",
     "2025 Julio (coincidentes)",
     "2025 Junio (12:00)",
     "2025 Junio (coincidentes)"
    ]
   },
   {
-   "concepto": "juan ramon jimenez",
-   "tema": "Literatura: poesia del siglo XX",
-   "salio": 2,
-   "de": 10,
-   "pct": 20,
-   "preguntas": 2,
+   "concepto": "prefijo",
+   "tema": "Morfologia y formacion de palabras",
+   "salio": 6,
+   "de": 22,
+   "pct": 27,
+   "preguntas": 10,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "sufijo",
+   "tema": "Morfologia y formacion de palabras",
+   "salio": 6,
+   "de": 22,
+   "pct": 27,
+   "preguntas": 8,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "complemento circunstancial",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 6,
+   "de": 22,
+   "pct": 27,
+   "preguntas": 7,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "derivacion",
+   "tema": "Morfologia y formacion de palabras",
+   "salio": 6,
+   "de": 22,
+   "pct": 27,
+   "preguntas": 6,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "subordinada sustantiva",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "preguntas": 7,
+   "anios": [
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (9:30)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "morfema",
+   "tema": "Morfologia y formacion de palabras",
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "preguntas": 6,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2022 Junio (día 7)",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "final",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "preguntas": 5,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2023 Junio (día 6)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "subordinada adjetiva",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "preguntas": 5,
+   "anios": [
+    "2023 Julio",
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "texto expositivo",
+   "tema": "Tipologia textual y generos",
+   "salio": 4,
+   "de": 22,
+   "pct": 18,
+   "preguntas": 4,
    "anios": [
     "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (9:30)",
     "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "juan ramon jimenez",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "preguntas": 5,
+   "anios": [
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "composicion",
+   "tema": "Morfologia y formacion de palabras",
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2022 Julio",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "modernismo",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "ensayo",
+   "tema": "Tipologia textual y generos",
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "articulo de opinion",
+   "tema": "Tipologia textual y generos",
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "pronombre relativo",
+   "tema": "Valores de se y que",
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "lexema",
+   "tema": "Morfologia y formacion de palabras",
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "preguntas": 4,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)"
+   ]
+  },
+  {
+   "concepto": "literatura hispanoamericana",
+   "tema": "Literatura hispanoamericana y actual",
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "preguntas": 4,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "boom",
+   "tema": "Literatura hispanoamericana y actual",
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "preguntas": 4,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "vanguardias",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio"
    ]
   },
   {
    "concepto": "generacion del 27",
    "tema": "Literatura: poesia del siglo XX",
    "salio": 2,
-   "de": 10,
-   "pct": 20,
+   "de": 22,
+   "pct": 9,
    "preguntas": 2,
    "anios": [
     "2025 Julio",
@@ -409,8 +2939,8 @@
    "concepto": "generacion del 98",
    "tema": "Literatura: novela del siglo XX",
    "salio": 2,
-   "de": 10,
-   "pct": 20,
+   "de": 22,
+   "pct": 9,
    "preguntas": 2,
    "anios": [
     "2025 Junio (12:00)",
@@ -418,26 +2948,14 @@
    ]
   },
   {
-   "concepto": "vanguardias",
-   "tema": "Literatura: poesia del siglo XX",
+   "concepto": "oracion simple",
+   "tema": "Sintaxis de la oracion simple",
    "salio": 2,
-   "de": 10,
-   "pct": 20,
+   "de": 22,
+   "pct": 9,
    "preguntas": 2,
    "anios": [
-    "2025 Junio (9:30)",
-    "2026 Junio (9:30)"
-   ]
-  },
-  {
-   "concepto": "poesia",
-   "tema": "Literatura: poesia del siglo XX",
-   "salio": 2,
-   "de": 10,
-   "pct": 20,
-   "preguntas": 2,
-   "anios": [
-    "2025 Junio (9:30)",
+    "2026 Junio (12:00)",
     "2026 Junio (9:30)"
    ]
   }
@@ -445,13 +2963,28 @@
  "repetidas": [
   {
    "tema": "Comprension y comentario de texto",
-   "texto": "1. (2 puntos) Haga un comentario de texto del fragmento que se propone contestando a las preguntas siguientes: a) enuncie el tema del texto (0,5 puntos); b) detalle sus características lingüísticas y estilísticas más sobresalientes (1,3 puntos); c) indique qué tipo de texto es (0,2 puntos). 1.2. (0,6 puntos) Redacte un resumen de entre 40 y 50 palabras del contenido del texto. 1.3. (1,4 puntos) Elabore un texto argumentativo de entre 100 y 150 palabras sobre el contenido del texto, manifestando acuerdo o desacuerdo con alguna de las ideas que refleja. BLOQUE 2. REFLEXIÓN SOBRE LA LENGUA. LA LENGUA Y SUS HABLANTES (3 puntos) Responda una de estas dos preguntas:",
+   "texto": "En la pregunta 1.3. el estudiante debe mostrar su madurez intelectual, su capacidad de reflexión, su facultad para exponer clara y ordenadamente sus ideas, así como su destreza en la argumentación",
    "opciones": {},
    "correcta": null,
-   "salio": 7,
-   "de": 10,
-   "pct": 70,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
     "2025 Julio (coincidentes)",
     "2025 Junio (12:00)",
@@ -462,89 +2995,472 @@
    ]
   },
   {
-   "tema": "Literatura: poesia del siglo XX",
-   "texto": "1. (1,5 puntos) El novecentismo y la generación del 14: el ensayo, la novela novecentista. Juan Ramón Jiménez. 3.2. (1,5 puntos) La generación del 27: características y trayectoria poética de los poetas del 27. El teatro lorquiano. Responda una de estas dos preguntas: 3.3. (1 punto) Comente los aspectos más relevantes de la obra española que haya leído escrita entre 1875 y 1936, en relación con su contexto sociohistórico y la tradición literaria. 3.4. (1 punto) Comente los aspectos más relevantes de la obra española o hispanoamericana que haya leído escrita en el período posterior a 1975 hasta la actualidad, en relación con su contexto sociohistórico y la tradición literaria. LENGUA CASTELLANA Y LITERATURA II CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN I. INFORMACIÓN GENERAL Estructura de la prueba La prueba consta de un texto de carácter no especializado y una serie de preguntas.",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Es importante que construya un texto de naturaleza argumentativa, donde se observe claramente cuál es su posición y los argumentos que la justifican",
    "opciones": {},
    "correcta": null,
-   "salio": 5,
-   "de": 10,
-   "pct": 50,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
    "anios": [
-    "2025 Julio",
-    "2025 Julio (coincidentes)",
-    "2025 Junio (12:00)",
-    "2025 Junio (9:30)",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "tema": "Morfologia y formacion de palabras",
-   "texto": "1. (1,5 puntos) Analice sintácticamente: Me explicó que, a cierta edad, los cuerpos se convierten en un desparrame. 2.2. (1,5 puntos) Analice sintácticamente: Tú, que practicas mindfulness, eres catalogada de madre que pierde los nervios. Responda una de estas dos preguntas: 2.3. (1 punto) Indique a qué categoría gramatical, o clase de palabras, pertenece inescrutable, analice su estructura morfológica y señale a qué proceso de formación de palabras responde. 2.4. (1 punto) Defina el concepto de polisemia y ejemplifíquelo con la palabra cámara. BLOQUE 3. EDUCACIÓN LITERARIA (2,5 puntos) Responda una de estas dos preguntas:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 5,
-   "de": 10,
-   "pct": 50,
-   "anios": [
-    "2025 Julio",
-    "2025 Julio (coincidentes)",
-    "2025 Junio (12:00)",
-    "2025 Junio (9:30)",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "tema": "Tipologia textual y generos",
-   "texto": "Elaboración de un texto argumentativo sobre el tema que se propone. (1,5 puntos) Bloque 2 Cuestiones sobre contenidos de Lengua castellana del currículo de 2º de Bachillerato: A.4 y B.4 Análisis sintáctico de una oración compleja o compuesta. (1,5 puntos) A.5 y B.5 Cuestiones de carácter morfológico o léxico-semántico. (1 punto) Bloque 3 Cuestiones sobre contenidos de Literatura en castellano del currículo de 2º de Bachillerato: A.6 y B.6 Tema de literatura española. (2 puntos) A.7 y B.7 Análisis de la obra leída en relación con su contexto histórico y literario. (1 punto) Tiempo. La duración del examen es de hora y media. Puntuación. La prueba se califica sobre 10. En cada pregunta, figura entre paréntesis la puntuación máxima asignada. II. CRITERIOS DE CALIFICACIÓN DE LA PRUEBA Las preguntas del bloque 1 se corresponden con cuestiones relativas a la comprensión y análisis de los textos",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
-   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio (día 7)",
-    "2021 Junio (día 8)"
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "Con la pregunta 1.1. se pretende que el estudiante sepa hacer un comentario de texto, para lo cual ha de comprender su naturaleza y su significado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
    ]
   },
   {
    "tema": "Comprension y comentario de texto",
-   "texto": "Comentario de texto: a) tema del texto (0,5 puntos); b) características lingüísticas y estilísticas más sobresalientes (1,25 puntos); c) tipo de texto (0,25 puntos). (Calificación total: 2 puntos)",
+   "texto": "Para ello, debe elaborar un resumen del texto que se adecue a las siguientes pautas:",
    "opciones": {},
    "correcta": null,
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio (día 7)",
-    "2021 Junio (día 8)"
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Coherencia, cohesion y adecuacion",
+   "texto": "debe contener las ideas principales exponiéndolas con coherencia interna;",
+   "opciones": {},
+   "correcta": null,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "Las preguntas 2.3. y 2.4. ofrecen la posibilidad de elegir entre cuestiones de morfología (estructura morfológica de palabras complejas, categoría o clase de palabras, procesos de creación léxica como derivación, composición o parasíntesis) y cuestiones léxico-semánticas, tales como sinonimia, antonimia, polisemia, homonimia, hiperonimia e hiponimia, relacionadas con la comprensión del significado de ciertos elementos del texto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 20,
+   "de": 22,
+   "pct": 91,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "En el análisis interoracional, se admitirá también oración subordinada adjetiva o de relativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 22,
+   "pct": 32,
+   "anios": [
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "En el análisis interoracional, se admitirá también oración subordinada sustantiva en función de complemento directo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "anios": [
+    "2023 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
    ]
   },
   {
    "tema": "Morfologia y formacion de palabras",
-   "texto": "1. (1,4 puntos) Analice sintácticamente: La pedagogía actual se centra en educar las emociones. 2.2. (1,4 puntos) Realice los siguientes ejercicios de reflexión lingüística: a) (0,6 puntos) Considere el siguiente par de secuencias y explique las diferencias sintácticas y/o de significado que observe: a. Debo dinero b. Debo estudiar b) (0,8 puntos) Escriba una secuencia gramatical de no más de quince palabras que contenga los siguientes elementos en el orden que considere oportuno: conjunción coordinante, verbo en voz pasiva y complemento agente. A continuación, complete una tabla como la siguiente con los elementos que haya usado en la secuencia. Conjunción coordinante Verbo en voz pasiva Complemento agente Responda dos de las siguientes tres preguntas: 2.3. (0,8 puntos) Indique a qué categoría gramatical, o clase de palabras, pertenece universales, analice su estructura morfológica y se",
+   "texto": "Internacionales: palabra formada por derivación",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "anios": [
+    "2022 Junio (día 7)",
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "Se admitirá también complemento de la preposición, oración de infinitivo u oración subordinada sustantiva con función de término o complemento de la preposición",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 22,
+   "pct": 18,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (9:30)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Se admitirá también oración subordinada sustantiva con función de complemento de régimen o suplemento",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 22,
+   "pct": 18,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Suj Debemos insistir Núcleo que felicidad Enl* Nexo Det** Núcleo Sujeto una búsqueda Det** Núcleo Atributo Predicado Término*** Complemento de régimen Predicado * Se admitirá también preposición, núcleo de la construcción que encabeza. ** Se admitirá también modificador. *** Se admitirá también complemento de la preposición",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 8)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "2.1. (1,4 puntos) Análisis sintáctico. pedagogía Det1 Núcleo actual Núcleo se centra Núcleo Enl2 Sujeto educar Núcleo las Det1 emociones Núcleo a C directo Suj Predicado Término3 Complemento de régimen4 Predicado Se admitirá también modificador",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Dado que se trata de una oración impersonal, se admitirá también no señalar el sujeto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "La frontera que durante décadas representó la opresión totalitaria Det Nexo* Enl** Det es hoy un mausoleo lúdico N N Det Término*** Atributo C directo Sujeto Predicado Complemento del nombre**** Sujeto Predicado *Se admitirá también (pronombre) relativo. **Se admitirá también preposición, núcleo de la construcción que encabeza. ***Se admitirá también complemento de la preposición. ****Se admitirá también oración subordinada adjetiva o de relativo y oración subordinada con función adjetiva",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 10,
-   "pct": 20,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Enl* Det familia decía que la tozudez Marca Nexo** Det pasiva refleja era hija de N Enl* Det tontería Término*** Término*** C nombre Atributo C circunstancial**** Predicado Sujeto Predicado Sujeto *Se admitirá también preposición, núcleo de la construcción que encabeza. **Se admitirá también (pronombre) relativo. ***Se admitirá también complemento de la preposición. ****Se admitirá también complemento circunstancial de lugar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Literatura hispanoamericana y actual",
+   "texto": "3.2. (2 puntos) La literatura hispanoamericana contemporánea: poesía americana después de las vanguardias, la novela regionalista, la novela del boom, la narrativa posterior al boom",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "La pregunta 2.2. contiene tareas de reflexión lingüística sobre categorías y funciones de la oración simple y compuesta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
    "anios": [
     "2026 Junio (12:00)",
     "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Escriba dos rasgos del modernismo y ejemplifique, con citas, su presencia en el texto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "La generación del 27: características y trayectoria poética de los poetas del",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "El novecentismo y la generación del 14: el ensayo, la novela novecentista",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "Literatura de fin de siglo: la generación del 98 y el modernismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "Re prefijo + gener raíz/lexema + a vocal temática + ción sufijo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2025 Junio (12:00)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "La novela española a partir de 1975: la renovación en la novela",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "In prefijo + comod lexema/raíz + a vocal temática + r sufijo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "La poesía y el teatro en la segunda mitad del siglo XIX",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2024 Junio (día 3)",
+    "2025 Julio (coincidentes)"
    ]
   }
  ],
  "simulacro": [
   {
    "tema": "Comprension y comentario de texto",
-   "texto": "1. (2 puntos) Haga un comentario de texto del fragmento que se propone contestando a las preguntas siguientes: a) enuncie el tema del texto (0,5 puntos); b) detalle sus características lingüísticas y estilísticas más sobresalientes (1,3 puntos); c) indique qué tipo de texto es (0,2 puntos). 1.2. (0,6 puntos) Redacte un resumen de entre 40 y 50 palabras del contenido del texto. 1.3. (1,4 puntos) Elabore un texto argumentativo de entre 100 y 150 palabras sobre el contenido del texto, manifestando acuerdo o desacuerdo con alguna de las ideas que refleja. BLOQUE 2. REFLEXIÓN SOBRE LA LENGUA. LA LENGUA Y SUS HABLANTES (3 puntos) Responda una de estas dos preguntas:",
+   "texto": "En la pregunta 1.3. el estudiante debe mostrar su madurez intelectual, su capacidad de reflexión, su facultad para exponer clara y ordenadamente sus ideas, así como su destreza en la argumentación",
    "opciones": {},
    "correcta": null,
-   "salio": 7,
-   "de": 10,
-   "pct": 70,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
     "2025 Julio (coincidentes)",
     "2025 Junio (12:00)",
@@ -555,76 +3471,444 @@
    ]
   },
   {
-   "tema": "Literatura: poesia del siglo XX",
-   "texto": "1. (1,5 puntos) El novecentismo y la generación del 14: el ensayo, la novela novecentista. Juan Ramón Jiménez. 3.2. (1,5 puntos) La generación del 27: características y trayectoria poética de los poetas del 27. El teatro lorquiano. Responda una de estas dos preguntas: 3.3. (1 punto) Comente los aspectos más relevantes de la obra española que haya leído escrita entre 1875 y 1936, en relación con su contexto sociohistórico y la tradición literaria. 3.4. (1 punto) Comente los aspectos más relevantes de la obra española o hispanoamericana que haya leído escrita en el período posterior a 1975 hasta la actualidad, en relación con su contexto sociohistórico y la tradición literaria. LENGUA CASTELLANA Y LITERATURA II CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN I. INFORMACIÓN GENERAL Estructura de la prueba La prueba consta de un texto de carácter no especializado y una serie de preguntas.",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Es importante que construya un texto de naturaleza argumentativa, donde se observe claramente cuál es su posición y los argumentos que la justifican",
    "opciones": {},
    "correcta": null,
-   "salio": 5,
-   "de": 10,
-   "pct": 50,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
    "anios": [
-    "2025 Julio",
-    "2025 Julio (coincidentes)",
-    "2025 Junio (12:00)",
-    "2025 Junio (9:30)",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "tema": "Morfologia y formacion de palabras",
-   "texto": "1. (1,5 puntos) Analice sintácticamente: Me explicó que, a cierta edad, los cuerpos se convierten en un desparrame. 2.2. (1,5 puntos) Analice sintácticamente: Tú, que practicas mindfulness, eres catalogada de madre que pierde los nervios. Responda una de estas dos preguntas: 2.3. (1 punto) Indique a qué categoría gramatical, o clase de palabras, pertenece inescrutable, analice su estructura morfológica y señale a qué proceso de formación de palabras responde. 2.4. (1 punto) Defina el concepto de polisemia y ejemplifíquelo con la palabra cámara. BLOQUE 3. EDUCACIÓN LITERARIA (2,5 puntos) Responda una de estas dos preguntas:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 5,
-   "de": 10,
-   "pct": 50,
-   "anios": [
-    "2025 Julio",
-    "2025 Julio (coincidentes)",
-    "2025 Junio (12:00)",
-    "2025 Junio (9:30)",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "tema": "Tipologia textual y generos",
-   "texto": "Elaboración de un texto argumentativo sobre el tema que se propone. (1,5 puntos) Bloque 2 Cuestiones sobre contenidos de Lengua castellana del currículo de 2º de Bachillerato: A.4 y B.4 Análisis sintáctico de una oración compleja o compuesta. (1,5 puntos) A.5 y B.5 Cuestiones de carácter morfológico o léxico-semántico. (1 punto) Bloque 3 Cuestiones sobre contenidos de Literatura en castellano del currículo de 2º de Bachillerato: A.6 y B.6 Tema de literatura española. (2 puntos) A.7 y B.7 Análisis de la obra leída en relación con su contexto histórico y literario. (1 punto) Tiempo. La duración del examen es de hora y media. Puntuación. La prueba se califica sobre 10. En cada pregunta, figura entre paréntesis la puntuación máxima asignada. II. CRITERIOS DE CALIFICACIÓN DE LA PRUEBA Las preguntas del bloque 1 se corresponden con cuestiones relativas a la comprensión y análisis de los textos",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
-   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio (día 7)",
-    "2021 Junio (día 8)"
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "Con la pregunta 1.1. se pretende que el estudiante sepa hacer un comentario de texto, para lo cual ha de comprender su naturaleza y su significado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
    ]
   },
   {
    "tema": "Comprension y comentario de texto",
-   "texto": "Comentario de texto: a) tema del texto (0,5 puntos); b) características lingüísticas y estilísticas más sobresalientes (1,25 puntos); c) tipo de texto (0,25 puntos). (Calificación total: 2 puntos)",
+   "texto": "Para ello, debe elaborar un resumen del texto que se adecue a las siguientes pautas:",
    "opciones": {},
    "correcta": null,
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio (día 7)",
-    "2021 Junio (día 8)"
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Coherencia, cohesion y adecuacion",
+   "texto": "debe contener las ideas principales exponiéndolas con coherencia interna;",
+   "opciones": {},
+   "correcta": null,
+   "salio": 22,
+   "de": 22,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "Las preguntas 2.3. y 2.4. ofrecen la posibilidad de elegir entre cuestiones de morfología (estructura morfológica de palabras complejas, categoría o clase de palabras, procesos de creación léxica como derivación, composición o parasíntesis) y cuestiones léxico-semánticas, tales como sinonimia, antonimia, polisemia, homonimia, hiperonimia e hiponimia, relacionadas con la comprensión del significado de ciertos elementos del texto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 20,
+   "de": 22,
+   "pct": 91,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "En el análisis interoracional, se admitirá también oración subordinada adjetiva o de relativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 22,
+   "pct": 32,
+   "anios": [
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "En el análisis interoracional, se admitirá también oración subordinada sustantiva en función de complemento directo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "anios": [
+    "2023 Julio",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
    ]
   },
   {
    "tema": "Morfologia y formacion de palabras",
-   "texto": "1. (1,4 puntos) Analice sintácticamente: La pedagogía actual se centra en educar las emociones. 2.2. (1,4 puntos) Realice los siguientes ejercicios de reflexión lingüística: a) (0,6 puntos) Considere el siguiente par de secuencias y explique las diferencias sintácticas y/o de significado que observe: a. Debo dinero b. Debo estudiar b) (0,8 puntos) Escriba una secuencia gramatical de no más de quince palabras que contenga los siguientes elementos en el orden que considere oportuno: conjunción coordinante, verbo en voz pasiva y complemento agente. A continuación, complete una tabla como la siguiente con los elementos que haya usado en la secuencia. Conjunción coordinante Verbo en voz pasiva Complemento agente Responda dos de las siguientes tres preguntas: 2.3. (0,8 puntos) Indique a qué categoría gramatical, o clase de palabras, pertenece universales, analice su estructura morfológica y se",
+   "texto": "Internacionales: palabra formada por derivación",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 22,
+   "pct": 23,
+   "anios": [
+    "2022 Junio (día 7)",
+    "2024 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "Se admitirá también complemento de la preposición, oración de infinitivo u oración subordinada sustantiva con función de término o complemento de la preposición",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 22,
+   "pct": 18,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (9:30)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Se admitirá también oración subordinada sustantiva con función de complemento de régimen o suplemento",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 22,
+   "pct": 18,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Suj Debemos insistir Núcleo que felicidad Enl* Nexo Det** Núcleo Sujeto una búsqueda Det** Núcleo Atributo Predicado Término*** Complemento de régimen Predicado * Se admitirá también preposición, núcleo de la construcción que encabeza. ** Se admitirá también modificador. *** Se admitirá también complemento de la preposición",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 8)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "2.1. (1,4 puntos) Análisis sintáctico. pedagogía Det1 Núcleo actual Núcleo se centra Núcleo Enl2 Sujeto educar Núcleo las Det1 emociones Núcleo a C directo Suj Predicado Término3 Complemento de régimen4 Predicado Se admitirá también modificador",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Dado que se trata de una oración impersonal, se admitirá también no señalar el sujeto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 22,
+   "pct": 14,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "La frontera que durante décadas representó la opresión totalitaria Det Nexo* Enl** Det es hoy un mausoleo lúdico N N Det Término*** Atributo C directo Sujeto Predicado Complemento del nombre**** Sujeto Predicado *Se admitirá también (pronombre) relativo. **Se admitirá también preposición, núcleo de la construcción que encabeza. ***Se admitirá también complemento de la preposición. ****Se admitirá también oración subordinada adjetiva o de relativo y oración subordinada con función adjetiva",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 10,
-   "pct": 20,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "Enl* Det familia decía que la tozudez Marca Nexo** Det pasiva refleja era hija de N Enl* Det tontería Término*** Término*** C nombre Atributo C circunstancial**** Predicado Sujeto Predicado Sujeto *Se admitirá también preposición, núcleo de la construcción que encabeza. **Se admitirá también (pronombre) relativo. ***Se admitirá también complemento de la preposición. ****Se admitirá también complemento circunstancial de lugar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Literatura hispanoamericana y actual",
+   "texto": "3.2. (2 puntos) La literatura hispanoamericana contemporánea: poesía americana después de las vanguardias, la novela regionalista, la novela del boom, la narrativa posterior al boom",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Sintaxis de la oracion simple",
+   "texto": "La pregunta 2.2. contiene tareas de reflexión lingüística sobre categorías y funciones de la oración simple y compuesta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
    "anios": [
     "2026 Junio (12:00)",
     "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Escriba dos rasgos del modernismo y ejemplifique, con citas, su presencia en el texto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "La generación del 27: características y trayectoria poética de los poetas del",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "El novecentismo y la generación del 14: el ensayo, la novela novecentista",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "Literatura de fin de siglo: la generación del 98 y el modernismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "Re prefijo + gener raíz/lexema + a vocal temática + ción sufijo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2025 Junio (12:00)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "La novela española a partir de 1975: la renovación en la novela",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "In prefijo + comod lexema/raíz + a vocal temática + r sufijo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "La poesía y el teatro en la segunda mitad del siglo XIX",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 22,
+   "pct": 9,
+   "anios": [
+    "2024 Junio (día 3)",
+    "2025 Julio (coincidentes)"
    ]
   }
  ],
@@ -762,19 +4046,17 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 30,
- "datos": {
-  "negativas_pct": 0,
-  "reparto_correctas": {},
-  "media_preguntas": 3,
-  "cobertura_conceptos_60": 63
- },
+ "n_preguntas": 323,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Comprension y comentario de texto, Morfologia y formacion de palabras, Literatura: poesia del siglo XX, Tipologia textual y generos, Literatura: novela del siglo XX) suman el 97 % de todas las preguntas: empieza por ellos.",
-  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 63 % de las preguntas.",
-  "Hemos encontrado 6 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Morfologia y formacion de palabras está subiendo en los últimos años (0.6 preguntas de media por examen).",
-  "Literatura: poesia del siglo XX está subiendo en los últimos años (0.4 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Comprension y comentario de texto, Lexico y semantica, Sintaxis de la oracion simple, Literatura: novela del siglo XX, Coherencia, cohesion y adecuacion) suman el 71 % de todas las preguntas: empieza por ellos.",
+  "11 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 55 % de las preguntas.",
+  "Hemos encontrado 26 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Sintaxis de la oracion simple está subiendo en los últimos años (2.0 preguntas de media por examen).",
+  "Literatura: novela del siglo XX está subiendo en los últimos años (1.5 preguntas de media por examen).",
+  "Coherencia, cohesion y adecuacion está subiendo en los últimos años (1.3 preguntas de media por examen).",
+  "Literatura: poesia del siglo XX está subiendo en los últimos años (1.1 preguntas de media por examen).",
+  "Oracion compuesta y subordinacion está subiendo en los últimos años (0.8 preguntas de media por examen)."
  ],
  "trampas_es": [],
  "tecnica_es": [
@@ -784,28 +4066,40 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-10",
-   "tarea": "Comprension y comentario de texto: conceptos que más salen (tema del texto, resumen) y sus preguntas repetidas."
+   "dias": "Días 1-6",
+   "tarea": "Comprension y comentario de texto: conceptos que más salen (argumentacion, argumentos, resumen) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 11-15",
-   "tarea": "Morfologia y formacion de palabras: conceptos que más salen (categoria gramatical) y sus preguntas repetidas."
+   "dias": "Días 7-10",
+   "tarea": "Lexico y semantica: conceptos que más salen (significado, polisemia, sinonimia) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 16-18",
-   "tarea": "Literatura: poesia del siglo XX: conceptos que más salen (generacion del 27, vanguardias, poesia) y sus preguntas repetidas."
+   "dias": "Días 11-13",
+   "tarea": "Sintaxis de la oracion simple: conceptos que más salen (sujeto, predicado, complemento de regimen) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Literatura: novela del siglo XX: conceptos que más salen (novela, nada, generacion del 98) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Coherencia, cohesion y adecuacion: conceptos que más salen (coherencia, cohesion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Tipologia textual y generos: conceptos que más salen (texto argumentativo) y sus preguntas repetidas."
+   "tarea": "Literatura: poesia del siglo XX: conceptos que más salen (poesia, juan ramon jimenez, modernismo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 21-22",
-   "tarea": "Literatura: novela del siglo XX: conceptos que más salen (novela, generacion del 98) y sus preguntas repetidas."
+   "tarea": "Morfologia y formacion de palabras: conceptos que más salen (prefijo, sufijo, derivacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Sintaxis de la oracion simple: conceptos que más salen (complemento de regimen) y sus preguntas repetidas."
+   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (subordinada sustantiva, subordinada adjetiva, final) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Tipologia textual y generos: conceptos que más salen (texto expositivo, articulo de opinion, ensayo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -817,6 +4111,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 5,
+ "previsibilidad": 4,
  "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
 }

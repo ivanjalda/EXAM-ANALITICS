@@ -1,0 +1,10357 @@
+{
+ "id": "pau-canarias-biologia",
+ "examen": "pau-canarias",
+ "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+ "pais": "ES",
+ "prueba_es": "PAU Canarias – Biología",
+ "prueba_en": "University Entrance Exam Canary Islands – Biology",
+ "asignatura_es": "PAU Canarias – Biología",
+ "asignatura_en": "University Entrance Exam Canary Islands – Biology",
+ "fase": "unica",
+ "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2017 Julio",
+  "2017 Junio",
+  "2018 Julio",
+  "2019 Julio",
+  "2019 Junio",
+  "2020 Julio",
+  "2020 Septiembre",
+  "2021 Julio",
+  "2021 Junio",
+  "2022 Julio",
+  "2022 Junio",
+  "2023 Julio",
+  "2023 Junio",
+  "2024 Julio",
+  "2024 Junio",
+  "2025 Julio",
+  "2025 Junio",
+  "2026 Julio",
+  "2026 Junio"
+ ],
+ "estructura_es": "Examen de desarrollo: 19 convocatorias oficiales analizadas; de media se tocan 57 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Celula y membrana",
+   "tema_en": "Celula y membrana",
+   "convocatorias_con_tema": 19,
+   "porcentaje": 100,
+   "peso": 29.5,
+   "preguntas": 322,
+   "media_por_examen": 16.9,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "celula",
+    "eucariota",
+    "transporte",
+    "membrana plasmatica"
+   ]
+  },
+  {
+   "tema_es": "Proteinas y enzimas",
+   "tema_en": "Proteinas y enzimas",
+   "convocatorias_con_tema": 19,
+   "porcentaje": 100,
+   "peso": 12.4,
+   "preguntas": 135,
+   "media_por_examen": 7.1,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "enzima",
+    "proteinas",
+    "vitaminas",
+    "aminoacidos"
+   ]
+  },
+  {
+   "tema_es": "Genetica molecular",
+   "tema_en": "Genetica molecular",
+   "convocatorias_con_tema": 19,
+   "porcentaje": 100,
+   "peso": 9.0,
+   "preguntas": 98,
+   "media_por_examen": 5.2,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "gen",
+    "codigo genetico",
+    "traduccion",
+    "replicacion"
+   ]
+  },
+  {
+   "tema_es": "Acidos nucleicos",
+   "tema_en": "Acidos nucleicos",
+   "convocatorias_con_tema": 17,
+   "porcentaje": 89,
+   "peso": 6.9,
+   "preguntas": 75,
+   "media_por_examen": 3.9,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "adn",
+    "arn",
+    "nucleotido",
+    "acidos nucleicos"
+   ]
+  },
+  {
+   "tema_es": "Lipidos",
+   "tema_en": "Lipidos",
+   "convocatorias_con_tema": 18,
+   "porcentaje": 95,
+   "peso": 6.2,
+   "preguntas": 68,
+   "media_por_examen": 3.6,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "colesterol",
+    "acidos grasos",
+    "lipidos",
+    "trigliceridos"
+   ]
+  },
+  {
+   "tema_es": "Microbiologia",
+   "tema_en": "Microbiologia",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 84,
+   "peso": 5.5,
+   "preguntas": 60,
+   "media_por_examen": 3.2,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "virus",
+    "bacterias",
+    "microorganismos",
+    "hongos"
+   ]
+  },
+  {
+   "tema_es": "Inmunologia",
+   "tema_en": "Inmunologia",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 84,
+   "peso": 4.7,
+   "preguntas": 51,
+   "media_por_examen": 2.7,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "vacuna",
+    "anticuerpo",
+    "inmunidad",
+    "antigeno"
+   ]
+  },
+  {
+   "tema_es": "Bioelementos, agua y sales",
+   "tema_en": "Bioelementos, agua y sales",
+   "convocatorias_con_tema": 17,
+   "porcentaje": 89,
+   "peso": 4.6,
+   "preguntas": 50,
+   "media_por_examen": 2.6,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "agua",
+    "tampon",
+    "osmosis",
+    "bioelementos"
+   ]
+  },
+  {
+   "tema_es": "Genetica mendeliana",
+   "tema_en": "Genetica mendeliana",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 74,
+   "peso": 4.2,
+   "preguntas": 46,
+   "media_por_examen": 2.4,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "genotipo",
+    "dominante",
+    "recesivo",
+    "fenotipo"
+   ]
+  },
+  {
+   "tema_es": "Organulos celulares",
+   "tema_en": "Organulos celulares",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 84,
+   "peso": 3.6,
+   "preguntas": 39,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "ribosoma",
+    "lisosoma",
+    "mitocondria",
+    "nucleo"
+   ]
+  },
+  {
+   "tema_es": "Metabolismo: catabolismo",
+   "tema_en": "Metabolismo: catabolismo",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 68,
+   "peso": 3.0,
+   "preguntas": 33,
+   "media_por_examen": 1.7,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "atp",
+    "fermentacion",
+    "metabolismo",
+    "ciclo de krebs"
+   ]
+  },
+  {
+   "tema_es": "Mutaciones y evolucion",
+   "tema_en": "Mutaciones y evolucion",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 68,
+   "peso": 2.8,
+   "preguntas": 31,
+   "media_por_examen": 1.6,
+   "ultima": "2025 Julio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "mutacion",
+    "mutaciones",
+    "cancer",
+    "evolucion"
+   ]
+  },
+  {
+   "tema_es": "Glucidos",
+   "tema_en": "Glucidos",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 74,
+   "peso": 2.6,
+   "preguntas": 28,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "glucidos",
+    "glucosa",
+    "almidon",
+    "monosacaridos"
+   ]
+  },
+  {
+   "tema_es": "Ciclo celular, mitosis y meiosis",
+   "tema_en": "Ciclo celular, mitosis y meiosis",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 63,
+   "peso": 2.6,
+   "preguntas": 28,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "ciclo celular",
+    "mitosis",
+    "cromosomas",
+    "meiosis"
+   ]
+  },
+  {
+   "tema_es": "Biotecnologia e ingenieria genetica",
+   "tema_en": "Biotecnologia e ingenieria genetica",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 37,
+   "peso": 1.6,
+   "preguntas": 18,
+   "media_por_examen": 0.9,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "biotecnologia",
+    "clonacion",
+    "pcr",
+    "ingenieria genetica"
+   ]
+  },
+  {
+   "tema_es": "Metabolismo: anabolismo y fotosintesis",
+   "tema_en": "Metabolismo: anabolismo y fotosintesis",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 21,
+   "peso": 0.8,
+   "preguntas": 9,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "fotosintesis",
+    "ciclo de calvin",
+    "fase luminosa",
+    "quimiosintesis"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 1,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 3,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 4,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 6,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 7,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 8,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 9,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 11,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 12,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 13,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 14,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 15,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 17,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 18,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 19,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 20,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 21,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 22,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 23,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 25,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 26,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 27,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 28,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 29,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 31,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 32,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 33,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 34,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 35,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 36,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 37,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 38,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 39,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 40,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 41,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 42,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 43,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 44,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 45,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 46,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 47,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 48,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 49,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 50,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 51,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 52,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 53,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 54,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 55,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 56,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 57,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 58,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 59,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 60,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 61,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 62,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 63,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 64,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 65,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 66,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 67,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 68,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 69,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 70,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 71,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 72,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 73,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 2,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 4,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 5,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 6,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 7,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 8,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 9,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 10,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 11,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 12,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 13,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 14,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 15,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 16,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 17,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 18,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 19,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 20,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 21,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 22,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 23,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 25,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 26,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 29,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 30,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 31,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 32,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 33,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 34,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 35,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 38,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 39,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 40,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 41,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 42,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 44,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 45,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 46,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 47,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 48,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 49,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 50,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 51,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 52,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 1,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 2,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 4,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 5,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 6,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 7,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 8,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 9,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 10,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 11,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 12,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 13,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 14,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 15,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 18,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 19,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 20,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 21,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 22,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 23,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 25,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 26,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 27,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 28,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 29,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 30,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 31,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 32,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 33,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 34,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 35,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 37,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 38,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 39,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 40,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 41,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 42,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 43,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 44,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 45,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 46,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 47,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 48,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 49,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 50,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 51,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 52,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 53,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 54,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 55,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 56,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 57,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 58,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 59,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 60,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 61,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 62,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 63,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 64,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 65,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 66,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 67,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 68,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 69,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 70,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 71,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 72,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 73,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 74,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 4,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 5,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 6,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 7,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 8,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 9,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 10,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 11,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 12,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 13,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 14,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 15,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 18,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 19,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 20,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 21,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 22,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 23,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 24,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 25,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 26,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 27,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 28,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 30,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 31,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 32,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 33,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 34,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 35,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 37,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 38,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 39,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 40,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 41,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 42,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 43,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 44,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 45,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 46,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 47,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 48,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 49,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 50,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 51,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 52,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 53,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 54,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 55,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 56,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 57,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 58,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 59,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 60,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 61,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 62,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 63,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 64,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 65,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 66,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 3,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 4,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 6,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 7,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 8,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 9,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 11,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 13,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 14,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 15,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 17,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 18,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 19,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 20,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 21,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 22,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 23,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 24,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 26,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 27,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 28,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 29,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 31,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 32,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 33,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 34,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 35,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 36,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 37,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 38,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 39,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 40,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 42,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 44,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 45,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 46,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 47,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 48,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 49,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 50,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 51,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 52,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 53,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 54,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 55,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 1,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 2,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 4,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 5,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 6,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 7,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 9,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 10,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 11,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 12,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 13,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 14,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 15,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 17,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 18,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 19,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 20,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 21,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 22,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 23,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 1,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 3,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 4,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 6,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 7,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 9,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 10,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 11,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 12,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 13,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 14,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 15,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 16,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 17,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 18,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 19,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 20,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 21,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 22,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 23,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 24,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 26,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 28,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 29,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 30,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 31,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 32,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 33,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 34,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 35,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 36,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 38,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 39,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 40,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 42,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 44,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 45,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 46,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 47,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 48,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 49,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 50,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 51,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 52,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 53,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 54,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 55,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 16,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 18,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 19,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 20,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 21,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 22,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 23,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 26,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 29,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 30,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 31,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 32,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 33,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 34,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 35,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 36,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 37,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 38,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 39,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 40,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 42,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 43,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 44,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 45,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 46,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 47,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 48,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 49,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 50,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 51,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 52,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 53,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 54,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 55,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 56,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 57,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 58,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 59,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 60,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 61,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 62,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 63,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 64,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 65,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 3,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 4,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 5,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 6,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 7,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 8,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 9,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 10,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 11,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 12,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 13,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 15,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 18,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 19,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 20,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 21,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 22,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 23,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 26,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 31,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 32,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 33,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 34,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 35,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 37,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 38,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 39,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 40,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 41,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 42,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 44,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 45,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 46,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 47,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 48,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 49,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 50,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 51,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 52,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 53,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 54,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 55,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 56,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 57,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 58,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 59,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 60,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 61,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 62,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 63,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 64,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 13,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 15,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 16,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 17,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 18,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 19,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 20,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 21,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 22,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 23,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 26,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 27,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 29,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 31,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 32,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 33,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 34,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 35,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 36,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 38,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 39,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 40,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 41,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 42,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 43,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 44,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 45,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 46,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 47,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 48,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 49,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 50,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 51,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 52,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 53,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 54,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 55,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 56,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 57,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 58,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 59,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 60,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 61,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 62,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 63,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 6,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 7,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 8,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 9,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 11,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 12,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 13,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 15,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 18,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 19,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 20,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 21,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 22,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 23,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 24,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 26,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 28,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 29,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 30,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 11,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 13,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 15,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 16,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 17,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 18,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 19,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 20,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 21,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 22,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 23,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 26,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 31,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 32,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 33,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 34,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 35,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 38,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 39,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 40,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 42,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 44,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 45,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 46,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 47,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 48,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 49,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 50,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 51,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 52,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 53,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 54,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 55,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 56,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 57,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 58,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 59,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 60,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 61,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 62,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 63,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 64,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 65,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 66,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 2,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 3,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 4,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 6,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 7,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 9,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 11,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 13,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 15,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 16,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 17,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 18,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 19,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 20,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 21,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 22,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 23,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 24,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 26,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 31,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 32,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 33,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 34,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 35,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 36,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 38,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 39,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 40,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 41,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 42,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 43,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 44,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 45,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 46,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 47,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 48,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 49,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 50,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 51,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 52,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 53,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 54,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 55,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 56,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 57,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 58,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 59,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 60,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 15,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 16,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 17,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 18,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 19,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 20,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 21,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 22,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 23,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 24,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 25,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 26,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 27,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 31,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 32,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 33,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 34,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 35,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 38,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 39,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 40,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 41,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 42,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 43,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 44,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 45,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 46,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 47,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 48,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 49,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 50,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 51,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 52,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 53,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 1,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 2,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 3,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 4,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 6,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 7,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 8,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 9,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 11,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 13,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 14,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 15,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 16,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 18,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 19,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 20,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 21,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 22,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 23,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 25,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 26,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 27,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 29,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 30,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 31,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 32,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 33,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 34,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 35,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 38,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 39,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 40,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 42,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 44,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 45,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 46,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 47,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 48,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 49,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 50,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 51,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 52,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 53,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 54,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 55,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 56,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 57,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 58,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 59,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 60,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 61,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 62,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 63,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 64,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 65,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 66,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 67,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 68,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 69,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 70,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 71,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 72,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 73,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 74,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 75,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 76,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 21,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 22,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 23,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 24,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 25,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 26,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 29,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 30,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 31,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 32,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 33,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 34,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 35,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 36,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 37,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 38,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 39,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 40,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 42,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 44,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 45,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 46,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 47,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 48,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 49,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 50,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 51,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 52,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 53,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 54,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 55,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 56,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 57,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 58,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 59,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 60,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 61,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 62,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 63,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 64,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 65,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 66,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 67,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 68,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 69,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 70,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 71,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 5,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 6,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 7,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 9,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 11,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 13,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 15,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 16,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 17,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 18,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 19,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 20,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 21,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 22,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 23,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 25,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 26,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 27,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 28,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 29,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 30,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 31,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 32,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 33,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 34,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 35,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 36,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 37,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 38,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 39,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 40,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 42,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 43,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 44,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 45,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 46,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 47,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 48,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 49,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 50,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 51,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 52,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 53,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 54,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 55,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 56,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 57,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 58,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 59,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 60,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 61,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 62,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 63,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 64,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 1,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 2,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 3,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 4,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 5,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 6,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 7,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 8,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 9,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 11,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 12,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 13,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 14,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 15,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 16,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 18,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 19,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 20,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 21,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 22,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 23,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 24,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 25,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 26,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 27,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 30,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 31,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 32,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 33,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 4,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 5,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 6,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 7,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 8,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 9,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 10,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 11,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 12,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 13,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 14,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 15,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 16,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 17,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 18,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 19,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 20,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 21,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 22,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 23,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 24,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 25,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 26,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 27,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 28,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 29,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 30,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 31,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 32,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 33,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 34,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 35,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 36,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 37,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 38,
+   "tema": "Metabolismo: anabolismo y fotosintesis"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 39,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 40,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 41,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 42,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 43,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 44,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 45,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 46,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 47,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 48,
+   "tema": "Inmunologia"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "celula",
+   "tema": "Celula y membrana",
+   "salio": 19,
+   "de": 19,
+   "pct": 100,
+   "preguntas": 300,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "gen",
+   "tema": "Genetica molecular",
+   "salio": 19,
+   "de": 19,
+   "pct": 100,
+   "preguntas": 89,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "enzima",
+   "tema": "Proteinas y enzimas",
+   "salio": 18,
+   "de": 19,
+   "pct": 95,
+   "preguntas": 59,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "proteinas",
+   "tema": "Proteinas y enzimas",
+   "salio": 18,
+   "de": 19,
+   "pct": 95,
+   "preguntas": 52,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "agua",
+   "tema": "Bioelementos, agua y sales",
+   "salio": 17,
+   "de": 19,
+   "pct": 89,
+   "preguntas": 39,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "adn",
+   "tema": "Acidos nucleicos",
+   "salio": 14,
+   "de": 19,
+   "pct": 74,
+   "preguntas": 43,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "virus",
+   "tema": "Microbiologia",
+   "salio": 14,
+   "de": 19,
+   "pct": 74,
+   "preguntas": 34,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "mutacion",
+   "tema": "Mutaciones y evolucion",
+   "salio": 13,
+   "de": 19,
+   "pct": 68,
+   "preguntas": 27,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "eucariota",
+   "tema": "Celula y membrana",
+   "salio": 13,
+   "de": 19,
+   "pct": 68,
+   "preguntas": 22,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2021 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "genotipo",
+   "tema": "Genetica mendeliana",
+   "salio": 13,
+   "de": 19,
+   "pct": 68,
+   "preguntas": 21,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "dominante",
+   "tema": "Genetica mendeliana",
+   "salio": 13,
+   "de": 19,
+   "pct": 68,
+   "preguntas": 20,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "bacterias",
+   "tema": "Microbiologia",
+   "salio": 12,
+   "de": 19,
+   "pct": 63,
+   "preguntas": 21,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "arn",
+   "tema": "Acidos nucleicos",
+   "salio": 12,
+   "de": 19,
+   "pct": 63,
+   "preguntas": 20,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "mutaciones",
+   "tema": "Mutaciones y evolucion",
+   "salio": 11,
+   "de": 19,
+   "pct": 58,
+   "preguntas": 19,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "recesivo",
+   "tema": "Genetica mendeliana",
+   "salio": 10,
+   "de": 19,
+   "pct": 53,
+   "preguntas": 16,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "lipidos",
+   "tema": "Lipidos",
+   "salio": 9,
+   "de": 19,
+   "pct": 47,
+   "preguntas": 17,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "ciclo celular",
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "salio": 9,
+   "de": 19,
+   "pct": 47,
+   "preguntas": 12,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "colesterol",
+   "tema": "Lipidos",
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "preguntas": 27,
+   "anios": [
+    "2017 Julio",
+    "2019 Junio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2025 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "acidos grasos",
+   "tema": "Lipidos",
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "preguntas": 18,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio",
+    "2021 Junio",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "vitaminas",
+   "tema": "Proteinas y enzimas",
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "preguntas": 16,
+   "anios": [
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "nucleotido",
+   "tema": "Acidos nucleicos",
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "preguntas": 14,
+   "anios": [
+    "2017 Julio",
+    "2019 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "atp",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "preguntas": 13,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "anticuerpo",
+   "tema": "Inmunologia",
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "preguntas": 10,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "codigo genetico",
+   "tema": "Genetica molecular",
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "preguntas": 9,
+   "anios": [
+    "2020 Julio",
+    "2020 Septiembre",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ribosoma",
+   "tema": "Organulos celulares",
+   "salio": 7,
+   "de": 19,
+   "pct": 37,
+   "preguntas": 13,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "acidos nucleicos",
+   "tema": "Acidos nucleicos",
+   "salio": 7,
+   "de": 19,
+   "pct": 37,
+   "preguntas": 11,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Julio",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "membrana plasmatica",
+   "tema": "Celula y membrana",
+   "salio": 7,
+   "de": 19,
+   "pct": 37,
+   "preguntas": 10,
+   "anios": [
+    "2020 Julio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "inmunidad",
+   "tema": "Inmunologia",
+   "salio": 7,
+   "de": 19,
+   "pct": 37,
+   "preguntas": 9,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "glucidos",
+   "tema": "Glucidos",
+   "salio": 7,
+   "de": 19,
+   "pct": 37,
+   "preguntas": 9,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2022 Julio",
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "ciclo litico",
+   "tema": "Microbiologia",
+   "salio": 7,
+   "de": 19,
+   "pct": 37,
+   "preguntas": 7,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "tampon",
+   "tema": "Bioelementos, agua y sales",
+   "salio": 7,
+   "de": 19,
+   "pct": 37,
+   "preguntas": 7,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "transporte",
+   "tema": "Celula y membrana",
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "preguntas": 12,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "vacuna",
+   "tema": "Inmunologia",
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "preguntas": 11,
+   "anios": [
+    "2017 Julio",
+    "2021 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "mitocondria",
+   "tema": "Organulos celulares",
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "preguntas": 9,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "autoinmune",
+   "tema": "Inmunologia",
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "preguntas": 8,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "microorganismos",
+   "tema": "Microbiologia",
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "preguntas": 8,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "centro activo",
+   "tema": "Proteinas y enzimas",
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "preguntas": 6,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "lisosoma",
+   "tema": "Organulos celulares",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 12,
+   "anios": [
+    "2019 Julio",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "citoesqueleto",
+   "tema": "Celula y membrana",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 10,
+   "anios": [
+    "2017 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "biotecnologia",
+   "tema": "Biotecnologia e ingenieria genetica",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 9,
+   "anios": [
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "antigeno",
+   "tema": "Inmunologia",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 8,
+   "anios": [
+    "2017 Junio",
+    "2019 Julio",
+    "2021 Junio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "hongos",
+   "tema": "Microbiologia",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 8,
+   "anios": [
+    "2019 Junio",
+    "2021 Julio",
+    "2022 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "fenotipo",
+   "tema": "Genetica mendeliana",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 7,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2019 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "metabolismo",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 6,
+   "anios": [
+    "2018 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "glucosa",
+   "tema": "Glucidos",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 6,
+   "anios": [
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "evolucion",
+   "tema": "Mutaciones y evolucion",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2019 Julio",
+    "2022 Junio",
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "bases nitrogenadas",
+   "tema": "Acidos nucleicos",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "saponificacion",
+   "tema": "Lipidos",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 5,
+   "anios": [
+    "2017 Junio",
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "cruce",
+   "tema": "Genetica mendeliana",
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "preguntas": 5,
+   "anios": [
+    "2017 Junio",
+    "2019 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "fermentacion",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 8,
+   "anios": [
+    "2017 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "aminoacidos",
+   "tema": "Proteinas y enzimas",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 8,
+   "anios": [
+    "2017 Julio",
+    "2021 Julio",
+    "2023 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "cromosomas",
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2023 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "alergia",
+   "tema": "Inmunologia",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "procariota",
+   "tema": "Celula y membrana",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2018 Julio",
+    "2023 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "sistema inmunitario",
+   "tema": "Inmunologia",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2018 Julio",
+    "2021 Julio",
+    "2023 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "codon",
+   "tema": "Genetica molecular",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2020 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "nucleo",
+   "tema": "Organulos celulares",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2021 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "monosacaridos",
+   "tema": "Glucidos",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2022 Junio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "reticulo endoplasmatico",
+   "tema": "Organulos celulares",
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio",
+    "2021 Junio",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "cancer",
+   "tema": "Mutaciones y evolucion",
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "preguntas": 7,
+   "anios": [
+    "2018 Julio",
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Celula y membrana",
+   "texto": "Cita un glúcido con función de reserva en una célula animal y otro en una célula vegetal. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "¿Cuál es la naturaleza química de la enzima? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "anios": [
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "Indica la diferencia entre mutación génica y genómica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "anios": [
+    "2019 Junio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Define el concepto de enzima. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿En qué se diferencia la respuesta humoral y la respuesta celular del sistema inmune?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "Salvo algunas excepciones, los organismos comparten el mismo código genético, ¿qué relación de correspondencia se establece entre este código y la síntesis proteica?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "La figura adjunta representa la síntesis de una importante macromolécula relacionada con la información genética. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "Cita una hormona derivada de algún compuesto perteneciente al mismo grupo de biomoléculas que el colesterol. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2019 Junio",
+    "2021 Julio",
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Ciertas células eucariotas presentan otra estructura externa, además de la representada en el esquema",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio",
+    "2021 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Cita un orgánulo con doble membrana que se puede encontrar en una célula humana",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2018 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "El esquema adjunto corresponde a esta estructura celular: a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Cita los tipos de estructura terciaria de las proteínas. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Microbiologia",
+   "texto": "¿Qué tipo de reproducción presentan las bacterias? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Por qué los virus necesitan invadir una célula?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Metabolismo: catabolismo",
+   "texto": "Indica la composición química del ATP. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2020 Septiembre",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Los ribosomas son orgánulos presentes en todos los tipos celulares. a.- Indica la localización de los ribosomas en la célula eucariota animal y vegetal. b.- ¿Qué composición tiene el ribosoma? c.- ¿Qué es un polirribosoma?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Si la cantidad de ADN es igual a 14 picogramos cuando la célula se encuentra en G1, ¿qué contenido hay en el interior celular cuando avanza hasta la secuencia G2?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Si un fragmento de ADN humano contiene 30% de Adenina, indica los porcentajes de las restantes bases nitrogenadas presentes en esa fracción de la macromolécula. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Mediante qué mecanismo pueden atravesar la membrana celular en contra de gradiente las sustancias cargadas eléctricamente tales como el sodio o potasio?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2021 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El color rojo de la pulpa del tomate depende de la presencia del gen dominante A sobre su alelo recesivo (a) para el amarillo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Microbiologia",
+   "texto": "Si un cierto virus realiza como estrategia el ciclo lítico, ¿cuál sería el resultado de su acción para la célula infectada?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2020 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El pelaje negro en los Cocker spaniel está gobernado por un alelo R dominante y el color rojo por su alelo recesivo r",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2019 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Para realizar la actividad catalítica, algunas enzimas requieren de una coenzima o un cofactor",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Para que una mutación sea heredable, ¿en qué tipo de células se debe producir la alteración?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Microbiologia",
+   "texto": "¿alguna vez pensamos en si nuestra comida está contaminada con microorganismos? (Fuente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El tamaño normal de la planta se debe a un gen E dominante sobre el tamaño enano (e)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "11.En la figura adjunta se muestra un esquema de parte del metabolismo celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "Indica la función biológica que desempeña el colesterol en la célula. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2019 Junio",
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "De sus componentes, ¿cuál es responsable del reconocimiento celular? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2019 Julio",
+    "2020 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Las proteínas se pueden clasificar en holoproteínas y heteroproteínas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Indica a qué tipo de organización celular pertenecen las bacterias. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2020 Septiembre",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué significa que las moléculas de ácidos grasos son anfipáticas? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2023 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Bioelementos, agua y sales",
+   "texto": "Nombra tres funciones del agua que sean de importancia biológica. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "El esquema adjunto corresponde a la secuencia del ciclo celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Cita un glúcido con función estructural en una célula vegetal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿En qué consiste el proceso denominado saponificación? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué funciones biológicas tienen este tipo de lípidos? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Cita 3 factores que afecten a la actividad enzimática. d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "La figura adjunta esquematiza a un orgánulo celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Indicar los genotipos de las plantas que se cruzan. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Con qué objetivo penetra el virus en una célula? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Indicar los genotipos de la descendencia c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "Define qué son las mutaciones génicas. d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "El núcleo es un orgánulo exclusivo de cierto tipo de células, en el que tienen lugar importantes acontecimientos que hacen que su integridad sea vital para estas células a.- Identifica los componentes enumerados del 1 al 5 en el dibujo de este orgánulo. b.- ¿Cuál es la composición química del nº 4 y nº 5? c.- ¿En qué fase del ciclo celular está el núcleo de la figura?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Europa Press, 2022) a.- ¿A qué tipo de organización pertenecen los virus? b.- Indica los tipos de virus en base a la naturaleza de su genoma. c.- ¿Con qué objetivo penetra el virus en una célula? d.- Para la célula infectada por un virus, ¿qué diferencia hay entre la estrategia de acción lítica o lisogénica vírica?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Inmunologia",
+   "texto": "Un pinchazo en el dedo, un smartphone y el nuevo dispositivo de 34 dólares creado por los ingenieros biomédicos de la Universidad de Columbia (EE.UU.) es todo lo que hace falta para detectar la presencia del virus VIH del sida y la bacteria Treponema pallidum de la sífilis en la sangre. (Fuente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "El estudio, liderado por investigadores españoles del Programa de Investigación en Informática Biomédica y publicado en la revista Scientific Reports, han demostrado que regular los lípidos de las membranas neuronales podría ser clave para tratar la enfermedad de Alzheimer y de Parkinson. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El color blanco del pelo en los cerdos está determinado por un alelo dominante (N) y el negro por su alelo recesivo (n); su carácter normal de pata hendida es por la condición homocigótica recesiva mientras que el alelo dominante (H) produce una condición de pata de mula",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Indica las proporciones de fenotipos y genotipos posibles que se obtendrían al cruzar una planta de pulpa amarilla y tamaño normal con otra de pulpa roja y enana, ambas homocigóticas para los dos caracteres",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Característica de ciertas células es su compartimentación interna formando un complejo sistema de endomembranas interrelacionado con un intenso tráfico de vesículas celulares. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "Cada especie posee una dotación cromosómica particular y las mutaciones son de gran importancia para la selección natural, la adaptación y la evolución de las especies. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "¿cómo se denominan a este tipo de mutaciones? d.- ¿Qué tipo de células de nuestro cuerpo tiene que recibir las mutaciones para que estas se transmitan a nuestros hijos?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "La figura adjunta muestra la variación del volumen de las células sanguíneas (eritrocitos) al ser introducidas en dos tipos de soluciones acuosas (A y B). a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Si se produce una mutación génica, por ejemplo, en una especie mamífera, ¿en qué tipo de células se debe producir para que no afecte a la descendencia?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Para un diagnóstico prenatal se realiza un análisis citogenético cuyo resultado de una célula en metafase se muestra en la figura adjunta. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Con algún componente de la figura relaciona las funciones siguientes: el reconocimiento celular, la fluidez y el transporte de moléculas. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Indica lo que le sucede a la enzima A en las condiciones de temperatura superiores a 40º C, como se muestra en el gráfico adjunto. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué procesos metabólicos tienen lugar después de la oxidación de los ácidos grasos para obtener los productos CO2, H2O y ATP?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Szostak \"por el descubrimiento de cómo los cromosomas están protegidos por los telómeros y la enzima telomerasa\". (Fuente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Copia la tabla adjunta y clasifica los microorganismos en base a su organización celular del organismo correspondiente. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "Un tipo de alteración en el material genético se debe a las mutaciones génicas, ¿en qué consiste este tipo de mutación? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El patrón uniforme del color está controlado por el alelo dominante (M) y el moteado está causado por el recesivo (m)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Por otro lado, un alelo dominante (L) determina la cola larga mientras que otro recesivo (l) determina la cola corta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2019 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Indica entre qué nucleótidos se pueden establecer la complementariedad de bases en este tipo de ácido nucleico. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "Clasifica en saponificable o insaponificable a: los triacilglicéridos, los esteroides y los glicerofosfolípidos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Bioelementos, agua y sales",
+   "texto": "Citar otra molécula, aparte del agua, que pueda desplazarse libremente a través de las membranas celulares. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Las siglas ATP, NADP, FAD corresponden a moléculas con gran importancia para el funcionamiento celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Indica por qué han cambiado los volúmenes de las células al ser introducidas en cada tipo de solución. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Qué sucede cuando una célula animal se sumerge en una solución hipotónica respecto a su citoplasma? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Bioelementos, agua y sales",
+   "texto": "Con respecto a la solubilidad en el agua, ¿qué significa que una sustancia es hidrófila o hidrófoba? b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Organulos celulares",
+   "texto": "Yonath por sus estudios de la estructura y la función del ribosoma. (Fuente: www.nobelprize.org). a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "La membrana plasmática define los límites de la célula y actúa como filtro selectivo bidireccional",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Qué consecuencias tendría una mutación que se produce en las células somáticas de un individuo? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Indica los distintos tipos de ácidos nucleicos víricos, especificar si son mono o bicatenarios. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "Indica cuál es la dotación genética de la especie humana, especificando cuántos son autosomas. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué \"transformación\" sufren los triglicéridos para convertirse en ácidos grasos + glicerina? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Indica al menos 2 enzimas implicadas en el proceso de replicación del ADN. [ 0,3 ptos.] f",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Indica la dotación cromosómica de las células resultantes de cada proceso de división. d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Identifica los diferentes tipos de transporte enumerados en el esquema adjunto. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿En qué nivel de organización y tipos celulares se puede producir este proceso? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2021 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Celula y membrana",
+   "texto": "Cita un glúcido con función de reserva en una célula animal y otro en una célula vegetal. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "¿Cuál es la naturaleza química de la enzima? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 19,
+   "pct": 42,
+   "anios": [
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "Indica la diferencia entre mutación génica y genómica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "anios": [
+    "2019 Junio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Define el concepto de enzima. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 19,
+   "pct": 32,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿En qué se diferencia la respuesta humoral y la respuesta celular del sistema inmune?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 19,
+   "pct": 26,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "Salvo algunas excepciones, los organismos comparten el mismo código genético, ¿qué relación de correspondencia se establece entre este código y la síntesis proteica?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "La figura adjunta representa la síntesis de una importante macromolécula relacionada con la información genética. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "Cita una hormona derivada de algún compuesto perteneciente al mismo grupo de biomoléculas que el colesterol. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2019 Junio",
+    "2021 Julio",
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Ciertas células eucariotas presentan otra estructura externa, además de la representada en el esquema",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio",
+    "2021 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Cita un orgánulo con doble membrana que se puede encontrar en una célula humana",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2018 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "El esquema adjunto corresponde a esta estructura celular: a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Cita los tipos de estructura terciaria de las proteínas. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Microbiologia",
+   "texto": "¿Qué tipo de reproducción presentan las bacterias? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Por qué los virus necesitan invadir una célula?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Metabolismo: catabolismo",
+   "texto": "Indica la composición química del ATP. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 19,
+   "pct": 21,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2020 Septiembre",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Los ribosomas son orgánulos presentes en todos los tipos celulares. a.- Indica la localización de los ribosomas en la célula eucariota animal y vegetal. b.- ¿Qué composición tiene el ribosoma? c.- ¿Qué es un polirribosoma?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Si la cantidad de ADN es igual a 14 picogramos cuando la célula se encuentra en G1, ¿qué contenido hay en el interior celular cuando avanza hasta la secuencia G2?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Si un fragmento de ADN humano contiene 30% de Adenina, indica los porcentajes de las restantes bases nitrogenadas presentes en esa fracción de la macromolécula. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Mediante qué mecanismo pueden atravesar la membrana celular en contra de gradiente las sustancias cargadas eléctricamente tales como el sodio o potasio?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2021 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El color rojo de la pulpa del tomate depende de la presencia del gen dominante A sobre su alelo recesivo (a) para el amarillo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Microbiologia",
+   "texto": "Si un cierto virus realiza como estrategia el ciclo lítico, ¿cuál sería el resultado de su acción para la célula infectada?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2020 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El pelaje negro en los Cocker spaniel está gobernado por un alelo R dominante y el color rojo por su alelo recesivo r",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2019 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Para realizar la actividad catalítica, algunas enzimas requieren de una coenzima o un cofactor",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Para que una mutación sea heredable, ¿en qué tipo de células se debe producir la alteración?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Microbiologia",
+   "texto": "¿alguna vez pensamos en si nuestra comida está contaminada con microorganismos? (Fuente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El tamaño normal de la planta se debe a un gen E dominante sobre el tamaño enano (e)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "11.En la figura adjunta se muestra un esquema de parte del metabolismo celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "Indica la función biológica que desempeña el colesterol en la célula. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2019 Junio",
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "De sus componentes, ¿cuál es responsable del reconocimiento celular? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2019 Julio",
+    "2020 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Las proteínas se pueden clasificar en holoproteínas y heteroproteínas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Indica a qué tipo de organización celular pertenecen las bacterias. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2020 Septiembre",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué significa que las moléculas de ácidos grasos son anfipáticas? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2023 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Bioelementos, agua y sales",
+   "texto": "Nombra tres funciones del agua que sean de importancia biológica. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "El esquema adjunto corresponde a la secuencia del ciclo celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Cita un glúcido con función estructural en una célula vegetal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿En qué consiste el proceso denominado saponificación? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué funciones biológicas tienen este tipo de lípidos? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Cita 3 factores que afecten a la actividad enzimática. d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "La figura adjunta esquematiza a un orgánulo celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Indicar los genotipos de las plantas que se cruzan. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Con qué objetivo penetra el virus en una célula? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Indicar los genotipos de la descendencia c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "Define qué son las mutaciones génicas. d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 19,
+   "pct": 16,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "El núcleo es un orgánulo exclusivo de cierto tipo de células, en el que tienen lugar importantes acontecimientos que hacen que su integridad sea vital para estas células a.- Identifica los componentes enumerados del 1 al 5 en el dibujo de este orgánulo. b.- ¿Cuál es la composición química del nº 4 y nº 5? c.- ¿En qué fase del ciclo celular está el núcleo de la figura?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Europa Press, 2022) a.- ¿A qué tipo de organización pertenecen los virus? b.- Indica los tipos de virus en base a la naturaleza de su genoma. c.- ¿Con qué objetivo penetra el virus en una célula? d.- Para la célula infectada por un virus, ¿qué diferencia hay entre la estrategia de acción lítica o lisogénica vírica?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Inmunologia",
+   "texto": "Un pinchazo en el dedo, un smartphone y el nuevo dispositivo de 34 dólares creado por los ingenieros biomédicos de la Universidad de Columbia (EE.UU.) es todo lo que hace falta para detectar la presencia del virus VIH del sida y la bacteria Treponema pallidum de la sífilis en la sangre. (Fuente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "El estudio, liderado por investigadores españoles del Programa de Investigación en Informática Biomédica y publicado en la revista Scientific Reports, han demostrado que regular los lípidos de las membranas neuronales podría ser clave para tratar la enfermedad de Alzheimer y de Parkinson. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El color blanco del pelo en los cerdos está determinado por un alelo dominante (N) y el negro por su alelo recesivo (n); su carácter normal de pata hendida es por la condición homocigótica recesiva mientras que el alelo dominante (H) produce una condición de pata de mula",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Indica las proporciones de fenotipos y genotipos posibles que se obtendrían al cruzar una planta de pulpa amarilla y tamaño normal con otra de pulpa roja y enana, ambas homocigóticas para los dos caracteres",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Característica de ciertas células es su compartimentación interna formando un complejo sistema de endomembranas interrelacionado con un intenso tráfico de vesículas celulares. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "Cada especie posee una dotación cromosómica particular y las mutaciones son de gran importancia para la selección natural, la adaptación y la evolución de las especies. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "¿cómo se denominan a este tipo de mutaciones? d.- ¿Qué tipo de células de nuestro cuerpo tiene que recibir las mutaciones para que estas se transmitan a nuestros hijos?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "La figura adjunta muestra la variación del volumen de las células sanguíneas (eritrocitos) al ser introducidas en dos tipos de soluciones acuosas (A y B). a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Si se produce una mutación génica, por ejemplo, en una especie mamífera, ¿en qué tipo de células se debe producir para que no afecte a la descendencia?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Para un diagnóstico prenatal se realiza un análisis citogenético cuyo resultado de una célula en metafase se muestra en la figura adjunta. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Con algún componente de la figura relaciona las funciones siguientes: el reconocimiento celular, la fluidez y el transporte de moléculas. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Indica lo que le sucede a la enzima A en las condiciones de temperatura superiores a 40º C, como se muestra en el gráfico adjunto. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué procesos metabólicos tienen lugar después de la oxidación de los ácidos grasos para obtener los productos CO2, H2O y ATP?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Szostak \"por el descubrimiento de cómo los cromosomas están protegidos por los telómeros y la enzima telomerasa\". (Fuente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Copia la tabla adjunta y clasifica los microorganismos en base a su organización celular del organismo correspondiente. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Mutaciones y evolucion",
+   "texto": "Un tipo de alteración en el material genético se debe a las mutaciones génicas, ¿en qué consiste este tipo de mutación? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "El patrón uniforme del color está controlado por el alelo dominante (M) y el moteado está causado por el recesivo (m)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "Por otro lado, un alelo dominante (L) determina la cola larga mientras que otro recesivo (l) determina la cola corta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2019 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Indica entre qué nucleótidos se pueden establecer la complementariedad de bases en este tipo de ácido nucleico. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "Clasifica en saponificable o insaponificable a: los triacilglicéridos, los esteroides y los glicerofosfolípidos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Bioelementos, agua y sales",
+   "texto": "Citar otra molécula, aparte del agua, que pueda desplazarse libremente a través de las membranas celulares. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Las siglas ATP, NADP, FAD corresponden a moléculas con gran importancia para el funcionamiento celular. a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Indica por qué han cambiado los volúmenes de las células al ser introducidas en cada tipo de solución. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Qué sucede cuando una célula animal se sumerge en una solución hipotónica respecto a su citoplasma? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Bioelementos, agua y sales",
+   "texto": "Con respecto a la solubilidad en el agua, ¿qué significa que una sustancia es hidrófila o hidrófoba? b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Organulos celulares",
+   "texto": "Yonath por sus estudios de la estructura y la función del ribosoma. (Fuente: www.nobelprize.org). a",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "La membrana plasmática define los límites de la célula y actúa como filtro selectivo bidireccional",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿Qué consecuencias tendría una mutación que se produce en las células somáticas de un individuo? c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Indica los distintos tipos de ácidos nucleicos víricos, especificar si son mono o bicatenarios. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "Indica cuál es la dotación genética de la especie humana, especificando cuántos son autosomas. c",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Lipidos",
+   "texto": "¿Qué \"transformación\" sufren los triglicéridos para convertirse en ácidos grasos + glicerina? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2019 Julio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Indica al menos 2 enzimas implicadas en el proceso de replicación del ADN. [ 0,3 ptos.] f",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Indica la dotación cromosómica de las células resultantes de cada proceso de división. d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "Identifica los diferentes tipos de transporte enumerados en el esquema adjunto. b",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2017 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "¿En qué nivel de organización y tipos celulares se puede producir este proceso? d",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 19,
+   "pct": 11,
+   "anios": [
+    "2018 Julio",
+    "2021 Junio"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2017,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-julio-2017/biologia_julio_17.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2017,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-junio-2017/biologia_jun_17.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2018,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-julio-2018/examen_biologia_juilio_18.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2019,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-19/biologia_julio_19.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-19/biologia_ebau_junio_19.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau_20/examenes-ebau-julio-2020/biologia-junio-2020.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau_20/examenes-ebau-septiembre-2020/biologia-ebau-sept-2020.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-21/examenes-ebau-julio-2021/examen-biologia-ebau-julio-21.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-21/examenes-ebau-junio-2021/examen-ebau-biologia-junio-21.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-22/examenes-ebau-julio-2022/examen-biologia-ebau-julio-22.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-22/examenes-ebau-junio-2022/examen-biologia-ebau-junio-22.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-23/examenes-ebau-julio-2023/examen-biologia-ebau-julio.23.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-23/examenes-ebau-junio-2023/examen-biologia-ebau-junio.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2024/examenes-pau-julio-2024/examen-biologia-ebau-julio-24.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2024/examenes-pau-junio/examen-biologia-pau-junio-24.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2025/examenes-pau-julio-2025/examen-biologia-pau-julio-25.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2025/examenes-PAU-junio-2025/examen-biologia-pau-junio-25.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2026/examenes-pau-julio-2026/examen-biologia-pau-julio-26.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2026/examen-biologia-pau-junio-26.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 1091,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Celula y membrana, Proteinas y enzimas, Genetica molecular, Acidos nucleicos, Lipidos) suman el 64 % de todas las preguntas: empieza por ellos.",
+  "13 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 65 % de las preguntas.",
+  "Hemos encontrado 110 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Proteinas y enzimas está subiendo en los últimos años (7.1 preguntas de media por examen).",
+  "Bioelementos, agua y sales está subiendo en los últimos años (2.6 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-8",
+   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, transporte) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-11",
+   "tarea": "Proteinas y enzimas: conceptos que más salen (enzima, proteinas, vitaminas) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Genetica molecular: conceptos que más salen (gen, codigo genetico, traduccion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Acidos nucleicos: conceptos que más salen (adn, arn, nucleotido) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Lipidos: conceptos que más salen (colesterol, acidos grasos, lipidos) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 18",
+   "tarea": "Microbiologia: conceptos que más salen (virus, bacterias, microorganismos) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Inmunologia: conceptos que más salen (vacuna, anticuerpo, inmunidad) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Bioelementos, agua y sales: conceptos que más salen (agua, tampon, osmosis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Genetica mendeliana: conceptos que más salen (genotipo, dominante, recesivo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Organulos celulares: conceptos que más salen (ribosoma, lisosoma, mitocondria) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, fermentacion, metabolismo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Mutaciones y evolucion: conceptos que más salen (mutacion, mutaciones, cancer) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Enlaces sacados de la página oficial de cada materia (sección Exámenes). El verificador automático no pudo abrir los PDF (robots.txt), por eso figuran como no verificados; el motor debe probarlos. En junio puede haber dos exámenes (modalidad Ciencias y modalidad HCCSS/Artes/General). 2017-2019 EBAU (LOMCE), 2020 julio+septiembre por la pandemia."
+}

@@ -13,142 +13,3361 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Julio (ordinaria)",
+  "2020 Septiembre (extraordinaria)",
+  "2021 Julio",
+  "2021 Junio",
+  "2022 Julio",
+  "2022 Junio",
+  "2023 Julio",
+  "2023 Junio",
+  "2024 Julio",
+  "2024 Junio",
   "2025 Julio",
   "2025 Junio",
   "2025 Junio (coincidentes)",
   "2026 Junio"
  ],
- "estructura_es": "Unas 4 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 14 convocatorias oficiales analizadas; de media se tocan 52 puntos del temario en cada examen.",
  "temas": [
   {
    "tema_es": "Geometria: vectores, rectas y planos",
    "tema_en": "Geometria: vectores, rectas y planos",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 75,
-   "peso": 29.4,
-   "preguntas": 5,
-   "media_por_examen": 1.2,
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 27.3,
+   "preguntas": 200,
+   "media_por_examen": 14.3,
    "ultima": "2026 Junio",
-   "tendencia": "estable",
+   "tendencia": "baja",
    "ejemplos_es": [
     "recta",
     "plano",
-    "perpendicular",
-    "paralelo"
-   ]
-  },
-  {
-   "tema_es": "Sistemas de ecuaciones lineales",
-   "tema_en": "Sistemas de ecuaciones lineales",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 11.8,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
-   "ultima": "2025 Junio (coincidentes)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "parametro",
-    "incompatible",
-    "ecuaciones lineales",
-    "indeterminado"
-   ]
-  },
-  {
-   "tema_es": "Geometria metrica",
-   "tema_en": "Geometria metrica",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 11.8,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
-   "ultima": "2025 Junio (coincidentes)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "modulo",
-    "area",
-    "distancia"
-   ]
-  },
-  {
-   "tema_es": "Distribuciones de probabilidad",
-   "tema_en": "Distribuciones de probabilidad",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 11.8,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
-   "ultima": "2026 Junio",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "media",
-    "normal",
-    "distribucion"
-   ]
-  },
-  {
-   "tema_es": "Matrices y determinantes",
-   "tema_en": "Matrices y determinantes",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 11.8,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
-   "ultima": "2026 Junio",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "identidad",
-    "matriz",
-    "ecuacion matricial"
+    "vector",
+    "perpendicular"
    ]
   },
   {
    "tema_es": "Probabilidad",
    "tema_en": "Probabilidad",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 11.8,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 13.0,
+   "preguntas": 95,
+   "media_por_examen": 6.8,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "probabilidad",
+    "suceso",
+    "bayes",
+    "independientes"
+   ]
+  },
+  {
+   "tema_es": "Sistemas de ecuaciones lineales",
+   "tema_en": "Sistemas de ecuaciones lineales",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 12.2,
+   "preguntas": 89,
+   "media_por_examen": 6.4,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "sistema",
+    "compatible",
+    "ecuaciones lineales",
+    "determinado"
+   ]
+  },
+  {
+   "tema_es": "Matrices y determinantes",
+   "tema_en": "Matrices y determinantes",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 93,
+   "peso": 10.5,
+   "preguntas": 77,
+   "media_por_examen": 5.5,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "matriz",
+    "rango",
+    "determinante",
+    "matrices"
+   ]
+  },
+  {
+   "tema_es": "Derivadas y aplicaciones",
+   "tema_en": "Derivadas y aplicaciones",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 8.5,
+   "preguntas": 62,
+   "media_por_examen": 4.4,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "derivada",
+    "extremos",
+    "maximo",
+    "crecimiento"
+   ]
+  },
+  {
+   "tema_es": "Geometria metrica",
+   "tema_en": "Geometria metrica",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 93,
+   "peso": 8.5,
+   "preguntas": 62,
+   "media_por_examen": 4.4,
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "suceso",
-    "probabilidad"
+    "area",
+    "distancia",
+    "angulo",
+    "volumen"
+   ]
+  },
+  {
+   "tema_es": "Distribuciones de probabilidad",
+   "tema_en": "Distribuciones de probabilidad",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 86,
+   "peso": 7.2,
+   "preguntas": 53,
+   "media_por_examen": 3.8,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "distribucion",
+    "normal",
+    "media",
+    "binomial"
+   ]
+  },
+  {
+   "tema_es": "Integrales",
+   "tema_en": "Integrales",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 93,
+   "peso": 6.6,
+   "preguntas": 48,
+   "media_por_examen": 3.4,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "primitiva",
+    "barrow",
+    "integral",
+    "integracion por partes"
+   ]
+  },
+  {
+   "tema_es": "Limites y continuidad",
+   "tema_en": "Limites y continuidad",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 71,
+   "peso": 5.5,
+   "preguntas": 40,
+   "media_por_examen": 2.9,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "continua",
+    "continuidad",
+    "discontinuidad",
+    "indeterminacion"
    ]
   },
   {
    "tema_es": "Representacion de funciones",
    "tema_en": "Representacion de funciones",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 5.9,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
+   "convocatorias_con_tema": 5,
+   "porcentaje": 36,
+   "peso": 0.8,
+   "preguntas": 6,
+   "media_por_examen": 0.4,
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "sube",
    "ejemplos_es": [
     "dominio",
     "grafica"
    ]
-  },
-  {
-   "tema_es": "Derivadas y aplicaciones",
-   "tema_en": "Derivadas y aplicaciones",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 5.9,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "derivable",
-    "recta tangente"
-   ]
   }
  ],
  "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 2,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 4,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 5,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 7,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 9,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 12,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 13,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 15,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 16,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 17,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 18,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 19,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 20,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 21,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 22,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 23,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 24,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 25,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 26,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 27,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 28,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 29,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 30,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 31,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 32,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 33,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 34,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 35,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 36,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 37,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 38,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 39,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 40,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 41,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 42,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 7,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 8,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 9,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 12,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 13,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 14,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 15,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 16,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 17,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 18,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 19,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 20,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 21,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 22,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 23,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 24,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 25,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 26,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 27,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 28,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 29,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 30,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 31,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 32,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 33,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 34,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 35,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 36,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 37,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 38,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 39,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 40,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 41,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 42,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 43,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 44,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 45,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 17,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 18,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 19,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 21,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 22,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 23,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 24,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 26,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 27,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 28,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 29,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 30,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 31,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 32,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 33,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 34,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 35,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 36,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 37,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 38,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 39,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 40,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 41,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 42,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 43,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 44,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 45,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 46,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 47,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 48,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 49,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 50,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 51,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 52,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 53,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 54,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 55,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 56,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 57,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 58,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 59,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 60,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 61,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 62,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 63,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 64,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 65,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 66,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 67,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 68,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 69,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 4,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 5,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 6,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 7,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 9,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 13,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 15,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 17,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 18,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 19,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 20,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 21,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 22,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 23,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 24,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 25,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 26,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 27,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 28,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 29,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 30,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 31,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 32,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 33,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 34,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 35,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 36,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 37,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 38,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 39,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 40,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 41,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 42,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 43,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 44,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 45,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 46,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 47,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 48,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 49,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 50,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 51,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 52,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 53,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 54,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 55,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 56,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 57,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 58,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 59,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 60,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 61,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 62,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 63,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 64,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 65,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 66,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 13,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 14,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 15,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 16,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 17,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 18,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 19,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 20,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 21,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 22,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 23,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 24,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 25,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 26,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 27,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 28,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 29,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 30,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 31,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 32,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 33,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 34,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 35,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 36,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 37,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 38,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 39,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 40,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 41,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 42,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 43,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 44,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 45,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 46,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 47,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 48,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 49,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 50,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 51,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 52,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 53,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 54,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 55,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 56,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 57,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 58,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 59,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 60,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 61,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 62,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 63,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 64,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 65,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 66,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 67,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 68,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 69,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 6,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 7,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 9,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 11,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 12,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 13,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 14,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 15,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 16,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 17,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 18,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 19,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 21,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 22,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 23,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 24,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 25,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 26,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 27,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 28,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 29,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 30,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 31,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 32,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 33,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 34,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 35,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 36,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 37,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 38,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 39,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 40,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 41,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 42,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 43,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 44,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 45,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 46,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 47,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 48,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 49,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 50,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 51,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 52,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 53,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 54,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 55,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 56,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 57,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 58,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 59,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 60,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 61,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 62,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 63,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 64,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 65,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 66,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 67,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 11,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 13,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 14,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 15,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 16,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 17,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 18,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 19,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 21,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 22,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 23,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 24,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 26,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 27,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 28,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 29,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 30,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 31,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 32,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 33,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 34,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 35,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 36,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 37,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 38,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 39,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 40,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 41,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 42,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 43,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 44,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 45,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 46,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 47,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 48,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 49,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 50,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 51,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 52,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 53,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 54,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 55,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 56,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 57,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 58,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 59,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 60,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 61,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 62,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 63,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 64,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 65,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 66,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 1,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 4,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 5,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 6,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 7,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 9,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 10,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 11,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 12,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 13,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 14,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 15,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 16,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 17,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 18,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 19,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 20,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 21,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 22,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 23,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 24,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 25,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 26,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 27,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 28,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 29,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 30,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 31,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 32,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 33,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 34,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 35,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 36,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 37,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 38,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 15,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 17,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 18,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 19,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 20,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 21,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 22,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 23,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 24,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 26,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 27,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 28,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 29,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 30,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 31,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 32,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 33,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 34,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 35,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 36,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 37,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 38,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 39,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 40,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 41,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 42,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 43,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 44,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 45,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 46,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 47,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 48,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 49,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 50,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 51,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 2,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 4,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 5,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 6,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 7,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 8,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 9,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 12,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 13,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 14,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 15,
+   "tema": "Integrales"
+  },
   {
    "anio": 2025,
    "conv": "2025 Julio",
@@ -159,18 +3378,354 @@
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 2,
-   "tema": "Geometria metrica"
+   "tema": "Sistemas de ecuaciones lineales"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 3,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Matrices y determinantes"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 4,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 21,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 22,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 23,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 24,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 25,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 26,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 27,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 28,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 29,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 30,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 31,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 32,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 33,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 34,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 35,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 36,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 37,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 38,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 39,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 40,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 41,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 42,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 43,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 44,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 45,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 46,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 47,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 48,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 49,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 50,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 51,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 52,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 53,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 54,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 55,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 56,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 57,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 58,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 59,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 60,
    "tema": "Distribuciones de probabilidad"
   },
   {
@@ -195,6 +3750,198 @@
    "anio": 2025,
    "conv": "2025 Junio",
    "n": 4,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 5,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 6,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 7,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 9,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 11,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 12,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 13,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 14,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 15,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 17,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 18,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 19,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 20,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 21,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 22,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 23,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 24,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 25,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 26,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 27,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 28,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 29,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 30,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 31,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 32,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 33,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 34,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 35,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 36,
    "tema": "Probabilidad"
   },
   {
@@ -207,18 +3954,306 @@
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 2,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 5,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 6,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 7,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 8,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 9,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 13,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 14,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 15,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 16,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 17,
    "tema": "Representacion de funciones"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
-   "n": 3,
+   "n": 18,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 19,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 20,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 21,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 22,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 23,
    "tema": "Geometria metrica"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
-   "n": 4,
+   "n": 24,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 26,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 27,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 28,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 29,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 30,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 31,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 32,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 33,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 34,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 35,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 36,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 37,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 38,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 39,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 40,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 41,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 42,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 43,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 44,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 45,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 46,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 47,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 48,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 49,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 50,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 51,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 52,
    "tema": "Probabilidad"
   },
   {
@@ -231,24 +4266,330 @@
    "anio": 2026,
    "conv": "2026 Junio",
    "n": 2,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Sistemas de ecuaciones lineales"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio",
    "n": 3,
-   "tema": "Geometria: vectores, rectas y planos"
+   "tema": "Matrices y determinantes"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio",
    "n": 4,
-   "tema": "Distribuciones de probabilidad"
+   "tema": "Geometria: vectores, rectas y planos"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio",
    "n": 5,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 6,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 7,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 8,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 9,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 10,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 11,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 13,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 14,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 15,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 16,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 17,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 18,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 19,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 20,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 21,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 22,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 23,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 24,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 25,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 26,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 27,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 28,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 29,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 30,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 31,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 32,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 33,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 34,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 35,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 36,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 37,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 38,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 39,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 40,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 41,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 42,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 43,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 44,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 45,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 46,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 47,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 48,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 49,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 50,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 51,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 52,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 53,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 54,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 55,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 56,
    "tema": "Derivadas y aplicaciones"
   }
  ],
@@ -256,24 +4597,69 @@
   {
    "concepto": "recta",
    "tema": "Geometria: vectores, rectas y planos",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 5,
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "preguntas": 144,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
     "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "probabilidad",
+   "tema": "Probabilidad",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "preguntas": 68,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
     "2026 Junio"
    ]
   },
   {
    "concepto": "plano",
    "tema": "Geometria: vectores, rectas y planos",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 3,
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 111,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
     "2025 Junio",
     "2026 Junio"
@@ -282,150 +4668,2407 @@
   {
    "concepto": "sistema",
    "tema": "Sistemas de ecuaciones lineales",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 73,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "concepto": "parametro",
-   "tema": "Sistemas de ecuaciones lineales",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Julio",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "concepto": "perpendicular",
-   "tema": "Geometria: vectores, rectas y planos",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Julio",
-    "2025 Junio"
-   ]
-  },
-  {
-   "concepto": "paralelo",
-   "tema": "Geometria: vectores, rectas y planos",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "media",
-   "tema": "Distribuciones de probabilidad",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "normal",
-   "tema": "Distribuciones de probabilidad",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "identidad",
-   "tema": "Matrices y determinantes",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
     "2025 Junio",
-    "2026 Junio"
+    "2025 Junio (coincidentes)"
    ]
   },
   {
    "concepto": "matriz",
    "tema": "Matrices y determinantes",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 45,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
     "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "perpendicular",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 31,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
     "2026 Junio"
    ]
   },
   {
    "concepto": "suceso",
    "tema": "Probabilidad",
-   "salio": 2,
-   "de": 4,
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 46,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "distribucion",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 42,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "vector",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 37,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "determinante",
+   "tema": "Matrices y determinantes",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "rango",
+   "tema": "Matrices y determinantes",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 27,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "primitiva",
+   "tema": "Integrales",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 23,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "binomial",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 23,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "area",
+   "tema": "Geometria metrica",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 33,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "media",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 27,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "compatible",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 26,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "derivada",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 19,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "parametro",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 15,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "normal",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 34,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "continua",
+   "tema": "Limites y continuidad",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 26,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ecuaciones lineales",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 23,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "distancia",
+   "tema": "Geometria metrica",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 19,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "continuidad",
+   "tema": "Limites y continuidad",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 17,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "determinado",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 17,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "volumen",
+   "tema": "Geometria metrica",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 15,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "incompatible",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 12,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "barrow",
+   "tema": "Integrales",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 12,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "maximo",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 11,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "angulo",
+   "tema": "Geometria metrica",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 16,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "matrices",
+   "tema": "Matrices y determinantes",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "indeterminado",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 10,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "bayes",
+   "tema": "Probabilidad",
+   "salio": 7,
+   "de": 14,
    "pct": 50,
+   "preguntas": 9,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "integral",
+   "tema": "Integrales",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 11,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2024 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "paralelo",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 10,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "discontinuidad",
+   "tema": "Limites y continuidad",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 9,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "discutir",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "producto escalar",
+   "tema": "Geometria metrica",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "concepto": "derivable",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 7,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "crecimiento",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "inversa",
+   "tema": "Matrices y determinantes",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 11,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2023 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "extremos",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 11,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "posicion relativa",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Julio",
+    "2023 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "decrecimiento",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "indeterminacion",
+   "tema": "Limites y continuidad",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "concepto": "probabilidad total",
+   "tema": "Probabilidad",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2021 Julio",
+    "2024 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "recta tangente",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "independientes",
+   "tema": "Probabilidad",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "dominio",
+   "tema": "Representacion de funciones",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2023 Junio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "variable aleatoria",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "identidad",
+   "tema": "Matrices y determinantes",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "teorema de bolzano",
+   "tema": "Limites y continuidad",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2021 Junio",
+    "2022 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "bolzano",
+   "tema": "Limites y continuidad",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2021 Junio",
+    "2022 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "tetraedro",
+   "tema": "Geometria metrica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 9,
+   "anios": [
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "urna",
+   "tema": "Probabilidad",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "concepto": "modulo",
+   "tema": "Geometria metrica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2021 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "proyeccion",
+   "tema": "Geometria metrica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2021 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "grafica",
+   "tema": "Representacion de funciones",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
+   "anios": [
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "ecuacion parametrica",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Calcula probabilidades asociadas a una distribución binomial a partir de su función de probabilidad, de la tabla de la distribución o mediante calculadora",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Conoce las propiedades de las funciones continuas, y representa la función en un entorno de los puntos de discontinuidad",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "Aplica los conceptos de lı́mite y de derivada, ası́ como los teoremas relacionados, a la resolución de problemas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Integrales",
+   "texto": "Aplica los métodos básicos para el cálculo de primitivas de funciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obtiene las ecuaciones de rectas y planos en diferentes situaciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Formula algebraicamente las restricciones indicadas en una situación de la vida real, estudia y clasifica el sistema de ecuaciones lineales planteado, lo resuelve en los casos que sea posible, y lo aplica para resolver problemas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Expresa la ecuación de la recta de sus distintas formas, pasando de una a otra correctamente, identificando en cada caso sus elementos caracterı́sticos, y resolviendo los problemas afines entre rectas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Calcula la probabilidad de sucesos en experimentos simples y compuestos mediante la regla de Laplace, las fórmulas derivadas de la axiomática de Kolmogorov y diferentes técnicas de recuento",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "Determina ángulos, distancias, áreas y volúmenes utilizando los productos escalar, vectorial y mixto, aplicándolos en cada caso a la resolución de problemas geométricos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Determina el rango de una matriz, hasta orden 4, aplicando el método de Gauss o determinantes",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Integrales",
+   "texto": "Por aplicar la Regla de Barrow:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "Maneja el producto escalar y vectorial de dos vectores, significado geométrico, expresión analı́tica y propiedades",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Distribución Normal Ejemplo: si Z tiene distribución N(0, 1), P (Z < 0,45) = 0,6736",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Calcula la probabilidad final de un suceso aplicando la fórmula de Bayes",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Identifica fenómenos que pueden modelizarse mediante la distribución binomial, obtiene sus parámetros y calcula su media y desviación tı́pica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Calcula probabilidades a partir de los sucesos que constituyen una partición del espacio muestral",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Si k 6= 0 y k 6= −1, entonces el rango de la matriz de coeficientes y de la ampliada es",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Aplica la regla de L’Hôpital para resolver indeterminaciones en el cálculo de lı́mites",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Calcula el área de recintos limitados por rectas y curvas sencillas o por dos curvas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Calcula probabilidades de sucesos asociados a fenómenos que pueden modelizarse mediante la distribución binomial a partir de su aproximación por la normal valorando si se dan las condiciones necesarias para que sea válida",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Utiliza el lenguaje matricial para representar datos facilitados mediante tablas o grafos y para representar sistemas de ecuaciones lineales",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Dado el siguiente sistema de ecuaciones lineales dependientes del parámetro real m:  x − 2my + z = mx + 2y − z = −1 . x−y+z",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Determina las condiciones para que una matriz tenga inversa y la calcula empleando el método más adecuado",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Realiza operaciones con matrices y aplica las propiedades de estas operaciones adecuadamente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obtiene la ecuación del plano en sus distintas formas, pasando de una a otra correctamente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Por otra parte, la primera fila se anula y la segunda no, por lo que el rango es",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "y tiene como vectores directores ~u = (2, 0,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "El vector normal del plano ~n = AB × (0, 0,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Cálculo del vector director:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "= P 60−75.67 ≤ Z ≤ 80−75.67 ≈P (−1.42 ≤ Z ≤ 0.39) = P (Z ≤ 0.39) − P (Z < −1.42) 11.05 11.05 = 0.6517 − (1 − 0.9222) = 0.5739. , con Z la distribución de la normal de media 0 y desviación tı́pica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Si T es la variable aleatoria “número de hombres con masa superior a 100 kilogramos de entre 10 elegidos al azar en esta población”, es una variable con distribución Binomial(n = 10, p = 0.0139)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Por la regla de la probabilidad total se tiene que P (S) = P (S | E)P (E) + P (S | E)P (E) = 37 · 0.7 + 13 · (1 − 0.7) = 0.3 + 0.1 = 0.4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Dado el siguiente sistema de ecuaciones lineales dependiente del parámetro λ,       λ−1 1  y  −  λ  =  0 , λ−1 1 se pide:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Realiza operaciones elementales con vectores, manejando correctamente los conceptos de base y de dependencia e independencia lineal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Las ecuaciones de π y τ son x−2 y+1 z+4 = 7x − 4y + z − 14 = 0, y por tanto la perpendicular común es x−1 y−5 z−1 = −2(x − y + z +",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Representacion de funciones",
+   "texto": "Dada la función real de variable real definida sobre su dominio como f (x) =  2 + x2 2x2 3 − 3x x ≤ −1 , se pide: x > −1",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Por lo tanto la recta buscada podrı́a ser: r1 ≡ (x, y, z) = ( 12 , 23 , λ) o r2 ≡ (x, y, z) = ( 21 , − 23 , λ), λ ∈ R",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "(1 punto) Para el caso λ = 2, resolver la ecuación matricial A2 − AX = I, donde I es la matriz identidad de orden",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Por tanto, el coseno del ángulo entre π y α es − → = 0 y los |n→ π | · | nα | dos planos son perpendiculares",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "(0.75 puntos) Estudiar si es par o impar y calcular sus intervalos de crecimiento y de decrecimiento",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "De ello se deduce que f (x) alcanza un mı́nimo relativo en x = e−1 y un máximo relativo en x =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "La recta r que pasa por P y es perpendicular a π tiene ecuación: (x, y, z) = (λ, 1 + λ, 1)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "En una urna hay dos bolas blancas y cuatro bolas negras",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Ası́ una ecuación de x + 11 z+4 la recta pedida es = =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Representacion de funciones",
+   "texto": "La función es positiva en todo su dominio",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
    "anios": [
     "2025 Junio",
     "2025 Junio (coincidentes)"
    ]
   },
   {
-   "concepto": "probabilidad",
-   "tema": "Probabilidad",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Junio",
-    "2025 Junio (coincidentes)"
-   ]
-  }
- ],
- "repetidas": [
-  {
-   "tema": "Geometria: vectores, rectas y planos",
-   "texto": "1. Sean los puntos A(1, 1, 2), B(2, −1, 0), C(−2, 0, 3) y D(2, −3, −1) y la recta: x−1 =y+1= a) (0.5 puntos) Compruebe que los puntos no son coplanarios y calcule el volumen del tetraedro determinado por ellos. b) (1 punto) Calcule el área de la cara del tetraedro ABCD determinada por los puntos A, B y C y la longitud de la altura del tetraedro que parte del vértice D. c) (1 punto) Calcule la distancia entre la recta r y la recta determinada por los puntos B y D. Pregunta 3.2. Dados los puntos A(0, 0, 1) y B(1, 0, 1), se pide: a) (1 punto) Hallar una ecuación del plano paralelo al eje OZ y que pasa por los puntos A y B. b) (1.5 puntos) Hallar una ecuación de una recta perpendicular al plano z = 1 que diste una unidad tanto del punto A como del punto B. Bloque 4. (Calificación máxima: 2.5 puntos) Responda a una de las dos preguntas siguientes:",
+   "tema": "Geometria metrica",
+   "texto": "Por lo tanto, el área total es:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "anios": [
-    "2025 Julio",
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "Ecuación de la recta tangente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "El área pedida es A = u2",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "Cálculo de la distancia:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
     "2025 Junio"
    ]
   }
  ],
  "simulacro": [
   {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Calcula probabilidades asociadas a una distribución binomial a partir de su función de probabilidad, de la tabla de la distribución o mediante calculadora",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Conoce las propiedades de las funciones continuas, y representa la función en un entorno de los puntos de discontinuidad",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "Aplica los conceptos de lı́mite y de derivada, ası́ como los teoremas relacionados, a la resolución de problemas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Integrales",
+   "texto": "Aplica los métodos básicos para el cálculo de primitivas de funciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
    "tema": "Geometria: vectores, rectas y planos",
-   "texto": "1. Sean los puntos A(1, 1, 2), B(2, −1, 0), C(−2, 0, 3) y D(2, −3, −1) y la recta: x−1 =y+1= a) (0.5 puntos) Compruebe que los puntos no son coplanarios y calcule el volumen del tetraedro determinado por ellos. b) (1 punto) Calcule el área de la cara del tetraedro ABCD determinada por los puntos A, B y C y la longitud de la altura del tetraedro que parte del vértice D. c) (1 punto) Calcule la distancia entre la recta r y la recta determinada por los puntos B y D. Pregunta 3.2. Dados los puntos A(0, 0, 1) y B(1, 0, 1), se pide: a) (1 punto) Hallar una ecuación del plano paralelo al eje OZ y que pasa por los puntos A y B. b) (1.5 puntos) Hallar una ecuación de una recta perpendicular al plano z = 1 que diste una unidad tanto del punto A como del punto B. Bloque 4. (Calificación máxima: 2.5 puntos) Responda a una de las dos preguntas siguientes:",
+   "texto": "Obtiene las ecuaciones de rectas y planos en diferentes situaciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Formula algebraicamente las restricciones indicadas en una situación de la vida real, estudia y clasifica el sistema de ecuaciones lineales planteado, lo resuelve en los casos que sea posible, y lo aplica para resolver problemas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Expresa la ecuación de la recta de sus distintas formas, pasando de una a otra correctamente, identificando en cada caso sus elementos caracterı́sticos, y resolviendo los problemas afines entre rectas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Calcula la probabilidad de sucesos en experimentos simples y compuestos mediante la regla de Laplace, las fórmulas derivadas de la axiomática de Kolmogorov y diferentes técnicas de recuento",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "Determina ángulos, distancias, áreas y volúmenes utilizando los productos escalar, vectorial y mixto, aplicándolos en cada caso a la resolución de problemas geométricos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Determina el rango de una matriz, hasta orden 4, aplicando el método de Gauss o determinantes",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Integrales",
+   "texto": "Por aplicar la Regla de Barrow:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "Maneja el producto escalar y vectorial de dos vectores, significado geométrico, expresión analı́tica y propiedades",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Distribución Normal Ejemplo: si Z tiene distribución N(0, 1), P (Z < 0,45) = 0,6736",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Calcula la probabilidad final de un suceso aplicando la fórmula de Bayes",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Identifica fenómenos que pueden modelizarse mediante la distribución binomial, obtiene sus parámetros y calcula su media y desviación tı́pica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Calcula probabilidades a partir de los sucesos que constituyen una partición del espacio muestral",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Si k 6= 0 y k 6= −1, entonces el rango de la matriz de coeficientes y de la ampliada es",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Limites y continuidad",
+   "texto": "Aplica la regla de L’Hôpital para resolver indeterminaciones en el cálculo de lı́mites",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Calcula el área de recintos limitados por rectas y curvas sencillas o por dos curvas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Calcula probabilidades de sucesos asociados a fenómenos que pueden modelizarse mediante la distribución binomial a partir de su aproximación por la normal valorando si se dan las condiciones necesarias para que sea válida",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Utiliza el lenguaje matricial para representar datos facilitados mediante tablas o grafos y para representar sistemas de ecuaciones lineales",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Dado el siguiente sistema de ecuaciones lineales dependientes del parámetro real m:  x − 2my + z = mx + 2y − z = −1 . x−y+z",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Determina las condiciones para que una matriz tenga inversa y la calcula empleando el método más adecuado",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Realiza operaciones con matrices y aplica las propiedades de estas operaciones adecuadamente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Obtiene la ecuación del plano en sus distintas formas, pasando de una a otra correctamente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Por otra parte, la primera fila se anula y la segunda no, por lo que el rango es",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "y tiene como vectores directores ~u = (2, 0,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "El vector normal del plano ~n = AB × (0, 0,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Cálculo del vector director:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "= P 60−75.67 ≤ Z ≤ 80−75.67 ≈P (−1.42 ≤ Z ≤ 0.39) = P (Z ≤ 0.39) − P (Z < −1.42) 11.05 11.05 = 0.6517 − (1 − 0.9222) = 0.5739. , con Z la distribución de la normal de media 0 y desviación tı́pica",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "Si T es la variable aleatoria “número de hombres con masa superior a 100 kilogramos de entre 10 elegidos al azar en esta población”, es una variable con distribución Binomial(n = 10, p = 0.0139)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
    "anios": [
     "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Por la regla de la probabilidad total se tiene que P (S) = P (S | E)P (E) + P (S | E)P (E) = 37 · 0.7 + 13 · (1 − 0.7) = 0.3 + 0.1 = 0.4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Dado el siguiente sistema de ecuaciones lineales dependiente del parámetro λ,       λ−1 1  y  −  λ  =  0 , λ−1 1 se pide:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Realiza operaciones elementales con vectores, manejando correctamente los conceptos de base y de dependencia e independencia lineal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Las ecuaciones de π y τ son x−2 y+1 z+4 = 7x − 4y + z − 14 = 0, y por tanto la perpendicular común es x−1 y−5 z−1 = −2(x − y + z +",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Representacion de funciones",
+   "texto": "Dada la función real de variable real definida sobre su dominio como f (x) =  2 + x2 2x2 3 − 3x x ≤ −1 , se pide: x > −1",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Por lo tanto la recta buscada podrı́a ser: r1 ≡ (x, y, z) = ( 12 , 23 , λ) o r2 ≡ (x, y, z) = ( 21 , − 23 , λ), λ ∈ R",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "(1 punto) Para el caso λ = 2, resolver la ecuación matricial A2 − AX = I, donde I es la matriz identidad de orden",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Por tanto, el coseno del ángulo entre π y α es − → = 0 y los |n→ π | · | nα | dos planos son perpendiculares",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "(0.75 puntos) Estudiar si es par o impar y calcular sus intervalos de crecimiento y de decrecimiento",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "De ello se deduce que f (x) alcanza un mı́nimo relativo en x = e−1 y un máximo relativo en x =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "La recta r que pasa por P y es perpendicular a π tiene ecuación: (x, y, z) = (λ, 1 + λ, 1)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "En una urna hay dos bolas blancas y cuatro bolas negras",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Ası́ una ecuación de x + 11 z+4 la recta pedida es = =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Representacion de funciones",
+   "texto": "La función es positiva en todo su dominio",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "Por lo tanto, el área total es:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Derivadas y aplicaciones",
+   "texto": "Ecuación de la recta tangente:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "El área pedida es A = u2",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria metrica",
+   "texto": "Cálculo de la distancia:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
     "2025 Junio"
    ]
   }
@@ -516,22 +7159,15 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 17,
- "datos": {
-  "negativas_pct": 6,
-  "reparto_correctas": {},
-  "media_preguntas": 4,
-  "cobertura_conceptos_60": 29
- },
+ "n_preguntas": 732,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Geometria: vectores, rectas y planos, Sistemas de ecuaciones lineales, Geometria metrica, Distribuciones de probabilidad, Matrices y determinantes) suman el 77 % de todas las preguntas: empieza por ellos.",
-  "2 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 29 % de las preguntas.",
-  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Representacion de funciones está subiendo en los últimos años (0.2 preguntas de media por examen).",
-  "Derivadas y aplicaciones está subiendo en los últimos años (0.2 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Geometria: vectores, rectas y planos, Probabilidad, Sistemas de ecuaciones lineales, Matrices y determinantes, Derivadas y aplicaciones) suman el 72 % de todas las preguntas: empieza por ellos.",
+  "28 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 87 % de las preguntas.",
+  "Hemos encontrado 49 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
  ],
  "trampas_es": [
-  "El 6 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+  "Reparto real de respuestas correctas: A → 54 %, B → 30 %, C → 9 %, D → 4 %, F → 2 %, G → 2 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -541,35 +7177,35 @@
  "plan_es": [
   {
    "dias": "Días 1-7",
-   "tarea": "Geometria: vectores, rectas y planos: conceptos que más salen (recta, plano, perpendicular) y sus preguntas repetidas."
+   "tarea": "Geometria: vectores, rectas y planos: conceptos que más salen (recta, plano, vector) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-10",
-   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (parametro, incompatible, ecuaciones lineales) y sus preguntas repetidas."
+   "tarea": "Probabilidad: conceptos que más salen (probabilidad, suceso, bayes) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-13",
-   "tarea": "Geometria metrica: conceptos que más salen (modulo, area, distancia) y sus preguntas repetidas."
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, compatible, ecuaciones lineales) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-16",
-   "tarea": "Distribuciones de probabilidad: conceptos que más salen (media, normal, distribucion) y sus preguntas repetidas."
+   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, rango, determinante) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 17-19",
-   "tarea": "Matrices y determinantes: conceptos que más salen (identidad, matriz, ecuacion matricial) y sus preguntas repetidas."
+   "dias": "Días 17-18",
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, extremos, maximo) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 20-22",
-   "tarea": "Probabilidad: conceptos que más salen (suceso, probabilidad) y sus preguntas repetidas."
+   "dias": "Días 19-20",
+   "tarea": "Geometria metrica: conceptos que más salen (area, distancia, angulo) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 23",
-   "tarea": "Representacion de funciones: conceptos que más salen (dominio, grafica) y sus preguntas repetidas."
+   "dias": "Días 21-22",
+   "tarea": "Distribuciones de probabilidad: conceptos que más salen (distribucion, normal, media) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 24",
-   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivable, recta tangente) y sus preguntas repetidas."
+   "dias": "Días 23-24",
+   "tarea": "Integrales: conceptos que más salen (primitiva, barrow, integral) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -581,6 +7217,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 2,
+ "previsibilidad": 5,
  "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
 }

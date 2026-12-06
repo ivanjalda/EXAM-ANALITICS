@@ -1,0 +1,2604 @@
+{
+ "id": "mayores25-uc3m-quimica",
+ "examen": "mayores-25",
+ "institucion": "Universidad Carlos III de Madrid",
+ "pais": "ES",
+ "prueba_es": "Acceso mayores de 25 (UC3M) – Química",
+ "prueba_en": "University access for over-25s (UC3M) – Chemistry",
+ "asignatura_es": "Acceso mayores de 25 (UC3M) – Química",
+ "asignatura_en": "University access for over-25s (UC3M) – Chemistry",
+ "fase": "unica",
+ "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2017 Convocatoria anual",
+  "2018 Convocatoria anual",
+  "2023 Convocatoria anual",
+  "2025 Convocatoria anual",
+  "2026 Prueba (examen 1)",
+  "2026 Prueba (examen 2)"
+ ],
+ "estructura_es": "Examen de desarrollo: 6 convocatorias oficiales analizadas; de media se tocan 35 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Equilibrio quimico",
+   "tema_en": "Equilibrio quimico",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 22.6,
+   "preguntas": 47,
+   "media_por_examen": 7.8,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "equilibrio",
+    "constante de equilibrio",
+    "grado de disociacion",
+    "le chatelier"
+   ]
+  },
+  {
+   "tema_es": "Formulacion y estequiometria",
+   "tema_en": "Formulacion y estequiometria",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 16.8,
+   "preguntas": 35,
+   "media_por_examen": 5.8,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "mol",
+    "estequiometria",
+    "formulacion",
+    "nomenclatura"
+   ]
+  },
+  {
+   "tema_es": "Acidos y bases",
+   "tema_en": "Acidos y bases",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 12.0,
+   "preguntas": 25,
+   "media_por_examen": 4.2,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "acido",
+    "base",
+    "neutralizacion",
+    "hidrolisis"
+   ]
+  },
+  {
+   "tema_es": "Sistema periodico y propiedades",
+   "tema_en": "Sistema periodico y propiedades",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 50,
+   "peso": 10.1,
+   "preguntas": 21,
+   "media_por_examen": 3.5,
+   "ultima": "2025 Convocatoria anual",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "energia de ionizacion",
+    "afinidad electronica",
+    "tabla periodica",
+    "sistema periodico"
+   ]
+  },
+  {
+   "tema_es": "Reacciones redox",
+   "tema_en": "Reacciones redox",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 8.7,
+   "preguntas": 18,
+   "media_por_examen": 3.0,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "anodo",
+    "catodo",
+    "oxidacion",
+    "reduccion"
+   ]
+  },
+  {
+   "tema_es": "Enlace quimico",
+   "tema_en": "Enlace quimico",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 8.2,
+   "preguntas": 17,
+   "media_por_examen": 2.8,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "enlace",
+    "hibridacion",
+    "ionico",
+    "fuerzas intermoleculares"
+   ]
+  },
+  {
+   "tema_es": "Estructura atomica",
+   "tema_en": "Estructura atomica",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 7.7,
+   "preguntas": 16,
+   "media_por_examen": 2.7,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "atomo",
+    "orbital",
+    "numeros cuanticos",
+    "configuracion electronica"
+   ]
+  },
+  {
+   "tema_es": "Cinetica quimica",
+   "tema_en": "Cinetica quimica",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 5.8,
+   "preguntas": 12,
+   "media_por_examen": 2.0,
+   "ultima": "2026 Prueba (examen 1)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "cinetica",
+    "catalizador",
+    "ecuacion de velocidad",
+    "velocidad de reaccion"
+   ]
+  },
+  {
+   "tema_es": "Quimica organica",
+   "tema_en": "Quimica organica",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 50,
+   "peso": 5.3,
+   "preguntas": 11,
+   "media_por_examen": 1.8,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "organica",
+    "cetona",
+    "aldehido",
+    "ester"
+   ]
+  },
+  {
+   "tema_es": "Termoquimica y espontaneidad",
+   "tema_en": "Termoquimica y espontaneidad",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 33,
+   "peso": 1.9,
+   "preguntas": 4,
+   "media_por_examen": 0.7,
+   "ultima": "2026 Prueba (examen 1)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "endotermica",
+    "exotermica",
+    "entalpia",
+    "energia libre"
+   ]
+  },
+  {
+   "tema_es": "Solubilidad y precipitacion",
+   "tema_en": "Solubilidad y precipitacion",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 17,
+   "peso": 1.0,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2026 Prueba (examen 2)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "solubilidad",
+    "precipitado"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 1,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 2,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 3,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 4,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 5,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 6,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 7,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 8,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 9,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 10,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 11,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 12,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 13,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 14,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 15,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 16,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 17,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 18,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 19,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 20,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 21,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 22,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 23,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 24,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 25,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 26,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 1,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 2,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 3,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 4,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 5,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 6,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 7,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 8,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 9,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 10,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 11,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 12,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 13,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 14,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 15,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 16,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 17,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 18,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 19,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 20,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 21,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 22,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 23,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 24,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 25,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Convocatoria anual",
+   "n": 26,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 1,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 2,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 3,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 4,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 5,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 6,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 7,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 8,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 9,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 10,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 11,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 12,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 13,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 14,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 15,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 16,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 17,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 18,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 19,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 20,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 21,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 22,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 23,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 24,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 25,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 26,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 27,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 28,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 29,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 30,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 31,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 32,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 33,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 34,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 35,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 36,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 37,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 38,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 39,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 40,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 41,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 42,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 43,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 44,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 45,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 46,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 47,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 48,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 49,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 50,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 51,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 52,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 53,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 54,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 55,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 56,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 57,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 58,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 59,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 60,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 1,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 2,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 3,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 4,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 5,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 6,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 7,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 8,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 9,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 10,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 11,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 12,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 13,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 14,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 15,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 16,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 17,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 18,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 19,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 20,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 21,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 22,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 23,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 24,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 25,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 26,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 27,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria anual",
+   "n": 28,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 1,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 3,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 4,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 5,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 6,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 7,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 8,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 9,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 10,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 11,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 12,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 13,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 14,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 15,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 16,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 17,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 18,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 19,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 20,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 21,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 22,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 23,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 24,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 25,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 26,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 27,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 28,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 29,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 30,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 31,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 1)",
+   "n": 32,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 1,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 2,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 3,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 4,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 5,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 6,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 7,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 8,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 9,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 10,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 11,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 12,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 13,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 14,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 15,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 16,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 17,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 18,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 19,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 20,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 21,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 22,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 23,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 24,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 25,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 26,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 27,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 28,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 29,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 30,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 31,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 32,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 33,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 34,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 35,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (examen 2)",
+   "n": 36,
+   "tema": "Formulacion y estequiometria"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "equilibrio",
+   "tema": "Equilibrio quimico",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 44,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual",
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "mol",
+   "tema": "Formulacion y estequiometria",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 31,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual",
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "acido",
+   "tema": "Acidos y bases",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 21,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual",
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "enlace",
+   "tema": "Enlace quimico",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 11,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual",
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "atomo",
+   "tema": "Estructura atomica",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 11,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual",
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "anodo",
+   "tema": "Reacciones redox",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 8,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual",
+    "2026 Prueba (examen 1)"
+   ]
+  },
+  {
+   "concepto": "catodo",
+   "tema": "Reacciones redox",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 7,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual",
+    "2026 Prueba (examen 1)"
+   ]
+  },
+  {
+   "concepto": "cinetica",
+   "tema": "Cinetica quimica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "constante de equilibrio",
+   "tema": "Equilibrio quimico",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 9,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "energia de ionizacion",
+   "tema": "Sistema periodico y propiedades",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 8,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "oxidacion",
+   "tema": "Reacciones redox",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "estequiometria",
+   "tema": "Formulacion y estequiometria",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "catalizador",
+   "tema": "Cinetica quimica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2026 Prueba (examen 1)"
+   ]
+  },
+  {
+   "concepto": "orbital",
+   "tema": "Estructura atomica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2026 Prueba (examen 1)"
+   ]
+  },
+  {
+   "concepto": "numeros cuanticos",
+   "tema": "Estructura atomica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "ionico",
+   "tema": "Enlace quimico",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "grado de disociacion",
+   "tema": "Equilibrio quimico",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 6,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "organica",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 5,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "pila",
+   "tema": "Reacciones redox",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "afinidad electronica",
+   "tema": "Sistema periodico y propiedades",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "hibridacion",
+   "tema": "Enlace quimico",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "reduccion",
+   "tema": "Reacciones redox",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "sistema periodico",
+   "tema": "Sistema periodico y propiedades",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 3,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "radio atomico",
+   "tema": "Sistema periodico y propiedades",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 3,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "endotermica",
+   "tema": "Termoquimica y espontaneidad",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2026 Prueba (examen 1)"
+   ]
+  },
+  {
+   "concepto": "ecuacion de velocidad",
+   "tema": "Cinetica quimica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "le chatelier",
+   "tema": "Equilibrio quimico",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "ajuste",
+   "tema": "Reacciones redox",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "nomenclatura",
+   "tema": "Formulacion y estequiometria",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "formulacion",
+   "tema": "Formulacion y estequiometria",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "cetona",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "aldehido",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "grupo funcional",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "neutralizacion",
+   "tema": "Acidos y bases",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Reacciones redox",
+   "texto": "Escriba las semirreacciones que tienen lugar en el ánodo y en el cátodo y la reacción global ajustada en su forma iónica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Determine el pH de una disolución de este ácido de concentración 0,1 M",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Indique la hibridación del átomo central de estas tres moléculas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Formulacion y estequiometria",
+   "texto": "Indique si se trata de moléculas polares o apolares",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "X tiene mayor energía de ionización que Z",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Al aumentar el volumen, disminuye la presión y según el principio de Le Châtelier, para contrarrestar dicha variación, el equilibrio se desplaza hacia donde hay mayor número de moles en estado gaseoso, en este caso hacia reactivos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "En un recipiente de 5 L se introducen 2 mol de N2 y 6 mol de H2 mol y una vez alcanzado el equilibrio a una temperatura de 1000 K se obtienen 0,45 mol de NH3, Calcule los valores de KC y KP",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "NCl3 es polar porque los enlaces N−Cl son polares y sus momentos dipolares no se cancelan por geometría, además de tener un par de electrones libres sobre el átomo central",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Si la reacción se lleva a cabo en un matraz de 250 mL, indique cómo afectaría al equilibrio este cambio de volumen del recipiente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "CS2 es apolar porque, aunque los enlaces C−S son polares, sus momentos dipolares se cancelan por geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "El ácido benzoico (C6H5-COOH) es un ácido débil cuya constante de disociación a 25 ºC es Ka = 6,3 × 10-5",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Quimica organica",
+   "texto": "Se aceptará la nomenclatura de Química Orgánica recomendada por la IUPAC en 2020 y las anteriores",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "2 SO2 (g) + O2 (g)  2 SO3 (g) Sabiendo que en el equilibrio la concentración de SO3 es 0,10 M:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "El amoniaco se puede obtener a partir de hidrógeno según la siguiente reacción en equilibrio:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Indique a qué grupo y periodo del sistema periódico pertenecen los elementos A, B y C",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "a) En el equilibrio, los moles de todas las especies presentes son:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Formulacion y estequiometria",
+   "texto": "2.- Uso correcto de formulación, nomenclatura y lenguaje químico",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Etano, hidruro de sodio, CuO, ácido pentanoico y CH3-CH2-NH2",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "¿Qué tipo de enlace forman los elementos B y C?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Z tiene mayor afinidad electrónica que X",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Calcule la constante de equilibrio KC",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "X tiene menor radio atómico que Z",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Reacciones redox",
+   "texto": "Escriba las semirreacciones que tienen lugar en el ánodo y en el cátodo y la reacción global ajustada en su forma iónica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Determine el pH de una disolución de este ácido de concentración 0,1 M",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Indique la hibridación del átomo central de estas tres moléculas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Formulacion y estequiometria",
+   "texto": "Indique si se trata de moléculas polares o apolares",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "X tiene mayor energía de ionización que Z",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Al aumentar el volumen, disminuye la presión y según el principio de Le Châtelier, para contrarrestar dicha variación, el equilibrio se desplaza hacia donde hay mayor número de moles en estado gaseoso, en este caso hacia reactivos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "En un recipiente de 5 L se introducen 2 mol de N2 y 6 mol de H2 mol y una vez alcanzado el equilibrio a una temperatura de 1000 K se obtienen 0,45 mol de NH3, Calcule los valores de KC y KP",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "NCl3 es polar porque los enlaces N−Cl son polares y sus momentos dipolares no se cancelan por geometría, además de tener un par de electrones libres sobre el átomo central",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Si la reacción se lleva a cabo en un matraz de 250 mL, indique cómo afectaría al equilibrio este cambio de volumen del recipiente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "CS2 es apolar porque, aunque los enlaces C−S son polares, sus momentos dipolares se cancelan por geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "El ácido benzoico (C6H5-COOH) es un ácido débil cuya constante de disociación a 25 ºC es Ka = 6,3 × 10-5",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Quimica organica",
+   "texto": "Se aceptará la nomenclatura de Química Orgánica recomendada por la IUPAC en 2020 y las anteriores",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "2 SO2 (g) + O2 (g)  2 SO3 (g) Sabiendo que en el equilibrio la concentración de SO3 es 0,10 M:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "El amoniaco se puede obtener a partir de hidrógeno según la siguiente reacción en equilibrio:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Indique a qué grupo y periodo del sistema periódico pertenecen los elementos A, B y C",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "a) En el equilibrio, los moles de todas las especies presentes son:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Formulacion y estequiometria",
+   "texto": "2.- Uso correcto de formulación, nomenclatura y lenguaje químico",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Etano, hidruro de sodio, CuO, ácido pentanoico y CH3-CH2-NH2",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "¿Qué tipo de enlace forman los elementos B y C?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Z tiene mayor afinidad electrónica que X",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Calcule la constante de equilibrio KC",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "X tiene menor radio atómico que Z",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2017,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=16xUEqyJh7CYccCBui6CAvBcKV25hruyA",
+   "respuestas": null
+  },
+  {
+   "anio": 2018,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1Ep5z7xDaO_wscqH4mFer76TeVMohuQra",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1fXaRYKZeeAN0-qN0wJFQlgYU6MPP3xJD",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=13AV8oU0Ml8xfOFmYx-aD14SfHIBq-p7S",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Prueba (examen 1)",
+   "examen": "https://drive.google.com/uc?export=download&id=1DXOhFbSgJfIOlFzvzl_eZlDDBZ1h3C_T",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Prueba (examen 2)",
+   "examen": "https://drive.google.com/uc?export=download&id=18IoO0sUHMse55hJlkUE4c_97QP5T2rr4",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 208,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Equilibrio quimico, Formulacion y estequiometria, Acidos y bases, Sistema periodico y propiedades, Reacciones redox) suman el 70 % de todas las preguntas: empieza por ellos.",
+  "8 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 64 % de las preguntas.",
+  "Hemos encontrado 22 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Enlace quimico está subiendo en los últimos años (2.8 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-5",
+   "tarea": "Equilibrio quimico: conceptos que más salen (equilibrio, constante de equilibrio, grado de disociacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 6-9",
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, formulacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-12",
+   "tarea": "Acidos y bases: conceptos que más salen (acido, base, neutralizacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-14",
+   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, tabla periodica) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 15-16",
+   "tarea": "Reacciones redox: conceptos que más salen (anodo, catodo, oxidacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Enlace quimico: conceptos que más salen (enlace, hibridacion, ionico) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Estructura atomica: conceptos que más salen (atomo, orbital, numeros cuanticos) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, ecuacion de velocidad) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, aldehido) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (endotermica, exotermica, entalpia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Solubilidad y precipitacion: conceptos que más salen (solubilidad, precipitado) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes de la prueba de acceso para mayores de 25 de la UC3M (válida en Madrid). Faltan algunos años (2024 no publicado en la web). Enlace de descarga directa de Google Drive: uc?export=download&id=..."
+}

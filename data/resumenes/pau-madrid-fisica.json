@@ -13,162 +13,4731 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Julio (ordinaria)",
+  "2020 Septiembre (extraordinaria)",
+  "2021 Julio",
+  "2021 Junio",
+  "2022 Julio",
+  "2022 Junio",
+  "2023 Julio",
+  "2023 Junio",
+  "2024 Julio",
+  "2024 Junio",
   "2025 Julio",
   "2025 Junio",
   "2025 Junio (coincidentes)",
   "2026 Junio"
  ],
- "estructura_es": "Unas 4 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 14 convocatorias oficiales analizadas; de media se tocan 67 puntos del temario en cada examen.",
  "temas": [
   {
    "tema_es": "Interaccion gravitatoria",
    "tema_en": "Interaccion gravitatoria",
-   "convocatorias_con_tema": 4,
+   "convocatorias_con_tema": 14,
    "porcentaje": 100,
-   "peso": 25.0,
-   "preguntas": 4,
-   "media_por_examen": 1.0,
+   "peso": 22.7,
+   "preguntas": 212,
+   "media_por_examen": 15.1,
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
     "orbita",
+    "satelite",
     "gravitacion",
-    "velocidad de escape",
-    "campo gravitatorio"
+    "gravitatorio"
    ]
   },
   {
-   "tema_es": "Campo electrico",
-   "tema_en": "Campo electrico",
-   "convocatorias_con_tema": 4,
+   "tema_es": "Optica geometrica",
+   "tema_en": "Optica geometrica",
+   "convocatorias_con_tema": 14,
    "porcentaje": 100,
-   "peso": 25.0,
-   "preguntas": 4,
-   "media_por_examen": 1.0,
+   "peso": 19.8,
+   "preguntas": 185,
+   "media_por_examen": 13.2,
    "ultima": "2026 Junio",
-   "tendencia": "estable",
+   "tendencia": "baja",
    "ejemplos_es": [
-    "campo electrico",
-    "carga",
-    "coulomb"
+    "lente",
+    "imagen",
+    "refraccion",
+    "indice de refraccion"
    ]
   },
   {
    "tema_es": "Ondas",
    "tema_en": "Ondas",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 12.5,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
-   "ultima": "2025 Junio (coincidentes)",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 15.3,
+   "preguntas": 143,
+   "media_por_examen": 10.2,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
    "ejemplos_es": [
     "onda",
+    "longitud de onda",
     "intensidad sonora",
-    "longitud de onda"
+    "ondas"
    ]
   },
   {
    "tema_es": "Movimiento armonico simple",
    "tema_en": "Movimiento armonico simple",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 12.5,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
-   "ultima": "2025 Julio",
-   "tendencia": "baja",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 14.1,
+   "preguntas": 132,
+   "media_por_examen": 9.4,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
    "ejemplos_es": [
     "mas",
-    "muelle",
-    "periodo"
+    "frecuencia",
+    "periodo",
+    "elongacion"
+   ]
+  },
+  {
+   "tema_es": "Campo electrico",
+   "tema_en": "Campo electrico",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 10.6,
+   "preguntas": 99,
+   "media_por_examen": 7.1,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "carga",
+    "campo electrico",
+    "coulomb",
+    "potencial electrico"
+   ]
+  },
+  {
+   "tema_es": "Campo magnetico",
+   "tema_en": "Campo magnetico",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 93,
+   "peso": 7.5,
+   "preguntas": 70,
+   "media_por_examen": 5.0,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "campo magnetico",
+    "corriente",
+    "espira",
+    "fuerza magnetica"
+   ]
+  },
+  {
+   "tema_es": "Fisica nuclear",
+   "tema_en": "Fisica nuclear",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 86,
+   "peso": 3.3,
+   "preguntas": 31,
+   "media_por_examen": 2.2,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "desintegracion",
+    "periodo de semidesintegracion",
+    "nuclear"
+   ]
+  },
+  {
+   "tema_es": "Fisica cuantica",
+   "tema_en": "Fisica cuantica",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 86,
+   "peso": 3.1,
+   "preguntas": 29,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "foton",
+    "planck",
+    "trabajo de extraccion",
+    "frecuencia umbral"
    ]
   },
   {
    "tema_es": "Fisica relativista",
    "tema_en": "Fisica relativista",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 6.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Junio",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 79,
+   "peso": 3.0,
+   "preguntas": 28,
+   "media_por_examen": 2.0,
+   "ultima": "2026 Junio",
    "tendencia": "baja",
    "ejemplos_es": [
     "velocidad de la luz"
    ]
   },
   {
-   "tema_es": "Fisica nuclear",
-   "tema_en": "Fisica nuclear",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 6.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
+   "tema_es": "Induccion electromagnetica",
+   "tema_en": "Induccion electromagnetica",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 14,
+   "peso": 0.5,
+   "preguntas": 5,
+   "media_por_examen": 0.4,
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "desintegracion",
-    "periodo de semidesintegracion"
-   ]
-  },
-  {
-   "tema_es": "Optica geometrica",
-   "tema_en": "Optica geometrica",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 6.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "indice de refraccion",
-    "refraccion"
-   ]
-  },
-  {
-   "tema_es": "Fisica cuantica",
-   "tema_en": "Fisica cuantica",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 6.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "trabajo de extraccion",
-    "planck"
+    "fuerza electromotriz",
+    "flujo magnetico",
+    "faraday"
    ]
   }
  ],
  "preguntas": [
   {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 3,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 5,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 6,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 7,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 8,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 9,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 10,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 11,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 12,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 13,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 14,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 15,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 16,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 17,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 18,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 19,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 20,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 21,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 22,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 23,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 24,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 25,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 26,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 27,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 7,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 8,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 9,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 10,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 11,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 12,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 13,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 15,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 16,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 17,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 18,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 19,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 20,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 21,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 22,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 23,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 24,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 25,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 26,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 27,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 28,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 29,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 30,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 31,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 32,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 33,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 34,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 35,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 16,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 17,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 18,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 19,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 20,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 21,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 22,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 23,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 24,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 25,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 26,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 27,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 28,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 29,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 30,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 31,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 32,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 33,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 34,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 35,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 36,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 37,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 38,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 39,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 40,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 41,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 42,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 43,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 44,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 45,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 46,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 47,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 48,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 49,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 50,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 51,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 52,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 53,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 54,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 55,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 56,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 57,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 58,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 59,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 60,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 61,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 62,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 63,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 64,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 65,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 66,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 67,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 68,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 69,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 70,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 71,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 72,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 73,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 74,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 75,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 76,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 77,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 78,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 79,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 80,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 81,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 82,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 83,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 84,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 85,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 86,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 87,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 88,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 89,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 90,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 91,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 92,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 93,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 94,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 95,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 96,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 97,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 98,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 99,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 100,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 101,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 102,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 103,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 104,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 105,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 106,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 107,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 108,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 109,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 110,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 111,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 112,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 113,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 114,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 115,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 116,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 117,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 3,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 5,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 6,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 7,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 8,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 9,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 10,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 11,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 12,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 13,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 15,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 16,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 17,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 18,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 19,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 20,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 21,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 22,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 23,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 24,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 25,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 26,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 27,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 28,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 29,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 30,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 31,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 32,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 33,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 34,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 35,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 36,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 37,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 38,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 39,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 40,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 41,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 42,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 43,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 44,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 45,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 46,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 47,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 48,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 49,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 50,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 51,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 52,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 53,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 54,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 55,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 56,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 57,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 58,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 59,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 60,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 61,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 62,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 63,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 64,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 65,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 66,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 67,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 68,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 69,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 70,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 71,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 72,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 73,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 74,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 75,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 76,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 77,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 78,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 79,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 80,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 13,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 15,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 16,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 17,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 18,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 19,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 20,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 21,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 22,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 23,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 24,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 25,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 26,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 27,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 28,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 29,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 30,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 31,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 32,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 33,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 34,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 35,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 36,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 37,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 38,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 39,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 40,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 41,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 42,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 43,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 44,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 45,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 46,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 47,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 48,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 49,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 50,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 51,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 52,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 53,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 54,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 55,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 56,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 57,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 58,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 59,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 60,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 61,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 62,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 63,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 64,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 65,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 66,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 67,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 68,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 69,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 70,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 71,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 72,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 73,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 74,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 75,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 76,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 77,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 78,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 79,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 80,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 81,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 82,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 83,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 84,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 85,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 86,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 87,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 88,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 89,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 90,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 91,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 92,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 93,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 6,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 7,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 8,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 9,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 10,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 11,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 12,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 13,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 14,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 15,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 16,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 17,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 18,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 19,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 20,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 21,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 22,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 23,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 24,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 25,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 26,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 27,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 28,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 29,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 30,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 31,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 32,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 33,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 34,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 35,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 36,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 37,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 38,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 39,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 40,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 41,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 42,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 43,
+   "tema": "Induccion electromagnetica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 44,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 45,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 46,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 47,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 48,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 49,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 50,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 51,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 52,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 53,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 54,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 55,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 56,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 57,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 58,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 59,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 60,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 61,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 62,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 63,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 64,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 65,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 66,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 67,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 68,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 69,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 70,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 71,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 72,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 73,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 74,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 75,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 76,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 77,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 78,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 79,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 80,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 81,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 82,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 83,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 11,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 13,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 14,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 15,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 16,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 17,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 18,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 19,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 20,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 21,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 22,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 23,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 24,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 25,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 26,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 27,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 28,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 29,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 30,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 31,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 32,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 33,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 34,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 35,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 36,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 37,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 38,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 39,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 40,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 41,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 42,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 43,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 44,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 45,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 46,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 47,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 48,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 49,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 50,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 51,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 52,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 53,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 54,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 55,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 56,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 57,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 58,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 59,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 60,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 61,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 62,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 63,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 64,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 65,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 66,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 67,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 68,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 69,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 70,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 71,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 72,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 73,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 74,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 75,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 76,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 77,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 78,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 79,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 80,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 81,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 82,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 83,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 84,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 85,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 86,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 87,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 88,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 89,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 90,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 91,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 92,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 93,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 94,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 95,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 96,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 97,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 98,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 99,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 100,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 5,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 6,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 7,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 8,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 9,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 10,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 11,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 12,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 13,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 15,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 16,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 17,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 18,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 19,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 20,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 21,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 22,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 23,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 24,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 25,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 26,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 27,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 28,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 29,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 30,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 31,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 32,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 33,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 34,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 35,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 15,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 16,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 17,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 18,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 19,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 20,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 21,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 22,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 23,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 24,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 25,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 26,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 27,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 28,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 29,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 30,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 31,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 32,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 33,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 34,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 35,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 36,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 37,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 38,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 39,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 40,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 41,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 42,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 43,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 44,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 45,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 46,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 47,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 48,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 49,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 50,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 51,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 52,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 53,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 54,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 55,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 56,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 57,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 58,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 59,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 60,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 61,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 62,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 63,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 64,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 65,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 66,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 67,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 68,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 69,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 70,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 71,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 72,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 73,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 74,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 75,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 76,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 77,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 78,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 79,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 80,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 81,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 82,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 83,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 84,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 85,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 86,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 87,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 4,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 5,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 6,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 7,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 8,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 9,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 10,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 11,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 12,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 13,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 14,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 15,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 16,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 17,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 18,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 19,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 20,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 21,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 22,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 23,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 24,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 25,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 26,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 27,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 28,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 29,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 30,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 31,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 32,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 33,
+   "tema": "Movimiento armonico simple"
+  },
+  {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 1,
-   "tema": "Movimiento armonico simple"
+   "tema": "Fisica nuclear"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 2,
-   "tema": "Interaccion gravitatoria"
+   "tema": "Ondas"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 3,
-   "tema": "Movimiento armonico simple"
+   "tema": "Fisica relativista"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
    "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 21,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 22,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 23,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 24,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 25,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 26,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 27,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 28,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 29,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 30,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 31,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 32,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 33,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 34,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 35,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 36,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 37,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 38,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 39,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 40,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 41,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 42,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 43,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 44,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 45,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 46,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 47,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 48,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 49,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 50,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 51,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 52,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 53,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 54,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 55,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 56,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 57,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 58,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 59,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 60,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 61,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 62,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 63,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 64,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 65,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 66,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 67,
+   "tema": "Campo magnetico"
   },
   {
    "anio": 2025,
@@ -180,19 +4749,319 @@
    "anio": 2025,
    "conv": "2025 Junio",
    "n": 2,
-   "tema": "Campo electrico"
+   "tema": "Movimiento armonico simple"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio",
    "n": 3,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 5,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 6,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 7,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 8,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 9,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 10,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 11,
    "tema": "Ondas"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio",
-   "n": 4,
+   "n": 12,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 13,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 15,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 16,
    "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 17,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 18,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 19,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 20,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 21,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 22,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 23,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 24,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 25,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 26,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 27,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 28,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 29,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 30,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 31,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 32,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 33,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 34,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 35,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 36,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 37,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 38,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 39,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 40,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 41,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 42,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 43,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 44,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 45,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 46,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 47,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 48,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 49,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 50,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 51,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 52,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 53,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 54,
+   "tema": "Fisica nuclear"
   },
   {
    "anio": 2025,
@@ -204,19 +5073,313 @@
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 2,
-   "tema": "Interaccion gravitatoria"
+   "tema": "Fisica nuclear"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 3,
-   "tema": "Campo electrico"
+   "tema": "Fisica nuclear"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 4,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 5,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 6,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 7,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 8,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 9,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 10,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 11,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 12,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 13,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 14,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 15,
+   "tema": "Induccion electromagnetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 16,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 17,
    "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 18,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 19,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 20,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 21,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 22,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 23,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 24,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 25,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 26,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 27,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 28,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 29,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 30,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 31,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 32,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 33,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 34,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 35,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 36,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 37,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 38,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 39,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 40,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 41,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 42,
+   "tema": "Induccion electromagnetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 43,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 44,
+   "tema": "Campo magnetico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 45,
+   "tema": "Induccion electromagnetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 46,
+   "tema": "Induccion electromagnetica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 47,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 48,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 49,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 50,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 51,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 52,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 53,
+   "tema": "Optica geometrica"
   },
   {
    "anio": 2026,
@@ -228,30 +5391,436 @@
    "anio": 2026,
    "conv": "2026 Junio",
    "n": 2,
-   "tema": "Interaccion gravitatoria"
+   "tema": "Campo electrico"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio",
    "n": 3,
-   "tema": "Optica geometrica"
+   "tema": "Interaccion gravitatoria"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio",
    "n": 4,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 5,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 6,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 7,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 8,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 9,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 10,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 11,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 12,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 13,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 14,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 15,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 16,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 17,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 18,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 19,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 20,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 21,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 22,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 23,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 24,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 25,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 26,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 27,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 28,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 29,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 30,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 31,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 32,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 33,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 34,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 35,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 36,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 37,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 38,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 39,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 40,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 41,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 42,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 43,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 44,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 45,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 46,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 47,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 48,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 49,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 50,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 51,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 52,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 53,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 54,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 55,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 56,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 57,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 58,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 59,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 60,
    "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 61,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 62,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 63,
+   "tema": "Fisica cuantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 64,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 65,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 66,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 67,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 68,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 69,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 70,
+   "tema": "Movimiento armonico simple"
   }
  ],
  "subtemas": [
   {
-   "concepto": "orbita",
-   "tema": "Interaccion gravitatoria",
-   "salio": 4,
-   "de": 4,
+   "concepto": "onda",
+   "tema": "Ondas",
+   "salio": 14,
+   "de": 14,
    "pct": 100,
-   "preguntas": 4,
+   "preguntas": 101,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
     "2025 Junio",
     "2025 Junio (coincidentes)",
@@ -259,13 +5828,23 @@
    ]
   },
   {
-   "concepto": "campo electrico",
+   "concepto": "carga",
    "tema": "Campo electrico",
-   "salio": 4,
-   "de": 4,
+   "salio": 14,
+   "de": 14,
    "pct": 100,
-   "preguntas": 4,
+   "preguntas": 71,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
     "2025 Junio",
     "2025 Junio (coincidentes)",
@@ -275,97 +5854,347 @@
   {
    "concepto": "gravitacion",
    "tema": "Interaccion gravitatoria",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 3,
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "preguntas": 49,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
-    "2025 Junio (coincidentes)",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "carga",
-   "tema": "Campo electrico",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 3,
-   "anios": [
     "2025 Junio",
     "2025 Junio (coincidentes)",
     "2026 Junio"
    ]
   },
   {
-   "concepto": "velocidad de escape",
+   "concepto": "orbita",
    "tema": "Interaccion gravitatoria",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 100,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
     "2026 Junio"
    ]
   },
   {
-   "concepto": "campo gravitatorio",
-   "tema": "Interaccion gravitatoria",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
+   "concepto": "mas",
+   "tema": "Movimiento armonico simple",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 92,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "longitud de onda",
+   "tema": "Ondas",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 45,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "campo electrico",
+   "tema": "Campo electrico",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 36,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "lente",
+   "tema": "Optica geometrica",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 84,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "imagen",
+   "tema": "Optica geometrica",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 58,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "refraccion",
+   "tema": "Optica geometrica",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 53,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "campo magnetico",
+   "tema": "Campo magnetico",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 42,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "indice de refraccion",
+   "tema": "Optica geometrica",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 37,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "intensidad sonora",
+   "tema": "Ondas",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 36,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "velocidad de la luz",
+   "tema": "Fisica relativista",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 28,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "desintegracion",
+   "tema": "Fisica nuclear",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 27,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
     "2026 Junio"
    ]
   },
   {
    "concepto": "gravitatorio",
    "tema": "Interaccion gravitatoria",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 42,
    "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
     "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "campo gravitatorio",
+   "tema": "Interaccion gravitatoria",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 40,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
     "2026 Junio"
    ]
   },
   {
    "concepto": "coulomb",
    "tema": "Campo electrico",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 17,
    "anios": [
-    "2025 Junio",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "concepto": "onda",
-   "tema": "Ondas",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Junio",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "concepto": "intensidad sonora",
-   "tema": "Ondas",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Junio",
     "2025 Junio (coincidentes)"
    ]
@@ -373,44 +6202,1530 @@
   {
    "concepto": "satelite",
    "tema": "Interaccion gravitatoria",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 65,
    "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
     "2025 Junio (coincidentes)",
     "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "periodo",
+   "tema": "Movimiento armonico simple",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 16,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "corriente",
+   "tema": "Campo magnetico",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 27,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "foco",
+   "tema": "Optica geometrica",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 26,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "frecuencia",
+   "tema": "Movimiento armonico simple",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 17,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "periodo de semidesintegracion",
+   "tema": "Fisica nuclear",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 16,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ondas",
+   "tema": "Ondas",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 19,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "amplitud",
+   "tema": "Movimiento armonico simple",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 8,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "elongacion",
+   "tema": "Movimiento armonico simple",
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "preguntas": 10,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "foton",
+   "tema": "Fisica cuantica",
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "preguntas": 8,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "trabajo de extraccion",
+   "tema": "Fisica cuantica",
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "espira",
+   "tema": "Campo magnetico",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 17,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "velocidad de escape",
+   "tema": "Interaccion gravitatoria",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 15,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "sonido",
+   "tema": "Ondas",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 12,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "reflexion",
+   "tema": "Optica geometrica",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "planck",
+   "tema": "Fisica cuantica",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 7,
+   "anios": [
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "snell",
+   "tema": "Optica geometrica",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 6,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2023 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "dioptria",
+   "tema": "Optica geometrica",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "fuerza magnetica",
+   "tema": "Campo magnetico",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 6,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "angulo limite",
+   "tema": "Optica geometrica",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "efecto fotoelectrico",
+   "tema": "Fisica cuantica",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2023 Julio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "potencial electrico",
+   "tema": "Campo electrico",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "fuerza electromotriz",
+   "tema": "Induccion electromagnetica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 5,
+   "anios": [
+    "2022 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "frecuencia umbral",
+   "tema": "Fisica cuantica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 5,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "flujo magnetico",
+   "tema": "Induccion electromagnetica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 4,
+   "anios": [
+    "2022 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "kepler",
+   "tema": "Interaccion gravitatoria",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 4,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "nuclear",
+   "tema": "Fisica nuclear",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 4,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "de broglie",
+   "tema": "Fisica cuantica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2021 Julio",
+    "2025 Julio"
    ]
   }
  ],
  "repetidas": [
   {
+   "tema": "Optica geometrica",
+   "texto": "Velocidad de la luz en el vacío, c = 3·108 m s-1; Índice de refracción del aire, n =",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Interaccion gravitatoria",
-   "texto": "A.- Se ha situado un satélite de comunicaciones de masa 1500 kg en una órbita circular alrededor de la Tierra. La energía mecánica del satélite en su órbita es −4,51 · 1010 J. a) (1 punto) Calcule el radio de la órbita y la velocidad del satélite en ella. b) (0,8 puntos) ¿Cuántas vueltas alrededor de la Tierra da el satélite en un día? c) (0,7 puntos) Determine la velocidad de escape del satélite desde su órbita. Datos: Constante de la Gravitación Universal, G = 6,67 · 10−11 N m2 kg−2 ; Masa de la Tierra, MT = 5,97 · 1024 kg. Pregunta 2.B.- Dos masas puntuales, m1 = 2 kg y m2 = 4 kg están situadas en el origen de coordenadas y en el punto (4, 0) m del plano xy, respectivamente. Calcule: a) (1,5 puntos) El punto del eje x entre ambas masas en el que el campo gravitatorio creado por las dos masas es nulo. b) (1 punto) El campo gravitatorio total debido a ambas masas en el punto (0, 2) m. D",
+   "texto": "Constante de Gravitación Universal, G = 6,67·10-11 N m2 kg-2; Masa de la Tierra, MT = 5,97·1024 kg; Radio de la Tierra, RT = 6,37·106 m",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Número de Avogadro, NA = 6,02 · 1023 mol−1 ; Masa atómica del isótopo 228 Ra, M = 228 u",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2024 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "I1+2 = 9,31 · 10−7 W m−2 Y el nivel de intensidad sonora: β1+2 = 10 log I1+2 = 59,62 dB",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Campo magnetico",
+   "texto": "cm y transporta una corriente I = 5 A en el sentido positivo del eje z",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2023 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "La expresión matemática de la onda",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Fisica nuclear",
+   "texto": "T1/2 = 3, 27 · 1013 s = 1, 04 · 106 años ln 2 Su inversa es la constante de desintegración radiactiva: = 3, 05 · 10−14 s−1 Por otra parte, el número de núcleos radiactivos es:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "anios": [
-    "2025 Junio (coincidentes)",
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Pregunta B.4.- Un rayo de luz incide sobre la cara izquierda del prisma de la figura, el cual está construido con un material cuyo índice de refracción vale 1,66",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Si en el instante inicial y en el origen de coordenadas la elongación es +1 mm y la velocidad es positiva, calcule la elongación en x = 1,2 m para t = 2 s",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Induccion electromagnetica",
+   "texto": "(1,5 puntos) Calcule para t = 2 ms el flujo magnético que atraviesa la bobina, la fuerza electromotriz inducida y la intensidad que circula por ella",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Número de Avogadro, NA = 6,02 · 1023 mol−1 ; Valor absoluto de la carga del electrón, e = 1,6 · 10−19 C; Masa atómica del ion Ca2+ , 40 u",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Permeabilidad magnética del vacío, µ0 = 4π ·10-7 T m A-1; Valor absoluto de la carga del electrón, e = 1,6·10-19 C",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Fisica nuclear",
+   "texto": "(1,5 puntos) Determine el periodo de semidesintegración del isótopo 99 Tc y la actividad inicial de la muestra",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Fisica nuclear",
+   "texto": "Bloque Física relativista, cuántica, nuclear y de partículas (En esta pregunta no hay opcionalidad.) Pregunta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Pregunta A.2.- A lo largo de una cuerda se propaga en el sentido +x una onda transversal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Determinamos la posición del objeto para que el tamaño de la imagen sea de 4 cm",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Realice el correspondiente trazado de rayos para la formación de la imagen",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Determinamos en primer lugar el periodo de las oscilaciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Fisica cuantica",
+   "texto": "La frecuencia umbral y el potencial de extracción en eV",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Según la ecuación para las lentes: − = ′ En este caso:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "El índice de refracción de la lámina es n = 1,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "El número de onda k y la fase inicial φ0",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Calculamos en primer lugar el periodo:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Julio",
     "2026 Junio"
    ]
   }
  ],
  "simulacro": [
   {
-   "tema": "Interaccion gravitatoria",
-   "texto": "A.- Se ha situado un satélite de comunicaciones de masa 1500 kg en una órbita circular alrededor de la Tierra. La energía mecánica del satélite en su órbita es −4,51 · 1010 J. a) (1 punto) Calcule el radio de la órbita y la velocidad del satélite en ella. b) (0,8 puntos) ¿Cuántas vueltas alrededor de la Tierra da el satélite en un día? c) (0,7 puntos) Determine la velocidad de escape del satélite desde su órbita. Datos: Constante de la Gravitación Universal, G = 6,67 · 10−11 N m2 kg−2 ; Masa de la Tierra, MT = 5,97 · 1024 kg. Pregunta 2.B.- Dos masas puntuales, m1 = 2 kg y m2 = 4 kg están situadas en el origen de coordenadas y en el punto (4, 0) m del plano xy, respectivamente. Calcule: a) (1,5 puntos) El punto del eje x entre ambas masas en el que el campo gravitatorio creado por las dos masas es nulo. b) (1 punto) El campo gravitatorio total debido a ambas masas en el punto (0, 2) m. D",
+   "tema": "Optica geometrica",
+   "texto": "Velocidad de la luz en el vacío, c = 3·108 m s-1; Índice de refracción del aire, n =",
    "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "correcta": "G",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
    "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
     "2025 Junio (coincidentes)",
     "2026 Junio"
    ]
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Constante de Gravitación Universal, G = 6,67·10-11 N m2 kg-2; Masa de la Tierra, MT = 5,97·1024 kg; Radio de la Tierra, RT = 6,37·106 m",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Número de Avogadro, NA = 6,02 · 1023 mol−1 ; Masa atómica del isótopo 228 Ra, M = 228 u",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2024 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "I1+2 = 9,31 · 10−7 W m−2 Y el nivel de intensidad sonora: β1+2 = 10 log I1+2 = 59,62 dB",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Campo magnetico",
+   "texto": "cm y transporta una corriente I = 5 A en el sentido positivo del eje z",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2023 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "La expresión matemática de la onda",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Fisica nuclear",
+   "texto": "T1/2 = 3, 27 · 1013 s = 1, 04 · 106 años ln 2 Su inversa es la constante de desintegración radiactiva: = 3, 05 · 10−14 s−1 Por otra parte, el número de núcleos radiactivos es:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Pregunta B.4.- Un rayo de luz incide sobre la cara izquierda del prisma de la figura, el cual está construido con un material cuyo índice de refracción vale 1,66",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Si en el instante inicial y en el origen de coordenadas la elongación es +1 mm y la velocidad es positiva, calcule la elongación en x = 1,2 m para t = 2 s",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Induccion electromagnetica",
+   "texto": "(1,5 puntos) Calcule para t = 2 ms el flujo magnético que atraviesa la bobina, la fuerza electromotriz inducida y la intensidad que circula por ella",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Número de Avogadro, NA = 6,02 · 1023 mol−1 ; Valor absoluto de la carga del electrón, e = 1,6 · 10−19 C; Masa atómica del ion Ca2+ , 40 u",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Permeabilidad magnética del vacío, µ0 = 4π ·10-7 T m A-1; Valor absoluto de la carga del electrón, e = 1,6·10-19 C",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Fisica nuclear",
+   "texto": "(1,5 puntos) Determine el periodo de semidesintegración del isótopo 99 Tc y la actividad inicial de la muestra",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Fisica nuclear",
+   "texto": "Bloque Física relativista, cuántica, nuclear y de partículas (En esta pregunta no hay opcionalidad.) Pregunta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Pregunta A.2.- A lo largo de una cuerda se propaga en el sentido +x una onda transversal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Determinamos la posición del objeto para que el tamaño de la imagen sea de 4 cm",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Realice el correspondiente trazado de rayos para la formación de la imagen",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Determinamos en primer lugar el periodo de las oscilaciones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Fisica cuantica",
+   "texto": "La frecuencia umbral y el potencial de extracción en eV",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Según la ecuación para las lentes: − = ′ En este caso:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "El índice de refracción de la lámina es n = 1,",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "El número de onda k y la fase inicial φ0",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Calculamos en primer lugar el periodo:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Constante de Gravitación Universal, G = 6,67 · 10−11 N m2 kg−2 . t=0 y (cm) Pregunta B.2.- En la figura se representa la elongación de una onda transversal en el instante t = 0 en función de la posición x",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "gravitacion"
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Pregunta A.2.- Por una cuerda dispuesta a lo largo del eje x viaja una onda armónica transversal con velocidad de propagación v = −400 i m s -1",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "onda"
+  },
+  {
+   "tema": "Ondas",
+   "texto": "La onda produce en la cuerda una aceleración máxima de 2∙104 m s-2",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "onda"
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Se trae una segunda carga desde el infinito hasta el origen de coordenadas, proceso en el que la fuerza ejercida por la primera carga realiza un trabajo de −270 nJ",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "carga"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Deduzca la expresión que relaciona el periodo del satélite, T, con el radio de su órbita, r, la constante de Gravitación Universal, G, y la masa de la Tierra, MT",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "gravitacion"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Constante de Gravitación Universal, G = 6,67·10-11 N m2 kg-2",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "gravitacion"
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Pregunta A.2.- Por una cuerda dispuesta a lo largo del eje x viaja una onda armónica que desplaza los elementos de la cuerda en la dirección del eje y",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "onda"
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Escriba la expresión matemática de la onda, si esta viaja en el sentido negativo del eje x y en el instante inicial los elementos A y B presentan desplazamiento igual a +10 cm y velocidad nula",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "onda"
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Determine la posición de la segunda carga",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "carga"
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Si el potencial en el origen de coordenadas vale 1,08∙104 V, encuentre el valor de las cargas",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "carga"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Constante de Gravitación Universal, G = 6,67·10-11 N m2 kg-2; Masa de Saturno, Ms = 5,68·1026 kg",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2021 Junio"
+   ],
+   "concepto": "gravitacion"
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Se tienen cuatro cargas cuyo valor absoluto es |q| = 1·10-6 C, situadas en los vértices de un cuadrado de lado a = 30 cm, que está en el plano xy",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)"
+   ],
+   "concepto": "carga"
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Obtenga el campo eléctrico generado por ambas cargas en el punto (2,",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "campo electrico"
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "La masa de isótopo que hay que inyectar al paciente",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "mas"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "El primero de los planetas tiene una órbita circular de radio 1,2 · 1011 m y un período de 3 años",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "orbita"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "La altura a la que orbita y la energía que hubo que transmitirle para ponerlo en órbita desde la superficie de la Tierra",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "orbita"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "La velocidad y la aceleración centrípeta en su órbita",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "orbita"
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Pregunta A.3.- Una carga situada en un punto del plano xy da lugar a un potencial de 54 V y a un campo eléctrico E = −180 j V m -1 en el origen de coordenadas",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "campo electrico"
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Calcule la masa de 18F derramada",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "mas"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Sentinel-1 tiene una masa de 2300 kg y se encuentra en una órbita circular a 700 km sobre la superficie terrestre",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "orbita"
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "m del plano (x, y) se encuentra una partícula A de masa mA = 2 kg",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "mas"
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Pregunta A.1.- Una partícula de masa 20 kg permanece fija en el origen de coordenadas",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "mas"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Pregunta A.1.- Una nave espacial ha quedado atrapada en una órbita circular en torno a un planeta esférico desconocido",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "orbita"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Los sistemas de navegación de la nave indican que su velocidad orbital es de 25000 km h-1 y que tarda 5 horas en dar una vuelta completa alrededor del planeta",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "orbita"
+  },
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "Determine el radio de la órbita circular de la nave y la masa del planeta",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "orbita"
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Pregunta B.1.- Una partícula de masa m se encuentra en el origen de coordenadas de un sistema de referencia (x, y)",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "mas"
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Determine la longitud de onda del fotón y la longitud de de Broglie del electrón",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "longitud de onda"
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Pregunta A.1.- Una masa puntual de 50 g se encuentra situada en la posición (8,",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2021 Junio"
+   ],
+   "concepto": "mas"
+  },
+  {
+   "tema": "Campo electrico",
+   "texto": "Pregunta B.2.- El valor del campo eléctrico asociado a una onda electromagnética que se propaga en un medio material en la dirección del eje x viene expresado por:",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2021 Junio"
+   ],
+   "concepto": "campo electrico"
+  },
+  {
+   "tema": "Movimiento armonico simple",
+   "texto": "Tras utilizar combustible en la maniobra de aproximación, la sonda actualmente tiene una masa de 1031 kg",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "anios": [
+    "2020 Septiembre (extraordinaria)"
+   ],
+   "concepto": "mas"
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "¿Dónde se formará la nueva imagen?",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "anios": [
+    "2023 Junio"
+   ],
+   "concepto": "imagen"
+  },
+  {
+   "tema": "Campo magnetico",
+   "texto": "En la región hay un campo magnético uniforme B = −0, 4 k T",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "campo magnetico"
+  },
+  {
+   "tema": "Campo magnetico",
+   "texto": "La fuerza F que el campo magnético ejerce sobre la varilla",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "campo magnetico"
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Cuando un objeto se sitúa a una cierta distancia a la izquierda de la primera lente, se encuentra que cada una de ellas opera con aumento igual a -1",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "lente"
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Aplicando la ley para lentes delgadas:",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "anios": [
+    "2021 Junio"
+   ],
+   "concepto": "lente"
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Se sabe que el nivel de intensidad sonora de una conversación a 1 metro es de 50 dB",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "intensidad sonora"
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Calcule el nivel de intensidad sonora que llega al teléfono inteligente",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "intensidad sonora"
   }
  ],
  "oficiales": [
@@ -499,22 +7814,18 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 16,
- "datos": {
-  "negativas_pct": 0,
-  "reparto_correctas": {},
-  "media_preguntas": 4,
-  "cobertura_conceptos_60": 50
- },
+ "n_preguntas": 934,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Interaccion gravitatoria, Campo electrico, Ondas, Movimiento armonico simple, Fisica relativista) suman el 81 % de todas las preguntas: empieza por ellos.",
-  "4 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 50 % de las preguntas.",
-  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Fisica nuclear está subiendo en los últimos años (0.2 preguntas de media por examen).",
-  "Optica geometrica está subiendo en los últimos años (0.2 preguntas de media por examen).",
-  "Fisica cuantica está subiendo en los últimos años (0.2 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Interaccion gravitatoria, Optica geometrica, Ondas, Movimiento armonico simple, Campo electrico) suman el 82 % de todas las preguntas: empieza por ellos.",
+  "20 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 85 % de las preguntas.",
+  "Hemos encontrado 23 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Fisica nuclear está subiendo en los últimos años (2.2 preguntas de media por examen).",
+  "Fisica cuantica está subiendo en los últimos años (2.1 preguntas de media por examen)."
  ],
- "trampas_es": [],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 29 %, B → 17 %, C → 25 %, D → 3 %, E → 2 %, F → 8 %, G → 13 %, H → 3 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
   "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
@@ -522,36 +7833,36 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-6",
-   "tarea": "Interaccion gravitatoria: conceptos que más salen (orbita, gravitacion, velocidad de escape) y sus preguntas repetidas."
+   "dias": "Días 1-5",
+   "tarea": "Interaccion gravitatoria: conceptos que más salen (orbita, satelite, gravitacion) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 7-12",
-   "tarea": "Campo electrico: conceptos que más salen (campo electrico, carga, coulomb) y sus preguntas repetidas."
+   "dias": "Días 6-10",
+   "tarea": "Optica geometrica: conceptos que más salen (lente, imagen, refraccion) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 13-15",
-   "tarea": "Ondas: conceptos que más salen (onda, intensidad sonora, longitud de onda) y sus preguntas repetidas."
+   "dias": "Días 11-14",
+   "tarea": "Ondas: conceptos que más salen (onda, longitud de onda, intensidad sonora) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 16-18",
-   "tarea": "Movimiento armonico simple: conceptos que más salen (mas, muelle, periodo) y sus preguntas repetidas."
+   "dias": "Días 15-17",
+   "tarea": "Movimiento armonico simple: conceptos que más salen (mas, frecuencia, periodo) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 19",
-   "tarea": "Fisica relativista: conceptos que más salen (velocidad de la luz) y sus preguntas repetidas."
+   "dias": "Días 18-20",
+   "tarea": "Campo electrico: conceptos que más salen (carga, campo electrico, coulomb) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 20",
-   "tarea": "Fisica nuclear: conceptos que más salen (desintegracion, periodo de semidesintegracion) y sus preguntas repetidas."
+   "dias": "Días 21-22",
+   "tarea": "Campo magnetico: conceptos que más salen (campo magnetico, corriente, espira) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 21",
-   "tarea": "Optica geometrica: conceptos que más salen (indice de refraccion, refraccion) y sus preguntas repetidas."
+   "dias": "Día 23",
+   "tarea": "Fisica nuclear: conceptos que más salen (desintegracion, periodo de semidesintegracion, nuclear) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 22",
-   "tarea": "Fisica cuantica: conceptos que más salen (trabajo de extraccion, planck) y sus preguntas repetidas."
+   "dias": "Día 24",
+   "tarea": "Fisica cuantica: conceptos que más salen (foton, planck, trabajo de extraccion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -563,6 +7874,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 4,
+ "previsibilidad": 5,
  "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
 }

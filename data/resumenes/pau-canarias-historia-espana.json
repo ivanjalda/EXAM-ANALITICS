@@ -19,101 +19,190 @@
   "2018 Junio",
   "2019 Julio",
   "2019 Junio",
+  "2020 Julio (Ciencias)",
+  "2020 Julio (HCCSS y Arte)",
+  "2020 Septiembre",
+  "2021 Julio",
+  "2021 Junio (Ciencias)",
+  "2021 Junio (HCCSS y Arte)",
+  "2022 Julio",
+  "2022 Junio (HCCSS y Arte)",
+  "2023 Julio",
+  "2023 Junio (Ciencias)",
+  "2023 Junio (HCCSS y Arte)",
+  "2024 Junio (Ciencias)",
+  "2024 Junio (HCCSS y Arte)",
   "2025 Julio",
   "2025 Junio (Ciencias)",
-  "2025 Junio (HCCSS y Arte)"
+  "2025 Junio (HCCSS y Arte)",
+  "2026 Julio",
+  "2026 Junio (Ciencias)",
+  "2026 Junio (HCCSS y Arte)"
  ],
- "estructura_es": "Unas 7 preguntas por examen (media de 9 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 25 convocatorias oficiales analizadas; de media se tocan 11 puntos del temario en cada examen.",
  "temas": [
-  {
-   "tema_es": "Restauracion (1874-1902)",
-   "tema_en": "Restauracion (1874-1902)",
-   "convocatorias_con_tema": 8,
-   "porcentaje": 89,
-   "peso": 18.2,
-   "preguntas": 12,
-   "media_por_examen": 1.3,
-   "ultima": "2025 Junio (HCCSS y Arte)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "alfonso xii",
-    "canovas",
-    "cuba",
-    "nacionalismo"
-   ]
-  },
-  {
-   "tema_es": "Crisis del Antiguo Regimen (1808-1833)",
-   "tema_en": "Crisis del Antiguo Regimen (1808-1833)",
-   "convocatorias_con_tema": 6,
-   "porcentaje": 67,
-   "peso": 12.1,
-   "preguntas": 8,
-   "media_por_examen": 0.9,
-   "ultima": "2019 Junio",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "fernando vii",
-    "guerra de la independencia",
-    "trienio liberal",
-    "constitucion de 1812"
-   ]
-  },
-  {
-   "tema_es": "Otros",
-   "tema_en": "Otros",
-   "convocatorias_con_tema": 5,
-   "porcentaje": 56,
-   "peso": 12.1,
-   "preguntas": 8,
-   "media_por_examen": 0.9,
-   "ultima": "2025 Junio (Ciencias)",
-   "tendencia": "baja",
-   "ejemplos_es": []
-  },
   {
    "tema_es": "Guerra Civil",
    "tema_en": "Guerra Civil",
-   "convocatorias_con_tema": 5,
-   "porcentaje": 56,
-   "peso": 10.6,
-   "preguntas": 7,
-   "media_por_examen": 0.8,
-   "ultima": "2025 Junio (Ciencias)",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 20,
+   "porcentaje": 80,
+   "peso": 19.3,
+   "preguntas": 54,
+   "media_por_examen": 2.2,
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "sube",
    "ejemplos_es": [
     "franco",
-    "guerra civil",
     "1936",
-    "brigadas internacionales"
+    "guerra civil",
+    "1939"
+   ]
+  },
+  {
+   "tema_es": "Franquismo",
+   "tema_en": "Franquismo",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 64,
+   "peso": 13.9,
+   "preguntas": 39,
+   "media_por_examen": 1.6,
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "franquismo",
+    "dictadura",
+    "represion",
+    "eta"
+   ]
+  },
+  {
+   "tema_es": "Restauracion (1874-1902)",
+   "tema_en": "Restauracion (1874-1902)",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 48,
+   "peso": 12.9,
+   "preguntas": 36,
+   "media_por_examen": 1.4,
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "cuba",
+    "nacionalismo",
+    "alfonso xii",
+    "restauracion"
+   ]
+  },
+  {
+   "tema_es": "Alfonso XIII y dictadura de Primo de Rivera",
+   "tema_en": "Alfonso XIII y dictadura de Primo de Rivera",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 48,
+   "peso": 10.4,
+   "preguntas": 29,
+   "media_por_examen": 1.2,
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "primo de rivera",
+    "marruecos",
+    "directorio",
+    "pistolerismo"
    ]
   },
   {
    "tema_es": "Reyes Catolicos y descubrimiento",
    "tema_en": "Reyes Catolicos y descubrimiento",
-   "convocatorias_con_tema": 5,
-   "porcentaje": 56,
-   "peso": 9.1,
-   "preguntas": 6,
-   "media_por_examen": 0.7,
-   "ultima": "2025 Junio (Ciencias)",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 52,
+   "peso": 8.6,
+   "preguntas": 24,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
     "america",
-    "union dinastica",
+    "colon",
     "reyes catolicos",
-    "colon"
+    "union dinastica"
+   ]
+  },
+  {
+   "tema_es": "Construccion del Estado liberal (1833-1874)",
+   "tema_en": "Construccion del Estado liberal (1833-1874)",
+   "convocatorias_con_tema": 9,
+   "porcentaje": 36,
+   "peso": 6.1,
+   "preguntas": 17,
+   "media_por_examen": 0.7,
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "desamortizacion",
+    "isabel ii",
+    "mendizabal",
+    "sexenio democratico"
+   ]
+  },
+  {
+   "tema_es": "Reinos cristianos y Reconquista",
+   "tema_en": "Reinos cristianos y Reconquista",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 52,
+   "peso": 5.7,
+   "preguntas": 16,
+   "media_por_examen": 0.6,
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "castilla",
+    "cortes",
+    "repoblacion",
+    "fueros"
+   ]
+  },
+  {
+   "tema_es": "Crisis del Antiguo Regimen (1808-1833)",
+   "tema_en": "Crisis del Antiguo Regimen (1808-1833)",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 32,
+   "peso": 5.0,
+   "preguntas": 14,
+   "media_por_examen": 0.6,
+   "ultima": "2026 Junio (Ciencias)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "fernando vii",
+    "guerra de la independencia",
+    "absolutismo",
+    "constitucion de 1812"
+   ]
+  },
+  {
+   "tema_es": "Transicion y democracia",
+   "tema_en": "Transicion y democracia",
+   "convocatorias_con_tema": 9,
+   "porcentaje": 36,
+   "peso": 4.3,
+   "preguntas": 12,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "transicion",
+    "pactos de la moncloa",
+    "constitucion de 1978",
+    "estado de las autonomias"
    ]
   },
   {
    "tema_es": "Prehistoria y Hispania romana",
    "tema_en": "Prehistoria y Hispania romana",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 44,
-   "peso": 9.1,
-   "preguntas": 6,
-   "media_por_examen": 0.7,
-   "ultima": "2019 Junio",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 28,
+   "peso": 3.2,
+   "preguntas": 9,
+   "media_por_examen": 0.4,
+   "ultima": "2022 Junio (HCCSS y Arte)",
    "tendencia": "baja",
    "ejemplos_es": [
     "neolitico",
@@ -122,93 +211,83 @@
    ]
   },
   {
-   "tema_es": "Franquismo",
-   "tema_en": "Franquismo",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 33,
-   "peso": 7.6,
-   "preguntas": 5,
-   "media_por_examen": 0.6,
-   "ultima": "2025 Junio (HCCSS y Arte)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "franquismo",
-    "represion",
-    "falange",
-    "autarquia"
-   ]
-  },
-  {
-   "tema_es": "Monarquia hispanica (Austrias)",
-   "tema_en": "Monarquia hispanica (Austrias)",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 44,
-   "peso": 6.1,
-   "preguntas": 4,
-   "media_por_examen": 0.4,
-   "ultima": "2019 Julio",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "olivares"
-   ]
-  },
-  {
    "tema_es": "Segunda Republica",
    "tema_en": "Segunda Republica",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 22,
-   "peso": 6.1,
-   "preguntas": 4,
+   "convocatorias_con_tema": 7,
+   "porcentaje": 28,
+   "peso": 3.2,
+   "preguntas": 9,
    "media_por_examen": 0.4,
-   "ultima": "2025 Junio (HCCSS y Arte)",
-   "tendencia": "sube",
+   "ultima": "2026 Junio (HCCSS y Arte)",
+   "tendencia": "estable",
    "ejemplos_es": [
+    "segunda republica",
     "estatuto de autonomia",
+    "bienio reformista",
     "frente popular"
    ]
   },
   {
-   "tema_es": "Alfonso XIII y dictadura de Primo de Rivera",
-   "tema_en": "Alfonso XIII y dictadura de Primo de Rivera",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 22,
-   "peso": 4.5,
-   "preguntas": 3,
+   "tema_es": "Economia y sociedad del siglo XIX",
+   "tema_en": "Economia y sociedad del siglo XIX",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 28,
+   "peso": 2.9,
+   "preguntas": 8,
    "media_por_examen": 0.3,
-   "ultima": "2025 Julio",
-   "tendencia": "sube",
+   "ultima": "2025 Junio (HCCSS y Arte)",
+   "tendencia": "estable",
    "ejemplos_es": [
-    "primo de rivera",
-    "semana tragica"
+    "textil catalan",
+    "siderurgia",
+    "psoe",
+    "agricultura"
    ]
   },
   {
    "tema_es": "Siglo XVIII: Borbones e Ilustracion",
    "tema_en": "Siglo XVIII: Borbones e Ilustracion",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 22,
-   "peso": 3.0,
-   "preguntas": 2,
+   "convocatorias_con_tema": 3,
+   "porcentaje": 12,
+   "peso": 2.1,
+   "preguntas": 6,
    "media_por_examen": 0.2,
-   "ultima": "2019 Julio",
-   "tendencia": "estable",
+   "ultima": "2026 Julio",
+   "tendencia": "baja",
    "ejemplos_es": [
-    "decretos de nueva planta"
+    "guerra de sucesion",
+    "decretos de nueva planta",
+    "despotismo ilustrado",
+    "ilustracion"
    ]
   },
   {
-   "tema_es": "Reinos cristianos y Reconquista",
-   "tema_en": "Reinos cristianos y Reconquista",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 11,
-   "peso": 1.5,
-   "preguntas": 1,
+   "tema_es": "Al-Andalus",
+   "tema_en": "Al-Andalus",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 8,
+   "peso": 1.4,
+   "preguntas": 4,
+   "media_por_examen": 0.2,
+   "ultima": "2017 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "musulman"
+   ]
+  },
+  {
+   "tema_es": "Monarquia hispanica (Austrias)",
+   "tema_en": "Monarquia hispanica (Austrias)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 8,
+   "peso": 1.1,
+   "preguntas": 3,
    "media_por_examen": 0.1,
-   "ultima": "2018 Junio",
+   "ultima": "2017 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "aragon",
-    "castilla"
+    "olivares",
+    "carlos i"
    ]
   }
  ],
@@ -229,43 +308,103 @@
    "anio": 2017,
    "conv": "2017 Julio",
    "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2017,
-   "conv": "2017 Julio",
-   "n": 4,
    "tema": "Reyes Catolicos y descubrimiento"
   },
   {
    "anio": 2017,
    "conv": "2017 Julio",
-   "n": 5,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2017,
-   "conv": "2017 Julio",
-   "n": 6,
+   "n": 4,
    "tema": "Monarquia hispanica (Austrias)"
   },
   {
    "anio": 2017,
    "conv": "2017 Julio",
-   "n": 7,
+   "n": 5,
    "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 6,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 7,
+   "tema": "Reyes Catolicos y descubrimiento"
   },
   {
    "anio": 2017,
    "conv": "2017 Julio",
    "n": 8,
-   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+   "tema": "Restauracion (1874-1902)"
   },
   {
    "anio": 2017,
    "conv": "2017 Julio",
    "n": 9,
-   "tema": "Restauracion (1874-1902)"
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 10,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 11,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 12,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 13,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 14,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 15,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 16,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 17,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 18,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 19,
+   "tema": "Transicion y democracia"
   },
   {
    "anio": 2017,
@@ -283,79 +422,169 @@
    "anio": 2017,
    "conv": "2017 Junio",
    "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2017,
-   "conv": "2017 Junio",
-   "n": 4,
    "tema": "Reyes Catolicos y descubrimiento"
   },
   {
    "anio": 2017,
    "conv": "2017 Junio",
+   "n": 4,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
   },
   {
    "anio": 2017,
    "conv": "2017 Junio",
    "n": 6,
-   "tema": "Monarquia hispanica (Austrias)"
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
   },
   {
    "anio": 2017,
    "conv": "2017 Junio",
    "n": 7,
-   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+   "tema": "Reyes Catolicos y descubrimiento"
   },
   {
    "anio": 2017,
    "conv": "2017 Junio",
    "n": 8,
-   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+   "tema": "Restauracion (1874-1902)"
   },
   {
    "anio": 2017,
    "conv": "2017 Junio",
    "n": 9,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 10,
    "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 11,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 12,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 13,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 14,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 15,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 16,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 17,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 18,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 19,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 20,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 21,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 22,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 23,
+   "tema": "Transicion y democracia"
   },
   {
    "anio": 2018,
    "conv": "2018 Julio",
    "n": 1,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2018,
-   "conv": "2018 Julio",
-   "n": 2,
-   "tema": "Guerra Civil"
-  },
-  {
-   "anio": 2018,
-   "conv": "2018 Julio",
-   "n": 3,
    "tema": "Crisis del Antiguo Regimen (1808-1833)"
   },
   {
    "anio": 2018,
    "conv": "2018 Julio",
+   "n": 2,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
    "n": 4,
-   "tema": "Monarquia hispanica (Austrias)"
+   "tema": "Guerra Civil"
   },
   {
    "anio": 2018,
    "conv": "2018 Julio",
    "n": 5,
-   "tema": "Restauracion (1874-1902)"
+   "tema": "Guerra Civil"
   },
   {
    "anio": 2018,
    "conv": "2018 Julio",
    "n": 6,
-   "tema": "Guerra Civil"
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 7,
+   "tema": "Construccion del Estado liberal (1833-1874)"
   },
   {
    "anio": 2018,
@@ -373,61 +602,73 @@
    "anio": 2018,
    "conv": "2018 Junio",
    "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 4,
    "tema": "Prehistoria y Hispania romana"
   },
   {
    "anio": 2018,
    "conv": "2018 Junio",
-   "n": 4,
-   "tema": "Crisis del Antiguo Regimen (1808-1833)"
-  },
-  {
-   "anio": 2018,
-   "conv": "2018 Junio",
    "n": 5,
-   "tema": "Restauracion (1874-1902)"
-  },
-  {
-   "anio": 2018,
-   "conv": "2018 Junio",
-   "n": 6,
-   "tema": "Siglo XVIII: Borbones e Ilustracion"
+   "tema": "Economia y sociedad del siglo XIX"
   },
   {
    "anio": 2019,
    "conv": "2019 Julio",
    "n": 1,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2019,
-   "conv": "2019 Julio",
-   "n": 2,
    "tema": "Guerra Civil"
   },
   {
    "anio": 2019,
    "conv": "2019 Julio",
-   "n": 3,
+   "n": 2,
    "tema": "Crisis del Antiguo Regimen (1808-1833)"
   },
   {
    "anio": 2019,
    "conv": "2019 Julio",
+   "n": 3,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
    "n": 4,
-   "tema": "Monarquia hispanica (Austrias)"
+   "tema": "Guerra Civil"
   },
   {
    "anio": 2019,
    "conv": "2019 Julio",
    "n": 5,
-   "tema": "Restauracion (1874-1902)"
+   "tema": "Guerra Civil"
   },
   {
    "anio": 2019,
    "conv": "2019 Julio",
    "n": 6,
-   "tema": "Siglo XVIII: Borbones e Ilustracion"
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 7,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 8,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 9,
+   "tema": "Guerra Civil"
   },
   {
    "anio": 2019,
@@ -445,25 +686,457 @@
    "anio": 2019,
    "conv": "2019 Junio",
    "n": 3,
-   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
   },
   {
    "anio": 2019,
    "conv": "2019 Junio",
    "n": 4,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 5,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 6,
    "tema": "Prehistoria y Hispania romana"
   },
   {
    "anio": 2019,
    "conv": "2019 Junio",
-   "n": 5,
-   "tema": "Restauracion (1874-1902)"
+   "n": 7,
+   "tema": "Guerra Civil"
   },
   {
    "anio": 2019,
    "conv": "2019 Junio",
+   "n": 8,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 9,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 10,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 11,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 12,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 1,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 2,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 3,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 4,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (HCCSS y Arte)",
+   "n": 1,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (HCCSS y Arte)",
+   "n": 2,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (HCCSS y Arte)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (HCCSS y Arte)",
+   "n": 4,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 1,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 2,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 3,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 4,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 5,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
    "n": 6,
    "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 1,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 2,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 4,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 6,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 7,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 8,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (HCCSS y Arte)",
+   "n": 1,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (HCCSS y Arte)",
+   "n": 2,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (HCCSS y Arte)",
+   "n": 3,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (HCCSS y Arte)",
+   "n": 4,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (HCCSS y Arte)",
+   "n": 1,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (HCCSS y Arte)",
+   "n": 2,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (HCCSS y Arte)",
+   "n": 3,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (HCCSS y Arte)",
+   "n": 4,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (HCCSS y Arte)",
+   "n": 5,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 1,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 2,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 3,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (HCCSS y Arte)",
+   "n": 1,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (HCCSS y Arte)",
+   "n": 2,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (HCCSS y Arte)",
+   "n": 3,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (HCCSS y Arte)",
+   "n": 4,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (HCCSS y Arte)",
+   "n": 5,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (Ciencias)",
+   "n": 1,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (Ciencias)",
+   "n": 2,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (Ciencias)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (Ciencias)",
+   "n": 4,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS y Arte)",
+   "n": 1,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS y Arte)",
+   "n": 2,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS y Arte)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS y Arte)",
+   "n": 4,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS y Arte)",
+   "n": 5,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS y Arte)",
+   "n": 6,
+   "tema": "Reinos cristianos y Reconquista"
   },
   {
    "anio": 2025,
@@ -475,43 +1148,121 @@
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 2,
-   "tema": "Reyes Catolicos y descubrimiento"
+   "tema": "Restauracion (1874-1902)"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
    "n": 3,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
    "tema": "Alfonso XIII y dictadura de Primo de Rivera"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 4,
+   "n": 6,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
    "tema": "Segunda Republica"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 5,
+   "n": 9,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
    "tema": "Alfonso XIII y dictadura de Primo de Rivera"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 6,
-   "tema": "Franquismo"
+   "n": 11,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 7,
+   "n": 12,
    "tema": "Restauracion (1874-1902)"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 8,
+   "n": 13,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
    "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 21,
+   "tema": "Reyes Catolicos y descubrimiento"
   },
   {
    "anio": 2025,
@@ -523,7 +1274,7 @@
    "anio": 2025,
    "conv": "2025 Junio (Ciencias)",
    "n": 2,
-   "tema": "Otros"
+   "tema": "Reyes Catolicos y descubrimiento"
   },
   {
    "anio": 2025,
@@ -541,7 +1292,7 @@
    "anio": 2025,
    "conv": "2025 Junio (Ciencias)",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Restauracion (1874-1902)"
   },
   {
    "anio": 2025,
@@ -553,13 +1304,91 @@
    "anio": 2025,
    "conv": "2025 Junio (Ciencias)",
    "n": 7,
-   "tema": "Franquismo"
+   "tema": "Reyes Catolicos y descubrimiento"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (Ciencias)",
    "n": 8,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 9,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 10,
    "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 11,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 12,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 13,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 14,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 15,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 16,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 17,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 18,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 19,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 20,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 21,
+   "tema": "Transicion y democracia"
   },
   {
    "anio": 2025,
@@ -571,7 +1400,7 @@
    "anio": 2025,
    "conv": "2025 Junio (HCCSS y Arte)",
    "n": 2,
-   "tema": "Restauracion (1874-1902)"
+   "tema": "Construccion del Estado liberal (1833-1874)"
   },
   {
    "anio": 2025,
@@ -583,111 +1412,1094 @@
    "anio": 2025,
    "conv": "2025 Junio (HCCSS y Arte)",
    "n": 4,
-   "tema": "Segunda Republica"
+   "tema": "Restauracion (1874-1902)"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (HCCSS y Arte)",
    "n": 5,
-   "tema": "Franquismo"
+   "tema": "Restauracion (1874-1902)"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (HCCSS y Arte)",
    "n": 6,
-   "tema": "Franquismo"
+   "tema": "Segunda Republica"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (HCCSS y Arte)",
    "n": 7,
-   "tema": "Franquismo"
+   "tema": "Transicion y democracia"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (HCCSS y Arte)",
    "n": 8,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 9,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 10,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 11,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 12,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 13,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 14,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 15,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 16,
    "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 17,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 18,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 19,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 20,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 21,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 22,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 23,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS y Arte)",
+   "n": 24,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 1,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 2,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 3,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 4,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 5,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 6,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 7,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 8,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 9,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 10,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 11,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 12,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 13,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 14,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 15,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 16,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 17,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 18,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 1,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 2,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 3,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 4,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 6,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 7,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 8,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 9,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 10,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 11,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 12,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 13,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 14,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 15,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 16,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 17,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 18,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 19,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 20,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 21,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 22,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 23,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 24,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 25,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 26,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 27,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 28,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 1,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 2,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 3,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 4,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 5,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 6,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 7,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 8,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 9,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 10,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 11,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 12,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 13,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 14,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 15,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 16,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 17,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 18,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 19,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 20,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 21,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 22,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 23,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 24,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 25,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 26,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (HCCSS y Arte)",
+   "n": 27,
+   "tema": "Transicion y democracia"
   }
  ],
  "subtemas": [
   {
+   "concepto": "franco",
+   "tema": "Guerra Civil",
+   "salio": 14,
+   "de": 25,
+   "pct": 56,
+   "preguntas": 23,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio (Ciencias)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio (HCCSS y Arte)",
+    "2025 Julio",
+    "2026 Julio",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "1936",
+   "tema": "Guerra Civil",
+   "salio": 11,
+   "de": 25,
+   "pct": 44,
+   "preguntas": 21,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)",
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)",
+    "2025 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "primo de rivera",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "salio": 11,
+   "de": 25,
+   "pct": 44,
+   "preguntas": 19,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio",
+    "2020 Julio (Ciencias)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Julio",
+    "2025 Julio",
+    "2025 Junio (Ciencias)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "franquismo",
+   "tema": "Franquismo",
+   "salio": 10,
+   "de": 25,
+   "pct": 40,
+   "preguntas": 19,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2023 Julio",
+    "2023 Junio (HCCSS y Arte)",
+    "2025 Julio",
+    "2025 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "america",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 10,
+   "de": 25,
+   "pct": 40,
+   "preguntas": 14,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2022 Julio",
+    "2025 Julio",
+    "2025 Junio (Ciencias)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "dictadura",
+   "tema": "Franquismo",
+   "salio": 9,
+   "de": 25,
+   "pct": 36,
+   "preguntas": 14,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio (HCCSS y Arte)",
+    "2025 Junio (Ciencias)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "guerra civil",
+   "tema": "Guerra Civil",
+   "salio": 8,
+   "de": 25,
+   "pct": 32,
+   "preguntas": 11,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2025 Junio (Ciencias)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "nacionalismo",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 8,
+   "de": 25,
+   "pct": 32,
+   "preguntas": 10,
+   "anios": [
+    "2017 Julio",
+    "2018 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2021 Junio (Ciencias)",
+    "2023 Julio",
+    "2024 Junio (Ciencias)",
+    "2025 Julio",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
    "concepto": "fernando vii",
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "salio": 5,
-   "de": 9,
-   "pct": 56,
-   "preguntas": 5,
+   "salio": 7,
+   "de": 25,
+   "pct": 28,
+   "preguntas": 8,
    "anios": [
     "2017 Julio",
     "2017 Junio",
     "2018 Julio",
     "2019 Julio",
-    "2019 Junio"
+    "2019 Junio",
+    "2024 Junio (HCCSS y Arte)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "neolitico",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 7,
+   "de": 25,
+   "pct": 28,
+   "preguntas": 7,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2022 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "paleolitico",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 7,
+   "de": 25,
+   "pct": 28,
+   "preguntas": 7,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2022 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "1939",
+   "tema": "Guerra Civil",
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "preguntas": 9,
+   "anios": [
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)",
+    "2025 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "castilla",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "preguntas": 7,
+   "anios": [
+    "2018 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2021 Junio (Ciencias)",
+    "2023 Julio",
+    "2024 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "colon",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 7,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2022 Julio",
+    "2025 Julio",
+    "2025 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "restauracion",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 7,
+   "anios": [
+    "2024 Junio (Ciencias)",
+    "2025 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "desamortizacion",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 6,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2021 Junio (Ciencias)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "transicion",
+   "tema": "Transicion y democracia",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 6,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "reyes catolicos",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "concepto": "union dinastica",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "concepto": "mendizabal",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2021 Junio (Ciencias)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "madoz",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2021 Junio (Ciencias)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "isabel ii",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 5,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "eta",
+   "tema": "Franquismo",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 5,
+   "anios": [
+    "2021 Junio (HCCSS y Arte)",
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)",
+    "2024 Junio (Ciencias)",
+    "2025 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "cuba",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "preguntas": 10,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
    "concepto": "alfonso xii",
    "tema": "Restauracion (1874-1902)",
    "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "preguntas": 5,
+   "de": 25,
+   "pct": 16,
+   "preguntas": 9,
    "anios": [
-    "2017 Julio",
-    "2018 Junio",
     "2025 Julio",
-    "2025 Junio (HCCSS y Arte)"
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
-   "concepto": "neolitico",
-   "tema": "Prehistoria y Hispania romana",
+   "concepto": "textil catalan",
+   "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
-   "de": 9,
-   "pct": 44,
+   "de": 25,
+   "pct": 16,
    "preguntas": 4,
    "anios": [
     "2017 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "siderurgia",
+   "tema": "Economia y sociedad del siglo XIX",
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "preguntas": 4,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "golpe de estado",
+   "tema": "Guerra Civil",
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "preguntas": 4,
+   "anios": [
     "2017 Junio",
-    "2018 Junio",
-    "2019 Junio"
+    "2019 Julio",
+    "2019 Junio",
+    "2025 Junio (Ciencias)"
    ]
   },
   {
-   "concepto": "paleolitico",
-   "tema": "Prehistoria y Hispania romana",
+   "concepto": "directorio",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 4,
-   "de": 9,
-   "pct": 44,
+   "de": 25,
+   "pct": 16,
    "preguntas": 4,
    "anios": [
-    "2017 Julio",
     "2017 Junio",
-    "2018 Junio",
-    "2019 Junio"
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Julio"
    ]
   },
   {
-   "concepto": "olivares",
-   "tema": "Monarquia hispanica (Austrias)",
+   "concepto": "repoblacion",
+   "tema": "Reinos cristianos y Reconquista",
    "salio": 4,
-   "de": 9,
-   "pct": 44,
+   "de": 25,
+   "pct": 16,
    "preguntas": 4,
    "anios": [
-    "2017 Julio",
     "2017 Junio",
     "2018 Julio",
-    "2019 Julio"
+    "2021 Julio",
+    "2023 Junio (HCCSS y Arte)"
    ]
   },
   {
-   "concepto": "canovas",
-   "tema": "Restauracion (1874-1902)",
+   "concepto": "guerra de la independencia",
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "salio": 4,
-   "de": 9,
-   "pct": 44,
+   "de": 25,
+   "pct": 16,
+   "preguntas": 4,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "absolutismo",
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "preguntas": 4,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2024 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "sexenio democratico",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
    "preguntas": 4,
    "anios": [
     "2018 Julio",
@@ -697,25 +2509,25 @@
    ]
   },
   {
-   "concepto": "franquismo",
-   "tema": "Franquismo",
+   "concepto": "marruecos",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 3,
-   "de": 9,
-   "pct": 33,
+   "de": 25,
+   "pct": 12,
    "preguntas": 5,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (Ciencias)",
-    "2025 Junio (HCCSS y Arte)"
+    "2017 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
-   "concepto": "franco",
-   "tema": "Guerra Civil",
+   "concepto": "regencia",
+   "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "preguntas": 4,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 5,
    "anios": [
     "2018 Julio",
     "2019 Julio",
@@ -723,50 +2535,76 @@
    ]
   },
   {
-   "concepto": "union dinastica",
-   "tema": "Reyes Catolicos y descubrimiento",
+   "concepto": "cortes",
+   "tema": "Reinos cristianos y Reconquista",
    "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "preguntas": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 4,
    "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "concepto": "reyes catolicos",
-   "tema": "Reyes Catolicos y descubrimiento",
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2019 Junio"
+    "2024 Junio (HCCSS y Arte)",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
    "concepto": "constitucion de 1812",
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "salio": 3,
-   "de": 9,
-   "pct": 33,
+   "de": 25,
+   "pct": 12,
    "preguntas": 3,
    "anios": [
     "2017 Julio",
     "2017 Junio",
-    "2018 Junio"
+    "2024 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1978",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "pactos de la moncloa",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2025 Junio (Ciencias)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "segunda republica",
+   "tema": "Segunda Republica",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
    "concepto": "trienio liberal",
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "salio": 3,
-   "de": 9,
-   "pct": 33,
+   "de": 25,
+   "pct": 12,
    "preguntas": 3,
    "anios": [
     "2018 Julio",
@@ -775,11 +2613,11 @@
    ]
   },
   {
-   "concepto": "absolutismo",
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "concepto": "espartero",
+   "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
-   "de": 9,
-   "pct": 33,
+   "de": 25,
+   "pct": 12,
    "preguntas": 3,
    "anios": [
     "2018 Julio",
@@ -788,11 +2626,11 @@
    ]
   },
   {
-   "concepto": "guerra de la independencia",
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "concepto": "maria cristina",
+   "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
-   "de": 9,
-   "pct": 33,
+   "de": 25,
+   "pct": 12,
    "preguntas": 3,
    "anios": [
     "2018 Julio",
@@ -801,59 +2639,85 @@
    ]
   },
   {
-   "concepto": "america",
-   "tema": "Reyes Catolicos y descubrimiento",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "concepto": "bienio progresista",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "preguntas": 3,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (Ciencias)"
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
-   "concepto": "estatuto de autonomia",
-   "tema": "Segunda Republica",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "concepto": "gloriosa",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "preguntas": 3,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (HCCSS y Arte)"
-   ]
-  },
-  {
-   "concepto": "cuba",
-   "tema": "Restauracion (1874-1902)",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "preguntas": 3,
-   "anios": [
-    "2025 Julio",
-    "2025 Junio (HCCSS y Arte)"
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
    "concepto": "represion",
    "tema": "Franquismo",
    "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "preguntas": 3,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 6,
    "anios": [
     "2025 Junio (Ciencias)",
     "2025 Junio (HCCSS y Arte)"
    ]
   },
   {
+   "concepto": "musulman",
+   "tema": "Al-Andalus",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 4,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "concepto": "estatuto de autonomia",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "exilio",
+   "tema": "Franquismo",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Julio"
+   ]
+  },
+  {
    "concepto": "romanizacion",
    "tema": "Prehistoria y Hispania romana",
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
    "preguntas": 2,
    "anios": [
     "2017 Julio",
@@ -861,177 +2725,323 @@
    ]
   },
   {
-   "concepto": "nacionalismo",
-   "tema": "Restauracion (1874-1902)",
+   "concepto": "olivares",
+   "tema": "Monarquia hispanica (Austrias)",
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
    "preguntas": 2,
    "anios": [
     "2017 Julio",
-    "2018 Junio"
+    "2017 Junio"
    ]
   },
   {
-   "concepto": "guerra civil",
-   "tema": "Guerra Civil",
+   "concepto": "guerra de sucesion",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
    "preguntas": 2,
    "anios": [
-    "2017 Junio",
-    "2025 Junio (Ciencias)"
-   ]
-  },
-  {
-   "concepto": "1936",
-   "tema": "Guerra Civil",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "preguntas": 2,
-   "anios": [
-    "2018 Julio",
-    "2019 Junio"
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
    "concepto": "decretos de nueva planta",
    "tema": "Siglo XVIII: Borbones e Ilustracion",
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
    "preguntas": 2,
    "anios": [
-    "2018 Junio",
-    "2019 Julio"
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
-   "concepto": "primo de rivera",
-   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "concepto": "carlismo",
+   "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
    "preguntas": 2,
    "anios": [
-    "2019 Junio",
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "concepto": "bienio reformista",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "concepto": "frente popular",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
     "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "estado de las autonomias",
+   "tema": "Transicion y democracia",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "canovas",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Junio",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1931",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Junio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "autarquia",
+   "tema": "Franquismo",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio"
    ]
   }
  ],
  "repetidas": [
   {
-   "tema": "Siglo XVIII: Borbones e Ilustracion",
-   "texto": "Estándar 115.- (2 puntos) Explica las causas que llevaron a la proclamación de la Segunda República y relaciona sus dificultades con la crisis económica mundial de los años 30. EVALUACIÓN DE BACHILLERATO PARA EL ACCCESO A LA UNIVERSIDAD (EBAU) FASE GENERAL CURSO 2018–2019 MATERIA: HISTORIA DE ESPAÑA (3) Convocatoria: JULIO Instrucciones: Escoja una de las dos opciones, A o B. No intercambie las preguntas entre ambas opciones. OPCIÓN B PREGUNTAS PRÁCTICAS 1. Estándar 45.- (1,5 puntos) Comenta a través del mapa en qué consistieron los Decretos de Nueva Planta y cómo afectaron en la configuración del nuevo Estado borbónico. 2. Estándar 142.- (2 p.) Llamamiento de Franco al país el 18 de julio de 1936 (S/C de Tenerife) “¡Españoles! A cuántos sentís el santo amor a España, a los que en las filas del Ejército y de la Armada habéis hecho profesión de fe en el servicio a la patria, la nación os ",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2018 Julio",
-    "2018 Junio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "tema": "Reyes Catolicos y descubrimiento",
-   "texto": "Estándar 29.- (1,5 Puntos) Observa la imagen y explica en qué consistió la Unión Dinástica aplicado a Castilla y Aragón en tiempos de los Reyes Católicos y define las características del nuevo Estado. Fuente: Reelaboración a partir de mapa disponible en http://espahisto.blogspot.com.es/2011/09/tema-61-los-reyes-catolicos-ylaunion.html [corregidas fechas para Canarias]",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2018 Junio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Prehistoria y Hispania romana",
-   "texto": "Estándar 5.- (1,5 puntos) Explica las diferencias entre la economía y la organización social del Paleolítico y el Neolítico.",
+   "texto": "GRUPO A A-1.- (2 Puntos) Explica las diferencias entre la economía y la organización social del Paleolítico y el Neolítico",
    "opciones": {},
    "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
+   "salio": 7,
+   "de": 25,
+   "pct": 28,
    "anios": [
     "2017 Julio",
     "2017 Junio",
     "2018 Junio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "tema": "Monarquia hispanica (Austrias)",
-   "texto": "Estándar 37.- (1,5 puntos) Explica los principales proyectos de reforma del conde duque de Olivares.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2018 Julio",
-    "2019 Julio"
-   ]
-  },
-  {
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "Estándar 61. - (1 punto) A partir de la siguiente línea del tiempo, realiza una relación cronológicamente ordenada entre los siguientes periodos históricos y los acontecimientos que se desarrollan desde 1788 hasta 1833. . Periodos: Reinado de Fernando VII / Trienio Liberal / reinado de Carlos IV / Década “Ominosa”/ guerra de la independencia y reinado de José Bonaparte / Sexenio absolutista: restauración del absolutismo por Fernando VII . Acontecimientos: Pronunciamiento de Riego / inicio de la independencia de la América española / invasión de los Cien Mil Hijos de San Luis / levantamiento de Madrid y abdicaciones de Bayona / derogación de la Ley Sálica / promulgación de la Constitución.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "tema": "Otros",
-   "texto": "Estándar 16.- (1,5 puntos) A través de estas imágenes identifica las diferencias entre la pintura cantábrica y la pintura levantina.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2019 Julio"
-   ]
-  },
-  {
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "- BLOQUE 5.- Estándar 58: (1,5 puntos) Comenta las características esenciales de la Constitución de 1812.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2018 Junio"
+    "2019 Junio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2022 Junio (HCCSS y Arte)"
    ]
   },
   {
    "tema": "Restauracion (1874-1902)",
-   "texto": "Estándar 79. (2 puntos) Explica los elementos fundamentales del sistema político ideado por Cánovas.",
+   "texto": "Cada nacionalidad ha de tener su estado. […] Así, el nacionalismo catalán, que nunca ha sido separatista, que siempre ha sentido la unión fraternal de las nacionalidades ibéricas dentro de la organización federativa, es aspiración levantada de un pueblo, que, con conciencia de su derecho y de su fuerza, marcha con paso seguro por el camino de los grandes ideales progresivos de la humanidad.” E",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2018 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2021 Junio (Ciencias)",
+    "2023 Julio",
+    "2024 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Ciertamente, en 1975, «Franco murió en la cama», pero la salud política de la dictadura estaba tan deteriorada como la salud física del dictador.” Ysàs, Pere (2004) Disidencia y subversión: la lucha del régimen franquista por su supervivencia, 1960‐1975",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "¿Qué alternativas políticas se proponían tras la muerte de Franco y quiénes defendían cada una de ellas? (1,5 p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Reinos cristianos y Reconquista",
+   "texto": "Lo que de bueno tiene el vasco no se lo debe a Castilla y hermanas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2018 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2021 Junio (Ciencias)",
+    "2023 Julio",
+    "2024 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Los propios generales rebeldes han dejado testimonio de todo esto en innumerables libros que estarán disponibles aquí. [...]” Nueva York, 8 de mayo de 1939 https://fundacionjuannegrin.es/discurso-de-negrin-en-el-council-of-foreign-relations-nueva-york/",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "B-4 Estándar 124.- (2 Puntos) Llamamiento de Franco al país el 18 de julio de 1936 (S/C de Tenerife) “¡Españoles!",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "En febrero de 1936 hubo elecciones generales convocadas y celebradas bajo un gobierno derechista",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Manifiesto de Primo de Rivera tras el golpe de Estado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2019 Junio",
+    "2020 Julio (Ciencias)",
+    "2025 Junio (Ciencias)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "La resolución de la ONU sobre las relaciones con España “A) Por su origen, naturaleza, estructura y comportamiento general, el régimen de Franco es un régimen fascista, organizado e implantado en gran parte merced a la ayuda de la Alemania nazi y de laItalia fascista de Mussolini",
    "opciones": {},
    "correcta": null,
    "salio": 3,
-   "de": 9,
-   "pct": 33,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2019 Julio",
+    "2020 Septiembre",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "Pronunciamiento de Riego / inicio de la independencia de la América española / invasión de los Cien Mil Hijos de San Luis / levantamiento de Madrid y abdicaciones de Bayona / derogación de la Ley Sálica / promulgación de la Constitución",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Compara a través del gráfico las desamortizaciones de Mendizábal y Madoz, indicando cuáles fueron los objetivos de cada una de ellas. (1,5p.) B-4 Estándar 117.- (2 Puntos) Resume las reformas impulsadas durante el bienio reformista",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2021 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "Reinado de Fernando VII / Trienio Liberal / reinado de Carlos IV / Década “Ominosa”/ guerra de la independencia y reinado de José Bonaparte / Sexenio absolutista: restauración del absolutismo por Fernando VII",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "anios": [
     "2018 Julio",
     "2019 Julio",
@@ -1040,51 +3050,408 @@
   },
   {
    "tema": "Guerra Civil",
-   "texto": "Estándar 133.- (2 puntos). La resolución de la ONU sobre las relaciones con España. “A) Por su origen, naturaleza, estructura y comportamiento general, el régimen de Franco es un régimen fascista, organizado e implantado en gran parte merced a la ayuda de la Alemania nazi y de la Italia fascista de Mussolini. B) Durante la larga lucha de las Naciones Unidas contra Hitler y Mussolini, Franco prestó una ayuda muy considerable a las potencias enemigas, a pesar de las continuas protestas de los aliados. [...] La Asamblea General, convencida de que el Gobierno fascista de Franco en España [...] no representa al pueblo español [...], recomienda que se prohíba al Gobierno de Franco pertenecer a los organismos internacionales creados por las Naciones Unidas, o relacionados con ellas, y participar en conferencias y otras actividades que puedan concertar las Naciones Unidas, o dichos organismos, h",
+   "texto": "Proclamación de la I República/ Estatuto Real / proclamación de Amadeo I / golpe de Estado de Pavía y pronunciamiento del general Martínez Campos / I Guerra Carlista",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "anios": [
     "2018 Julio",
-    "2019 Julio"
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
    "tema": "Restauracion (1874-1902)",
-   "texto": "Cantonalismo: a. Movimiento surgido durante la I República que promovía un retorno a la monarquía borbónica en la figura de Alfonso XII. b. Movimiento surgido durante la II República que promovía un federalismo partidario de la división del Estado en pequeños cantones que se federarían entre sí. c. Movimiento surgido durante la I República que promovía un federalismo partidario de la división del Estado en pequeños cantones que se federarían entre sí.",
+   "texto": "Apelativo que recibió a finales del siglo XIX y principios del XX, la ingente comunidad canaria que residía fuera del archipiélago, principalmente en Cuba",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "anios": [
     "2025 Julio",
-    "2025 Junio (HCCSS y Arte)"
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
    "tema": "Restauracion (1874-1902)",
-   "texto": "“Octava isla”: a. Nombre con el que se conoció durante más de cinco siglos a la isla de San Borondón. b. Apelativo que recibió a finales del siglo XIX y principios del XX, la ingente comunidad canaria que residía fuera del archipiélago, principalmente en Cuba. c. Denominación que recibe Venezuela debido a la gran cantidad de emigrantes canarios (legales e ilegales) que recibió a mediados del siglo XX.",
+   "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Describe brevemente qué observamos en el mapa y señala a qué etapa de la historia de España hace referencia. (0,5p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2021 Junio (HCCSS y Arte)",
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "A-3.- (2 Puntos) El proceso de independencia de las colonias americanas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Economia y sociedad del siglo XIX",
+   "texto": "(2 puntos) Describe la evolución de la industria textil catalana, la siderurgia y la minería a lo largo del siglo XIX B-5- Estándar 122.- (2 puntos) Explica las causas de la formación del Frente Popular y las actuaciones tras su triunfo electoral, hasta el comienzo de la guerra",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Transicion y democracia",
+   "texto": "Bloque 6- Transición (1975- 1986) Resume las principales medidas impulsadas para el cambio político hasta las primeras elecciones democráticas de 1977 y los objetivos de los Pactos de la Moncloa en un contexto de crisis económica y de transformación política. (3 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936 a.- ¿Cómo justificaba Franco la sublevación militar? (0,5 p.) b.- Señala los antecedentes de la Guerra Civil y el contexto en el que fue emitido este manifiesto. (1,5 p.) PREGUNTAS TEÓRICAS",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Reinos cristianos y Reconquista",
+   "texto": "Las juntas de gobierno que deben irse constituyendo en las provincias libres; las Cortes generales, que luego se reúnan; la misma Nación, en fin, fijará las bases definitivas de la regeneración liberal a la que aspiramos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2024 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Bloque 3-La quiebra de la Restauración y la dictadura de Primo de Rivera (1902-1931) A partir del análisis del texto, responde a la pregunta sobre la dictadura de Primo de Rivera hasta su crisis final",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Guerra hispano-británica que pone fin a la conflictividad preexistente en las Antillas y el Pacífico y que supuso la pérdida de Cuba, Filipinas y Puerto Rico entre otros territorios",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2025 Julio",
-    "2025 Junio (HCCSS y Arte)"
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Discurso de Juan Negrín en el Council of Foreign Relations (Nueva York) “[...] Desde 1931 hasta 1936 estuvieron en el poder varios gobiernos, unos liberales, otros conservadores",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Bloque 2-La Restauración Borbónica (1875-1902) A partir del análisis de la imagen responde a la pregunta sobre el sistema canovista y la estabilidad política de la Restauración",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Realiza una composición indicando los principales elementos que garantizaron el funcionamiento del “sistema canovista” y que dieron estabilidad política a la Restauración",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Bloque 4- II República y Guerra (1931-1939) A partir del análisis del texto, realiza una composición sobre el contexto inmediato al inicio de la Guerra de España en 1936",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Julio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Práctica de violencia obrera consistente en contratar a pistoleros para asesinar a empresarios o jefes de fábricas andaluzas, durante el reinado de Alfonso XIII",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Se dice del individuo que, durante el período de la emigración a Venezuela, se enrolaba en barcos de bandera extranjera para poder emigrar ilegalmente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Institución establecida en los años cuarenta, en consonancia con el régimen de autarquía, para unificar la gestión económica bajo el mandato militar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "A-4 Estándar 110.- (2 Puntos) Describe la evolución de la dictadura de Primo de Rivera, desde el Directorio militar al Directorio civil y su final",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "42) 5.-Define qué fueron los Decretos de Nueva Planta y explica su importancia en la configuración del nuevo Estado borbónico. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Reinos cristianos y Reconquista",
+   "texto": "Observa el mapa y explícalo someramente aludiendo al hecho histórico que provocó los sistemas de repoblación en él reflejados. (0,5p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Miembro de los grupos estudiantiles que a finales del franquismo luchaban por la llegada de la democracia y la autonomía para Canarias",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "Conflicto entre España y las que serán las repúblicas americanas de Sudamérica, encabezadas por José de San Martín y Simón Bolívar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Práctica de violencia laboral y callejera producida durante la dictadura de Primo de Rivera entre grupos anarquistas y falangistas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Institución creada en el siglo XIX para gestionar el cumplimiento de la Ley de Puertos Francos. “Contubernio” de Munich:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "17) 2.-Resume los cambios económicos, sociales y culturales introducidos por los musulmanes en Al Ándalus. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "-Detalla las fases del conflicto entre liberales y absolutistas durante el reinado de Fernando VII. (Estándar: 59)",
+   "texto": "58) 8.-Detalla las fases del conflicto entre liberales y absolutistas durante el reinado de Fernando VII. (Estándar:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "26) 4.-Explica las causas de la Guerra de Sucesión Española y la composición de los bandos en conflicto. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "53) 7.-Identifica el ámbito geográfico del carlismo y explica su ideario y apoyos sociales. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "1.- Explica las causas de la invasión musulmana y de su rápida ocupación de la Península. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2017 Julio",
     "2017 Junio"
@@ -1092,142 +3459,332 @@
   },
   {
    "tema": "Prehistoria y Hispania romana",
-   "texto": "- Define el concepto de romanización y describe los medios empleados para llevarla a cabo. (Estándar: 9)",
+   "texto": "Define el concepto de romanización y describe los medios empleados para llevarla a cabo. (Estándar:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2017 Julio",
     "2017 Junio"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "-Explica las causas y consecuencias de los hechos más relevantes de 1492. (Estándar: 30)",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Bloque 3- La quiebra de la Restauración y la dictadura de Primo de Rivera (1902-1931) Africanistas:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "30) 6.-Explica los principales proyectos de reforma del Conde Duque de Olivares. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2017 Julio",
     "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "37) 7.-Comenta las características esenciales de la Constitución de 1812. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Nombre que recibía el Régimen Económico y Fiscal de Canarias durante el franquismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Oficiales del ejército ascendidos durante el conflicto de Marruecos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Discurso militar que se da al comienzo de una guerra civil",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "¿Cómo justificaba Franco la sublevación militar? (0,5 p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Bloque 5- La Dictadura Franquista (1939-1975) Maquis:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Julio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
    ]
   }
  ],
  "simulacro": [
   {
-   "tema": "Siglo XVIII: Borbones e Ilustracion",
-   "texto": "Estándar 115.- (2 puntos) Explica las causas que llevaron a la proclamación de la Segunda República y relaciona sus dificultades con la crisis económica mundial de los años 30. EVALUACIÓN DE BACHILLERATO PARA EL ACCCESO A LA UNIVERSIDAD (EBAU) FASE GENERAL CURSO 2018–2019 MATERIA: HISTORIA DE ESPAÑA (3) Convocatoria: JULIO Instrucciones: Escoja una de las dos opciones, A o B. No intercambie las preguntas entre ambas opciones. OPCIÓN B PREGUNTAS PRÁCTICAS 1. Estándar 45.- (1,5 puntos) Comenta a través del mapa en qué consistieron los Decretos de Nueva Planta y cómo afectaron en la configuración del nuevo Estado borbónico. 2. Estándar 142.- (2 p.) Llamamiento de Franco al país el 18 de julio de 1936 (S/C de Tenerife) “¡Españoles! A cuántos sentís el santo amor a España, a los que en las filas del Ejército y de la Armada habéis hecho profesión de fe en el servicio a la patria, la nación os ",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2018 Julio",
-    "2018 Junio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "tema": "Reyes Catolicos y descubrimiento",
-   "texto": "Estándar 29.- (1,5 Puntos) Observa la imagen y explica en qué consistió la Unión Dinástica aplicado a Castilla y Aragón en tiempos de los Reyes Católicos y define las características del nuevo Estado. Fuente: Reelaboración a partir de mapa disponible en http://espahisto.blogspot.com.es/2011/09/tema-61-los-reyes-catolicos-ylaunion.html [corregidas fechas para Canarias]",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2018 Junio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Prehistoria y Hispania romana",
-   "texto": "Estándar 5.- (1,5 puntos) Explica las diferencias entre la economía y la organización social del Paleolítico y el Neolítico.",
+   "texto": "GRUPO A A-1.- (2 Puntos) Explica las diferencias entre la economía y la organización social del Paleolítico y el Neolítico",
    "opciones": {},
    "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
+   "salio": 7,
+   "de": 25,
+   "pct": 28,
    "anios": [
     "2017 Julio",
     "2017 Junio",
     "2018 Junio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "tema": "Monarquia hispanica (Austrias)",
-   "texto": "Estándar 37.- (1,5 puntos) Explica los principales proyectos de reforma del conde duque de Olivares.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2018 Julio",
-    "2019 Julio"
-   ]
-  },
-  {
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "Estándar 61. - (1 punto) A partir de la siguiente línea del tiempo, realiza una relación cronológicamente ordenada entre los siguientes periodos históricos y los acontecimientos que se desarrollan desde 1788 hasta 1833. . Periodos: Reinado de Fernando VII / Trienio Liberal / reinado de Carlos IV / Década “Ominosa”/ guerra de la independencia y reinado de José Bonaparte / Sexenio absolutista: restauración del absolutismo por Fernando VII . Acontecimientos: Pronunciamiento de Riego / inicio de la independencia de la América española / invasión de los Cien Mil Hijos de San Luis / levantamiento de Madrid y abdicaciones de Bayona / derogación de la Ley Sálica / promulgación de la Constitución.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "tema": "Otros",
-   "texto": "Estándar 16.- (1,5 puntos) A través de estas imágenes identifica las diferencias entre la pintura cantábrica y la pintura levantina.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2019 Julio"
-   ]
-  },
-  {
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "- BLOQUE 5.- Estándar 58: (1,5 puntos) Comenta las características esenciales de la Constitución de 1812.",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2018 Junio"
+    "2019 Junio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2022 Junio (HCCSS y Arte)"
    ]
   },
   {
    "tema": "Restauracion (1874-1902)",
-   "texto": "Estándar 79. (2 puntos) Explica los elementos fundamentales del sistema político ideado por Cánovas.",
+   "texto": "Cada nacionalidad ha de tener su estado. […] Así, el nacionalismo catalán, que nunca ha sido separatista, que siempre ha sentido la unión fraternal de las nacionalidades ibéricas dentro de la organización federativa, es aspiración levantada de un pueblo, que, con conciencia de su derecho y de su fuerza, marcha con paso seguro por el camino de los grandes ideales progresivos de la humanidad.” E",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2018 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2021 Junio (Ciencias)",
+    "2023 Julio",
+    "2024 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Ciertamente, en 1975, «Franco murió en la cama», pero la salud política de la dictadura estaba tan deteriorada como la salud física del dictador.” Ysàs, Pere (2004) Disidencia y subversión: la lucha del régimen franquista por su supervivencia, 1960‐1975",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "¿Qué alternativas políticas se proponían tras la muerte de Franco y quiénes defendían cada una de ellas? (1,5 p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Reinos cristianos y Reconquista",
+   "texto": "Lo que de bueno tiene el vasco no se lo debe a Castilla y hermanas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 25,
+   "pct": 24,
+   "anios": [
+    "2018 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2021 Junio (Ciencias)",
+    "2023 Julio",
+    "2024 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Los propios generales rebeldes han dejado testimonio de todo esto en innumerables libros que estarán disponibles aquí. [...]” Nueva York, 8 de mayo de 1939 https://fundacionjuannegrin.es/discurso-de-negrin-en-el-council-of-foreign-relations-nueva-york/",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "B-4 Estándar 124.- (2 Puntos) Llamamiento de Franco al país el 18 de julio de 1936 (S/C de Tenerife) “¡Españoles!",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "En febrero de 1936 hubo elecciones generales convocadas y celebradas bajo un gobierno derechista",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Manifiesto de Primo de Rivera tras el golpe de Estado",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 25,
+   "pct": 16,
+   "anios": [
+    "2019 Junio",
+    "2020 Julio (Ciencias)",
+    "2025 Junio (Ciencias)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "La resolución de la ONU sobre las relaciones con España “A) Por su origen, naturaleza, estructura y comportamiento general, el régimen de Franco es un régimen fascista, organizado e implantado en gran parte merced a la ayuda de la Alemania nazi y de laItalia fascista de Mussolini",
    "opciones": {},
    "correcta": null,
    "salio": 3,
-   "de": 9,
-   "pct": 33,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2019 Julio",
+    "2020 Septiembre",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "Pronunciamiento de Riego / inicio de la independencia de la América española / invasión de los Cien Mil Hijos de San Luis / levantamiento de Madrid y abdicaciones de Bayona / derogación de la Ley Sálica / promulgación de la Constitución",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Compara a través del gráfico las desamortizaciones de Mendizábal y Madoz, indicando cuáles fueron los objetivos de cada una de ellas. (1,5p.) B-4 Estándar 117.- (2 Puntos) Resume las reformas impulsadas durante el bienio reformista",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2021 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "Reinado de Fernando VII / Trienio Liberal / reinado de Carlos IV / Década “Ominosa”/ guerra de la independencia y reinado de José Bonaparte / Sexenio absolutista: restauración del absolutismo por Fernando VII",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "anios": [
     "2018 Julio",
     "2019 Julio",
@@ -1236,51 +3793,408 @@
   },
   {
    "tema": "Guerra Civil",
-   "texto": "Estándar 133.- (2 puntos). La resolución de la ONU sobre las relaciones con España. “A) Por su origen, naturaleza, estructura y comportamiento general, el régimen de Franco es un régimen fascista, organizado e implantado en gran parte merced a la ayuda de la Alemania nazi y de la Italia fascista de Mussolini. B) Durante la larga lucha de las Naciones Unidas contra Hitler y Mussolini, Franco prestó una ayuda muy considerable a las potencias enemigas, a pesar de las continuas protestas de los aliados. [...] La Asamblea General, convencida de que el Gobierno fascista de Franco en España [...] no representa al pueblo español [...], recomienda que se prohíba al Gobierno de Franco pertenecer a los organismos internacionales creados por las Naciones Unidas, o relacionados con ellas, y participar en conferencias y otras actividades que puedan concertar las Naciones Unidas, o dichos organismos, h",
+   "texto": "Proclamación de la I República/ Estatuto Real / proclamación de Amadeo I / golpe de Estado de Pavía y pronunciamiento del general Martínez Campos / I Guerra Carlista",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "anios": [
     "2018 Julio",
-    "2019 Julio"
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
    "tema": "Restauracion (1874-1902)",
-   "texto": "Cantonalismo: a. Movimiento surgido durante la I República que promovía un retorno a la monarquía borbónica en la figura de Alfonso XII. b. Movimiento surgido durante la II República que promovía un federalismo partidario de la división del Estado en pequeños cantones que se federarían entre sí. c. Movimiento surgido durante la I República que promovía un federalismo partidario de la división del Estado en pequeños cantones que se federarían entre sí.",
+   "texto": "Apelativo que recibió a finales del siglo XIX y principios del XX, la ingente comunidad canaria que residía fuera del archipiélago, principalmente en Cuba",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
    "anios": [
     "2025 Julio",
-    "2025 Junio (HCCSS y Arte)"
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
    "tema": "Restauracion (1874-1902)",
-   "texto": "“Octava isla”: a. Nombre con el que se conoció durante más de cinco siglos a la isla de San Borondón. b. Apelativo que recibió a finales del siglo XIX y principios del XX, la ingente comunidad canaria que residía fuera del archipiélago, principalmente en Cuba. c. Denominación que recibe Venezuela debido a la gran cantidad de emigrantes canarios (legales e ilegales) que recibió a mediados del siglo XX.",
+   "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Describe brevemente qué observamos en el mapa y señala a qué etapa de la historia de España hace referencia. (0,5p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2021 Junio (HCCSS y Arte)",
+    "2022 Junio (HCCSS y Arte)",
+    "2023 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "A-3.- (2 Puntos) El proceso de independencia de las colonias americanas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Economia y sociedad del siglo XIX",
+   "texto": "(2 puntos) Describe la evolución de la industria textil catalana, la siderurgia y la minería a lo largo del siglo XIX B-5- Estándar 122.- (2 puntos) Explica las causas de la formación del Frente Popular y las actuaciones tras su triunfo electoral, hasta el comienzo de la guerra",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Transicion y democracia",
+   "texto": "Bloque 6- Transición (1975- 1986) Resume las principales medidas impulsadas para el cambio político hasta las primeras elecciones democráticas de 1977 y los objetivos de los Pactos de la Moncloa en un contexto de crisis económica y de transformación política. (3 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936 a.- ¿Cómo justificaba Franco la sublevación militar? (0,5 p.) b.- Señala los antecedentes de la Guerra Civil y el contexto en el que fue emitido este manifiesto. (1,5 p.) PREGUNTAS TEÓRICAS",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Reinos cristianos y Reconquista",
+   "texto": "Las juntas de gobierno que deben irse constituyendo en las provincias libres; las Cortes generales, que luego se reúnan; la misma Nación, en fin, fijará las bases definitivas de la regeneración liberal a la que aspiramos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2024 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Bloque 3-La quiebra de la Restauración y la dictadura de Primo de Rivera (1902-1931) A partir del análisis del texto, responde a la pregunta sobre la dictadura de Primo de Rivera hasta su crisis final",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Guerra hispano-británica que pone fin a la conflictividad preexistente en las Antillas y el Pacífico y que supuso la pérdida de Cuba, Filipinas y Puerto Rico entre otros territorios",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2025 Julio",
-    "2025 Junio (HCCSS y Arte)"
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Discurso de Juan Negrín en el Council of Foreign Relations (Nueva York) “[...] Desde 1931 hasta 1936 estuvieron en el poder varios gobiernos, unos liberales, otros conservadores",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Bloque 2-La Restauración Borbónica (1875-1902) A partir del análisis de la imagen responde a la pregunta sobre el sistema canovista y la estabilidad política de la Restauración",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Realiza una composición indicando los principales elementos que garantizaron el funcionamiento del “sistema canovista” y que dieron estabilidad política a la Restauración",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Bloque 4- II República y Guerra (1931-1939) A partir del análisis del texto, realiza una composición sobre el contexto inmediato al inicio de la Guerra de España en 1936",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Julio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "Práctica de violencia obrera consistente en contratar a pistoleros para asesinar a empresarios o jefes de fábricas andaluzas, durante el reinado de Alfonso XIII",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Se dice del individuo que, durante el período de la emigración a Venezuela, se enrolaba en barcos de bandera extranjera para poder emigrar ilegalmente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Institución establecida en los años cuarenta, en consonancia con el régimen de autarquía, para unificar la gestión económica bajo el mandato militar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "A-4 Estándar 110.- (2 Puntos) Describe la evolución de la dictadura de Primo de Rivera, desde el Directorio militar al Directorio civil y su final",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Junio",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "42) 5.-Define qué fueron los Decretos de Nueva Planta y explica su importancia en la configuración del nuevo Estado borbónico. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Reinos cristianos y Reconquista",
+   "texto": "Observa el mapa y explícalo someramente aludiendo al hecho histórico que provocó los sistemas de repoblación en él reflejados. (0,5p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Miembro de los grupos estudiantiles que a finales del franquismo luchaban por la llegada de la democracia y la autonomía para Canarias",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "Conflicto entre España y las que serán las repúblicas americanas de Sudamérica, encabezadas por José de San Martín y Simón Bolívar",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Práctica de violencia laboral y callejera producida durante la dictadura de Primo de Rivera entre grupos anarquistas y falangistas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Institución creada en el siglo XIX para gestionar el cumplimiento de la Ley de Puertos Francos. “Contubernio” de Munich:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "17) 2.-Resume los cambios económicos, sociales y culturales introducidos por los musulmanes en Al Ándalus. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "-Detalla las fases del conflicto entre liberales y absolutistas durante el reinado de Fernando VII. (Estándar: 59)",
+   "texto": "58) 8.-Detalla las fases del conflicto entre liberales y absolutistas durante el reinado de Fernando VII. (Estándar:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "26) 4.-Explica las causas de la Guerra de Sucesión Española y la composición de los bandos en conflicto. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "53) 7.-Identifica el ámbito geográfico del carlismo y explica su ideario y apoyos sociales. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "1.- Explica las causas de la invasión musulmana y de su rápida ocupación de la Península. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2017 Julio",
     "2017 Junio"
@@ -1288,28 +4202,132 @@
   },
   {
    "tema": "Prehistoria y Hispania romana",
-   "texto": "- Define el concepto de romanización y describe los medios empleados para llevarla a cabo. (Estándar: 9)",
+   "texto": "Define el concepto de romanización y describe los medios empleados para llevarla a cabo. (Estándar:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2017 Julio",
     "2017 Junio"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "-Explica las causas y consecuencias de los hechos más relevantes de 1492. (Estándar: 30)",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Bloque 3- La quiebra de la Restauración y la dictadura de Primo de Rivera (1902-1931) Africanistas:",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 9,
-   "pct": 22,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "30) 6.-Explica los principales proyectos de reforma del Conde Duque de Olivares. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
    "anios": [
     "2017 Julio",
     "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "37) 7.-Comenta las características esenciales de la Constitución de 1812. (Estándar:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Nombre que recibía el Régimen Económico y Fiscal de Canarias durante el franquismo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "Oficiales del ejército ascendidos durante el conflicto de Marruecos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Discurso militar que se da al comienzo de una guerra civil",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2025 Junio (Ciencias)",
+    "2026 Julio"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "¿Cómo justificaba Franco la sublevación militar? (0,5 p.)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "Bloque 5- La Dictadura Franquista (1939-1975) Maquis:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2026 Julio",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
    ]
   }
  ],
@@ -1471,18 +4489,15 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 66,
- "datos": {
-  "negativas_pct": 0,
-  "reparto_correctas": {},
-  "media_preguntas": 7,
-  "cobertura_conceptos_60": 0
- },
+ "n_preguntas": 280,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Restauracion (1874-1902), Crisis del Antiguo Regimen (1808-1833), Otros, Guerra Civil, Reyes Catolicos y descubrimiento) suman el 62 % de todas las preguntas: empieza por ellos.",
-  "Hemos encontrado 14 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Restauracion (1874-1902) está subiendo en los últimos años (1.3 preguntas de media por examen).",
-  "Franquismo está subiendo en los últimos años (0.6 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Guerra Civil, Franquismo, Restauracion (1874-1902), Alfonso XIII y dictadura de Primo de Rivera, Reyes Catolicos y descubrimiento) suman el 65 % de todas las preguntas: empieza por ellos.",
+  "Hemos encontrado 54 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Guerra Civil está subiendo en los últimos años (2.2 preguntas de media por examen).",
+  "Franquismo está subiendo en los últimos años (1.6 preguntas de media por examen).",
+  "Restauracion (1874-1902) está subiendo en los últimos años (1.4 preguntas de media por examen).",
+  "Alfonso XIII y dictadura de Primo de Rivera está subiendo en los últimos años (1.2 preguntas de media por examen)."
  ],
  "trampas_es": [],
  "tecnica_es": [
@@ -1492,52 +4507,52 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-4",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (alfonso xii, canovas, cuba) y sus preguntas repetidas."
+   "dias": "Días 1-5",
+   "tarea": "Guerra Civil: conceptos que más salen (franco, 1936, guerra civil) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 5-7",
-   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, guerra de la independencia, trienio liberal) y sus preguntas repetidas."
+   "dias": "Días 6-8",
+   "tarea": "Franquismo: conceptos que más salen (franquismo, dictadura, represion) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 8-10",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+   "dias": "Días 9-11",
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (cuba, nacionalismo, alfonso xii) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 11-13",
-   "tarea": "Guerra Civil: conceptos que más salen (franco, guerra civil, 1936) y sus preguntas repetidas."
+   "dias": "Días 12-14",
+   "tarea": "Alfonso XIII y dictadura de Primo de Rivera: conceptos que más salen (primo de rivera, marruecos, directorio) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 14-15",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, union dinastica, reyes catolicos) y sus preguntas repetidas."
+   "dias": "Días 15-16",
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 16-17",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (neolitico, paleolitico, romanizacion) y sus preguntas repetidas."
+   "dias": "Días 17-18",
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, isabel ii, mendizabal) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 18-19",
-   "tarea": "Franquismo: conceptos que más salen (franquismo, represion, falange) y sus preguntas repetidas."
+   "dias": "Día 19",
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, cortes, repoblacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Monarquia hispanica (Austrias): conceptos que más salen (olivares) y sus preguntas repetidas."
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, guerra de la independencia, absolutismo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, frente popular) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (transicion, pactos de la moncloa, constitucion de 1978) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Alfonso XIII y dictadura de Primo de Rivera: conceptos que más salen (primo de rivera, semana tragica) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (neolitico, paleolitico, romanizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (decretos de nueva planta) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, bienio reformista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (aragon, castilla) y sus preguntas repetidas."
+   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (textil catalan, siderurgia, psoe) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -13,96 +13,193 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Julio (Ciencias)",
+  "2020 Julio (Humanidades/Artes)",
+  "2020 Septiembre",
+  "2021 Julio",
+  "2021 Junio (Ciencias)",
+  "2021 Junio (Humanidades/Artes)",
+  "2022 Julio",
+  "2022 Junio (Ciencias)",
+  "2022 Junio (Humanidades/Artes)",
+  "2023 Julio",
+  "2023 Junio (Ciencias)",
+  "2023 Junio (Humanidades/Artes)",
+  "2024 Julio",
+  "2024 Junio (HCCSS/Artes/General)",
   "2025 Julio",
   "2025 Junio (Ciencias)",
   "2025 Junio (HCCSS/Artes/General)",
+  "2026 Julio",
   "2026 Junio (Ciencias)",
   "2026 Junio (HCCSS/Artes/General)"
  ],
- "estructura_es": "Unas 6 preguntas por examen (media de 5 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 20 convocatorias oficiales analizadas; de media se tocan 7 puntos del temario en cada examen.",
  "temas": [
   {
-   "tema_es": "Otros",
-   "tema_en": "Otros",
-   "convocatorias_con_tema": 5,
-   "porcentaje": 100,
-   "peso": 32.3,
-   "preguntas": 10,
-   "media_por_examen": 2.0,
+   "tema_es": "Comprension y comentario de texto",
+   "tema_en": "Comprension y comentario de texto",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 70,
+   "peso": 29.8,
+   "preguntas": 42,
+   "media_por_examen": 2.1,
+   "ultima": "2024 Junio (HCCSS/Artes/General)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "argumentacion",
+    "tesis",
+    "argumentos",
+    "resumen"
+   ]
+  },
+  {
+   "tema_es": "Coherencia, cohesion y adecuacion",
+   "tema_en": "Coherencia, cohesion y adecuacion",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 75,
+   "peso": 18.4,
+   "preguntas": 26,
+   "media_por_examen": 1.3,
    "ultima": "2026 Junio (HCCSS/Artes/General)",
-   "tendencia": "sube",
-   "ejemplos_es": []
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "coherencia",
+    "cohesion",
+    "adecuacion",
+    "marcadores discursivos"
+   ]
+  },
+  {
+   "tema_es": "Literatura: teatro del siglo XX",
+   "tema_en": "Literatura: teatro del siglo XX",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 70,
+   "peso": 9.9,
+   "preguntas": 14,
+   "media_por_examen": 0.7,
+   "ultima": "2026 Junio (HCCSS/Artes/General)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "la casa de bernarda alba",
+    "teatro"
+   ]
   },
   {
    "tema_es": "Modalidad y subjetividad",
    "tema_en": "Modalidad y subjetividad",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 80,
-   "peso": 19.4,
-   "preguntas": 6,
-   "media_por_examen": 1.2,
+   "convocatorias_con_tema": 8,
+   "porcentaje": 40,
+   "peso": 7.1,
+   "preguntas": 10,
+   "media_por_examen": 0.5,
    "ultima": "2026 Junio (HCCSS/Artes/General)",
-   "tendencia": "estable",
+   "tendencia": "sube",
    "ejemplos_es": [
     "funciones del lenguaje",
     "registro"
    ]
   },
   {
-   "tema_es": "Coherencia, cohesion y adecuacion",
-   "tema_en": "Coherencia, cohesion y adecuacion",
-   "convocatorias_con_tema": 2,
+   "tema_es": "Oracion compuesta y subordinacion",
+   "tema_en": "Oracion compuesta y subordinacion",
+   "convocatorias_con_tema": 8,
    "porcentaje": 40,
-   "peso": 9.7,
-   "preguntas": 3,
-   "media_por_examen": 0.6,
-   "ultima": "2026 Junio (HCCSS/Artes/General)",
+   "peso": 7.1,
+   "preguntas": 10,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio (Ciencias)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "coherencia",
-    "marcadores discursivos",
-    "elipsis",
-    "adecuacion"
+    "final",
+    "condicional"
    ]
   },
   {
-   "tema_es": "Variedades del espanol",
-   "tema_en": "Variedades del espanol",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 40,
-   "peso": 6.5,
-   "preguntas": 2,
-   "media_por_examen": 0.4,
-   "ultima": "2025 Junio (Ciencias)",
-   "tendencia": "baja",
+   "tema_es": "Literatura: poesia del siglo XX",
+   "tema_en": "Literatura: poesia del siglo XX",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 35,
+   "peso": 7.1,
+   "preguntas": 10,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Julio",
+   "tendencia": "estable",
    "ejemplos_es": [
-    "canario"
+    "machado",
+    "lorca",
+    "poesia",
+    "poesia social"
    ]
   },
   {
    "tema_es": "Literatura hispanoamericana y actual",
    "tema_en": "Literatura hispanoamericana y actual",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 40,
-   "peso": 6.5,
-   "preguntas": 2,
-   "media_por_examen": 0.4,
+   "convocatorias_con_tema": 9,
+   "porcentaje": 45,
+   "peso": 6.4,
+   "preguntas": 9,
+   "media_por_examen": 0.5,
    "ultima": "2025 Junio (HCCSS/Artes/General)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "cronica de una muerte anunciada",
+    "garcia marquez",
+    "realismo magico"
+   ]
+  },
+  {
+   "tema_es": "Literatura: novela del siglo XX",
+   "tema_en": "Literatura: novela del siglo XX",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 35,
+   "peso": 5.7,
+   "preguntas": 8,
+   "media_por_examen": 0.4,
+   "ultima": "2024 Julio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "garcia marquez",
-    "cronica de una muerte anunciada",
-    "realismo magico"
+    "nada"
+   ]
+  },
+  {
+   "tema_es": "Lexico y semantica",
+   "tema_en": "Lexico y semantica",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 25,
+   "peso": 3.5,
+   "preguntas": 5,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Junio (Ciencias)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "campo semantico",
+    "connotacion",
+    "significado"
+   ]
+  },
+  {
+   "tema_es": "Variedades del espanol",
+   "tema_en": "Variedades del espanol",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 15,
+   "peso": 2.1,
+   "preguntas": 3,
+   "media_por_examen": 0.1,
+   "ultima": "2025 Junio (Ciencias)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "canario"
    ]
   },
   {
    "tema_es": "Sintaxis de la oracion simple",
    "tema_en": "Sintaxis de la oracion simple",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 40,
-   "peso": 6.5,
-   "preguntas": 2,
-   "media_por_examen": 0.4,
+   "convocatorias_con_tema": 3,
+   "porcentaje": 15,
+   "peso": 2.1,
+   "preguntas": 3,
+   "media_por_examen": 0.1,
    "ultima": "2026 Junio (HCCSS/Artes/General)",
    "tendencia": "sube",
    "ejemplos_es": [
@@ -110,108 +207,680 @@
    ]
   },
   {
-   "tema_es": "Literatura: teatro del siglo XX",
-   "tema_en": "Literatura: teatro del siglo XX",
+   "tema_es": "Tipologia textual y generos",
+   "tema_en": "Tipologia textual y generos",
    "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 3.2,
+   "porcentaje": 5,
+   "peso": 0.7,
    "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Julio",
-   "tendencia": "baja",
+   "media_por_examen": 0.1,
+   "ultima": "2023 Julio",
+   "tendencia": "estable",
    "ejemplos_es": [
-    "la casa de bernarda alba"
-   ]
-  },
-  {
-   "tema_es": "Oracion compuesta y subordinacion",
-   "tema_en": "Oracion compuesta y subordinacion",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 3.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Junio (HCCSS/Artes/General)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "final"
-   ]
-  },
-  {
-   "tema_es": "Lexico y semantica",
-   "tema_en": "Lexico y semantica",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 3.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio (Ciencias)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "campo semantico"
-   ]
-  },
-  {
-   "tema_es": "Literatura: poesia del siglo XX",
-   "tema_en": "Literatura: poesia del siglo XX",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 3.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio (Ciencias)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "machado"
-   ]
-  },
-  {
-   "tema_es": "Comprension y comentario de texto",
-   "tema_en": "Comprension y comentario de texto",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 3.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio (HCCSS/Artes/General)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "tesis"
-   ]
-  },
-  {
-   "tema_es": "Literatura: novela del siglo XX",
-   "tema_en": "Literatura: novela del siglo XX",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 20,
-   "peso": 3.2,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio (HCCSS/Artes/General)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "generacion del 98"
+    "editorial"
    ]
   }
  ],
  "preguntas": [
   {
-   "anio": 2025,
-   "conv": "2025 Julio",
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 7,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 8,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 9,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Ciencias)",
+   "n": 10,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 1,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 5,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 7,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 8,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 9,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 10,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (Humanidades/Artes)",
+   "n": 11,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 2,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 7,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 8,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 9,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 10,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 11,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 12,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 2,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Variedades del espanol"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 6,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 7,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Ciencias)",
+   "n": 8,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Humanidades/Artes)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Humanidades/Artes)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Humanidades/Artes)",
+   "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Humanidades/Artes)",
+   "n": 4,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Humanidades/Artes)",
+   "n": 5,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Humanidades/Artes)",
+   "n": 6,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (Humanidades/Artes)",
+   "n": 7,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Ciencias)",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Ciencias)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Ciencias)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Ciencias)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Ciencias)",
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 1,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 5,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 6,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 7,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (Humanidades/Artes)",
+   "n": 8,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 1,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 2,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 6,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 7,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 8,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Ciencias)",
+   "n": 9,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Humanidades/Artes)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Humanidades/Artes)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Humanidades/Artes)",
+   "n": 3,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (Humanidades/Artes)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS/Artes/General)",
+   "n": 1,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS/Artes/General)",
+   "n": 2,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS/Artes/General)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS/Artes/General)",
+   "n": 4,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS/Artes/General)",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS/Artes/General)",
+   "n": 6,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (HCCSS/Artes/General)",
+   "n": 7,
+   "tema": "Coherencia, cohesion y adecuacion"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 2,
+   "n": 1,
    "tema": "Modalidad y subjetividad"
   },
   {
    "anio": 2025,
    "conv": "2025 Julio",
-   "n": 3,
+   "n": 2,
    "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Lexico y semantica"
   },
   {
    "anio": 2025,
@@ -227,6 +896,12 @@
   },
   {
    "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2025,
    "conv": "2025 Junio (Ciencias)",
    "n": 1,
    "tema": "Modalidad y subjetividad"
@@ -235,49 +910,49 @@
    "anio": 2025,
    "conv": "2025 Junio (Ciencias)",
    "n": 2,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Junio (Ciencias)",
-   "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Junio (Ciencias)",
-   "n": 4,
    "tema": "Variedades del espanol"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (Ciencias)",
-   "n": 5,
+   "n": 3,
    "tema": "Literatura hispanoamericana y actual"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 4,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Literatura: poesia del siglo XX"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (HCCSS/Artes/General)",
    "n": 1,
-   "tema": "Modalidad y subjetividad"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Junio (HCCSS/Artes/General)",
-   "n": 2,
-   "tema": "Modalidad y subjetividad"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Junio (HCCSS/Artes/General)",
-   "n": 3,
    "tema": "Oracion compuesta y subordinacion"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (HCCSS/Artes/General)",
+   "n": 2,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS/Artes/General)",
+   "n": 3,
+   "tema": "Modalidad y subjetividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (HCCSS/Artes/General)",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Oracion compuesta y subordinacion"
   },
   {
    "anio": 2025,
@@ -287,45 +962,75 @@
   },
   {
    "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 1,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 2,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 4,
+   "tema": "Literatura: teatro del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
    "conv": "2026 Junio (Ciencias)",
    "n": 1,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2026,
-   "conv": "2026 Junio (Ciencias)",
-   "n": 2,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2026,
-   "conv": "2026 Junio (Ciencias)",
-   "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2026,
-   "conv": "2026 Junio (Ciencias)",
-   "n": 4,
    "tema": "Sintaxis de la oracion simple"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (Ciencias)",
-   "n": 5,
+   "n": 2,
    "tema": "Lexico y semantica"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (Ciencias)",
-   "n": 6,
-   "tema": "Otros"
+   "n": 3,
+   "tema": "Literatura: teatro del siglo XX"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (Ciencias)",
-   "n": 7,
-   "tema": "Literatura: poesia del siglo XX"
+   "n": 4,
+   "tema": "Oracion compuesta y subordinacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (Ciencias)",
+   "n": 6,
+   "tema": "Coherencia, cohesion y adecuacion"
   },
   {
    "anio": 2026,
@@ -337,19 +1042,19 @@
    "anio": 2026,
    "conv": "2026 Junio (HCCSS/Artes/General)",
    "n": 2,
-   "tema": "Comprension y comentario de texto"
+   "tema": "Sintaxis de la oracion simple"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (HCCSS/Artes/General)",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Modalidad y subjetividad"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (HCCSS/Artes/General)",
    "n": 4,
-   "tema": "Sintaxis de la oracion simple"
+   "tema": "Literatura: teatro del siglo XX"
   },
   {
    "anio": 2026,
@@ -361,49 +1066,304 @@
    "anio": 2026,
    "conv": "2026 Junio (HCCSS/Artes/General)",
    "n": 6,
-   "tema": "Modalidad y subjetividad"
-  },
-  {
-   "anio": 2026,
-   "conv": "2026 Junio (HCCSS/Artes/General)",
-   "n": 7,
-   "tema": "Literatura: novela del siglo XX"
-  },
-  {
-   "anio": 2026,
-   "conv": "2026 Junio (HCCSS/Artes/General)",
-   "n": 8,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2026,
-   "conv": "2026 Junio (HCCSS/Artes/General)",
-   "n": 9,
    "tema": "Coherencia, cohesion y adecuacion"
   }
  ],
  "subtemas": [
   {
+   "concepto": "coherencia",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 25,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "cohesion",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 25,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "argumentacion",
+   "tema": "Comprension y comentario de texto",
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 23,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "resumen",
+   "tema": "Comprension y comentario de texto",
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 15,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "argumentos",
+   "tema": "Comprension y comentario de texto",
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 15,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "tesis",
+   "tema": "Comprension y comentario de texto",
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 15,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "adecuacion",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 11,
+   "de": 20,
+   "pct": 55,
+   "preguntas": 22,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "la casa de bernarda alba",
+   "tema": "Literatura: teatro del siglo XX",
+   "salio": 11,
+   "de": 20,
+   "pct": 55,
+   "preguntas": 11,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Junio (Ciencias)",
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "cronica de una muerte anunciada",
+   "tema": "Literatura hispanoamericana y actual",
+   "salio": 8,
+   "de": 20,
+   "pct": 40,
+   "preguntas": 8,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2025 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "garcia marquez",
+   "tema": "Literatura hispanoamericana y actual",
+   "salio": 8,
+   "de": 20,
+   "pct": 40,
+   "preguntas": 8,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2025 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "nada",
+   "tema": "Literatura: novela del siglo XX",
+   "salio": 7,
+   "de": 20,
+   "pct": 35,
+   "preguntas": 8,
+   "anios": [
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Junio (Ciencias)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "final",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "preguntas": 8,
+   "anios": [
+    "2020 Julio (Humanidades/Artes)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Humanidades/Artes)",
+    "2025 Junio (HCCSS/Artes/General)",
+    "2026 Junio (Ciencias)"
+   ]
+  },
+  {
    "concepto": "funciones del lenguaje",
    "tema": "Modalidad y subjetividad",
-   "salio": 3,
-   "de": 5,
-   "pct": 60,
-   "preguntas": 3,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "preguntas": 6,
    "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
     "2025 Julio",
     "2025 Junio (HCCSS/Artes/General)",
     "2026 Junio (HCCSS/Artes/General)"
    ]
   },
   {
+   "concepto": "machado",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "preguntas": 7,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (Humanidades/Artes)",
+    "2024 Junio (HCCSS/Artes/General)",
+    "2025 Junio (Ciencias)"
+   ]
+  },
+  {
    "concepto": "registro",
    "tema": "Modalidad y subjetividad",
-   "salio": 3,
-   "de": 5,
-   "pct": 60,
-   "preguntas": 3,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "preguntas": 4,
    "anios": [
+    "2024 Julio",
     "2025 Junio (Ciencias)",
     "2025 Junio (HCCSS/Artes/General)",
     "2026 Junio (HCCSS/Artes/General)"
@@ -412,163 +1372,521 @@
   {
    "concepto": "canario",
    "tema": "Variedades del espanol",
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
-   "preguntas": 2,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
    "anios": [
+    "2021 Junio (Ciencias)",
     "2025 Julio",
     "2025 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "campo semantico",
+   "tema": "Lexico y semantica",
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio",
+    "2026 Julio",
+    "2026 Junio (Ciencias)"
    ]
   },
   {
    "concepto": "funcion sintactica",
    "tema": "Sintaxis de la oracion simple",
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
-   "preguntas": 2,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
    "anios": [
+    "2026 Julio",
     "2026 Junio (Ciencias)",
     "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "teatro",
+   "tema": "Literatura: teatro del siglo XX",
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
+   "anios": [
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "condicional",
+   "tema": "Oracion compuesta y subordinacion",
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
+    "2021 Junio (Ciencias)",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "concepto": "lorca",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
+    "2023 Junio (Ciencias)",
+    "2025 Julio"
    ]
   }
  ],
  "repetidas": [
   {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Explicación razonada y justificada de las funciones del lenguaje que predominan y los elementos comunicativos (0.25 puntos). – Tema y actualidad del mismo (0.25 puntos). – Resumen del texto, análisis de su estructura externa e interna (tesis) (0.5 puntos). – Tipos de argumentos presentes en el texto y su función (0.75 puntos). – Análisis lingüístico y estilístico: mecanismos de coherencia y cohesión, rasgos morfosintácticos, léxico-semánticos y de estilo (1.25 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Posicionamiento crítico personal sobre las ideas defendidas por el autor (2 puntos): – Posicionamiento ante la tesis del autor, argumentación propia y de carácter literario (1.5 puntos). – Conclusión y cierre textual (0.5 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Federico García Lorca, La casa de Bernarda Alba Pregunta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 10,
+   "de": 20,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Junio (Ciencias)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Literatura hispanoamericana y actual",
+   "texto": "Este fragmento corresponde al inicio de la novela Crónica de una muerte anunciada de Gabriel García Márquez",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 20,
+   "pct": 40,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2025 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
    "tema": "Modalidad y subjetividad",
-   "texto": "¿Qué funciones del lenguaje predominan en este texto? Justifica tu respuesta con ejemplos (1 punto).",
+   "texto": "¿Qué funciones del lenguaje predominan en este texto?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2025 Julio",
+    "2025 Junio (HCCSS/Artes/General)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "Llevadla a su cuarto y vestirla como si fuera doncella. ¡Nadie dirá nada! ¡Ella ha muerto virgen!",
    "opciones": {},
    "correcta": null,
    "salio": 4,
-   "de": 5,
-   "pct": 80,
+   "de": 20,
+   "pct": 20,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (HCCSS/Artes/General)",
+    "2020 Septiembre",
+    "2021 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Este poema de Antonio Machado pertenece a su obra Campos de Castilla",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (Humanidades/Artes)",
+    "2024 Junio (HCCSS/Artes/General)",
+    "2025 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Comenta los aspectos más relevantes de la obra u obras de narrativa o teatro escritas desde 1975 hasta la actualidad (tercer periodo) que hayas leído este curso",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "anios": [
+    "2026 Julio",
     "2026 Junio (Ciencias)",
     "2026 Junio (HCCSS/Artes/General)"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Elige una de las siguientes cuestiones: a) ¿Se puede considerar este texto un ejemplo de norma estándar? Justifica tu respuesta (1 punto). b) Busca en el texto dos términos que ejemplifiquen un uso culto del lenguaje y justifica tu elección (1 punto). EDUCACIÓN LITERARIA. Se responde a dos de las tres preguntas propuestas (3 puntos).",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Resumen del texto, análisis de su estructura externa e interna (tesis)",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
-    "2026 Junio (Ciencias)",
-    "2026 Junio (HCCSS/Artes/General)"
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre"
    ]
   },
   {
-   "tema": "Coherencia, cohesion y adecuacion",
-   "texto": "Reflexión sobre la lengua (1 punto). Elige una opción entre las dos que siguen: a. Localiza dos marcadores discursivos de diferente tipo presentes en el texto y justifica su empleo. b. Busca en el texto los elementos que integran el campo semántico de “temor” y justifica su empleo.",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Exposición y argumentación del alumno a partir del tema propuesto",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (Ciencias)"
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "La lengua y sus hablantes (1 punto). Elige una opción entre las dos que siguen: a. Señala dos enunciados del texto que reflejen un uso culto del lenguaje y justifica tu elección. b. Señala dos enunciados del texto que reflejen un uso coloquial del lenguaje y justifica tu elección.",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Tipos de argumentos presentes en el texto y su función",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (Ciencias)"
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Resume con tus palabras el contenido del texto (1 punto).",
+   "tema": "Modalidad y subjetividad",
+   "texto": "¿Este texto refleja un registro formal o informal?",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
     "2025 Junio (Ciencias)",
-    "2026 Junio (Ciencias)"
+    "2025 Junio (HCCSS/Artes/General)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "Pero el viudo se defendió hasta el final de la partida",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2020 Julio (Humanidades/Artes)",
+    "2021 Junio (Humanidades/Artes)"
    ]
   }
  ],
  "simulacro": [
   {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Explicación razonada y justificada de las funciones del lenguaje que predominan y los elementos comunicativos (0.25 puntos). – Tema y actualidad del mismo (0.25 puntos). – Resumen del texto, análisis de su estructura externa e interna (tesis) (0.5 puntos). – Tipos de argumentos presentes en el texto y su función (0.75 puntos). – Análisis lingüístico y estilístico: mecanismos de coherencia y cohesión, rasgos morfosintácticos, léxico-semánticos y de estilo (1.25 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Posicionamiento crítico personal sobre las ideas defendidas por el autor (2 puntos): – Posicionamiento ante la tesis del autor, argumentación propia y de carácter literario (1.5 puntos). – Conclusión y cierre textual (0.5 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Julio",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2023 Junio (Ciencias)",
+    "2023 Junio (Humanidades/Artes)",
+    "2024 Julio",
+    "2024 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Federico García Lorca, La casa de Bernarda Alba Pregunta",
+   "opciones": {},
+   "correcta": null,
+   "salio": 10,
+   "de": 20,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2022 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Junio (Ciencias)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Literatura hispanoamericana y actual",
+   "texto": "Este fragmento corresponde al inicio de la novela Crónica de una muerte anunciada de Gabriel García Márquez",
+   "opciones": {},
+   "correcta": null,
+   "salio": 8,
+   "de": 20,
+   "pct": 40,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio (Ciencias)",
+    "2021 Junio (Humanidades/Artes)",
+    "2023 Julio",
+    "2025 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
    "tema": "Modalidad y subjetividad",
-   "texto": "¿Qué funciones del lenguaje predominan en este texto? Justifica tu respuesta con ejemplos (1 punto).",
+   "texto": "¿Qué funciones del lenguaje predominan en este texto?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre",
+    "2025 Julio",
+    "2025 Junio (HCCSS/Artes/General)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Literatura: novela del siglo XX",
+   "texto": "Llevadla a su cuarto y vestirla como si fuera doncella. ¡Nadie dirá nada! ¡Ella ha muerto virgen!",
    "opciones": {},
    "correcta": null,
    "salio": 4,
-   "de": 5,
-   "pct": 80,
+   "de": 20,
+   "pct": 20,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (HCCSS/Artes/General)",
+    "2020 Septiembre",
+    "2021 Junio (Ciencias)",
+    "2022 Junio (Humanidades/Artes)",
+    "2023 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "Este poema de Antonio Machado pertenece a su obra Campos de Castilla",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (Humanidades/Artes)",
+    "2024 Junio (HCCSS/Artes/General)",
+    "2025 Junio (Ciencias)"
+   ]
+  },
+  {
+   "tema": "Literatura: teatro del siglo XX",
+   "texto": "Comenta los aspectos más relevantes de la obra u obras de narrativa o teatro escritas desde 1975 hasta la actualidad (tercer periodo) que hayas leído este curso",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "anios": [
+    "2026 Julio",
     "2026 Junio (Ciencias)",
     "2026 Junio (HCCSS/Artes/General)"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Elige una de las siguientes cuestiones: a) ¿Se puede considerar este texto un ejemplo de norma estándar? Justifica tu respuesta (1 punto). b) Busca en el texto dos términos que ejemplifiquen un uso culto del lenguaje y justifica tu elección (1 punto). EDUCACIÓN LITERARIA. Se responde a dos de las tres preguntas propuestas (3 puntos).",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Resumen del texto, análisis de su estructura externa e interna (tesis)",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
-    "2026 Junio (Ciencias)",
-    "2026 Junio (HCCSS/Artes/General)"
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre"
    ]
   },
   {
-   "tema": "Coherencia, cohesion y adecuacion",
-   "texto": "Reflexión sobre la lengua (1 punto). Elige una opción entre las dos que siguen: a. Localiza dos marcadores discursivos de diferente tipo presentes en el texto y justifica su empleo. b. Busca en el texto los elementos que integran el campo semántico de “temor” y justifica su empleo.",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Exposición y argumentación del alumno a partir del tema propuesto",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (Ciencias)"
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "La lengua y sus hablantes (1 punto). Elige una opción entre las dos que siguen: a. Señala dos enunciados del texto que reflejen un uso culto del lenguaje y justifica tu elección. b. Señala dos enunciados del texto que reflejen un uso coloquial del lenguaje y justifica tu elección.",
+   "tema": "Comprension y comentario de texto",
+   "texto": "Tipos de argumentos presentes en el texto y su función",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
-    "2025 Julio",
-    "2025 Junio (Ciencias)"
+    "2020 Julio (Ciencias)",
+    "2020 Julio (Humanidades/Artes)",
+    "2020 Septiembre"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "Resume con tus palabras el contenido del texto (1 punto).",
+   "tema": "Modalidad y subjetividad",
+   "texto": "¿Este texto refleja un registro formal o informal?",
    "opciones": {},
    "correcta": null,
-   "salio": 2,
-   "de": 5,
-   "pct": 40,
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
    "anios": [
     "2025 Junio (Ciencias)",
-    "2026 Junio (Ciencias)"
+    "2025 Junio (HCCSS/Artes/General)",
+    "2026 Junio (HCCSS/Artes/General)"
+   ]
+  },
+  {
+   "tema": "Oracion compuesta y subordinacion",
+   "texto": "Pero el viudo se defendió hasta el final de la partida",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2020 Julio (Humanidades/Artes)",
+    "2021 Junio (Humanidades/Artes)"
    ]
   }
  ],
@@ -736,24 +2054,15 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 31,
- "datos": {
-  "negativas_pct": 3,
-  "reparto_correctas": {},
-  "media_preguntas": 6,
-  "cobertura_conceptos_60": 19
- },
+ "n_preguntas": 141,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Otros, Modalidad y subjetividad, Coherencia, cohesion y adecuacion, Variedades del espanol, Literatura hispanoamericana y actual) suman el 74 % de todas las preguntas: empieza por ellos.",
-  "2 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 19 % de las preguntas.",
-  "Hemos encontrado 5 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Otros está subiendo en los últimos años (2.0 preguntas de media por examen).",
-  "Sintaxis de la oracion simple está subiendo en los últimos años (0.4 preguntas de media por examen).",
-  "Oracion compuesta y subordinacion está subiendo en los últimos años (0.2 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Comprension y comentario de texto, Coherencia, cohesion y adecuacion, Literatura: teatro del siglo XX, Modalidad y subjetividad, Oracion compuesta y subordinacion) suman el 72 % de todas las preguntas: empieza por ellos.",
+  "6 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 48 % de las preguntas.",
+  "Hemos encontrado 13 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Modalidad y subjetividad está subiendo en los últimos años (0.5 preguntas de media por examen)."
  ],
- "trampas_es": [
-  "El 3 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
- ],
+ "trampas_es": [],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
   "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
@@ -761,40 +2070,44 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-8",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+   "dias": "Días 1-7",
+   "tarea": "Comprension y comentario de texto: conceptos que más salen (argumentacion, tesis, argumentos) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 9-13",
-   "tarea": "Modalidad y subjetividad: conceptos que más salen (funciones del lenguaje, registro) y sus preguntas repetidas."
+   "dias": "Días 8-11",
+   "tarea": "Coherencia, cohesion y adecuacion: conceptos que más salen (coherencia, cohesion, adecuacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Literatura: teatro del siglo XX: conceptos que más salen (la casa de bernarda alba, teatro) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Coherencia, cohesion y adecuacion: conceptos que más salen (coherencia, marcadores discursivos, elipsis) y sus preguntas repetidas."
+   "tarea": "Modalidad y subjetividad: conceptos que más salen (funciones del lenguaje, registro) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Variedades del espanol: conceptos que más salen (canario) y sus preguntas repetidas."
+   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (final, condicional) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Literatura hispanoamericana y actual: conceptos que más salen (garcia marquez, cronica de una muerte anunciada, realismo magico) y sus preguntas repetidas."
+   "tarea": "Literatura: poesia del siglo XX: conceptos que más salen (machado, lorca, poesia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Sintaxis de la oracion simple: conceptos que más salen (funcion sintactica) y sus preguntas repetidas."
+   "tarea": "Literatura hispanoamericana y actual: conceptos que más salen (cronica de una muerte anunciada, garcia marquez, realismo magico) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Literatura: teatro del siglo XX: conceptos que más salen (la casa de bernarda alba) y sus preguntas repetidas."
+   "tarea": "Literatura: novela del siglo XX: conceptos que más salen (nada) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (final) y sus preguntas repetidas."
+   "tarea": "Lexico y semantica: conceptos que más salen (campo semantico, connotacion, significado) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Lexico y semantica: conceptos que más salen (campo semantico) y sus preguntas repetidas."
+   "tarea": "Variedades del espanol: conceptos que más salen (canario) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -806,6 +2119,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 2,
+ "previsibilidad": 4,
  "nota_es": "Enlaces sacados de la página oficial de cada materia (sección Exámenes). El verificador automático no pudo abrir los PDF (robots.txt), por eso figuran como no verificados; el motor debe probarlos. En junio puede haber dos exámenes (modalidad Ciencias y modalidad HCCSS/Artes/General). 2017-2019 EBAU (LOMCE), 2020 julio+septiembre por la pandemia."
 }

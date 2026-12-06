@@ -1,0 +1,2130 @@
+{
+ "id": "ap-exams-biology",
+ "examen": "ap-exams",
+ "institucion": "College Board",
+ "pais": "US",
+ "prueba_es": "AP Biología – preguntas de respuesta libre",
+ "prueba_en": "AP Biology – Free-Response Questions",
+ "asignatura_es": "AP Biología – preguntas de respuesta libre",
+ "asignatura_en": "AP Biology – Free-Response Questions",
+ "fase": "unica",
+ "fuente": "https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo",
+  "2025 Mayo",
+  "2026 Mayo"
+ ],
+ "estructura_es": "Examen de desarrollo: 4 convocatorias oficiales analizadas; de media se tocan 52 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Química de la vida",
+   "tema_en": "Química de la vida",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 28.4,
+   "preguntas": 59,
+   "media_por_examen": 14.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "protein",
+    "water"
+   ]
+  },
+  {
+   "tema_es": "Expresión génica y regulación",
+   "tema_en": "Expresión génica y regulación",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 15.9,
+   "preguntas": 33,
+   "media_por_examen": 8.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "mrna",
+    "translation",
+    "mutation",
+    "gene expression"
+   ]
+  },
+  {
+   "tema_es": "Diseño experimental y análisis de datos",
+   "tema_en": "Diseño experimental y análisis de datos",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 15.4,
+   "preguntas": 32,
+   "media_por_examen": 8.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "control",
+    "predict",
+    "hypothesis",
+    "error bars"
+   ]
+  },
+  {
+   "tema_es": "Ecología",
+   "tema_en": "Ecología",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 12.0,
+   "preguntas": 25,
+   "media_por_examen": 6.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "population",
+    "ecosystem",
+    "invasive",
+    "carrying capacity"
+   ]
+  },
+  {
+   "tema_es": "Herencia",
+   "tema_en": "Herencia",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 19,
+   "media_por_examen": 4.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "meiosis",
+    "genotype",
+    "allele",
+    "chi-square"
+   ]
+  },
+  {
+   "tema_es": "Energética celular",
+   "tema_en": "Energética celular",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 7.2,
+   "preguntas": 15,
+   "media_por_examen": 3.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "enzyme",
+    "electron transport",
+    "atp",
+    "photosynthesis"
+   ]
+  },
+  {
+   "tema_es": "Comunicación celular y ciclo celular",
+   "tema_en": "Comunicación celular y ciclo celular",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 6.2,
+   "preguntas": 13,
+   "media_por_examen": 3.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "receptor",
+    "signal transduction",
+    "cell cycle",
+    "mitosis"
+   ]
+  },
+  {
+   "tema_es": "Estructura y función celular",
+   "tema_en": "Estructura y función celular",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 4.3,
+   "preguntas": 9,
+   "media_por_examen": 2.2,
+   "ultima": "2024 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "mitochondria",
+    "chloroplast",
+    "organelle",
+    "diffusion"
+   ]
+  },
+  {
+   "tema_es": "Selección natural y evolución",
+   "tema_en": "Selección natural y evolución",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 1.4,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "speciation",
+    "natural selection"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 1,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 2,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 3,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 4,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 5,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 6,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 7,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 8,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 9,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 10,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 11,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 12,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 13,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 14,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 15,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 16,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 17,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 18,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 19,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 20,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 21,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 22,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 23,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 24,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 25,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 26,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 27,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 28,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 29,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 30,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 31,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 32,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 33,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 34,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 35,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 36,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 37,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 38,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 39,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 40,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 41,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 42,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 43,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 1,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 2,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 3,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 4,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 5,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 6,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 7,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 8,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 9,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 10,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 11,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 12,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 13,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 14,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 15,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 16,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 17,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 18,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 19,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 20,
+   "tema": "Estructura y función celular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 21,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 22,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 23,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 24,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 25,
+   "tema": "Selección natural y evolución"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 26,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 27,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 28,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 29,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 30,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 31,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 32,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 33,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 34,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 35,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 36,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 37,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 38,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 39,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 1,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 2,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 3,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 4,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 5,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 6,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 7,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 8,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 9,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 10,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 11,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 12,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 13,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 14,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 15,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 16,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 17,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 18,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 19,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 20,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 21,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 22,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 23,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 24,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 25,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 26,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 27,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 28,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 29,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 30,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 31,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 32,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 33,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 34,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 35,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 36,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 37,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 38,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 39,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 40,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 41,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 42,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 43,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 44,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 45,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 46,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 47,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 48,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 49,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 50,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 51,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 52,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 53,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 54,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 55,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 56,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 57,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 58,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 59,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 60,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 61,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 62,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 63,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 64,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 65,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 66,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 67,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 68,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 69,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 70,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 1,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 2,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 3,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 4,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 5,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 6,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 7,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 8,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 9,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 10,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 11,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 12,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 13,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 14,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 15,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 16,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 17,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 18,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 19,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 20,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 21,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 22,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 23,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 24,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 25,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 26,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 27,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 28,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 29,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 30,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 31,
+   "tema": "Química de la vida"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 32,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 33,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 34,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 35,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 36,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 37,
+   "tema": "Energética celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 38,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 39,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 40,
+   "tema": "Comunicación celular y ciclo celular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 41,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 42,
+   "tema": "Herencia"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 43,
+   "tema": "Expresión génica y regulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 44,
+   "tema": "Selección natural y evolución"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 45,
+   "tema": "Selección natural y evolución"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 46,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 47,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 48,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 49,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 50,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 51,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 52,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 53,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 54,
+   "tema": "Ecología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 55,
+   "tema": "Diseño experimental y análisis de datos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 56,
+   "tema": "Ecología"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "protein",
+   "tema": "Química de la vida",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 52,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "population",
+   "tema": "Ecología",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 16,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "predict",
+   "tema": "Diseño experimental y análisis de datos",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "ecosystem",
+   "tema": "Ecología",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "control",
+   "tema": "Diseño experimental y análisis de datos",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "hypothesis",
+   "tema": "Diseño experimental y análisis de datos",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "mrna",
+   "tema": "Expresión génica y regulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 18,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "meiosis",
+   "tema": "Herencia",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 8,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "water",
+   "tema": "Química de la vida",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 7,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "enzyme",
+   "tema": "Energética celular",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "translation",
+   "tema": "Expresión génica y regulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "mutation",
+   "tema": "Expresión génica y regulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "error bars",
+   "tema": "Diseño experimental y análisis de datos",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 5,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "transcription",
+   "tema": "Expresión génica y regulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "receptor",
+   "tema": "Comunicación celular y ciclo celular",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 11,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "genotype",
+   "tema": "Herencia",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 8,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "mitochondria",
+   "tema": "Estructura y función celular",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "electron transport",
+   "tema": "Energética celular",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "graph",
+   "tema": "Diseño experimental y análisis de datos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "gene expression",
+   "tema": "Expresión génica y regulación",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "dependent variable",
+   "tema": "Diseño experimental y análisis de datos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "allele",
+   "tema": "Herencia",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "standard error",
+   "tema": "Diseño experimental y análisis de datos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "chi-square",
+   "tema": "Herencia",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "cellular respiration",
+   "tema": "Energética celular",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "invasive",
+   "tema": "Ecología",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "speciation",
+   "tema": "Selección natural y evolución",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Using the template in the space provided for your response, construct a bar graph that represents the data in the table",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Justify your prediction. © 2026 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Herencia",
+   "texto": "x ) n -1 n = sample size s = sample standard deviation (i.e., the sample-based estimate of the standard deviation of the population) Chi-Square 2    o  e 2 o = observed results Chi-Square Table e = expected results Degrees of Freedom value 0.05 0.01 3.84 6.63 5.99 9.21 7.81 11.34 9.49 13.28 11.07 15.09 12.59 16.81 14.07 18.48 15.51 20.09  = sum of all Degrees of freedom are equal to the number of distinct possible outcomes minus one",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Química de la vida",
+   "texto": "Based on the data provided, explain why the use of one codon over another for the same amino acid might result in increased levels of protein production from a particular mRNA. __________________________________________________________ Write your responses to this question only on the designated pages in the separate Free Response booklet",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y función celular",
+   "texto": "Predict the effects of using oligomycin on the proton gradient across the inner mitochondrial membrane. (ii) Justify your prediction. __________________________________________________________ Write your responses to this question only on the designated pages in the separate Free Response booklet",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "AP® BIOLOGY EQUATIONS AND FORMULAS Statistical Analysis and Probability Mean x = x = sample mean Standard Deviation i=1 s = Standard Error of the Mean SE x = Â (xi",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Use the data in Figures 1A and 1B to support the scientists’ hypothesis. © 2025 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Identify a control group the scientists should include in their experiment",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Your graph should be appropriately plotted and labeled. ii",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Using the template in the space provided for your response, construct a bar graph that represents the data in the table",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Justify your prediction. © 2026 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Herencia",
+   "texto": "x ) n -1 n = sample size s = sample standard deviation (i.e., the sample-based estimate of the standard deviation of the population) Chi-Square 2    o  e 2 o = observed results Chi-Square Table e = expected results Degrees of Freedom value 0.05 0.01 3.84 6.63 5.99 9.21 7.81 11.34 9.49 13.28 11.07 15.09 12.59 16.81 14.07 18.48 15.51 20.09  = sum of all Degrees of freedom are equal to the number of distinct possible outcomes minus one",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Química de la vida",
+   "texto": "Based on the data provided, explain why the use of one codon over another for the same amino acid might result in increased levels of protein production from a particular mRNA. __________________________________________________________ Write your responses to this question only on the designated pages in the separate Free Response booklet",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Estructura y función celular",
+   "texto": "Predict the effects of using oligomycin on the proton gradient across the inner mitochondrial membrane. (ii) Justify your prediction. __________________________________________________________ Write your responses to this question only on the designated pages in the separate Free Response booklet",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "AP® BIOLOGY EQUATIONS AND FORMULAS Statistical Analysis and Probability Mean x = x = sample mean Standard Deviation i=1 s = Standard Error of the Mean SE x = Â (xi",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Use the data in Figures 1A and 1B to support the scientists’ hypothesis. © 2025 College Board",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Identify a control group the scientists should include in their experiment",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis de datos",
+   "texto": "Your graph should be appropriately plotted and labeled. ii",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Química de la vida",
+   "texto": "Most proteins that are secreted from a cell must be transported to the endoplasmic reticulum (ER) either during translation or after translation",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "protein"
+  },
+  {
+   "tema": "Comunicación celular y ciclo celular",
+   "texto": "Scientists hypothesized that the dinucleoside polyphosphates Ap 4 A and Cp 4 C bind to DORN1 receptors on the plasma membrane of plant cells and initiate signaling cascades that cause stomata to close",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "receptor"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-biology.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-biology.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-biology.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-biology.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-biology.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-biology.pdf"
+  },
+  {
+   "anio": 2026,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-biology.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-biology.pdf"
+  }
+ ],
+ "n_preguntas": 208,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Química de la vida, Expresión génica y regulación, Diseño experimental y análisis de datos, Ecología, Herencia) suman el 81 % de todas las preguntas: empieza por ellos.",
+  "14 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 71 % de las preguntas.",
+  "Hemos encontrado 9 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Química de la vida está subiendo en los últimos años (14.8 preguntas de media por examen).",
+  "Diseño experimental y análisis de datos está subiendo en los últimos años (8.0 preguntas de media por examen).",
+  "Ecología está subiendo en los últimos años (6.2 preguntas de media por examen).",
+  "Herencia está subiendo en los últimos años (4.8 preguntas de media por examen).",
+  "Comunicación celular y ciclo celular está subiendo en los últimos años (3.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 100 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-7",
+   "tarea": "Química de la vida: conceptos que más salen (protein, water) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 8-11",
+   "tarea": "Expresión génica y regulación: conceptos que más salen (mrna, translation, mutation) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-15",
+   "tarea": "Diseño experimental y análisis de datos: conceptos que más salen (control, predict, hypothesis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-18",
+   "tarea": "Ecología: conceptos que más salen (population, ecosystem, invasive) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Herencia: conceptos que más salen (meiosis, genotype, allele) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Energética celular: conceptos que más salen (enzyme, electron transport, atp) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Comunicación celular y ciclo celular: conceptos que más salen (receptor, signal transduction, cell cycle) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Estructura y función celular: conceptos que más salen (mitochondria, chloroplast, organelle) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+}

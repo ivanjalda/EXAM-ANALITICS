@@ -1,0 +1,648 @@
+{
+ "id": "mayores25-uc3m-comentario",
+ "examen": "mayores-25",
+ "institucion": "Universidad Carlos III de Madrid",
+ "pais": "ES",
+ "prueba_es": "Acceso mayores de 25 (UC3M) – Comentario de texto",
+ "prueba_en": "University access for over-25s (UC3M) – Text commentary",
+ "asignatura_es": "Acceso mayores de 25 (UC3M) – Comentario de texto",
+ "asignatura_en": "University access for over-25s (UC3M) – Text commentary",
+ "fase": "unica",
+ "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2017 Convocatoria anual",
+  "2020 Convocatoria anual",
+  "2021 Convocatoria anual",
+  "2022 Convocatoria anual",
+  "2023 Convocatoria anual",
+  "2026 Prueba (sábado)",
+  "2026 Prueba (viernes)"
+ ],
+ "estructura_es": "Examen de desarrollo: 7 convocatorias oficiales analizadas; de media se tocan 4 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Comprension y comentario de texto",
+   "tema_en": "Comprension y comentario de texto",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 51.7,
+   "preguntas": 15,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Prueba (viernes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "estructura del texto",
+    "resumen",
+    "tesis"
+   ]
+  },
+  {
+   "tema_es": "Lexico y semantica",
+   "tema_en": "Lexico y semantica",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 20.7,
+   "preguntas": 6,
+   "media_por_examen": 0.9,
+   "ultima": "2026 Prueba (sábado)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "significado"
+   ]
+  },
+  {
+   "tema_es": "Coherencia, cohesion y adecuacion",
+   "tema_en": "Coherencia, cohesion y adecuacion",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 13.8,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2026 Prueba (viernes)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "sustitucion",
+    "coherencia",
+    "cohesion"
+   ]
+  },
+  {
+   "tema_es": "Tipologia textual y generos",
+   "tema_en": "Tipologia textual y generos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 13.8,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2026 Prueba (viernes)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "texto argumentativo",
+    "ensayo"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Convocatoria anual",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria anual",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria anual",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria anual",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria anual",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria anual",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria anual",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria anual",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria anual",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria anual",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria anual",
+   "n": 3,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 1,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 3,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 4,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 5,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 6,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 7,
+   "tema": "Lexico y semantica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (sábado)",
+   "n": 8,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (viernes)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (viernes)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (viernes)",
+   "n": 3,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (viernes)",
+   "n": 4,
+   "tema": "Coherencia, cohesion y adecuacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (viernes)",
+   "n": 5,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Prueba (viernes)",
+   "n": 6,
+   "tema": "Comprension y comentario de texto"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "resumen",
+   "tema": "Comprension y comentario de texto",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "concepto": "estructura del texto",
+   "tema": "Comprension y comentario de texto",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "concepto": "significado",
+   "tema": "Lexico y semantica",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 6,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2026 Prueba (sábado)"
+   ]
+  },
+  {
+   "concepto": "texto argumentativo",
+   "tema": "Tipologia textual y generos",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "concepto": "coherencia",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "concepto": "cohesion",
+   "tema": "Coherencia, cohesion y adecuacion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "concepto": "ensayo",
+   "tema": "Tipologia textual y generos",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Conviene realizar una presentación de tipo esquemático de la estructura del texto, donde se visualicen las distintas partes y las relaciones que hay entre ellas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "Se deberá explicar el significado de las palabras que aparecen subrayadas en el texto en relación con el contexto en el que se insertan",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "El resumen pretende verificar que se ha comprendido adecuadamente el texto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "El estudiante mostrará su capacidad crítica y analítica respecto de los contenidos del texto mediante la elaboración de un texto argumentativo donde se observe claramente cuál es su posición y los argumentos que la justifican",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "El estudiante expondrá de forma clara, coherente y precisa un resumen del texto (de entre 40 y 50 palabras), que se adecúe a las siguientes pautas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "En este caso se trata de un ensayo de carácter divulgativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Conviene realizar una presentación de tipo esquemático de la estructura del texto, donde se visualicen las distintas partes y las relaciones que hay entre ellas",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Lexico y semantica",
+   "texto": "Se deberá explicar el significado de las palabras que aparecen subrayadas en el texto en relación con el contexto en el que se insertan",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "El resumen pretende verificar que se ha comprendido adecuadamente el texto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "El estudiante mostrará su capacidad crítica y analítica respecto de los contenidos del texto mediante la elaboración de un texto argumentativo donde se observe claramente cuál es su posición y los argumentos que la justifican",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "El estudiante expondrá de forma clara, coherente y precisa un resumen del texto (de entre 40 y 50 palabras), que se adecúe a las siguientes pautas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "En este caso se trata de un ensayo de carácter divulgativo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2017,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1HGIG1VUXCeokC7tpfBcN-EfHgBYrDRLB",
+   "respuestas": null
+  },
+  {
+   "anio": 2018,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1bxKEulx2-6WX7UePD4S23LKChe_zJK5k",
+   "respuestas": null
+  },
+  {
+   "anio": 2019,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1lTvrkJ-mJfjGcnbaCtZnwEvEh2Mjtztj",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1RNnohPKdK0RsXx3pIJHCnFsuJHI2Kscj",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1CdzZbVO0btnLl8sptyv0sLSqBKvlE7hU",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1Tp7ZLWZ5S9GJ9Xtj9de-KYqTrpe7GGne",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1y72a_0QY25UPCFKi5Cc13W-qZwL4Ukki",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Convocatoria anual",
+   "examen": "https://drive.google.com/uc?export=download&id=1kFeW92nQNJft86XqHujjnZUWQNIGPIYw",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Prueba (sábado)",
+   "examen": "https://drive.google.com/uc?export=download&id=1E_DVu3wp2HMroorWrCSaxitShy6xLgWv",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Prueba (viernes)",
+   "examen": "https://drive.google.com/uc?export=download&id=1t-tbP3qdVGjnMqqwxZUY_NiNHCO754My",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 29,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Comprension y comentario de texto, Lexico y semantica, Coherencia, cohesion y adecuacion, Tipologia textual y generos) suman el 100 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 69 % de las preguntas.",
+  "Hemos encontrado 6 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Coherencia, cohesion y adecuacion está subiendo en los últimos años (0.6 preguntas de media por examen).",
+  "Tipologia textual y generos está subiendo en los últimos años (0.6 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-12",
+   "tarea": "Comprension y comentario de texto: conceptos que más salen (estructura del texto, resumen, tesis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-17",
+   "tarea": "Lexico y semantica: conceptos que más salen (significado) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-20",
+   "tarea": "Coherencia, cohesion y adecuacion: conceptos que más salen (sustitucion, coherencia, cohesion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-23",
+   "tarea": "Tipologia textual y generos: conceptos que más salen (texto argumentativo, ensayo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes de la prueba de acceso para mayores de 25 de la UC3M (válida en Madrid). Faltan algunos años (2024 no publicado en la web). Enlace de descarga directa de Google Drive: uc?export=download&id=..."
+}

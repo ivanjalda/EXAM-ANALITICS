@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-06",
- "total": 42,
- "examenes_analizados": 445,
+ "total": 78,
+ "examenes_analizados": 844,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -168,6 +168,1006 @@
    ]
   },
   {
+   "id": "act",
+   "examen": "act",
+   "institucion": "ACT, Inc.",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "ACT (prueba de acceso a la universidad)",
+   "asignatura_en": "ACT",
+   "n_conv": 2,
+   "rango": "2025–2025",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "English: conocimiento del lenguaje (estilo y concisión)",
+     "en": "English: conocimiento del lenguaje (estilo y concisión)",
+     "pct": 100,
+     "peso": 15.4
+    },
+    {
+     "es": "Math: geometría",
+     "en": "Math: geometría",
+     "pct": 100,
+     "peso": 7.7
+    },
+    {
+     "es": "English: producción de la escritura (tema y organización)",
+     "en": "English: producción de la escritura (tema y organización)",
+     "pct": 100,
+     "peso": 7.7
+    },
+    {
+     "es": "Reading: integración de conocimientos e ideas (textos emparejados)",
+     "en": "Reading: integración de conocimientos e ideas (textos emparejados)",
+     "pct": 50,
+     "peso": 7.7
+    },
+    {
+     "es": "Math: modelización y habilidades integradas",
+     "en": "Math: modelización y habilidades integradas",
+     "pct": 100,
+     "peso": 5.8
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-biology",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Biología – preguntas de respuesta libre",
+   "asignatura_en": "AP Biology – Free-Response Questions",
+   "n_conv": 4,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Química de la vida",
+     "en": "Química de la vida",
+     "pct": 100,
+     "peso": 28.4
+    },
+    {
+     "es": "Expresión génica y regulación",
+     "en": "Expresión génica y regulación",
+     "pct": 100,
+     "peso": 15.9
+    },
+    {
+     "es": "Diseño experimental y análisis de datos",
+     "en": "Diseño experimental y análisis de datos",
+     "pct": 100,
+     "peso": 15.4
+    },
+    {
+     "es": "Ecología",
+     "en": "Ecología",
+     "pct": 100,
+     "peso": 12.0
+    },
+    {
+     "es": "Herencia",
+     "en": "Herencia",
+     "pct": 100,
+     "peso": 9.1
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-calculus-ab",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Cálculo AB – preguntas de respuesta libre",
+   "asignatura_en": "AP Calculus AB – Free-Response Questions",
+   "n_conv": 4,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Derivadas en contexto (tasas relacionadas, movimiento)",
+     "en": "Derivadas en contexto (tasas relacionadas, movimiento)",
+     "pct": 100,
+     "peso": 37.2
+    },
+    {
+     "es": "Definición y reglas de la derivada",
+     "en": "Definición y reglas de la derivada",
+     "pct": 100,
+     "peso": 15.1
+    },
+    {
+     "es": "Integración y acumulación",
+     "en": "Integración y acumulación",
+     "pct": 100,
+     "peso": 15.1
+    },
+    {
+     "es": "Análisis de funciones con derivadas",
+     "en": "Análisis de funciones con derivadas",
+     "pct": 100,
+     "peso": 14.0
+    },
+    {
+     "es": "Ecuaciones diferenciales",
+     "en": "Ecuaciones diferenciales",
+     "pct": 75,
+     "peso": 10.5
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-calculus-bc",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Cálculo BC – preguntas de respuesta libre",
+   "asignatura_en": "AP Calculus BC – Free-Response Questions",
+   "n_conv": 4,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Series infinitas",
+     "en": "Series infinitas",
+     "pct": 100,
+     "peso": 38.2
+    },
+    {
+     "es": "Ecuaciones diferenciales",
+     "en": "Ecuaciones diferenciales",
+     "pct": 100,
+     "peso": 13.2
+    },
+    {
+     "es": "Integración y acumulación",
+     "en": "Integración y acumulación",
+     "pct": 100,
+     "peso": 10.5
+    },
+    {
+     "es": "Paramétricas, polares y vectoriales",
+     "en": "Paramétricas, polares y vectoriales",
+     "pct": 100,
+     "peso": 9.2
+    },
+    {
+     "es": "Derivadas y reglas",
+     "en": "Derivadas y reglas",
+     "pct": 100,
+     "peso": 9.2
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-statistics",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Estadística – preguntas de respuesta libre",
+   "asignatura_en": "AP Statistics – Free-Response Questions",
+   "n_conv": 4,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Exploración de datos de una variable",
+     "en": "Exploración de datos de una variable",
+     "pct": 100,
+     "peso": 34.3
+    },
+    {
+     "es": "Probabilidad y variables aleatorias",
+     "en": "Probabilidad y variables aleatorias",
+     "pct": 100,
+     "peso": 20.0
+    },
+    {
+     "es": "Recogida de datos",
+     "en": "Recogida de datos",
+     "pct": 100,
+     "peso": 15.7
+    },
+    {
+     "es": "Distribuciones muestrales",
+     "en": "Distribuciones muestrales",
+     "pct": 75,
+     "peso": 11.0
+    },
+    {
+     "es": "Exploración de datos de dos variables",
+     "en": "Exploración de datos de dos variables",
+     "pct": 75,
+     "peso": 9.5
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-physics-1",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Física 1 – preguntas de respuesta libre",
+   "asignatura_en": "AP Physics 1 – Free-Response Questions",
+   "n_conv": 4,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Trabajo, energía y potencia",
+     "en": "Trabajo, energía y potencia",
+     "pct": 100,
+     "peso": 29.3
+    },
+    {
+     "es": "Diseño experimental y análisis cuantitativo",
+     "en": "Diseño experimental y análisis cuantitativo",
+     "pct": 100,
+     "peso": 25.4
+    },
+    {
+     "es": "Fuerzas y dinámica",
+     "en": "Fuerzas y dinámica",
+     "pct": 100,
+     "peso": 21.0
+    },
+    {
+     "es": "Sistemas lineales y momento",
+     "en": "Sistemas lineales y momento",
+     "pct": 100,
+     "peso": 8.8
+    },
+    {
+     "es": "Cinemática",
+     "en": "Cinemática",
+     "pct": 100,
+     "peso": 6.1
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-us-history",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Historia de EE. UU. – preguntas de respuesta libre",
+   "asignatura_en": "AP United States History – Free-Response Questions",
+   "n_conv": 7,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Habilidades históricas (DBQ, ensayo largo)",
+     "en": "Habilidades históricas (DBQ, ensayo largo)",
+     "pct": 100,
+     "peso": 53.5
+    },
+    {
+     "es": "Periodo 3: 1754-1800 (independencia y Constitución)",
+     "en": "Periodo 3: 1754-1800 (independencia y Constitución)",
+     "pct": 86,
+     "peso": 13.1
+    },
+    {
+     "es": "Periodo 2: 1607-1754 (colonias)",
+     "en": "Periodo 2: 1607-1754 (colonias)",
+     "pct": 57,
+     "peso": 7.1
+    },
+    {
+     "es": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)",
+     "en": "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)",
+     "pct": 71,
+     "peso": 6.6
+    },
+    {
+     "es": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+     "en": "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)",
+     "pct": 57,
+     "peso": 6.6
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-english-language",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Lengua y Composición Inglesa – preguntas de respuesta libre",
+   "asignatura_en": "AP English Language and Composition – Free-Response Questions",
+   "n_conv": 7,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Ensayo de síntesis",
+     "en": "Ensayo de síntesis",
+     "pct": 100,
+     "peso": 69.5
+    },
+    {
+     "es": "Argumentación",
+     "en": "Argumentación",
+     "pct": 100,
+     "peso": 19.3
+    },
+    {
+     "es": "Análisis retórico",
+     "en": "Análisis retórico",
+     "pct": 100,
+     "peso": 5.8
+    },
+    {
+     "es": "Estilo y estructura",
+     "en": "Estilo y estructura",
+     "pct": 71,
+     "peso": 5.4
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-macroeconomics",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Macroeconomía – preguntas de respuesta libre",
+   "asignatura_en": "AP Macroeconomics – Free-Response Questions",
+   "n_conv": 7,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Renta nacional y determinación de precios",
+     "en": "Renta nacional y determinación de precios",
+     "pct": 86,
+     "peso": 20.2
+    },
+    {
+     "es": "Indicadores económicos y ciclo",
+     "en": "Indicadores económicos y ciclo",
+     "pct": 100,
+     "peso": 19.3
+    },
+    {
+     "es": "Sector financiero",
+     "en": "Sector financiero",
+     "pct": 100,
+     "peso": 18.5
+    },
+    {
+     "es": "Conceptos económicos básicos",
+     "en": "Conceptos económicos básicos",
+     "pct": 86,
+     "peso": 16.8
+    },
+    {
+     "es": "Política fiscal y monetaria a largo plazo",
+     "en": "Política fiscal y monetaria a largo plazo",
+     "pct": 100,
+     "peso": 12.6
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-psychology",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Psicología – preguntas de respuesta libre",
+   "asignatura_en": "AP Psychology – Free-Response Questions",
+   "n_conv": 6,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Psicología social y personalidad",
+     "en": "Psicología social y personalidad",
+     "pct": 100,
+     "peso": 51.7
+    },
+    {
+     "es": "Cognición: memoria y pensamiento",
+     "en": "Cognición: memoria y pensamiento",
+     "pct": 83,
+     "peso": 12.7
+    },
+    {
+     "es": "Métodos de investigación",
+     "en": "Métodos de investigación",
+     "pct": 83,
+     "peso": 12.7
+    },
+    {
+     "es": "Trastornos y tratamiento",
+     "en": "Trastornos y tratamiento",
+     "pct": 33,
+     "peso": 7.6
+    },
+    {
+     "es": "Motivación, emoción y estrés",
+     "en": "Motivación, emoción y estrés",
+     "pct": 33,
+     "peso": 6.8
+    }
+   ]
+  },
+  {
+   "id": "ap-exams-chemistry",
+   "examen": "ap-exams",
+   "institucion": "College Board",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "AP Química – preguntas de respuesta libre",
+   "asignatura_en": "AP Chemistry – Free-Response Questions",
+   "n_conv": 4,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Fuerzas intermoleculares y propiedades",
+     "en": "Fuerzas intermoleculares y propiedades",
+     "pct": 100,
+     "peso": 25.9
+    },
+    {
+     "es": "Ácidos y bases",
+     "en": "Ácidos y bases",
+     "pct": 100,
+     "peso": 14.0
+    },
+    {
+     "es": "Estructura y propiedades atómicas",
+     "en": "Estructura y propiedades atómicas",
+     "pct": 100,
+     "peso": 13.6
+    },
+    {
+     "es": "Termodinámica",
+     "en": "Termodinámica",
+     "pct": 100,
+     "peso": 13.6
+    },
+    {
+     "es": "Estructura molecular e iónica",
+     "en": "Estructura molecular e iónica",
+     "pct": 100,
+     "peso": 10.3
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-biologia",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Biología",
+   "asignatura_en": "University access for over-25s (UC3M) – Biology",
+   "n_conv": 2,
+   "rango": "2026–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Metabolismo: catabolismo",
+     "en": "Metabolismo: catabolismo",
+     "pct": 100,
+     "peso": 13.9
+    },
+    {
+     "es": "Celula y membrana",
+     "en": "Celula y membrana",
+     "pct": 100,
+     "peso": 13.0
+    },
+    {
+     "es": "Acidos nucleicos",
+     "en": "Acidos nucleicos",
+     "pct": 100,
+     "peso": 10.2
+    },
+    {
+     "es": "Glucidos",
+     "en": "Glucidos",
+     "pct": 100,
+     "peso": 10.2
+    },
+    {
+     "es": "Inmunologia",
+     "en": "Inmunologia",
+     "pct": 100,
+     "peso": 10.2
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-comentario",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Comentario de texto",
+   "asignatura_en": "University access for over-25s (UC3M) – Text commentary",
+   "n_conv": 7,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Comprension y comentario de texto",
+     "en": "Comprension y comentario de texto",
+     "pct": 100,
+     "peso": 51.7
+    },
+    {
+     "es": "Lexico y semantica",
+     "en": "Lexico y semantica",
+     "pct": 86,
+     "peso": 20.7
+    },
+    {
+     "es": "Coherencia, cohesion y adecuacion",
+     "en": "Coherencia, cohesion y adecuacion",
+     "pct": 29,
+     "peso": 13.8
+    },
+    {
+     "es": "Tipologia textual y generos",
+     "en": "Tipologia textual y generos",
+     "pct": 29,
+     "peso": 13.8
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-fisica",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Física",
+   "asignatura_en": "University access for over-25s (UC3M) – Physics",
+   "n_conv": 10,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Interaccion gravitatoria",
+     "en": "Interaccion gravitatoria",
+     "pct": 100,
+     "peso": 19.6
+    },
+    {
+     "es": "Ondas",
+     "en": "Ondas",
+     "pct": 100,
+     "peso": 18.6
+    },
+    {
+     "es": "Movimiento armonico simple",
+     "en": "Movimiento armonico simple",
+     "pct": 100,
+     "peso": 14.7
+    },
+    {
+     "es": "Optica geometrica",
+     "en": "Optica geometrica",
+     "pct": 100,
+     "peso": 13.1
+    },
+    {
+     "es": "Campo electrico",
+     "en": "Campo electrico",
+     "pct": 100,
+     "peso": 11.9
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-geografia",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Geografía de España",
+   "asignatura_en": "University access for over-25s (UC3M) – Geography of Spain",
+   "n_conv": 8,
+   "rango": "2017–2025",
+   "dificultad": 3,
+   "previsibilidad": 3,
+   "top": [
+    {
+     "es": "Clima",
+     "en": "Clima",
+     "pct": 100,
+     "peso": 31.8
+    },
+    {
+     "es": "Poblacion",
+     "en": "Poblacion",
+     "pct": 75,
+     "peso": 24.2
+    },
+    {
+     "es": "Ciudad y urbanismo",
+     "en": "Ciudad y urbanismo",
+     "pct": 38,
+     "peso": 10.6
+    },
+    {
+     "es": "Organizacion territorial y Union Europea",
+     "en": "Organizacion territorial y Union Europea",
+     "pct": 62,
+     "peso": 9.1
+    },
+    {
+     "es": "Relieve",
+     "en": "Relieve",
+     "pct": 50,
+     "peso": 9.1
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-historia-espana",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Historia de España",
+   "asignatura_en": "University access for over-25s (UC3M) – History of Spain",
+   "n_conv": 10,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Reinos cristianos y Reconquista",
+     "en": "Reinos cristianos y Reconquista",
+     "pct": 70,
+     "peso": 11.3
+    },
+    {
+     "es": "Franquismo",
+     "en": "Franquismo",
+     "pct": 40,
+     "peso": 10.9
+    },
+    {
+     "es": "Restauracion (1874-1902)",
+     "en": "Restauracion (1874-1902)",
+     "pct": 40,
+     "peso": 9.1
+    },
+    {
+     "es": "Construccion del Estado liberal (1833-1874)",
+     "en": "Construccion del Estado liberal (1833-1874)",
+     "pct": 60,
+     "peso": 8.7
+    },
+    {
+     "es": "Guerra Civil",
+     "en": "Guerra Civil",
+     "pct": 60,
+     "peso": 7.8
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-filosofia",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Historia de la Filosofía",
+   "asignatura_en": "University access for over-25s (UC3M) – History of Philosophy",
+   "n_conv": 10,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Platon",
+     "en": "Platon",
+     "pct": 90,
+     "peso": 21.4
+    },
+    {
+     "es": "Aristoteles",
+     "en": "Aristoteles",
+     "pct": 90,
+     "peso": 20.8
+    },
+    {
+     "es": "Ilustracion y Kant",
+     "en": "Ilustracion y Kant",
+     "pct": 80,
+     "peso": 17.9
+    },
+    {
+     "es": "Racionalismo: Descartes",
+     "en": "Racionalismo: Descartes",
+     "pct": 70,
+     "peso": 11.9
+    },
+    {
+     "es": "Empirismo: Hume y Locke",
+     "en": "Empirismo: Hume y Locke",
+     "pct": 50,
+     "peso": 9.5
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-ingles",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Inglés (Lengua Extranjera II)",
+   "asignatura_en": "University access for over-25s (UC3M) – English (Foreign Language II)",
+   "n_conv": 10,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Writing: opinion essay",
+     "en": "Writing: opinion essay",
+     "pct": 100,
+     "peso": 25.7
+    },
+    {
+     "es": "Reading comprehension",
+     "en": "Reading comprehension",
+     "pct": 100,
+     "peso": 24.3
+    },
+    {
+     "es": "Relative clauses",
+     "en": "Relative clauses",
+     "pct": 80,
+     "peso": 12.5
+    },
+    {
+     "es": "Modal verbs",
+     "en": "Modal verbs",
+     "pct": 60,
+     "peso": 7.9
+    },
+    {
+     "es": "Vocabulary and word formation",
+     "en": "Vocabulary and word formation",
+     "pct": 80,
+     "peso": 7.2
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-lengua",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Lengua Castellana y Literatura II",
+   "asignatura_en": "University access for over-25s (UC3M) – Spanish Language and Literature II",
+   "n_conv": 7,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Lexico y semantica",
+     "en": "Lexico y semantica",
+     "pct": 100,
+     "peso": 26.9
+    },
+    {
+     "es": "Variedades del espanol",
+     "en": "Variedades del espanol",
+     "pct": 100,
+     "peso": 20.9
+    },
+    {
+     "es": "Morfologia y formacion de palabras",
+     "en": "Morfologia y formacion de palabras",
+     "pct": 43,
+     "peso": 14.9
+    },
+    {
+     "es": "Oracion compuesta y subordinacion",
+     "en": "Oracion compuesta y subordinacion",
+     "pct": 43,
+     "peso": 9.0
+    },
+    {
+     "es": "Tipologia textual y generos",
+     "en": "Tipologia textual y generos",
+     "pct": 29,
+     "peso": 9.0
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-matematicas",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Matemáticas",
+   "asignatura_en": "University access for over-25s (UC3M) – Mathematics",
+   "n_conv": 9,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Geometria: vectores, rectas y planos",
+     "en": "Geometria: vectores, rectas y planos",
+     "pct": 100,
+     "peso": 34.8
+    },
+    {
+     "es": "Derivadas y aplicaciones",
+     "en": "Derivadas y aplicaciones",
+     "pct": 100,
+     "peso": 21.4
+    },
+    {
+     "es": "Matrices y determinantes",
+     "en": "Matrices y determinantes",
+     "pct": 100,
+     "peso": 12.5
+    },
+    {
+     "es": "Integrales",
+     "en": "Integrales",
+     "pct": 100,
+     "peso": 9.8
+    },
+    {
+     "es": "Sistemas de ecuaciones lineales",
+     "en": "Sistemas de ecuaciones lineales",
+     "pct": 100,
+     "peso": 5.4
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-matematicas-ccss",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Matemáticas Aplicadas a las CCSS II",
+   "asignatura_en": "University access for over-25s (UC3M) – Mathematics Applied to Social Sciences II",
+   "n_conv": 9,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Probabilidad",
+     "en": "Probabilidad",
+     "pct": 100,
+     "peso": 28.6
+    },
+    {
+     "es": "Inferencia: muestreo e intervalos",
+     "en": "Inferencia: muestreo e intervalos",
+     "pct": 100,
+     "peso": 16.7
+    },
+    {
+     "es": "Sistemas de ecuaciones",
+     "en": "Sistemas de ecuaciones",
+     "pct": 100,
+     "peso": 13.5
+    },
+    {
+     "es": "Funciones y limites",
+     "en": "Funciones y limites",
+     "pct": 89,
+     "peso": 8.7
+    },
+    {
+     "es": "Programacion lineal",
+     "en": "Programacion lineal",
+     "pct": 56,
+     "peso": 8.3
+    }
+   ]
+  },
+  {
+   "id": "mayores25-uc3m-quimica",
+   "examen": "mayores-25",
+   "institucion": "Universidad Carlos III de Madrid",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Acceso mayores de 25 (UC3M) – Química",
+   "asignatura_en": "University access for over-25s (UC3M) – Chemistry",
+   "n_conv": 6,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Equilibrio quimico",
+     "en": "Equilibrio quimico",
+     "pct": 100,
+     "peso": 22.6
+    },
+    {
+     "es": "Formulacion y estequiometria",
+     "en": "Formulacion y estequiometria",
+     "pct": 100,
+     "peso": 16.8
+    },
+    {
+     "es": "Acidos y bases",
+     "en": "Acidos y bases",
+     "pct": 100,
+     "peso": 12.0
+    },
+    {
+     "es": "Sistema periodico y propiedades",
+     "en": "Sistema periodico y propiedades",
+     "pct": 50,
+     "peso": 10.1
+    },
+    {
+     "es": "Reacciones redox",
+     "en": "Reacciones redox",
+     "pct": 100,
+     "peso": 8.7
+    }
+   ]
+  },
+  {
    "id": "uned-m25-biologia",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -205,6 +1205,98 @@
      "es": "Genética mendeliana: cruces, gametos, grupos sanguíneos y herencia ligada al sexo",
      "en": "Mendelian genetics: crosses, gametes, blood groups and sex-linked inheritance",
      "pct": 100
+    }
+   ]
+  },
+  {
+   "id": "gr-pegp",
+   "examen": "gr-pegp",
+   "institucion": "Υπουργείο Εσωτερικών – Γενική Γραμματεία Ιθαγένειας",
+   "pais": "GR",
+   "tipo": "banco",
+   "fase": "unica",
+   "asignatura_es": "Certificado de conocimientos para la naturalización griega (ΠΕΓΠ)",
+   "asignatura_en": "Greek Certificate of Adequate Knowledge for Naturalisation (PEGP)",
+   "n_conv": 4,
+   "rango": "2026–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Geografía humana y económica",
+     "en": "Geografía humana y económica",
+     "pct": 75,
+     "peso": 23.4
+    },
+    {
+     "es": "Geografía física",
+     "en": "Geografía física",
+     "pct": 50,
+     "peso": 17.7
+    },
+    {
+     "es": "Historia: Antigüedad",
+     "en": "Historia: Antigüedad",
+     "pct": 75,
+     "peso": 12.9
+    },
+    {
+     "es": "Cultura: patrimonio y monumentos",
+     "en": "Cultura: patrimonio y monumentos",
+     "pct": 50,
+     "peso": 9.7
+    },
+    {
+     "es": "Historia: Bizancio y dominación otomana",
+     "en": "Historia: Bizancio y dominación otomana",
+     "pct": 50,
+     "peso": 8.9
+    }
+   ]
+  },
+  {
+   "id": "eoi-euskadi-ingles",
+   "examen": "eoi",
+   "institucion": "Gobierno Vasco – Departamento de Educación",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "EOI País Vasco – Certificación de Inglés (B1, B2, C1)",
+   "asignatura_en": "Official Language Schools Basque Country – English certificate",
+   "n_conv": 3,
+   "rango": "",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Writing",
+     "en": "Writing",
+     "pct": 100,
+     "peso": 26.1
+    },
+    {
+     "es": "Mediation",
+     "en": "Mediation",
+     "pct": 100,
+     "peso": 22.9
+    },
+    {
+     "es": "Listening comprehension",
+     "en": "Listening comprehension",
+     "pct": 100,
+     "peso": 21.7
+    },
+    {
+     "es": "Reading comprehension",
+     "en": "Reading comprehension",
+     "pct": 100,
+     "peso": 17.2
+    },
+    {
+     "es": "Speaking",
+     "en": "Speaking",
+     "pct": 100,
+     "peso": 10.8
     }
    ]
   },
@@ -291,6 +1383,144 @@
    ]
   },
   {
+   "id": "ube-mee",
+   "examen": "ube",
+   "institucion": "National Conference of Bar Examiners (NCBE)",
+   "pais": "US",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "Examen de abogacía (UBE) – MEE preguntas de desarrollo",
+   "asignatura_en": "Uniform Bar Exam (UBE) – Multistate Essay Examination",
+   "n_conv": 11,
+   "rango": "2016–2026",
+   "dificultad": 4,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Contratos y compraventa (UCC art. 2)",
+     "en": "Contratos y compraventa (UCC art. 2)",
+     "pct": 100,
+     "peso": 25.0
+    },
+    {
+     "es": "Sucesiones y fideicomisos (MEE)",
+     "en": "Sucesiones y fideicomisos (MEE)",
+     "pct": 100,
+     "peso": 16.2
+    },
+    {
+     "es": "Sociedades y agencia (MEE)",
+     "en": "Sociedades y agencia (MEE)",
+     "pct": 100,
+     "peso": 15.1
+    },
+    {
+     "es": "Derecho civil procesal (Civil Procedure)",
+     "en": "Derecho civil procesal (Civil Procedure)",
+     "pct": 100,
+     "peso": 8.5
+    },
+    {
+     "es": "Garantías mobiliarias (Secured Transactions, MEE)",
+     "en": "Garantías mobiliarias (Secured Transactions, MEE)",
+     "pct": 64,
+     "peso": 7.4
+    }
+   ]
+  },
+  {
+   "id": "indfodsretsproven",
+   "examen": "indfodsretsproven",
+   "institucion": "Uddannelses- og Forskningsministeriet / danskogproever.dk",
+   "pais": "DK",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "Examen de ciudadanía danesa (Indfødsretsprøven)",
+   "asignatura_en": "Danish citizenship test (Indfødsretsprøven)",
+   "n_conv": 14,
+   "rango": "2020–2026",
+   "dificultad": 3,
+   "previsibilidad": 3,
+   "top": [
+    {
+     "es": "Folketing, Gobierno y partidos",
+     "en": "Folketing, Gobierno y partidos",
+     "pct": 100,
+     "peso": 19.8
+    },
+    {
+     "es": "Regiones, municipios y Estado del bienestar",
+     "en": "Regiones, municipios y Estado del bienestar",
+     "pct": 100,
+     "peso": 5.9
+    },
+    {
+     "es": "Geografía y sociedad actual",
+     "en": "Geografía y sociedad actual",
+     "pct": 100,
+     "peso": 5.4
+    },
+    {
+     "es": "Dinamarca en el mundo",
+     "en": "Dinamarca en el mundo",
+     "pct": 100,
+     "peso": 4.9
+    },
+    {
+     "es": "Historia: siglo XX",
+     "en": "Historia: siglo XX",
+     "pct": 86,
+     "peso": 4.9
+    }
+   ]
+  },
+  {
+   "id": "us-naturalization-test",
+   "examen": "us-naturalization-test",
+   "institucion": "U.S. Citizenship and Immigration Services (USCIS)",
+   "pais": "US",
+   "tipo": "banco",
+   "fase": "unica",
+   "asignatura_es": "Examen de naturalización de EE. UU.: cívica (USCIS)",
+   "asignatura_en": "U.S. Naturalization Test: Civics (USCIS)",
+   "n_conv": 2,
+   "rango": "2008–2025",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Principios de la democracia estadounidense",
+     "en": "Principios de la democracia estadounidense",
+     "pct": 100,
+     "peso": 19.5
+    },
+    {
+     "es": "Sistema de gobierno: Congreso",
+     "en": "Sistema de gobierno: Congreso",
+     "pct": 100,
+     "peso": 13.1
+    },
+    {
+     "es": "Sistema de gobierno: federalismo y estados",
+     "en": "Sistema de gobierno: federalismo y estados",
+     "pct": 100,
+     "peso": 12.4
+    },
+    {
+     "es": "Sistema de gobierno: Presidente y poder ejecutivo",
+     "en": "Sistema de gobierno: Presidente y poder ejecutivo",
+     "pct": 100,
+     "peso": 12.4
+    },
+    {
+     "es": "Historia: siglos XX y XXI",
+     "en": "Historia: siglos XX y XXI",
+     "pct": 100,
+     "peso": 10.8
+    }
+   ]
+  },
+  {
    "id": "uned-m25-filosofia",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -369,6 +1599,52 @@
      "es": "Circuitos eléctricos: ley de Ohm, resistencias, condensadores y Kirchhoff",
      "en": "Electric circuits: Ohm's law, resistors, capacitors and Kirchhoff",
      "pct": 31
+    }
+   ]
+  },
+  {
+   "id": "gre",
+   "examen": "gre",
+   "institucion": "ETS",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "GRE General Test",
+   "asignatura_en": "GRE General Test",
+   "n_conv": 1,
+   "rango": "2023–2023",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Verbal: comprensión lectora",
+     "en": "Verbal: comprensión lectora",
+     "pct": 100,
+     "peso": 36.8
+    },
+    {
+     "es": "Escritura analítica: analizar un tema",
+     "en": "Escritura analítica: analizar un tema",
+     "pct": 100,
+     "peso": 21.1
+    },
+    {
+     "es": "Verbal: completar textos",
+     "en": "Verbal: completar textos",
+     "pct": 100,
+     "peso": 15.8
+    },
+    {
+     "es": "Verbal: equivalencia de oraciones",
+     "en": "Verbal: equivalencia de oraciones",
+     "pct": 100,
+     "peso": 10.5
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 15.8
     }
    ]
   },
@@ -492,6 +1768,52 @@
      "es": "El Sexenio Democrático (1868-1874)",
      "en": "The Democratic Sexennium (1868-1874)",
      "pct": 13
+    }
+   ]
+  },
+  {
+   "id": "ielts",
+   "examen": "ielts",
+   "institucion": "British Council, IDP y Cambridge University Press & Assessment",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "IELTS",
+   "asignatura_en": "IELTS",
+   "n_conv": 3,
+   "rango": "",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Writing tarea 1 (gráfico o carta)",
+     "en": "Writing tarea 1 (gráfico o carta)",
+     "pct": 100,
+     "peso": 26.3
+    },
+    {
+     "es": "Speaking",
+     "en": "Speaking",
+     "pct": 67,
+     "peso": 18.4
+    },
+    {
+     "es": "Reading: completar resúmenes y oraciones",
+     "en": "Reading: completar resúmenes y oraciones",
+     "pct": 67,
+     "peso": 13.2
+    },
+    {
+     "es": "Reading: verdadero/falso/no se dice",
+     "en": "Reading: verdadero/falso/no se dice",
+     "pct": 67,
+     "peso": 10.5
+    },
+    {
+     "es": "Listening: opción múltiple",
+     "en": "Listening: opción múltiple",
+     "pct": 33,
+     "peso": 10.5
     }
    ]
   },
@@ -674,12 +1996,6 @@
    "previsibilidad": 2,
    "top": [
     {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 100,
-     "peso": 59.6
-    },
-    {
      "es": "Atención de enfermería especializada",
      "en": "Atención de enfermería especializada",
      "pct": 100,
@@ -702,6 +2018,104 @@
      "en": "Calidad, gestión y documentación",
      "pct": 100,
      "peso": 6.7
+    },
+    {
+     "es": "Higiene, esterilización y prevención de infecciones",
+     "en": "Higiene, esterilización y prevención de infecciones",
+     "pct": 100,
+     "peso": 3.4
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-biologia",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Biología",
+   "asignatura_en": "University Entrance Exam Canary Islands – Biology",
+   "n_conv": 19,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Celula y membrana",
+     "en": "Celula y membrana",
+     "pct": 100,
+     "peso": 29.5
+    },
+    {
+     "es": "Proteinas y enzimas",
+     "en": "Proteinas y enzimas",
+     "pct": 100,
+     "peso": 12.4
+    },
+    {
+     "es": "Genetica molecular",
+     "en": "Genetica molecular",
+     "pct": 100,
+     "peso": 9.0
+    },
+    {
+     "es": "Acidos nucleicos",
+     "en": "Acidos nucleicos",
+     "pct": 89,
+     "peso": 6.9
+    },
+    {
+     "es": "Lipidos",
+     "en": "Lipidos",
+     "pct": 95,
+     "peso": 6.2
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-fisica",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Física",
+   "asignatura_en": "University Entrance Exam Canary Islands – Physics",
+   "n_conv": 20,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Optica geometrica",
+     "en": "Optica geometrica",
+     "pct": 90,
+     "peso": 21.7
+    },
+    {
+     "es": "Interaccion gravitatoria",
+     "en": "Interaccion gravitatoria",
+     "pct": 100,
+     "peso": 19.8
+    },
+    {
+     "es": "Ondas",
+     "en": "Ondas",
+     "pct": 100,
+     "peso": 18.8
+    },
+    {
+     "es": "Campo magnetico",
+     "en": "Campo magnetico",
+     "pct": 100,
+     "peso": 12.1
+    },
+    {
+     "es": "Movimiento armonico simple",
+     "en": "Movimiento armonico simple",
+     "pct": 100,
+     "peso": 11.6
     }
    ]
   },
@@ -714,40 +2128,86 @@
    "fase": "unica",
    "asignatura_es": "PAU Canarias – Historia de España",
    "asignatura_en": "University Entrance Exam Canary Islands – History of Spain",
-   "n_conv": 9,
-   "rango": "2017–2025",
+   "n_conv": 25,
+   "rango": "2017–2026",
    "dificultad": 3,
    "previsibilidad": 2,
    "top": [
     {
-     "es": "Restauracion (1874-1902)",
-     "en": "Restauracion (1874-1902)",
-     "pct": 89,
-     "peso": 18.2
-    },
-    {
-     "es": "Crisis del Antiguo Regimen (1808-1833)",
-     "en": "Crisis del Antiguo Regimen (1808-1833)",
-     "pct": 67,
-     "peso": 12.1
-    },
-    {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 56,
-     "peso": 12.1
-    },
-    {
      "es": "Guerra Civil",
      "en": "Guerra Civil",
-     "pct": 56,
-     "peso": 10.6
+     "pct": 80,
+     "peso": 19.3
+    },
+    {
+     "es": "Franquismo",
+     "en": "Franquismo",
+     "pct": 64,
+     "peso": 13.9
+    },
+    {
+     "es": "Restauracion (1874-1902)",
+     "en": "Restauracion (1874-1902)",
+     "pct": 48,
+     "peso": 12.9
+    },
+    {
+     "es": "Alfonso XIII y dictadura de Primo de Rivera",
+     "en": "Alfonso XIII y dictadura de Primo de Rivera",
+     "pct": 48,
+     "peso": 10.4
     },
     {
      "es": "Reyes Catolicos y descubrimiento",
      "en": "Reyes Catolicos y descubrimiento",
-     "pct": 56,
-     "peso": 9.1
+     "pct": 52,
+     "peso": 8.6
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-filosofia",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Historia de la Filosofía",
+   "asignatura_en": "University Entrance Exam Canary Islands – History of Philosophy",
+   "n_conv": 21,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 3,
+   "top": [
+    {
+     "es": "Aristoteles",
+     "en": "Aristoteles",
+     "pct": 86,
+     "peso": 33.8
+    },
+    {
+     "es": "Ilustracion y Kant",
+     "en": "Ilustracion y Kant",
+     "pct": 62,
+     "peso": 22.1
+    },
+    {
+     "es": "Platon",
+     "en": "Platon",
+     "pct": 67,
+     "peso": 18.6
+    },
+    {
+     "es": "Marx",
+     "en": "Marx",
+     "pct": 19,
+     "peso": 8.3
+    },
+    {
+     "es": "Filosofia antigua: presocraticos y sofistas",
+     "en": "Filosofia antigua: presocraticos y sofistas",
+     "pct": 38,
+     "peso": 6.9
     }
    ]
   },
@@ -760,40 +2220,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Canarias – Inglés (Lengua Extranjera II)",
    "asignatura_en": "University Entrance Exam Canary Islands – English (Foreign Language II)",
-   "n_conv": 6,
-   "rango": "2022–2025",
+   "n_conv": 13,
+   "rango": "2022–2026",
    "dificultad": 3,
-   "previsibilidad": 3,
+   "previsibilidad": 5,
    "top": [
-    {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 100,
-     "peso": 30.6
-    },
-    {
-     "es": "Verb tenses",
-     "en": "Verb tenses",
-     "pct": 83,
-     "peso": 19.4
-    },
     {
      "es": "Writing: opinion essay",
      "en": "Writing: opinion essay",
-     "pct": 83,
-     "peso": 19.4
+     "pct": 100,
+     "peso": 19.2
+    },
+    {
+     "es": "Relative clauses",
+     "en": "Relative clauses",
+     "pct": 100,
+     "peso": 16.9
     },
     {
      "es": "Modal verbs",
      "en": "Modal verbs",
-     "pct": 50,
-     "peso": 11.1
+     "pct": 92,
+     "peso": 15.5
+    },
+    {
+     "es": "Verb tenses",
+     "en": "Verb tenses",
+     "pct": 100,
+     "peso": 15.0
     },
     {
      "es": "Reading comprehension",
      "en": "Reading comprehension",
-     "pct": 50,
-     "peso": 8.3
+     "pct": 100,
+     "peso": 8.6
     }
    ]
   },
@@ -806,40 +2266,86 @@
    "fase": "unica",
    "asignatura_es": "PAU Canarias – Lengua Castellana y Literatura II",
    "asignatura_en": "University Entrance Exam Canary Islands – Spanish Language and Literature II",
-   "n_conv": 5,
-   "rango": "2025–2026",
+   "n_conv": 20,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 4,
    "top": [
     {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 100,
-     "peso": 32.3
-    },
-    {
-     "es": "Modalidad y subjetividad",
-     "en": "Modalidad y subjetividad",
-     "pct": 80,
-     "peso": 19.4
+     "es": "Comprension y comentario de texto",
+     "en": "Comprension y comentario de texto",
+     "pct": 70,
+     "peso": 29.8
     },
     {
      "es": "Coherencia, cohesion y adecuacion",
      "en": "Coherencia, cohesion y adecuacion",
-     "pct": 40,
-     "peso": 9.7
+     "pct": 75,
+     "peso": 18.4
     },
     {
-     "es": "Variedades del espanol",
-     "en": "Variedades del espanol",
-     "pct": 40,
-     "peso": 6.5
+     "es": "Literatura: teatro del siglo XX",
+     "en": "Literatura: teatro del siglo XX",
+     "pct": 70,
+     "peso": 9.9
     },
     {
-     "es": "Literatura hispanoamericana y actual",
-     "en": "Literatura hispanoamericana y actual",
+     "es": "Modalidad y subjetividad",
+     "en": "Modalidad y subjetividad",
      "pct": 40,
-     "peso": 6.5
+     "peso": 7.1
+    },
+    {
+     "es": "Oracion compuesta y subordinacion",
+     "en": "Oracion compuesta y subordinacion",
+     "pct": 40,
+     "peso": 7.1
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-matematicas-ccss",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Matemáticas Aplicadas a las CCSS II",
+   "asignatura_en": "University Entrance Exam Canary Islands – Mathematics Applied to Social Sciences II",
+   "n_conv": 18,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Inferencia: muestreo e intervalos",
+     "en": "Inferencia: muestreo e intervalos",
+     "pct": 100,
+     "peso": 24.7
+    },
+    {
+     "es": "Programacion lineal",
+     "en": "Programacion lineal",
+     "pct": 100,
+     "peso": 19.3
+    },
+    {
+     "es": "Derivadas y optimizacion",
+     "en": "Derivadas y optimizacion",
+     "pct": 94,
+     "peso": 16.7
+    },
+    {
+     "es": "Probabilidad",
+     "en": "Probabilidad",
+     "pct": 78,
+     "peso": 15.9
+    },
+    {
+     "es": "Distribuciones binomial y normal",
+     "en": "Distribuciones binomial y normal",
+     "pct": 94,
+     "peso": 9.9
     }
    ]
   },
@@ -852,40 +2358,86 @@
    "fase": "unica",
    "asignatura_es": "PAU Canarias – Matemáticas II",
    "asignatura_en": "University Entrance Exam Canary Islands – Mathematics II",
-   "n_conv": 10,
+   "n_conv": 20,
    "rango": "2017–2026",
    "dificultad": 3,
-   "previsibilidad": 4,
+   "previsibilidad": 5,
    "top": [
     {
      "es": "Geometria: vectores, rectas y planos",
      "en": "Geometria: vectores, rectas y planos",
-     "pct": 90,
-     "peso": 26.3
-    },
-    {
-     "es": "Matrices y determinantes",
-     "en": "Matrices y determinantes",
-     "pct": 80,
-     "peso": 21.1
-    },
-    {
-     "es": "Derivadas y aplicaciones",
-     "en": "Derivadas y aplicaciones",
-     "pct": 70,
-     "peso": 21.1
+     "pct": 100,
+     "peso": 29.4
     },
     {
      "es": "Probabilidad",
      "en": "Probabilidad",
-     "pct": 30,
-     "peso": 7.9
+     "pct": 90,
+     "peso": 26.6
     },
     {
-     "es": "Geometria metrica",
-     "en": "Geometria metrica",
-     "pct": 20,
-     "peso": 5.3
+     "es": "Matrices y determinantes",
+     "en": "Matrices y determinantes",
+     "pct": 90,
+     "peso": 15.0
+    },
+    {
+     "es": "Sistemas de ecuaciones lineales",
+     "en": "Sistemas de ecuaciones lineales",
+     "pct": 80,
+     "peso": 11.3
+    },
+    {
+     "es": "Derivadas y aplicaciones",
+     "en": "Derivadas y aplicaciones",
+     "pct": 60,
+     "peso": 5.1
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-quimica",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Química",
+   "asignatura_en": "University Entrance Exam Canary Islands – Chemistry",
+   "n_conv": 19,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Acidos y bases",
+     "en": "Acidos y bases",
+     "pct": 100,
+     "peso": 22.3
+    },
+    {
+     "es": "Reacciones redox",
+     "en": "Reacciones redox",
+     "pct": 100,
+     "peso": 18.0
+    },
+    {
+     "es": "Equilibrio quimico",
+     "en": "Equilibrio quimico",
+     "pct": 100,
+     "peso": 15.9
+    },
+    {
+     "es": "Formulacion y estequiometria",
+     "en": "Formulacion y estequiometria",
+     "pct": 100,
+     "peso": 10.9
+    },
+    {
+     "es": "Quimica organica",
+     "en": "Quimica organica",
+     "pct": 100,
+     "peso": 9.8
     }
    ]
   },
@@ -901,37 +2453,37 @@
    "n_conv": 14,
    "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 3,
    "top": [
     {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 64,
-     "peso": 27.2
+     "es": "Celula y membrana",
+     "en": "Celula y membrana",
+     "pct": 100,
+     "peso": 20.3
     },
     {
-     "es": "Ciclo celular, mitosis y meiosis",
-     "en": "Ciclo celular, mitosis y meiosis",
-     "pct": 29,
-     "peso": 13.6
+     "es": "Acidos nucleicos",
+     "en": "Acidos nucleicos",
+     "pct": 86,
+     "peso": 8.2
     },
     {
      "es": "Genetica molecular",
      "en": "Genetica molecular",
-     "pct": 50,
-     "peso": 8.6
+     "pct": 100,
+     "peso": 8.0
     },
     {
-     "es": "Inmunologia",
-     "en": "Inmunologia",
-     "pct": 43,
-     "peso": 7.4
+     "es": "Genetica mendeliana",
+     "en": "Genetica mendeliana",
+     "pct": 57,
+     "peso": 7.2
     },
     {
-     "es": "Celula y membrana",
-     "en": "Celula y membrana",
-     "pct": 29,
-     "peso": 6.2
+     "es": "Metabolismo: catabolismo",
+     "en": "Metabolismo: catabolismo",
+     "pct": 71,
+     "peso": 7.0
     }
    ]
   },
@@ -944,40 +2496,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Física",
    "asignatura_en": "University Entrance Exam Madrid – Physics",
-   "n_conv": 4,
-   "rango": "2025–2026",
+   "n_conv": 14,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 4,
+   "previsibilidad": 5,
    "top": [
     {
      "es": "Interaccion gravitatoria",
      "en": "Interaccion gravitatoria",
      "pct": 100,
-     "peso": 25.0
+     "peso": 22.7
+    },
+    {
+     "es": "Optica geometrica",
+     "en": "Optica geometrica",
+     "pct": 100,
+     "peso": 19.8
+    },
+    {
+     "es": "Ondas",
+     "en": "Ondas",
+     "pct": 100,
+     "peso": 15.3
+    },
+    {
+     "es": "Movimiento armonico simple",
+     "en": "Movimiento armonico simple",
+     "pct": 100,
+     "peso": 14.1
     },
     {
      "es": "Campo electrico",
      "en": "Campo electrico",
      "pct": 100,
-     "peso": 25.0
-    },
-    {
-     "es": "Ondas",
-     "en": "Ondas",
-     "pct": 50,
-     "peso": 12.5
-    },
-    {
-     "es": "Movimiento armonico simple",
-     "en": "Movimiento armonico simple",
-     "pct": 25,
-     "peso": 12.5
-    },
-    {
-     "es": "Fisica relativista",
-     "en": "Fisica relativista",
-     "pct": 25,
-     "peso": 6.2
+     "peso": 10.6
     }
    ]
   },
@@ -996,34 +2548,34 @@
    "previsibilidad": 2,
    "top": [
     {
-     "es": "Otros",
-     "en": "Otros",
+     "es": "Al-Andalus",
+     "en": "Al-Andalus",
      "pct": 100,
-     "peso": 32.6
-    },
-    {
-     "es": "Monarquia hispanica (Austrias)",
-     "en": "Monarquia hispanica (Austrias)",
-     "pct": 67,
-     "peso": 13.2
-    },
-    {
-     "es": "Prehistoria y Hispania romana",
-     "en": "Prehistoria y Hispania romana",
-     "pct": 61,
-     "peso": 8.5
+     "peso": 10.9
     },
     {
      "es": "Reyes Catolicos y descubrimiento",
      "en": "Reyes Catolicos y descubrimiento",
-     "pct": 39,
-     "peso": 6.2
+     "pct": 83,
+     "peso": 10.5
     },
     {
-     "es": "Restauracion (1874-1902)",
-     "en": "Restauracion (1874-1902)",
-     "pct": 28,
-     "peso": 6.2
+     "es": "Monarquia hispanica (Austrias)",
+     "en": "Monarquia hispanica (Austrias)",
+     "pct": 94,
+     "peso": 9.3
+    },
+    {
+     "es": "Prehistoria y Hispania romana",
+     "en": "Prehistoria y Hispania romana",
+     "pct": 100,
+     "peso": 9.1
+    },
+    {
+     "es": "Reinos cristianos y Reconquista",
+     "en": "Reinos cristianos y Reconquista",
+     "pct": 100,
+     "peso": 8.9
     }
    ]
   },
@@ -1036,40 +2588,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Historia de la Filosofía",
    "asignatura_en": "University Entrance Exam Madrid – History of Philosophy",
-   "n_conv": 5,
-   "rango": "2021–2025",
+   "n_conv": 16,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 3,
    "top": [
-    {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 80,
-     "peso": 35.3
-    },
     {
      "es": "Empirismo: Hume y Locke",
      "en": "Empirismo: Hume y Locke",
-     "pct": 60,
-     "peso": 17.6
+     "pct": 94,
+     "peso": 28.6
     },
     {
      "es": "Aristoteles",
      "en": "Aristoteles",
-     "pct": 40,
-     "peso": 17.6
+     "pct": 100,
+     "peso": 24.1
     },
     {
-     "es": "Racionalismo: Descartes",
-     "en": "Racionalismo: Descartes",
-     "pct": 40,
-     "peso": 11.8
+     "es": "Ilustracion y Kant",
+     "en": "Ilustracion y Kant",
+     "pct": 69,
+     "peso": 10.5
     },
     {
      "es": "Platon",
      "en": "Platon",
-     "pct": 20,
-     "peso": 5.9
+     "pct": 44,
+     "peso": 8.8
+    },
+    {
+     "es": "Racionalismo: Descartes",
+     "en": "Racionalismo: Descartes",
+     "pct": 31,
+     "peso": 8.2
     }
    ]
   },
@@ -1082,40 +2634,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Inglés (Lengua Extranjera II)",
    "asignatura_en": "University Entrance Exam Madrid – English (Foreign Language II)",
-   "n_conv": 6,
-   "rango": "2025–2026",
+   "n_conv": 21,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 5,
+   "previsibilidad": 4,
    "top": [
     {
-     "es": "Writing: opinion essay",
-     "en": "Writing: opinion essay",
+     "es": "Relative clauses",
+     "en": "Relative clauses",
      "pct": 100,
-     "peso": 43.3
+     "peso": 24.6
     },
     {
      "es": "Reading comprehension",
      "en": "Reading comprehension",
      "pct": 100,
-     "peso": 23.3
+     "peso": 18.2
     },
     {
-     "es": "Vocabulary and word formation",
-     "en": "Vocabulary and word formation",
-     "pct": 83,
-     "peso": 16.7
+     "es": "Verb tenses",
+     "en": "Verb tenses",
+     "pct": 90,
+     "peso": 9.6
     },
     {
-     "es": "Writing: email, letter and narrative",
-     "en": "Writing: email, letter and narrative",
-     "pct": 33,
-     "peso": 6.7
+     "es": "Writing: opinion essay",
+     "en": "Writing: opinion essay",
+     "pct": 48,
+     "peso": 8.8
     },
     {
-     "es": "Relative clauses",
-     "en": "Relative clauses",
-     "pct": 17,
-     "peso": 3.3
+     "es": "Modal verbs",
+     "en": "Modal verbs",
+     "pct": 76,
+     "peso": 8.6
     }
    ]
   },
@@ -1128,40 +2680,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Lengua Castellana y Literatura II",
    "asignatura_en": "University Entrance Exam Madrid – Spanish Language and Literature II",
-   "n_conv": 10,
-   "rango": "2021–2026",
+   "n_conv": 22,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 5,
+   "previsibilidad": 4,
    "top": [
     {
      "es": "Comprension y comentario de texto",
      "en": "Comprension y comentario de texto",
      "pct": 100,
-     "peso": 43.3
+     "peso": 22.9
     },
     {
-     "es": "Morfologia y formacion de palabras",
-     "en": "Morfologia y formacion de palabras",
-     "pct": 60,
-     "peso": 20.0
+     "es": "Lexico y semantica",
+     "en": "Lexico y semantica",
+     "pct": 100,
+     "peso": 14.9
     },
     {
-     "es": "Literatura: poesia del siglo XX",
-     "en": "Literatura: poesia del siglo XX",
-     "pct": 40,
-     "peso": 13.3
-    },
-    {
-     "es": "Tipologia textual y generos",
-     "en": "Tipologia textual y generos",
-     "pct": 30,
-     "peso": 10.0
+     "es": "Sintaxis de la oracion simple",
+     "en": "Sintaxis de la oracion simple",
+     "pct": 68,
+     "peso": 13.9
     },
     {
      "es": "Literatura: novela del siglo XX",
      "en": "Literatura: novela del siglo XX",
-     "pct": 30,
-     "peso": 10.0
+     "pct": 59,
+     "peso": 10.5
+    },
+    {
+     "es": "Coherencia, cohesion y adecuacion",
+     "en": "Coherencia, cohesion y adecuacion",
+     "pct": 100,
+     "peso": 9.0
     }
    ]
   },
@@ -1174,40 +2726,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Matemáticas Aplicadas a las CCSS II",
    "asignatura_en": "University Entrance Exam Madrid – Mathematics Applied to Social Sciences II",
-   "n_conv": 8,
-   "rango": "2023–2026",
+   "n_conv": 14,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 4,
+   "previsibilidad": 5,
    "top": [
-    {
-     "es": "Inferencia: muestreo e intervalos",
-     "en": "Inferencia: muestreo e intervalos",
-     "pct": 88,
-     "peso": 15.2
-    },
-    {
-     "es": "Probabilidad",
-     "en": "Probabilidad",
-     "pct": 75,
-     "peso": 15.2
-    },
     {
      "es": "Funciones y limites",
      "en": "Funciones y limites",
-     "pct": 62,
-     "peso": 15.2
-    },
-    {
-     "es": "Derivadas y optimizacion",
-     "en": "Derivadas y optimizacion",
-     "pct": 75,
-     "peso": 13.0
+     "pct": 100,
+     "peso": 20.3
     },
     {
      "es": "Sistemas de ecuaciones",
      "en": "Sistemas de ecuaciones",
-     "pct": 50,
-     "peso": 13.0
+     "pct": 100,
+     "peso": 18.5
+    },
+    {
+     "es": "Probabilidad",
+     "en": "Probabilidad",
+     "pct": 100,
+     "peso": 16.2
+    },
+    {
+     "es": "Inferencia: muestreo e intervalos",
+     "en": "Inferencia: muestreo e intervalos",
+     "pct": 100,
+     "peso": 11.2
+    },
+    {
+     "es": "Derivadas y optimizacion",
+     "en": "Derivadas y optimizacion",
+     "pct": 100,
+     "peso": 10.7
     }
    ]
   },
@@ -1220,40 +2772,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Matemáticas II",
    "asignatura_en": "University Entrance Exam Madrid – Mathematics II",
-   "n_conv": 4,
-   "rango": "2025–2026",
+   "n_conv": 14,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 5,
    "top": [
     {
      "es": "Geometria: vectores, rectas y planos",
      "en": "Geometria: vectores, rectas y planos",
-     "pct": 75,
-     "peso": 29.4
+     "pct": 100,
+     "peso": 27.3
+    },
+    {
+     "es": "Probabilidad",
+     "en": "Probabilidad",
+     "pct": 100,
+     "peso": 13.0
     },
     {
      "es": "Sistemas de ecuaciones lineales",
      "en": "Sistemas de ecuaciones lineales",
-     "pct": 50,
-     "peso": 11.8
-    },
-    {
-     "es": "Geometria metrica",
-     "en": "Geometria metrica",
-     "pct": 50,
-     "peso": 11.8
-    },
-    {
-     "es": "Distribuciones de probabilidad",
-     "en": "Distribuciones de probabilidad",
-     "pct": 50,
-     "peso": 11.8
+     "pct": 100,
+     "peso": 12.2
     },
     {
      "es": "Matrices y determinantes",
      "en": "Matrices y determinantes",
-     "pct": 50,
-     "peso": 11.8
+     "pct": 93,
+     "peso": 10.5
+    },
+    {
+     "es": "Derivadas y aplicaciones",
+     "en": "Derivadas y aplicaciones",
+     "pct": 100,
+     "peso": 8.5
     }
    ]
   },
@@ -1266,28 +2818,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Química",
    "asignatura_en": "University Entrance Exam Madrid – Chemistry",
-   "n_conv": 10,
-   "rango": "2020–2024",
+   "n_conv": 14,
+   "rango": "2020–2026",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 5,
    "top": [
-    {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 100,
-     "peso": 74.0
-    },
     {
      "es": "Formulacion y estequiometria",
      "en": "Formulacion y estequiometria",
      "pct": 100,
-     "peso": 20.0
+     "peso": 19.6
     },
     {
-     "es": "Sistema periodico y propiedades",
-     "en": "Sistema periodico y propiedades",
-     "pct": 30,
-     "peso": 6.0
+     "es": "Enlace quimico",
+     "en": "Enlace quimico",
+     "pct": 93,
+     "peso": 15.5
+    },
+    {
+     "es": "Acidos y bases",
+     "en": "Acidos y bases",
+     "pct": 100,
+     "peso": 14.7
+    },
+    {
+     "es": "Reacciones redox",
+     "en": "Reacciones redox",
+     "pct": 93,
+     "peso": 14.1
+    },
+    {
+     "es": "Equilibrio quimico",
+     "en": "Equilibrio quimico",
+     "pct": 79,
+     "peso": 8.2
     }
    ]
   },
@@ -1302,38 +2866,38 @@
    "asignatura_en": "University Entrance Exam Galicia – Biology",
    "n_conv": 7,
    "rango": "2020–2025",
-   "dificultad": 3,
-   "previsibilidad": 3,
+   "dificultad": 4,
+   "previsibilidad": 5,
    "top": [
     {
      "es": "Celula y membrana",
      "en": "Celula y membrana",
      "pct": 100,
-     "peso": 33.3
+     "peso": 27.4
     },
     {
-     "es": "Inmunologia",
-     "en": "Inmunologia",
-     "pct": 57,
-     "peso": 10.4
-    },
-    {
-     "es": "Proteinas y enzimas",
-     "en": "Proteinas y enzimas",
-     "pct": 57,
-     "peso": 8.3
-    },
-    {
-     "es": "Genetica mendeliana",
-     "en": "Genetica mendeliana",
-     "pct": 57,
-     "peso": 8.3
+     "es": "Acidos nucleicos",
+     "en": "Acidos nucleicos",
+     "pct": 100,
+     "peso": 13.0
     },
     {
      "es": "Microbiologia",
      "en": "Microbiologia",
-     "pct": 57,
+     "pct": 100,
+     "peso": 11.7
+    },
+    {
+     "es": "Inmunologia",
+     "en": "Inmunologia",
+     "pct": 100,
      "peso": 8.3
+    },
+    {
+     "es": "Proteinas y enzimas",
+     "en": "Proteinas y enzimas",
+     "pct": 100,
+     "peso": 8.0
     }
    ]
   },
@@ -1349,37 +2913,37 @@
    "n_conv": 7,
    "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 3,
+   "previsibilidad": 5,
    "top": [
     {
-     "es": "Interaccion gravitatoria",
-     "en": "Interaccion gravitatoria",
-     "pct": 86,
-     "peso": 22.9
-    },
-    {
-     "es": "Campo electrico",
-     "en": "Campo electrico",
-     "pct": 57,
-     "peso": 16.7
+     "es": "Movimiento armonico simple",
+     "en": "Movimiento armonico simple",
+     "pct": 100,
+     "peso": 23.3
     },
     {
      "es": "Optica geometrica",
      "en": "Optica geometrica",
-     "pct": 71,
-     "peso": 14.6
+     "pct": 100,
+     "peso": 16.0
     },
     {
-     "es": "Fisica nuclear",
-     "en": "Fisica nuclear",
-     "pct": 86,
-     "peso": 12.5
+     "es": "Interaccion gravitatoria",
+     "en": "Interaccion gravitatoria",
+     "pct": 100,
+     "peso": 15.3
     },
     {
-     "es": "Movimiento armonico simple",
-     "en": "Movimiento armonico simple",
-     "pct": 57,
-     "peso": 12.5
+     "es": "Ondas",
+     "en": "Ondas",
+     "pct": 100,
+     "peso": 12.1
+    },
+    {
+     "es": "Campo magnetico",
+     "en": "Campo magnetico",
+     "pct": 100,
+     "peso": 11.4
     }
    ]
   },
@@ -1395,37 +2959,37 @@
    "n_conv": 7,
    "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 3,
    "top": [
-    {
-     "es": "Siglo XVIII: Borbones e Ilustracion",
-     "en": "Siglo XVIII: Borbones e Ilustracion",
-     "pct": 57,
-     "peso": 14.7
-    },
     {
      "es": "Construccion del Estado liberal (1833-1874)",
      "en": "Construccion del Estado liberal (1833-1874)",
-     "pct": 29,
-     "peso": 14.7
+     "pct": 71,
+     "peso": 11.0
     },
     {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 43,
-     "peso": 11.8
-    },
-    {
-     "es": "Restauracion (1874-1902)",
-     "en": "Restauracion (1874-1902)",
-     "pct": 43,
-     "peso": 8.8
+     "es": "Reinos cristianos y Reconquista",
+     "en": "Reinos cristianos y Reconquista",
+     "pct": 86,
+     "peso": 10.8
     },
     {
      "es": "Franquismo",
      "en": "Franquismo",
-     "pct": 43,
-     "peso": 8.8
+     "pct": 100,
+     "peso": 10.6
+    },
+    {
+     "es": "Monarquia hispanica (Austrias)",
+     "en": "Monarquia hispanica (Austrias)",
+     "pct": 86,
+     "peso": 8.5
+    },
+    {
+     "es": "Guerra Civil",
+     "en": "Guerra Civil",
+     "pct": 71,
+     "peso": 7.9
     }
    ]
   },
@@ -1441,37 +3005,37 @@
    "n_conv": 7,
    "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 5,
    "top": [
     {
      "es": "Empirismo: Hume y Locke",
      "en": "Empirismo: Hume y Locke",
-     "pct": 86,
-     "peso": 25.0
+     "pct": 100,
+     "peso": 17.5
     },
     {
      "es": "Platon",
      "en": "Platon",
-     "pct": 86,
-     "peso": 21.4
-    },
-    {
-     "es": "Racionalismo: Descartes",
-     "en": "Racionalismo: Descartes",
-     "pct": 57,
-     "peso": 14.3
+     "pct": 100,
+     "peso": 17.2
     },
     {
      "es": "Aristoteles",
      "en": "Aristoteles",
-     "pct": 43,
-     "peso": 14.3
+     "pct": 100,
+     "peso": 16.9
     },
     {
      "es": "Ilustracion y Kant",
      "en": "Ilustracion y Kant",
-     "pct": 43,
-     "peso": 10.7
+     "pct": 86,
+     "peso": 15.9
+    },
+    {
+     "es": "Marx",
+     "en": "Marx",
+     "pct": 71,
+     "peso": 9.1
     }
    ]
   },
@@ -1487,37 +3051,37 @@
    "n_conv": 7,
    "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 5,
    "top": [
     {
-     "es": "Reading comprehension",
-     "en": "Reading comprehension",
-     "pct": 57,
-     "peso": 22.7
-    },
-    {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 29,
-     "peso": 20.5
-    },
-    {
-     "es": "Writing: opinion essay",
-     "en": "Writing: opinion essay",
-     "pct": 71,
-     "peso": 13.6
-    },
-    {
-     "es": "Pronunciation and phonetics",
-     "en": "Pronunciation and phonetics",
-     "pct": 57,
-     "peso": 13.6
+     "es": "Relative clauses",
+     "en": "Relative clauses",
+     "pct": 100,
+     "peso": 27.2
     },
     {
      "es": "Modal verbs",
      "en": "Modal verbs",
-     "pct": 43,
-     "peso": 9.1
+     "pct": 100,
+     "peso": 12.3
+    },
+    {
+     "es": "Verb tenses",
+     "en": "Verb tenses",
+     "pct": 100,
+     "peso": 10.7
+    },
+    {
+     "es": "Writing: opinion essay",
+     "en": "Writing: opinion essay",
+     "pct": 100,
+     "peso": 10.4
+    },
+    {
+     "es": "Pronunciation and phonetics",
+     "en": "Pronunciation and phonetics",
+     "pct": 100,
+     "peso": 8.8
     }
    ]
   },
@@ -1533,37 +3097,37 @@
    "n_conv": 7,
    "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 4,
    "top": [
     {
      "es": "Comprension y comentario de texto",
      "en": "Comprension y comentario de texto",
      "pct": 100,
-     "peso": 25.0
+     "peso": 15.7
     },
     {
-     "es": "Otros",
-     "en": "Otros",
+     "es": "Literatura: novela del siglo XX",
+     "en": "Literatura: novela del siglo XX",
      "pct": 86,
-     "peso": 25.0
-    },
-    {
-     "es": "Literatura hispanoamericana y actual",
-     "en": "Literatura hispanoamericana y actual",
-     "pct": 71,
-     "peso": 10.4
-    },
-    {
-     "es": "Literatura: poesia del siglo XX",
-     "en": "Literatura: poesia del siglo XX",
-     "pct": 57,
-     "peso": 8.3
+     "peso": 13.5
     },
     {
      "es": "Oracion compuesta y subordinacion",
      "en": "Oracion compuesta y subordinacion",
-     "pct": 57,
-     "peso": 8.3
+     "pct": 86,
+     "peso": 13.2
+    },
+    {
+     "es": "Literatura: teatro del siglo XX",
+     "en": "Literatura: teatro del siglo XX",
+     "pct": 86,
+     "peso": 11.6
+    },
+    {
+     "es": "Literatura: poesia del siglo XX",
+     "en": "Literatura: poesia del siglo XX",
+     "pct": 71,
+     "peso": 11.0
     }
    ]
   },
@@ -1579,37 +3143,37 @@
    "n_conv": 7,
    "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 4,
+   "previsibilidad": 5,
    "top": [
-    {
-     "es": "Matrices",
-     "en": "Matrices",
-     "pct": 100,
-     "peso": 18.4
-    },
     {
      "es": "Probabilidad",
      "en": "Probabilidad",
-     "pct": 86,
-     "peso": 18.4
+     "pct": 100,
+     "peso": 24.1
     },
     {
      "es": "Derivadas y optimizacion",
      "en": "Derivadas y optimizacion",
-     "pct": 86,
-     "peso": 18.4
+     "pct": 100,
+     "peso": 16.2
     },
     {
      "es": "Programacion lineal",
      "en": "Programacion lineal",
-     "pct": 71,
-     "peso": 13.2
+     "pct": 100,
+     "peso": 14.1
     },
     {
      "es": "Funciones y limites",
      "en": "Funciones y limites",
-     "pct": 57,
-     "peso": 13.2
+     "pct": 100,
+     "peso": 13.7
+    },
+    {
+     "es": "Matrices",
+     "en": "Matrices",
+     "pct": 100,
+     "peso": 12.3
     }
    ]
   },
@@ -1631,31 +3195,31 @@
      "es": "Geometria: vectores, rectas y planos",
      "en": "Geometria: vectores, rectas y planos",
      "pct": 100,
-     "peso": 33.3
+     "peso": 27.7
+    },
+    {
+     "es": "Probabilidad",
+     "en": "Probabilidad",
+     "pct": 100,
+     "peso": 20.5
+    },
+    {
+     "es": "Sistemas de ecuaciones lineales",
+     "en": "Sistemas de ecuaciones lineales",
+     "pct": 100,
+     "peso": 16.1
     },
     {
      "es": "Matrices y determinantes",
      "en": "Matrices y determinantes",
      "pct": 100,
-     "peso": 18.8
+     "peso": 10.1
     },
     {
-     "es": "Sistemas de ecuaciones lineales",
-     "en": "Sistemas de ecuaciones lineales",
-     "pct": 71,
-     "peso": 14.6
-    },
-    {
-     "es": "Probabilidad",
-     "en": "Probabilidad",
-     "pct": 57,
-     "peso": 8.3
-    },
-    {
-     "es": "Distribuciones de probabilidad",
-     "en": "Distribuciones de probabilidad",
-     "pct": 57,
-     "peso": 8.3
+     "es": "Derivadas y aplicaciones",
+     "en": "Derivadas y aplicaciones",
+     "pct": 100,
+     "peso": 7.8
     }
    ]
   },
@@ -1671,37 +3235,37 @@
    "n_conv": 7,
    "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 3,
+   "previsibilidad": 5,
    "top": [
     {
      "es": "Acidos y bases",
      "en": "Acidos y bases",
-     "pct": 86,
-     "peso": 18.8
+     "pct": 100,
+     "peso": 22.0
     },
     {
      "es": "Equilibrio quimico",
      "en": "Equilibrio quimico",
-     "pct": 71,
-     "peso": 16.7
+     "pct": 86,
+     "peso": 15.7
     },
     {
      "es": "Solubilidad y precipitacion",
      "en": "Solubilidad y precipitacion",
-     "pct": 57,
-     "peso": 10.4
+     "pct": 86,
+     "peso": 13.3
     },
     {
-     "es": "Estructura atomica",
-     "en": "Estructura atomica",
-     "pct": 57,
-     "peso": 10.4
+     "es": "Reacciones redox",
+     "en": "Reacciones redox",
+     "pct": 100,
+     "peso": 12.9
     },
     {
-     "es": "Enlace quimico",
-     "en": "Enlace quimico",
-     "pct": 43,
-     "peso": 10.4
+     "es": "Formulacion y estequiometria",
+     "en": "Formulacion y estequiometria",
+     "pct": 71,
+     "peso": 12.2
     }
    ]
   },
@@ -1825,6 +3389,98 @@
      "es": "Química orgánica: formulación, grupos funcionales y reacciones",
      "en": "Organic chemistry: nomenclature, functional groups and reactions",
      "pct": 44
+    }
+   ]
+  },
+  {
+   "id": "toefl",
+   "examen": "toefl",
+   "institucion": "ETS",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "TOEFL iBT",
+   "asignatura_en": "TOEFL iBT",
+   "n_conv": 5,
+   "rango": "2026–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Listening: conversaciones",
+     "en": "Listening: conversaciones",
+     "pct": 100,
+     "peso": 38.4
+    },
+    {
+     "es": "Listening: elegir la respuesta",
+     "en": "Listening: elegir la respuesta",
+     "pct": 100,
+     "peso": 16.3
+    },
+    {
+     "es": "Listening: anuncios y charlas académicas",
+     "en": "Listening: anuncios y charlas académicas",
+     "pct": 100,
+     "peso": 12.8
+    },
+    {
+     "es": "Reading: lectura de la vida diaria",
+     "en": "Reading: lectura de la vida diaria",
+     "pct": 60,
+     "peso": 4.7
+    },
+    {
+     "es": "Reading: textos académicos",
+     "en": "Reading: textos académicos",
+     "pct": 40,
+     "peso": 2.3
+    }
+   ]
+  },
+  {
+   "id": "usmle",
+   "examen": "usmle",
+   "institucion": "FSMB y NBME",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "USMLE – Step 1, Step 2 CK y Step 3",
+   "asignatura_en": "USMLE – Step 1, Step 2 CK and Step 3",
+   "n_conv": 2,
+   "rango": "2023–2026",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Embarazo, parto y puerperio",
+     "en": "Embarazo, parto y puerperio",
+     "pct": 100,
+     "peso": 1.3
+    },
+    {
+     "es": "Sistema endocrino",
+     "en": "Sistema endocrino",
+     "pct": 50,
+     "peso": 0.6
+    },
+    {
+     "es": "Bioestadística y epidemiología",
+     "en": "Bioestadística y epidemiología",
+     "pct": 50,
+     "peso": 0.6
+    },
+    {
+     "es": "Sistema renal y urinario",
+     "en": "Sistema renal y urinario",
+     "pct": 50,
+     "peso": 0.6
+    },
+    {
+     "es": "Sistema gastrointestinal",
+     "en": "Sistema gastrointestinal",
+     "pct": 50,
+     "peso": 0.6
     }
    ]
   }

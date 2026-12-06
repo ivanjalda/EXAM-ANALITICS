@@ -13,6 +13,21 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Julio (ordinaria, día 6)",
+  "2020 Julio (ordinaria, día 7)",
+  "2020 Septiembre (extraordinaria)",
+  "2021 Julio",
+  "2021 Junio (día 7)",
+  "2021 Junio (día 8)",
+  "2022 Julio",
+  "2022 Junio (día 6)",
+  "2022 Junio (día 7)",
+  "2023 Julio",
+  "2023 Junio (día 5)",
+  "2023 Junio (día 6)",
+  "2024 Julio",
+  "2024 Junio (día 3)",
+  "2024 Junio (día 4)",
   "2025 Julio",
   "2025 Junio (12:00)",
   "2025 Junio (9:30)",
@@ -20,163 +35,2502 @@
   "2026 Junio (12:00)",
   "2026 Junio (9:30)"
  ],
- "estructura_es": "Unas 5 preguntas por examen (media de 6 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 21 convocatorias oficiales analizadas; de media se tocan 24 puntos del temario en cada examen.",
  "temas": [
   {
-   "tema_es": "Writing: opinion essay",
-   "tema_en": "Writing: opinion essay",
-   "convocatorias_con_tema": 6,
+   "tema_es": "Relative clauses",
+   "tema_en": "Relative clauses",
+   "convocatorias_con_tema": 21,
    "porcentaje": 100,
-   "peso": 43.3,
-   "preguntas": 13,
-   "media_por_examen": 2.2,
+   "peso": 24.6,
+   "preguntas": 126,
+   "media_por_examen": 6.0,
    "ultima": "2026 Junio (9:30)",
-   "tendencia": "estable",
+   "tendencia": "baja",
    "ejemplos_es": [
-    "words",
-    "advantages",
-    "opinion",
-    "disadvantages"
+    "who",
+    "which",
+    "where",
+    "whose"
    ]
   },
   {
    "tema_es": "Reading comprehension",
    "tema_en": "Reading comprehension",
-   "convocatorias_con_tema": 6,
+   "convocatorias_con_tema": 21,
    "porcentaje": 100,
-   "peso": 23.3,
-   "preguntas": 7,
-   "media_por_examen": 1.2,
+   "peso": 18.2,
+   "preguntas": 93,
+   "media_por_examen": 4.4,
    "ultima": "2026 Junio (9:30)",
    "tendencia": "estable",
    "ejemplos_es": [
     "true or false",
-    "justify"
+    "justify",
+    "explain",
+    "according to the text"
    ]
   },
   {
-   "tema_es": "Vocabulary and word formation",
-   "tema_en": "Vocabulary and word formation",
-   "convocatorias_con_tema": 5,
-   "porcentaje": 83,
-   "peso": 16.7,
-   "preguntas": 5,
-   "media_por_examen": 0.8,
+   "tema_es": "Verb tenses",
+   "tema_en": "Verb tenses",
+   "convocatorias_con_tema": 19,
+   "porcentaje": 90,
+   "peso": 9.6,
+   "preguntas": 49,
+   "media_por_examen": 2.3,
    "ultima": "2026 Junio (9:30)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "meaning"
+    "would",
+    "used to",
+    "future",
+    "continuous"
    ]
   },
   {
-   "tema_es": "Writing: email, letter and narrative",
-   "tema_en": "Writing: email, letter and narrative",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 33,
-   "peso": 6.7,
-   "preguntas": 2,
-   "media_por_examen": 0.3,
-   "ultima": "2025 Junio (coincidentes)",
+   "tema_es": "Writing: opinion essay",
+   "tema_en": "Writing: opinion essay",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 48,
+   "peso": 8.8,
+   "preguntas": 45,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "words",
+    "opinion",
+    "advantages",
+    "disadvantages"
+   ]
+  },
+  {
+   "tema_es": "Modal verbs",
+   "tema_en": "Modal verbs",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 76,
+   "peso": 8.6,
+   "preguntas": 44,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Junio (9:30)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "email",
-    "describe",
-    "informal",
-    "narrative"
-   ]
-  },
-  {
-   "tema_es": "Relative clauses",
-   "tema_en": "Relative clauses",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 17,
-   "peso": 3.3,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Junio (12:00)",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "who"
-   ]
-  },
-  {
-   "tema_es": "Gerunds, infinitives and linking words",
-   "tema_en": "Gerunds, infinitives and linking words",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 17,
-   "peso": 3.3,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Junio (12:00)",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "in spite of",
-    "although"
+    "could",
+    "need",
+    "might",
+    "must"
    ]
   },
   {
    "tema_es": "Rewriting and transformation",
    "tema_en": "Rewriting and transformation",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 17,
-   "peso": 3.3,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
+   "convocatorias_con_tema": 19,
+   "porcentaje": 90,
+   "peso": 7.8,
+   "preguntas": 40,
+   "media_por_examen": 1.9,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "too",
+    "enough",
+    "so that",
+    "transformation"
+   ]
+  },
+  {
+   "tema_es": "Reported speech",
+   "tema_en": "Reported speech",
+   "convocatorias_con_tema": 15,
+   "porcentaje": 71,
+   "peso": 6.2,
+   "preguntas": 32,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "asked",
+    "told",
+    "said that"
+   ]
+  },
+  {
+   "tema_es": "Gerunds, infinitives and linking words",
+   "tema_en": "Gerunds, infinitives and linking words",
+   "convocatorias_con_tema": 16,
+   "porcentaje": 76,
+   "peso": 5.7,
+   "preguntas": 29,
+   "media_por_examen": 1.4,
+   "ultima": "2026 Junio (12:00)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "although",
+    "however",
+    "despite",
+    "in spite of"
+   ]
+  },
+  {
+   "tema_es": "Writing: email, letter and narrative",
+   "tema_en": "Writing: email, letter and narrative",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 62,
+   "peso": 5.3,
+   "preguntas": 27,
+   "media_por_examen": 1.3,
+   "ultima": "2026 Junio (12:00)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "email",
+    "describe",
+    "story",
+    "article"
+   ]
+  },
+  {
+   "tema_es": "Vocabulary and word formation",
+   "tema_en": "Vocabulary and word formation",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 48,
+   "peso": 2.1,
+   "preguntas": 11,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "meaning",
+    "definition",
+    "vocabulary",
+    "opposite"
+   ]
+  },
+  {
+   "tema_es": "Pronunciation and phonetics",
+   "tema_en": "Pronunciation and phonetics",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 24,
+   "peso": 1.6,
+   "preguntas": 8,
+   "media_por_examen": 0.4,
    "ultima": "2026 Junio (12:00)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "too"
+    "sound",
+    "stress"
+   ]
+  },
+  {
+   "tema_es": "Conditionals and wishes",
+   "tema_en": "Conditionals and wishes",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 24,
+   "peso": 1.4,
+   "preguntas": 7,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "wish",
+    "unless"
+   ]
+  },
+  {
+   "tema_es": "Passive voice and causative",
+   "tema_en": "Passive voice and causative",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 5,
+   "peso": 0.2,
+   "preguntas": 1,
+   "media_por_examen": 0.0,
+   "ultima": "2021 Julio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "it is said"
    ]
   }
  ],
  "preguntas": [
   {
-   "anio": 2025,
-   "conv": "2025 Julio",
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
    "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 2,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 3,
    "tema": "Reading comprehension"
   },
   {
-   "anio": 2025,
-   "conv": "2025 Julio",
-   "n": 2,
-   "tema": "Writing: opinion essay"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Julio",
-   "n": 3,
-   "tema": "Writing: opinion essay"
-  },
-  {
-   "anio": 2025,
-   "conv": "2025 Julio",
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
    "n": 4,
-   "tema": "Vocabulary and word formation"
+   "tema": "Rewriting and transformation"
   },
   {
-   "anio": 2025,
-   "conv": "2025 Julio",
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
    "n": 5,
    "tema": "Reading comprehension"
   },
   {
-   "anio": 2025,
-   "conv": "2025 Junio (12:00)",
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 6,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 7,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 8,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 10,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 11,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 12,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 13,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 14,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
    "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 3,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 4,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 5,
+   "tema": "Conditionals and wishes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 6,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 7,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 8,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 9,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 10,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 11,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 12,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 13,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 14,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 15,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 16,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 18,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 19,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 20,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 21,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 22,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 23,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 24,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 25,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 7,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 8,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 11,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 12,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 13,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 14,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 15,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 16,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 18,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 19,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 20,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 21,
+   "tema": "Passive voice and causative"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 22,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 23,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 24,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 25,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 26,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 27,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 28,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 29,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 30,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 31,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 32,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 33,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 34,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 1,
+   "tema": "Conditionals and wishes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 3,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 4,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 5,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 6,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 7,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 8,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 11,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 12,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 13,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 14,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 15,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 16,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 18,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 19,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 20,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 21,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 22,
+   "tema": "Conditionals and wishes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 23,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 24,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 25,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 26,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 27,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 28,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 29,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 30,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 1,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 2,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 3,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 4,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 5,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 6,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 7,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 8,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 9,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 10,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 11,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 12,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 13,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 14,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 15,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 16,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 17,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 18,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 19,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 20,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 21,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 13,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 14,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 15,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 16,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 17,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 18,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 19,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 20,
+   "tema": "Conditionals and wishes"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 21,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 22,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 23,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 24,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 25,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 26,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 27,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 28,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 29,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 30,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 2,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 3,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 4,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 5,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 6,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 7,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 8,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 9,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 11,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 12,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 13,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 14,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 15,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 16,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 18,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 19,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 20,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 21,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 22,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 23,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 24,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 1,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 2,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 3,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 4,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 5,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 6,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 7,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 8,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 9,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 10,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 11,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 12,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 13,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 14,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 15,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 16,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 18,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 19,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 20,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 11,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 13,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 14,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 15,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 16,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 17,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 18,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 19,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 20,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 21,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 22,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 3,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 4,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 5,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 6,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 7,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 8,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 9,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 10,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 11,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 12,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 13,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 14,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 15,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 16,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 18,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 19,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 20,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 21,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 22,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 23,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 24,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 25,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 1,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 3,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 4,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 5,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 6,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 7,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 8,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 9,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 11,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 12,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 13,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 14,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 15,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 16,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 18,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 19,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 20,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 21,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 22,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 23,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 24,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 25,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 15,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 16,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 17,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 18,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 19,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 20,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 21,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 22,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 23,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 2,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 3,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 4,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 5,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 6,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 7,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 8,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 9,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 10,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 11,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 12,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 13,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 14,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 15,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 16,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 17,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 18,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 19,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 20,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 21,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 22,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 23,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 24,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 25,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 26,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 27,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 3,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 4,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 5,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 6,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 7,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 8,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 9,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 11,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 12,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 13,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 14,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 15,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 16,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 17,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 18,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 19,
    "tema": "Reading comprehension"
   },
   {
    "anio": 2025,
-   "conv": "2025 Junio (12:00)",
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
    "n": 2,
    "tema": "Relative clauses"
   },
   {
    "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 21,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 22,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 23,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 1,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 2,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
    "conv": "2025 Junio (12:00)",
    "n": 3,
-   "tema": "Writing: opinion essay"
+   "tema": "Gerunds, infinitives and linking words"
   },
   {
    "anio": 2025,
@@ -188,138 +2542,813 @@
    "anio": 2025,
    "conv": "2025 Junio (12:00)",
    "n": 5,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 6,
+   "tema": "Conditionals and wishes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 7,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 8,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 10,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 11,
    "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 12,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 13,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 14,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 15,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 16,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 17,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 18,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 19,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 20,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 21,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 22,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 23,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 24,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 25,
+   "tema": "Conditionals and wishes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 26,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 27,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 28,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 29,
+   "tema": "Reported speech"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (9:30)",
    "n": 1,
-   "tema": "Reading comprehension"
+   "tema": "Relative clauses"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (9:30)",
    "n": 2,
-   "tema": "Writing: opinion essay"
+   "tema": "Rewriting and transformation"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (9:30)",
    "n": 3,
-   "tema": "Writing: opinion essay"
+   "tema": "Relative clauses"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (9:30)",
    "n": 4,
-   "tema": "Vocabulary and word formation"
+   "tema": "Rewriting and transformation"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (9:30)",
    "n": 5,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 6,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 7,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 8,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 9,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 11,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 12,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 13,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 14,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 15,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 16,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 17,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 18,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 19,
    "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 20,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 21,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 22,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 23,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 24,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 25,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 26,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 27,
+   "tema": "Gerunds, infinitives and linking words"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 1,
-   "tema": "Reading comprehension"
+   "tema": "Relative clauses"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 2,
-   "tema": "Writing: opinion essay"
+   "tema": "Verb tenses"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 3,
-   "tema": "Writing: opinion essay"
+   "tema": "Rewriting and transformation"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 4,
-   "tema": "Vocabulary and word formation"
+   "tema": "Rewriting and transformation"
   },
   {
    "anio": 2025,
    "conv": "2025 Junio (coincidentes)",
    "n": 5,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 6,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 7,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 8,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 9,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 10,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 11,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 12,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 13,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 14,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 15,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 16,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 17,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 18,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 19,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 20,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 21,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 22,
    "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 23,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 24,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 25,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 26,
+   "tema": "Conditionals and wishes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 27,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 28,
+   "tema": "Gerunds, infinitives and linking words"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (12:00)",
    "n": 1,
-   "tema": "Reading comprehension"
+   "tema": "Writing: opinion essay"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (12:00)",
    "n": 2,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 3,
    "tema": "Rewriting and transformation"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (12:00)",
-   "n": 3,
-   "tema": "Writing: opinion essay"
-  },
-  {
-   "anio": 2026,
-   "conv": "2026 Junio (12:00)",
    "n": 4,
-   "tema": "Vocabulary and word formation"
+   "tema": "Gerunds, infinitives and linking words"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (12:00)",
    "n": 5,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 6,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 7,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 8,
    "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 9,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 10,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 11,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 12,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 13,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 14,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 15,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 16,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 17,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 18,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 19,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 20,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 21,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 22,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 23,
+   "tema": "Pronunciation and phonetics"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
    "n": 1,
-   "tema": "Reading comprehension"
+   "tema": "Relative clauses"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
    "n": 2,
-   "tema": "Writing: opinion essay"
+   "tema": "Reported speech"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
    "n": 3,
-   "tema": "Writing: opinion essay"
+   "tema": "Reading comprehension"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
    "n": 4,
-   "tema": "Vocabulary and word formation"
+   "tema": "Relative clauses"
   },
   {
    "anio": 2026,
    "conv": "2026 Junio (9:30)",
    "n": 5,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 6,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 7,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 8,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 9,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 10,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 11,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 12,
    "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 13,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 14,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 15,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 16,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 17,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 18,
+   "tema": "Reported speech"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 19,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 20,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 21,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 22,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 23,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 24,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 25,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 26,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 27,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 28,
+   "tema": "Reported speech"
   }
  ],
  "subtemas": [
   {
-   "concepto": "words",
-   "tema": "Writing: opinion essay",
-   "salio": 6,
-   "de": 6,
+   "concepto": "true or false",
+   "tema": "Reading comprehension",
+   "salio": 21,
+   "de": 21,
    "pct": 100,
-   "preguntas": 13,
+   "preguntas": 60,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
     "2025 Junio (12:00)",
     "2025 Junio (9:30)",
@@ -329,30 +3358,306 @@
    ]
   },
   {
-   "concepto": "true or false",
-   "tema": "Reading comprehension",
-   "salio": 6,
-   "de": 6,
-   "pct": 100,
-   "preguntas": 6,
+   "concepto": "who",
+   "tema": "Relative clauses",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "preguntas": 66,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "which",
+   "tema": "Relative clauses",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "preguntas": 53,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
     "2025 Julio",
     "2025 Junio (12:00)",
     "2025 Junio (9:30)",
     "2025 Junio (coincidentes)",
     "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "would",
+   "tema": "Verb tenses",
+   "salio": 15,
+   "de": 21,
+   "pct": 71,
+   "preguntas": 30,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "too",
+   "tema": "Rewriting and transformation",
+   "salio": 15,
+   "de": 21,
+   "pct": 71,
+   "preguntas": 27,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "justify",
+   "tema": "Reading comprehension",
+   "salio": 14,
+   "de": 21,
+   "pct": 67,
+   "preguntas": 17,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "could",
+   "tema": "Modal verbs",
+   "salio": 12,
+   "de": 21,
+   "pct": 57,
+   "preguntas": 20,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "asked",
+   "tema": "Reported speech",
+   "salio": 11,
+   "de": 21,
+   "pct": 52,
+   "preguntas": 24,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "need",
+   "tema": "Modal verbs",
+   "salio": 10,
+   "de": 21,
+   "pct": 48,
+   "preguntas": 17,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 5)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "although",
+   "tema": "Gerunds, infinitives and linking words",
+   "salio": 10,
+   "de": 21,
+   "pct": 48,
+   "preguntas": 13,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 6)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "however",
+   "tema": "Gerunds, infinitives and linking words",
+   "salio": 9,
+   "de": 21,
+   "pct": 43,
+   "preguntas": 12,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2025 Junio (12:00)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "explain",
+   "tema": "Reading comprehension",
+   "salio": 9,
+   "de": 21,
+   "pct": 43,
+   "preguntas": 11,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "opinion",
+   "tema": "Writing: opinion essay",
+   "salio": 8,
+   "de": 21,
+   "pct": 38,
+   "preguntas": 16,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio",
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "used to",
+   "tema": "Verb tenses",
+   "salio": 8,
+   "de": 21,
+   "pct": 38,
+   "preguntas": 10,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 7)",
+    "2025 Julio",
+    "2025 Junio (9:30)",
     "2026 Junio (9:30)"
    ]
   },
   {
    "concepto": "meaning",
    "tema": "Vocabulary and word formation",
-   "salio": 5,
-   "de": 6,
-   "pct": 83,
-   "preguntas": 5,
+   "salio": 8,
+   "de": 21,
+   "pct": 38,
+   "preguntas": 8,
    "anios": [
+    "2021 Junio (día 7)",
+    "2024 Junio (día 4)",
     "2025 Julio",
+    "2025 Junio (12:00)",
     "2025 Junio (9:30)",
     "2025 Junio (coincidentes)",
     "2026 Junio (12:00)",
@@ -360,13 +3665,80 @@
    ]
   },
   {
+   "concepto": "words",
+   "tema": "Writing: opinion essay",
+   "salio": 7,
+   "de": 21,
+   "pct": 33,
+   "preguntas": 23,
+   "anios": [
+    "2023 Junio (día 6)",
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "enough",
+   "tema": "Rewriting and transformation",
+   "salio": 7,
+   "de": 21,
+   "pct": 33,
+   "preguntas": 12,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2025 Junio (9:30)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "future",
+   "tema": "Verb tenses",
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "preguntas": 8,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 8)",
+    "2023 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "where",
+   "tema": "Relative clauses",
+   "salio": 5,
+   "de": 21,
+   "pct": 24,
+   "preguntas": 7,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Junio (día 3)",
+    "2025 Julio",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
    "concepto": "advantages",
    "tema": "Writing: opinion essay",
-   "salio": 3,
-   "de": 6,
-   "pct": 50,
-   "preguntas": 3,
+   "salio": 5,
+   "de": 21,
+   "pct": 24,
+   "preguntas": 6,
    "anios": [
+    "2021 Julio",
+    "2024 Junio (día 3)",
     "2025 Junio (12:00)",
     "2025 Junio (coincidentes)",
     "2026 Junio (12:00)"
@@ -375,87 +3747,544 @@
   {
    "concepto": "disadvantages",
    "tema": "Writing: opinion essay",
-   "salio": 3,
-   "de": 6,
-   "pct": 50,
-   "preguntas": 3,
+   "salio": 5,
+   "de": 21,
+   "pct": 24,
+   "preguntas": 5,
    "anios": [
+    "2021 Julio",
+    "2024 Junio (día 3)",
     "2025 Junio (12:00)",
     "2025 Junio (coincidentes)",
     "2026 Junio (12:00)"
    ]
   },
   {
-   "concepto": "opinion",
-   "tema": "Writing: opinion essay",
-   "salio": 2,
-   "de": 6,
-   "pct": 33,
+   "concepto": "might",
+   "tema": "Modal verbs",
+   "salio": 5,
+   "de": 21,
+   "pct": 24,
+   "preguntas": 5,
+   "anios": [
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Junio (día 4)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "email",
+   "tema": "Writing: email, letter and narrative",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "preguntas": 12,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2022 Junio (día 6)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "told",
+   "tema": "Reported speech",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "preguntas": 6,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "describe",
+   "tema": "Writing: email, letter and narrative",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "preguntas": 6,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "wish",
+   "tema": "Conditionals and wishes",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "preguntas": 5,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2022 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "according to the text",
+   "tema": "Reading comprehension",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "concepto": "whose",
+   "tema": "Relative clauses",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "preguntas": 4,
+   "anios": [
+    "2024 Junio (día 4)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "despite",
+   "tema": "Gerunds, infinitives and linking words",
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "preguntas": 4,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2023 Junio (día 6)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "stress",
+   "tema": "Pronunciation and phonetics",
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "preguntas": 4,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2024 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "story",
+   "tema": "Writing: email, letter and narrative",
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
    "preguntas": 3,
    "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Junio (día 7)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "article",
+   "tema": "Writing: email, letter and narrative",
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "sound",
+   "tema": "Pronunciation and phonetics",
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "must",
+   "tema": "Modal verbs",
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2025 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "so that",
+   "tema": "Rewriting and transformation",
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "said that",
+   "tema": "Reported speech",
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 8)"
+   ]
+  },
+  {
+   "concepto": "continuous",
+   "tema": "Verb tenses",
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
+    "2022 Junio (día 7)",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "informal",
+   "tema": "Writing: email, letter and narrative",
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
     "2025 Junio (12:00)",
-    "2026 Junio (9:30)"
+    "2025 Junio (9:30)"
    ]
   }
  ],
  "repetidas": [
   {
-   "tema": "Writing: opinion essay",
-   "texto": "- Write between 140 and 180 words on ONE of the following questions. a) Tell a story about a time when you achieved something important, like finishing a project, winning a competition, learning something new or helping someone. b) What are the advantages and disadvantages of practising the same activity for many years, such as playing an instrument or doing a sport? Justify your answer. (Puntuación máxima: 3 puntos) INGLÉS CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN El examen incluirá 5 preguntas, pudiendo obtenerse por la suma de todas ellas una puntuación máxima de 10 puntos. Junto a cada pregunta se especifica la puntuación máxima otorgada. La valoración y los objetivos de cada una de estas preguntas son los siguientes: Pregunta 1: Hasta 2 puntos. Se trata de medir exclusivamente la comprensión lectora. Se ofrecen tres enunciados y el estudiante responde sobre dos de ellos, a ",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 6,
-   "pct": 100,
-   "anios": [
-    "2025 Julio",
-    "2025 Junio (12:00)",
-    "2025 Junio (9:30)",
-    "2025 Junio (coincidentes)",
-    "2026 Junio (12:00)",
-    "2026 Junio (9:30)"
-   ]
-  },
-  {
-   "tema": "Writing: opinion essay",
-   "texto": "- Find the words in the text that mean: a) provides (paragraph1) b) noticed (paragraph 2) c) think (paragraph 2) d) just (paragraph 4) e) react (paragraph 5) (Puntuación máxima: 1 punto)",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 6,
-   "pct": 100,
-   "anios": [
-    "2025 Julio",
-    "2025 Junio (12:00)",
-    "2025 Junio (9:30)",
-    "2025 Junio (coincidentes)",
-    "2026 Junio (12:00)",
-    "2026 Junio (9:30)"
-   ]
-  },
-  {
    "tema": "Reading comprehension",
-   "texto": "- Indicate whether TWO of the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the complete sentence that contains the evidence which justifies your answer. No marks are given for only TRUE or FALSE. a) Pain affects both our movements and thoughts. b) The researchers used something dangerous to cause pain. c) It is believed that musicians live longer due to their skills and discipline. (Puntuación máxima: 2 puntos)",
+   "texto": "Justify your answer. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 12,
+   "de": 21,
+   "pct": 57,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "ADECUACIÓN Cumplimiento de la tarea, organización, cohesión y coherencia EXPRESIÓN Repertorio gramatical, léxico, ortografía y puntuación TOTAL Presenta amplia variedad de ideas, argumentos u opiniones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "In true and false cases, copy the complete sentence that contains the evidence which justifies your answer",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "In your own words and based on the ideas in the text, answer the following questions",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Write between 140 and 180 words on ONE of the following questions",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Vocabulary and word formation",
+   "texto": "Write a new sentence that has the same meaning as the one given",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "/ 0,5 Presenta escasas ideas, argumentos u opiniones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Find the words in the text that mean:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Rephrase the sentence beginning with the words given",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Reported speech",
+   "texto": "Complete the following sentence to report what was said. “What songs did you use to listen to when you were a child?” He asked me ______________________________________________________________. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Reported speech",
+   "texto": "Complete the following sentence to report what was said. “Do you enjoy drinking coffee after your dinner?” He asked me ________________________________________________________________. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "had had ------- would have undertaken",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 8)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Gerunds, infinitives and linking words",
+   "texto": "Although the restaurant was crowded, we managed to find a table. (In spite of) Complete the following sentences to report what was said",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 6,
-   "pct": 33,
+   "de": 21,
+   "pct": 10,
    "anios": [
-    "2025 Junio (9:30)",
-    "2026 Junio (12:00)"
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Gerunds, infinitives and linking words",
+   "texto": "Although / Though / Whereas / While / Even though ------- for",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Discuss both views and give your opinion. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2022 Julio",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: email, letter and narrative",
+   "texto": "DO NOT SIGN OR IDENTIFY YOUR EMAIL. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)"
    ]
   }
  ],
  "simulacro": [
   {
+   "tema": "Reading comprehension",
+   "texto": "Justify your answer. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 12,
+   "de": 21,
+   "pct": 57,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
    "tema": "Writing: opinion essay",
-   "texto": "- Write between 140 and 180 words on ONE of the following questions. a) Tell a story about a time when you achieved something important, like finishing a project, winning a competition, learning something new or helping someone. b) What are the advantages and disadvantages of practising the same activity for many years, such as playing an instrument or doing a sport? Justify your answer. (Puntuación máxima: 3 puntos) INGLÉS CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN El examen incluirá 5 preguntas, pudiendo obtenerse por la suma de todas ellas una puntuación máxima de 10 puntos. Junto a cada pregunta se especifica la puntuación máxima otorgada. La valoración y los objetivos de cada una de estas preguntas son los siguientes: Pregunta 1: Hasta 2 puntos. Se trata de medir exclusivamente la comprensión lectora. Se ofrecen tres enunciados y el estudiante responde sobre dos de ellos, a ",
+   "texto": "ADECUACIÓN Cumplimiento de la tarea, organización, cohesión y coherencia EXPRESIÓN Repertorio gramatical, léxico, ortografía y puntuación TOTAL Presenta amplia variedad de ideas, argumentos u opiniones",
    "opciones": {},
    "correcta": null,
    "salio": 6,
-   "de": 6,
-   "pct": 100,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "In true and false cases, copy the complete sentence that contains the evidence which justifies your answer",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
    "anios": [
     "2025 Julio",
     "2025 Junio (12:00)",
@@ -467,12 +4296,12 @@
   },
   {
    "tema": "Writing: opinion essay",
-   "texto": "- Find the words in the text that mean: a) provides (paragraph1) b) noticed (paragraph 2) c) think (paragraph 2) d) just (paragraph 4) e) react (paragraph 5) (Puntuación máxima: 1 punto)",
+   "texto": "In your own words and based on the ideas in the text, answer the following questions",
    "opciones": {},
    "correcta": null,
    "salio": 6,
-   "de": 6,
-   "pct": 100,
+   "de": 21,
+   "pct": 29,
    "anios": [
     "2025 Julio",
     "2025 Junio (12:00)",
@@ -480,20 +4309,691 @@
     "2025 Junio (coincidentes)",
     "2026 Junio (12:00)",
     "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Write between 140 and 180 words on ONE of the following questions",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Vocabulary and word formation",
+   "texto": "Write a new sentence that has the same meaning as the one given",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "/ 0,5 Presenta escasas ideas, argumentos u opiniones",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Find the words in the text that mean:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Rephrase the sentence beginning with the words given",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Reported speech",
+   "texto": "Complete the following sentence to report what was said. “What songs did you use to listen to when you were a child?” He asked me ______________________________________________________________. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Reported speech",
+   "texto": "Complete the following sentence to report what was said. “Do you enjoy drinking coffee after your dinner?” He asked me ________________________________________________________________. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "had had ------- would have undertaken",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 21,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 8)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Gerunds, infinitives and linking words",
+   "texto": "Although the restaurant was crowded, we managed to find a table. (In spite of) Complete the following sentences to report what was said",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Gerunds, infinitives and linking words",
+   "texto": "Although / Though / Whereas / While / Even though ------- for",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "Discuss both views and give your opinion. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2022 Julio",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: email, letter and narrative",
+   "texto": "DO NOT SIGN OR IDENTIFY YOUR EMAIL. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)"
    ]
   },
   {
    "tema": "Reading comprehension",
-   "texto": "- Indicate whether TWO of the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the complete sentence that contains the evidence which justifies your answer. No marks are given for only TRUE or FALSE. a) Pain affects both our movements and thoughts. b) The researchers used something dangerous to cause pain. c) It is believed that musicians live longer due to their skills and discipline. (Puntuación máxima: 2 puntos)",
+   "texto": "No marks are given for only TRUE or FALSE",
    "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 6,
+   "correcta": "A",
+   "salio": 21,
+   "de": 21,
+   "pct": 100,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "true or false"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "Adapted from “Who invented chess?” Livescience, July 27, 2022. <https://www.livescience.com/32431-who-invented-chess.html?utm_campaign=368B3745-DDE04A69-A2E8-62503D85375D> TEXTO A QUESTIONS A.1.- Are the following statements TRUE or FALSE?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 21,
+   "de": 21,
+   "pct": 100,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "true or false"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "Can our Bodies Withstand Global Heating?” The Guardian, October 20, 2021. <https://www.theguardian.com/global-development/2021/oct/20/too-hot-to-handle-can-ourbodies-withstand-global-heating> TEXTO A QUESTIONS A.1.- Are the following statements TRUE or FALSE?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 21,
+   "de": 21,
+   "pct": 100,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "true or false"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "The \"Fake News\" of the 19th Century,” The Public Domain Review, December 11, 2019. <https://publicdomainreview.org/collection/yellow-journalism-thefake-news-of-the-19th-century> TEXTO A QUESTIONS A.1.- Are the following statements TRUE or FALSE?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 21,
+   "de": 21,
+   "pct": 100,
+   "anios": [
+    "2022 Junio (día 7)"
+   ],
+   "concepto": "true or false"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "QUESTIONS A.1.- Are the following statements TRUE or FALSE?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 21,
+   "de": 21,
+   "pct": 100,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "true or false"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "Thus, it makes sense that texters rely on what they have available to them – emoticons, deliberate misspellings that mimic speech sounds and, punctuation.” QUESTIONS A.1.- Are the following statements TRUE or FALSE?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 21,
+   "de": 21,
+   "pct": 100,
+   "anios": [
+    "2021 Junio (día 7)"
+   ],
+   "concepto": "true or false"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "One of Go Below's experienced and qualified trip leaders will guide guests through the caverns, showing the visitors some fascinating sights and giving an insight into the history of the mine and the lives of the men and boys who worked there",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "who"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "Mention two ways in which you can enjoy this adventure. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "which"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "In time, however, chess became more standardized thanks to the influence of 15th-century mathematician Luca Pacioli, who wrote On the Game of Chess",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "who"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "Each organ responds differently to extreme heat exposure, with symptoms that quickly become fatal or cause permanent damage from which the body may never fully recover",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "which"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "She applied for a role at a New York-based company and had an interview which went “perfectly”, she says",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2022 Junio (día 6)"
+   ],
+   "concepto": "which"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "That can mean candidates who look, act or sound different to recruiters are at an immediate disadvantage",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2022 Junio (día 6)"
+   ],
+   "concepto": "who"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "In which two ways does Felicity take advantage of TikTok?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "which"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "In 2015, a study from Binghamton University suggested that people who finish messages with full stops are perceived as insincere",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2021 Junio (día 7)"
+   ],
+   "concepto": "who"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "There exists a possibility for male university graduates to earn a lower salary than men who never studied at university",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 19,
+   "de": 21,
+   "pct": 90,
+   "anios": [
+    "2020 Septiembre (extraordinaria)"
+   ],
+   "concepto": "who"
+  },
+  {
+   "tema": "Rewriting and transformation",
+   "texto": "The problem is that, too often, these assessments are subjective",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 15,
+   "de": 21,
+   "pct": 71,
+   "anios": [
+    "2022 Junio (día 6)"
+   ],
+   "concepto": "too"
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "TEXTO A TikTok, a Social Media Sensation Andy Warhol predicted a time everyone would have 15 minutes of fame",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 15,
+   "de": 21,
+   "pct": 71,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "would"
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "What would you like to do if you had the opportunity to take a gap year?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 15,
+   "de": 21,
+   "pct": 71,
+   "anios": [
+    "2021 Julio"
+   ],
+   "concepto": "would"
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "would show ------- of / on INGLÉS SOLUCIONES (DOCUMENTO DE TRABAJO ORIENTATIVO) TEXTO B",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 15,
+   "de": 21,
+   "pct": 71,
+   "anios": [
+    "2021 Junio (día 7)"
+   ],
+   "concepto": "would"
+  },
+  {
+   "tema": "Rewriting and transformation",
+   "texto": "Ireland took the Olympic Games to its heart",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 15,
+   "de": 21,
+   "pct": 71,
+   "anios": [
+    "2021 Junio (día 8)"
+   ],
+   "concepto": "too"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "Justify your answer",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 14,
+   "de": 21,
+   "pct": 67,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)"
+   ],
+   "concepto": "justify"
+  },
+  {
+   "tema": "Modal verbs",
+   "texto": "I’d forgotten how hypnotic clouds could be",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 12,
+   "de": 21,
+   "pct": 57,
+   "anios": [
+    "2024 Junio (día 3)"
+   ],
+   "concepto": "could"
+  },
+  {
+   "tema": "Modal verbs",
+   "texto": "And in the mid18th century, celebrated theatre manager David Garrick renovated his theatre to move the spectators off stage (up to that point audience members could actually sit on stage alongside the performers) and prevent them from entering the theatre via the actors’ dressing rooms",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 12,
+   "de": 21,
+   "pct": 57,
+   "anios": [
+    "2023 Junio (día 6)"
+   ],
+   "concepto": "could"
+  },
+  {
+   "tema": "Modal verbs",
+   "texto": "Discuss how people’s eating habits could be improved in our society. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 12,
+   "de": 21,
+   "pct": 57,
+   "anios": [
+    "2023 Junio (día 6)"
+   ],
+   "concepto": "could"
+  },
+  {
+   "tema": "Modal verbs",
+   "texto": "In this camp, these young people could participate in sports and physical activities, focusing on what they could do, and not on what they couldn’t do",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 12,
+   "de": 21,
+   "pct": 57,
+   "anios": [
+    "2021 Junio (día 8)"
+   ],
+   "concepto": "could"
+  },
+  {
+   "tema": "Modal verbs",
+   "texto": "TEXTO A Can our Bodies Withstand Global Heating? “Every human being is at risk from extreme heat – it’s a fact of life, your body needs to function in a certain environment,” says Mike McGeehin, environmental health epidemiologist. “And when that environment becomes extreme then you are at risk.” The impact of extreme heat on the human body is not unlike what happens when a car overheats",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 10,
+   "de": 21,
+   "pct": 48,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "need"
+  },
+  {
+   "tema": "Gerunds, infinitives and linking words",
+   "texto": "Although today his name is somewhat synonymous with journalism of the highest standards, through association with the Pulitzer Prize, Joseph Pulitzer had a very different reputation while alive",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 10,
+   "de": 21,
+   "pct": 48,
+   "anios": [
+    "2022 Junio (día 7)"
+   ],
+   "concepto": "although"
+  },
+  {
+   "tema": "Modal verbs",
+   "texto": "According to The Telegraph, linguists are divided on whether the full stop has become redundant given that text messages are concluded by pressing “send” so there is arguably no need for the full stop",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 10,
+   "de": 21,
+   "pct": 48,
+   "anios": [
+    "2021 Junio (día 7)"
+   ],
+   "concepto": "need"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "Explain the pros and cons of adventure holidays. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 9,
+   "de": 21,
+   "pct": 43,
+   "anios": [
+    "2024 Julio"
+   ],
+   "concepto": "explain"
+  },
+  {
+   "tema": "Gerunds, infinitives and linking words",
+   "texto": "are diagnosed ------- However / Still / Nevertheless / Yet",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 9,
+   "de": 21,
+   "pct": 43,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "however"
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "TEXTO A Today’s \"Fake News\" Used to Be Called Yellow Journalism It is perhaps not so surprising to hear that the problem of \"fake news\" — media outlets adopting sensationalism to the point of fantasy — is nothing new",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 8,
+   "de": 21,
+   "pct": 38,
+   "anios": [
+    "2022 Junio (día 7)"
+   ],
+   "concepto": "used to"
+  },
+  {
+   "tema": "Rewriting and transformation",
+   "texto": "Most regional cultures — those rich and unified enough to expand geographically — had their own forms of chess",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 21,
    "pct": 33,
    "anios": [
-    "2025 Junio (9:30)",
-    "2026 Junio (12:00)"
-   ]
+    "2023 Julio"
+   ],
+   "concepto": "enough"
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "In the future, I’d rather _______ (use) my creativity _______ Artificial Intelligence applications",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2024 Junio (día 3)"
+   ],
+   "concepto": "future"
+  },
+  {
+   "tema": "Verb tenses",
+   "texto": "Today women continue to pave the way for future generations",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 21,
+   "pct": 29,
+   "anios": [
+    "2024 Junio (día 4)"
+   ],
+   "concepto": "future"
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "What was Ricardo Calvo’s theory about where chess originated? (Puntuación máxima:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 5,
+   "de": 21,
+   "pct": 24,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "where"
+  },
+  {
+   "tema": "Writing: email, letter and narrative",
+   "texto": "Describe the worst or the best dream you have ever had. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "anios": [
+    "2023 Junio (día 5)"
+   ],
+   "concepto": "describe"
+  },
+  {
+   "tema": "Writing: email, letter and narrative",
+   "texto": "But she heard nothing for days. “Then I got an email saying I wasn’t a good fit, so they went with somebody else,” she says",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "anios": [
+    "2022 Junio (día 6)"
+   ],
+   "concepto": "email"
+  },
+  {
+   "tema": "Conditionals and wishes",
+   "texto": "d) wish (paragraph",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 21,
+   "pct": 19,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)"
+   ],
+   "concepto": "wish"
+  },
+  {
+   "tema": "Pronunciation and phonetics",
+   "texto": "Maybe they had an impulse to imitate something beautiful, like bird sounds",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 21,
+   "pct": 10,
+   "anios": [
+    "2023 Junio (día 5)"
+   ],
+   "concepto": "sound"
   }
  ],
  "oficiales": [
@@ -624,21 +5124,17 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 30,
- "datos": {
-  "negativas_pct": 67,
-  "reparto_correctas": {},
-  "media_preguntas": 5,
-  "cobertura_conceptos_60": 80
- },
+ "n_preguntas": 512,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Writing: opinion essay, Reading comprehension, Vocabulary and word formation, Writing: email, letter and narrative, Relative clauses) suman el 93 % de todas las preguntas: empieza por ellos.",
-  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 80 % de las preguntas.",
-  "Hemos encontrado 3 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Rewriting and transformation está subiendo en los últimos años (0.2 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Relative clauses, Reading comprehension, Verb tenses, Writing: opinion essay, Modal verbs) suman el 70 % de todas las preguntas: empieza por ellos.",
+  "6 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 49 % de las preguntas.",
+  "Hemos encontrado 16 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Writing: opinion essay está subiendo en los últimos años (2.1 preguntas de media por examen).",
+  "Rewriting and transformation está subiendo en los últimos años (1.9 preguntas de media por examen)."
  ],
  "trampas_es": [
-  "El 67 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+  "Reparto real de respuestas correctas: A → 100 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -647,28 +5143,52 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-10",
-   "tarea": "Writing: opinion essay: conceptos que más salen (words, advantages, opinion) y sus preguntas repetidas."
+   "dias": "Días 1-6",
+   "tarea": "Relative clauses: conceptos que más salen (who, which, where) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 11-16",
-   "tarea": "Reading comprehension: conceptos que más salen (true or false, justify) y sus preguntas repetidas."
+   "dias": "Días 7-10",
+   "tarea": "Reading comprehension: conceptos que más salen (true or false, justify, explain) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 17-20",
-   "tarea": "Vocabulary and word formation: conceptos que más salen (meaning) y sus preguntas repetidas."
+   "dias": "Días 11-12",
+   "tarea": "Verb tenses: conceptos que más salen (would, used to, future) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 21-22",
-   "tarea": "Writing: email, letter and narrative: conceptos que más salen (email, describe, informal) y sus preguntas repetidas."
+   "dias": "Días 13-14",
+   "tarea": "Writing: opinion essay: conceptos que más salen (words, opinion, advantages) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 15-16",
+   "tarea": "Modal verbs: conceptos que más salen (could, need, might) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Rewriting and transformation: conceptos que más salen (too, enough, so that) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Reported speech: conceptos que más salen (asked, told, said that) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Gerunds, infinitives and linking words: conceptos que más salen (although, however, despite) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Writing: email, letter and narrative: conceptos que más salen (email, describe, story) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Vocabulary and word formation: conceptos que más salen (meaning, definition, vocabulary) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Relative clauses: conceptos que más salen (who) y sus preguntas repetidas."
+   "tarea": "Pronunciation and phonetics: conceptos que más salen (sound, stress) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Gerunds, infinitives and linking words: conceptos que más salen (in spite of, although) y sus preguntas repetidas."
+   "tarea": "Conditionals and wishes: conceptos que más salen (wish, unless) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -680,6 +5200,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 5,
+ "previsibilidad": 4,
  "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
 }

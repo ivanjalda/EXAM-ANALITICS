@@ -1,0 +1,1509 @@
+{
+ "id": "ap-exams-calculus-bc",
+ "examen": "ap-exams",
+ "institucion": "College Board",
+ "pais": "US",
+ "prueba_es": "AP Cálculo BC – preguntas de respuesta libre",
+ "prueba_en": "AP Calculus BC – Free-Response Questions",
+ "asignatura_es": "AP Cálculo BC – preguntas de respuesta libre",
+ "asignatura_en": "AP Calculus BC – Free-Response Questions",
+ "fase": "unica",
+ "fuente": "https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam/past-exam-questions",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo",
+  "2025 Mayo",
+  "2026 Mayo"
+ ],
+ "estructura_es": "Examen de desarrollo: 4 convocatorias oficiales analizadas; de media se tocan 19 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Series infinitas",
+   "tema_en": "Series infinitas",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 38.2,
+   "preguntas": 29,
+   "media_por_examen": 7.2,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "series",
+    "converge",
+    "maclaurin",
+    "taylor polynomial"
+   ]
+  },
+  {
+   "tema_es": "Ecuaciones diferenciales",
+   "tema_en": "Ecuaciones diferenciales",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 13.2,
+   "preguntas": 10,
+   "media_por_examen": 2.5,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "differential equation",
+    "separation of variables",
+    "slope field"
+   ]
+  },
+  {
+   "tema_es": "Integración y acumulación",
+   "tema_en": "Integración y acumulación",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 10.5,
+   "preguntas": 8,
+   "media_por_examen": 2.0,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "integral",
+    "riemann sum",
+    "improper integral"
+   ]
+  },
+  {
+   "tema_es": "Paramétricas, polares y vectoriales",
+   "tema_en": "Paramétricas, polares y vectoriales",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 9.2,
+   "preguntas": 7,
+   "media_por_examen": 1.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "polar",
+    "x(t)",
+    "y(t)",
+    "speed"
+   ]
+  },
+  {
+   "tema_es": "Derivadas y reglas",
+   "tema_en": "Derivadas y reglas",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 9.2,
+   "preguntas": 7,
+   "media_por_examen": 1.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "derivative"
+   ]
+  },
+  {
+   "tema_es": "Aplicaciones de la integral",
+   "tema_en": "Aplicaciones de la integral",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 9.2,
+   "preguntas": 7,
+   "media_por_examen": 1.8,
+   "ultima": "2026 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "area"
+   ]
+  },
+  {
+   "tema_es": "Aplicaciones de la derivada",
+   "tema_en": "Aplicaciones de la derivada",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 7.9,
+   "preguntas": 6,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "relative maximum",
+    "concave",
+    "acceleration"
+   ]
+  },
+  {
+   "tema_es": "Límites y continuidad",
+   "tema_en": "Límites y continuidad",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 2.6,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "limit"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 1,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 2,
+   "tema": "Paramétricas, polares y vectoriales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 3,
+   "tema": "Aplicaciones de la derivada"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 4,
+   "tema": "Paramétricas, polares y vectoriales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 5,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 6,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 7,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 8,
+   "tema": "Aplicaciones de la derivada"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 9,
+   "tema": "Aplicaciones de la derivada"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 10,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 11,
+   "tema": "Derivadas y reglas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 12,
+   "tema": "Derivadas y reglas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 13,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 14,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 15,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Mayo",
+   "n": 16,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 1,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 2,
+   "tema": "Paramétricas, polares y vectoriales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 3,
+   "tema": "Paramétricas, polares y vectoriales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 4,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 5,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 6,
+   "tema": "Aplicaciones de la derivada"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 7,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 8,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 9,
+   "tema": "Derivadas y reglas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 10,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 11,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 12,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 13,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 14,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 15,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Mayo",
+   "n": 16,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 1,
+   "tema": "Derivadas y reglas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 2,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 3,
+   "tema": "Límites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 4,
+   "tema": "Límites y continuidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 5,
+   "tema": "Paramétricas, polares y vectoriales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 6,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 7,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 8,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 9,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 10,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 11,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 12,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 13,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 14,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 15,
+   "tema": "Derivadas y reglas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 16,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 17,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 18,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Mayo",
+   "n": 19,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 1,
+   "tema": "Derivadas y reglas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 2,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 3,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 4,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 5,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 6,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 7,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 8,
+   "tema": "Paramétricas, polares y vectoriales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 9,
+   "tema": "Aplicaciones de la integral"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 10,
+   "tema": "Aplicaciones de la derivada"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 11,
+   "tema": "Paramétricas, polares y vectoriales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 12,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 13,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 14,
+   "tema": "Ecuaciones diferenciales"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 15,
+   "tema": "Derivadas y reglas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 16,
+   "tema": "Aplicaciones de la derivada"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 17,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 18,
+   "tema": "Integración y acumulación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 19,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 20,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 21,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 22,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 23,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 24,
+   "tema": "Series infinitas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Mayo",
+   "n": 25,
+   "tema": "Series infinitas"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "differential equation",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "derivative",
+   "tema": "Derivadas y reglas",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "series",
+   "tema": "Series infinitas",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 18,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "converge",
+   "tema": "Series infinitas",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 12,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "area",
+   "tema": "Aplicaciones de la integral",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 7,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "taylor polynomial",
+   "tema": "Series infinitas",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 6,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "integral",
+   "tema": "Integración y acumulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 5,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "riemann sum",
+   "tema": "Integración y acumulación",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "slope field",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "separation of variables",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "relative maximum",
+   "tema": "Aplicaciones de la derivada",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "maclaurin",
+   "tema": "Series infinitas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 11,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "radius of convergence",
+   "tema": "Series infinitas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "polar",
+   "tema": "Paramétricas, polares y vectoriales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "x(t)",
+   "tema": "Paramétricas, polares y vectoriales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "y(t)",
+   "tema": "Paramétricas, polares y vectoriales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "speed",
+   "tema": "Paramétricas, polares y vectoriales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "concepto": "concave",
+   "tema": "Aplicaciones de la derivada",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "lagrange error",
+   "tema": "Series infinitas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "concepto": "ratio test",
+   "tema": "Series infinitas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "Justify your answer. (c) Use separation of variables to find y = H(t), the particular solution to the differential equation with initial condition H (0) =",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "The Maclaurin series for a function g is given by -x n 2 3+ 2 4/ 2 ` -5x jn = 2",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "(a) A portion of the slope field for the differential equation is provided",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la derivada",
+   "texto": "Determine whether the critical point corresponds to a relative minimum, a relative maximum, or neither a relative minimum nor a relative maximum of the depth of seawater at the location",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Given that f lll_ x i # 60 for all x in the interval 1 # x # 1.1, use the Lagrange error bound to show that this approximation differs from f _1.1 i by at most 0.01",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "It is known that the radius of convergence of the Taylor series for f about x = 4 is the same as the radius of convergence of the Taylor series for f l about x = 4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas y reglas",
+   "texto": "You are permitted to use your calculator to solve an equation, find the derivative of a function at a point, or calculate the value of a definite integral",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Paramétricas, polares y vectoriales",
+   "texto": "A particle moving along a curve in the xy -plane has position (x(t), y(t)) at time t seconds, where x(t) and y(t) are measured in centimeters",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas y reglas",
+   "texto": "Find the first three nonzero terms and the general term of the Taylor series for f l , the derivative of f, about x = 4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "However, you must clearly indicate the setup of your question, namely the equation, function, or integral you are using",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Paramétricas, polares y vectoriales",
+   "texto": "At time t = 2 seconds, the particle is at the point (3, 6). (a) Find the speed of the particle at time t = 2 seconds",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la derivada",
+   "texto": "Part C For -4 # x # 4 , on what open intervals, if any, is the graph of f both increasing and concave down?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Part C The second-degree Taylor polynomial for f about x = 0 is used to approximate f a 2 k as",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Part A For x > 0 , the Maclaurin series for g is an alternating geometric series",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Write the second-degree Taylor polynomial for f about x =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "Justify your answer. (c) Use separation of variables to find y = H(t), the particular solution to the differential equation with initial condition H (0) =",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "The Maclaurin series for a function g is given by -x n 2 3+ 2 4/ 2 ` -5x jn = 2",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "(a) A portion of the slope field for the differential equation is provided",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la derivada",
+   "texto": "Determine whether the critical point corresponds to a relative minimum, a relative maximum, or neither a relative minimum nor a relative maximum of the depth of seawater at the location",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Given that f lll_ x i # 60 for all x in the interval 1 # x # 1.1, use the Lagrange error bound to show that this approximation differs from f _1.1 i by at most 0.01",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "It is known that the radius of convergence of the Taylor series for f about x = 4 is the same as the radius of convergence of the Taylor series for f l about x = 4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas y reglas",
+   "texto": "You are permitted to use your calculator to solve an equation, find the derivative of a function at a point, or calculate the value of a definite integral",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Paramétricas, polares y vectoriales",
+   "texto": "A particle moving along a curve in the xy -plane has position (x(t), y(t)) at time t seconds, where x(t) and y(t) are measured in centimeters",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas y reglas",
+   "texto": "Find the first three nonzero terms and the general term of the Taylor series for f l , the derivative of f, about x = 4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "However, you must clearly indicate the setup of your question, namely the equation, function, or integral you are using",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Paramétricas, polares y vectoriales",
+   "texto": "At time t = 2 seconds, the particle is at the point (3, 6). (a) Find the speed of the particle at time t = 2 seconds",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo"
+   ]
+  },
+  {
+   "tema": "Aplicaciones de la derivada",
+   "texto": "Part C For -4 # x # 4 , on what open intervals, if any, is the graph of f both increasing and concave down?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Part C The second-degree Taylor polynomial for f about x = 0 is used to approximate f a 2 k as",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Part A For x > 0 , the Maclaurin series for g is an alternating geometric series",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "Write the second-degree Taylor polynomial for f about x =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
+   ]
+  },
+  {
+   "tema": "Derivadas y reglas",
+   "texto": "The graph of f l , the derivative of f, is shown",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "derivative"
+  },
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "The depth of seawater at a location can be modeled by the function H that satisfies the differential equation , where H (t) is measured in feet and t is measured in hours after noon (t = 0)",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "differential equation"
+  },
+  {
+   "tema": "Ecuaciones diferenciales",
+   "texto": "It can be shown that M(t) < 40 for all values of t . (a) A slope field for the differential equation = (40 − M) is shown",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "differential equation"
+  },
+  {
+   "tema": "Aplicaciones de la integral",
+   "texto": "Male birds of a certain species arrive at a nesting area over a thirty-day period",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "area"
+  },
+  {
+   "tema": "Aplicaciones de la integral",
+   "texto": "The rate at which the male birds arrive at the nesting area at time t days is modeled by a differentiable function M, where M ^ t h is measured in number of birds per day",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "area"
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Use a midpoint Riemann sum with the three subintervals 60, 10@ , 610, 20@ , and 620, 30@ to y0 M ^ t hdt",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2026 Mayo"
+   ],
+   "concepto": "riemann sum"
+  },
+  {
+   "tema": "Aplicaciones de la integral",
+   "texto": "Find the area of the region that lies inside curve C but outside the graph of the polar equation r = 2",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2025 Mayo"
+   ],
+   "concepto": "area"
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Show the work that leads to your answer and include units of measure. (b) Use a left Riemann sum with the three subintervals indicated by the data in the table to approximate the value of ∫0 C(t) dt",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "riemann sum"
+  },
+  {
+   "tema": "Integración y acumulación",
+   "texto": "Use a right Riemann sum with the three subintervals [60, 90], [90, 120], and [120, 135] to approximate the value of 135 ∫60 f (t) dt . (b) Must there exist a value of c , for 60 < c < 120, such that f ¢(c) = 0 ?",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "riemann sum"
+  },
+  {
+   "tema": "Aplicaciones de la derivada",
+   "texto": "The graph of f ¢ , the derivative of f , consists of two line segments and a semicircle, as shown in the figure. (a) Does f have a relative minimum, a relative maximum, or neither at x = 6 ?",
+   "opciones": {},
+   "correcta": "F",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "relative maximum"
+  },
+  {
+   "tema": "Series infinitas",
+   "texto": "(a) Determine whether the Maclaurin series for f converges or diverges at x =",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo"
+   ],
+   "concepto": "maclaurin"
+  },
+  {
+   "tema": "Paramétricas, polares y vectoriales",
+   "texto": "For 0 £ t £ p , a particle is moving along the curve shown so that its position at time t is (x(t), y(t)), where x(t) is not explicitly given and y(t) = 2 sin t",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo"
+   ],
+   "concepto": "x(t)"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-calculus-bc.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-calculus-bc.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-calculus-bc.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-calculus-bc.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-calculus-bc.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-calculus-bc.pdf"
+  },
+  {
+   "anio": 2026,
+   "conv": "Mayo",
+   "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-calculus-bc.pdf",
+   "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-calculus-bc.pdf"
+  }
+ ],
+ "n_preguntas": 76,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Series infinitas, Ecuaciones diferenciales, Integración y acumulación, Paramétricas, polares y vectoriales, Derivadas y reglas) suman el 80 % de todas las preguntas: empieza por ellos.",
+  "11 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 82 % de las preguntas.",
+  "Hemos encontrado 15 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Series infinitas está subiendo en los últimos años (7.2 preguntas de media por examen).",
+  "Integración y acumulación está subiendo en los últimos años (2.0 preguntas de media por examen).",
+  "Aplicaciones de la integral está subiendo en los últimos años (1.8 preguntas de media por examen).",
+  "Límites y continuidad está subiendo en los últimos años (0.5 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 13 %, B → 4 %, C → 22 %, D → 4 %, F → 26 %, G → 13 %, H → 17 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-9",
+   "tarea": "Series infinitas: conceptos que más salen (series, converge, maclaurin) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-12",
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Integración y acumulación: conceptos que más salen (integral, riemann sum, improper integral) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Paramétricas, polares y vectoriales: conceptos que más salen (polar, x(t), y(t)) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Derivadas y reglas: conceptos que más salen (derivative) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Aplicaciones de la integral: conceptos que más salen (area) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 22-23",
+   "tarea": "Aplicaciones de la derivada: conceptos que más salen (relative maximum, concave, acceleration) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Límites y continuidad: conceptos que más salen (limit) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+}

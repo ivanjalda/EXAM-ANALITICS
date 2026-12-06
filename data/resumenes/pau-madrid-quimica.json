@@ -22,49 +22,198 @@
   "2023 Julio",
   "2023 Junio",
   "2024 Julio",
-  "2024 Junio"
+  "2024 Junio",
+  "2025 Julio",
+  "2025 Junio",
+  "2025 Junio (coincidentes)",
+  "2026 Junio"
  ],
- "estructura_es": "Unas 5 preguntas por examen (media de 10 convocatorias oficiales analizadas).",
+ "estructura_es": "Examen de desarrollo: 14 convocatorias oficiales analizadas; de media se tocan 35 puntos del temario en cada examen.",
  "temas": [
-  {
-   "tema_es": "Otros",
-   "tema_en": "Otros",
-   "convocatorias_con_tema": 10,
-   "porcentaje": 100,
-   "peso": 74.0,
-   "preguntas": 37,
-   "media_por_examen": 3.7,
-   "ultima": "2024 Junio",
-   "tendencia": "estable",
-   "ejemplos_es": []
-  },
   {
    "tema_es": "Formulacion y estequiometria",
    "tema_en": "Formulacion y estequiometria",
-   "convocatorias_con_tema": 10,
+   "convocatorias_con_tema": 14,
    "porcentaje": 100,
-   "peso": 20.0,
-   "preguntas": 10,
-   "media_por_examen": 1.0,
-   "ultima": "2024 Junio",
+   "peso": 19.6,
+   "preguntas": 96,
+   "media_por_examen": 6.9,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "mol",
+    "nomenclatura",
+    "formulacion",
+    "estequiometria"
+   ]
+  },
+  {
+   "tema_es": "Enlace quimico",
+   "tema_en": "Enlace quimico",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 93,
+   "peso": 15.5,
+   "preguntas": 76,
+   "media_por_examen": 5.4,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "enlace",
+    "fuerzas intermoleculares",
+    "covalente",
+    "hibridacion"
+   ]
+  },
+  {
+   "tema_es": "Acidos y bases",
+   "tema_en": "Acidos y bases",
+   "convocatorias_con_tema": 14,
+   "porcentaje": 100,
+   "peso": 14.7,
+   "preguntas": 72,
+   "media_por_examen": 5.1,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "acido",
+    "base",
+    "poh",
+    "neutralizacion"
+   ]
+  },
+  {
+   "tema_es": "Reacciones redox",
+   "tema_en": "Reacciones redox",
+   "convocatorias_con_tema": 13,
+   "porcentaje": 93,
+   "peso": 14.1,
+   "preguntas": 69,
+   "media_por_examen": 4.9,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "reduccion",
+    "oxidacion",
+    "ajuste",
+    "catodo"
+   ]
+  },
+  {
+   "tema_es": "Equilibrio quimico",
+   "tema_en": "Equilibrio quimico",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 79,
+   "peso": 8.2,
+   "preguntas": 40,
+   "media_por_examen": 2.9,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "equilibrio",
+    "le chatelier",
+    "grado de disociacion"
+   ]
+  },
+  {
+   "tema_es": "Quimica organica",
+   "tema_en": "Quimica organica",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 79,
+   "peso": 6.9,
+   "preguntas": 34,
+   "media_por_examen": 2.4,
+   "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "nomenclatura",
-    "formulacion"
+    "ester",
+    "eliminacion",
+    "alcohol",
+    "alqueno"
    ]
   },
   {
    "tema_es": "Sistema periodico y propiedades",
    "tema_en": "Sistema periodico y propiedades",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 30,
-   "peso": 6.0,
-   "preguntas": 3,
-   "media_por_examen": 0.3,
-   "ultima": "2023 Julio",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 86,
+   "peso": 5.9,
+   "preguntas": 29,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "energia de ionizacion",
+    "radio atomico",
+    "afinidad electronica",
+    "electronegatividad"
+   ]
+  },
+  {
+   "tema_es": "Estructura atomica",
+   "tema_en": "Estructura atomica",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 79,
+   "peso": 5.9,
+   "preguntas": 29,
+   "media_por_examen": 2.1,
+   "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "energia de ionizacion"
+    "atomo",
+    "configuracion electronica",
+    "orbital",
+    "numeros cuanticos"
+   ]
+  },
+  {
+   "tema_es": "Cinetica quimica",
+   "tema_en": "Cinetica quimica",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 79,
+   "peso": 4.9,
+   "preguntas": 24,
+   "media_por_examen": 1.7,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "arrhenius",
+    "velocidad de reaccion",
+    "catalizador",
+    "energia de activacion"
+   ]
+  },
+  {
+   "tema_es": "Solubilidad y precipitacion",
+   "tema_en": "Solubilidad y precipitacion",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 79,
+   "peso": 3.1,
+   "preguntas": 15,
+   "media_por_examen": 1.1,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "solubilidad",
+    "producto de solubilidad",
+    "precipitado",
+    "efecto ion comun"
+   ]
+  },
+  {
+   "tema_es": "Termoquimica y espontaneidad",
+   "tema_en": "Termoquimica y espontaneidad",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 29,
+   "peso": 1.2,
+   "preguntas": 6,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "entalpia",
+    "exotermica",
+    "espontaneidad",
+    "gibbs"
    ]
   }
  ],
@@ -73,311 +222,2951 @@
    "anio": 2020,
    "conv": "2020 Julio (ordinaria)",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Estructura atomica"
   },
   {
    "anio": 2020,
    "conv": "2020 Julio (ordinaria)",
    "n": 2,
-   "tema": "Formulacion y estequiometria"
+   "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2020,
    "conv": "2020 Julio (ordinaria)",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2020,
    "conv": "2020 Julio (ordinaria)",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2020,
    "conv": "2020 Julio (ordinaria)",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2020,
-   "conv": "2020 Septiembre (extraordinaria)",
-   "n": 1,
-   "tema": "Otros"
+   "conv": "2020 Julio (ordinaria)",
+   "n": 6,
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2020,
-   "conv": "2020 Septiembre (extraordinaria)",
-   "n": 2,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 7,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 8,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 9,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 10,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 11,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 12,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 13,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 14,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 15,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 16,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 17,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 18,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 19,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 20,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 21,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 22,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 23,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 24,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 25,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 26,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 27,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 28,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 29,
    "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2020,
    "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2020,
    "conv": "2020 Septiembre (extraordinaria)",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Equilibrio quimico"
   },
   {
    "anio": 2020,
    "conv": "2020 Septiembre (extraordinaria)",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Solubilidad y precipitacion"
   },
   {
-   "anio": 2021,
-   "conv": "2021 Julio",
-   "n": 1,
-   "tema": "Otros"
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Solubilidad y precipitacion"
   },
   {
-   "anio": 2021,
-   "conv": "2021 Julio",
-   "n": 2,
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 7,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 8,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 9,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 10,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 11,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 12,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 13,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 14,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 15,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 16,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 17,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 18,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 19,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 20,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 21,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 22,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 23,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 24,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 25,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 26,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 27,
    "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2021,
    "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Estructura atomica"
   },
   {
    "anio": 2021,
    "conv": "2021 Julio",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Cinetica quimica"
   },
   {
    "anio": 2021,
    "conv": "2021 Julio",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Reacciones redox"
   },
   {
    "anio": 2021,
-   "conv": "2021 Junio",
-   "n": 1,
-   "tema": "Otros"
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Reacciones redox"
   },
   {
    "anio": 2021,
-   "conv": "2021 Junio",
-   "n": 2,
+   "conv": "2021 Julio",
+   "n": 7,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 8,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 9,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 10,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 11,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 12,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 13,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 14,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 15,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 16,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 17,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 18,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 19,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 20,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 21,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 22,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 23,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 24,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 25,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 26,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 27,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 28,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 29,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 30,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 31,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 32,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 33,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 34,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 35,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 36,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 37,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 38,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 39,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 40,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 41,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 42,
    "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Equilibrio quimico"
   },
   {
    "anio": 2021,
    "conv": "2021 Junio",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 6,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 7,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 8,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 9,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 10,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 11,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 12,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 13,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 14,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 15,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 16,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 17,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 18,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 19,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 20,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 21,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 22,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 23,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 24,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 25,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 26,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 27,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 28,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 29,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 30,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 31,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 32,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 33,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 34,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 35,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 36,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 37,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 38,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 39,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 40,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 41,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 42,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 43,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 44,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 45,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 46,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 47,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 48,
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 2,
-   "tema": "Formulacion y estequiometria"
+   "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Quimica organica"
   },
   {
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Cinetica quimica"
   },
   {
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 5,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 8,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 9,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 10,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 11,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 12,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 13,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 14,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 15,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 16,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 17,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 18,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 19,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 20,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 21,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 22,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 23,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 24,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 25,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 26,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 27,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 28,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 29,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 30,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 31,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 32,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 33,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 34,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 35,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 36,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 37,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 38,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 39,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 40,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 41,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 42,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 43,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 44,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 45,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 46,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 47,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 48,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 49,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 50,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 6,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 7,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 8,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 9,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 10,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 11,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 12,
    "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2022,
    "conv": "2022 Junio",
-   "n": 1,
-   "tema": "Otros"
+   "n": 13,
+   "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2022,
    "conv": "2022 Junio",
-   "n": 2,
+   "n": 14,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 15,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 16,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 17,
    "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2022,
    "conv": "2022 Junio",
+   "n": 18,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 19,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 20,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 21,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 22,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 23,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 24,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 25,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 26,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 27,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 28,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 29,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 30,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 31,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 32,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 33,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 34,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 35,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 36,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 37,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 38,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 39,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 40,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 41,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 42,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
-   "anio": 2022,
-   "conv": "2022 Junio",
+   "anio": 2023,
+   "conv": "2023 Julio",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Reacciones redox"
   },
   {
-   "anio": 2022,
-   "conv": "2022 Junio",
+   "anio": 2023,
+   "conv": "2023 Julio",
    "n": 5,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 7,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 8,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 9,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 10,
    "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2023,
    "conv": "2023 Julio",
-   "n": 1,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2023,
-   "conv": "2023 Julio",
-   "n": 2,
-   "tema": "Formulacion y estequiometria"
-  },
-  {
-   "anio": 2023,
-   "conv": "2023 Julio",
-   "n": 3,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2023,
-   "conv": "2023 Julio",
-   "n": 4,
-   "tema": "Otros"
-  },
-  {
-   "anio": 2023,
-   "conv": "2023 Julio",
-   "n": 5,
+   "n": 11,
    "tema": "Sistema periodico y propiedades"
   },
   {
    "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 12,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 13,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 14,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 15,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 16,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 17,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 18,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 19,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 20,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 21,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 22,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 23,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 24,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 25,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 26,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 27,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 28,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 29,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 30,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 31,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 32,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
    "conv": "2023 Junio",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2023,
    "conv": "2023 Junio",
    "n": 2,
-   "tema": "Formulacion y estequiometria"
+   "tema": "Solubilidad y precipitacion"
   },
   {
    "anio": 2023,
    "conv": "2023 Junio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Reacciones redox"
   },
   {
    "anio": 2023,
    "conv": "2023 Junio",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Enlace quimico"
   },
   {
    "anio": 2023,
    "conv": "2023 Junio",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 6,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 7,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 8,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 9,
+   "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2024,
    "conv": "2024 Julio",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Quimica organica"
   },
   {
    "anio": 2024,
    "conv": "2024 Julio",
    "n": 2,
-   "tema": "Formulacion y estequiometria"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2024,
    "conv": "2024 Julio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2024,
    "conv": "2024 Julio",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2024,
    "conv": "2024 Julio",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 15,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 16,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 17,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 18,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 19,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 20,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 21,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 22,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 23,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 24,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 25,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 26,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 27,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 28,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 29,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 30,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 31,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 32,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 33,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 34,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 35,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 36,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 37,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 38,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 39,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 40,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 41,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 42,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 43,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 44,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 45,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 46,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 47,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 48,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 49,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 50,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 51,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 52,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 53,
+   "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2024,
    "conv": "2024 Junio",
    "n": 1,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2024,
    "conv": "2024 Junio",
    "n": 2,
-   "tema": "Formulacion y estequiometria"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2024,
    "conv": "2024 Junio",
    "n": 3,
-   "tema": "Otros"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2024,
    "conv": "2024 Junio",
    "n": 4,
-   "tema": "Otros"
+   "tema": "Reacciones redox"
   },
   {
    "anio": 2024,
    "conv": "2024 Junio",
    "n": 5,
-   "tema": "Otros"
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 6,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 7,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 8,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 9,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 10,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 11,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 6,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 7,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 8,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 9,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 10,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 11,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 12,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 13,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 14,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 15,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 16,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 17,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 18,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 19,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 20,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 21,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 22,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 23,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 24,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 25,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 26,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 27,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 28,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 29,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 30,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 31,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 32,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 33,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 34,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 35,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 36,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 37,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 38,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 39,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 40,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 41,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 5,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 6,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 7,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 8,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 9,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 10,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 11,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 12,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 13,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 14,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 15,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 16,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 17,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 18,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 19,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 20,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 21,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 22,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 23,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 24,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 25,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 26,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 27,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 28,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 29,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 30,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 31,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 32,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 1,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 2,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 5,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 6,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 7,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 8,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 9,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 10,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 11,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 12,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 13,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 14,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 15,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 16,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 17,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 18,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 19,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 20,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 21,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 22,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 23,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 24,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 25,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 26,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 27,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 28,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 29,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 30,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 31,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 32,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 4,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 5,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 6,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 7,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 8,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 9,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 10,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 11,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 12,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 13,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 14,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 15,
+   "tema": "Cinetica quimica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 16,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 17,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 18,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 19,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 20,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 21,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 22,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 23,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 24,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 25,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 26,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 27,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 28,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 29,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 30,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 31,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 32,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 33,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 34,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 35,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 36,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 37,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 38,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 39,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 40,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 41,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 42,
+   "tema": "Acidos y bases"
   }
  ],
  "subtemas": [
   {
    "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
-   "salio": 10,
-   "de": 10,
+   "salio": 14,
+   "de": 14,
    "pct": 100,
-   "preguntas": 10,
+   "preguntas": 18,
    "anios": [
     "2020 Julio (ordinaria)",
     "2020 Septiembre (extraordinaria)",
@@ -388,16 +3177,20 @@
     "2023 Julio",
     "2023 Junio",
     "2024 Julio",
-    "2024 Junio"
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
    ]
   },
   {
    "concepto": "formulacion",
    "tema": "Formulacion y estequiometria",
-   "salio": 10,
-   "de": 10,
+   "salio": 14,
+   "de": 14,
    "pct": 100,
-   "preguntas": 10,
+   "preguntas": 14,
    "anios": [
     "2020 Julio (ordinaria)",
     "2020 Septiembre (extraordinaria)",
@@ -408,116 +3201,1469 @@
     "2023 Julio",
     "2023 Junio",
     "2024 Julio",
-    "2024 Junio"
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "acido",
+   "tema": "Acidos y bases",
+   "salio": 13,
+   "de": 14,
+   "pct": 93,
+   "preguntas": 56,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "mol",
+   "tema": "Formulacion y estequiometria",
+   "salio": 12,
+   "de": 14,
+   "pct": 86,
+   "preguntas": 73,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "equilibrio",
+   "tema": "Equilibrio quimico",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 33,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "reduccion",
+   "tema": "Reacciones redox",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 28,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ajuste",
+   "tema": "Reacciones redox",
+   "salio": 11,
+   "de": 14,
+   "pct": 79,
+   "preguntas": 19,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "enlace",
+   "tema": "Enlace quimico",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 44,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "oxidacion",
+   "tema": "Reacciones redox",
+   "salio": 10,
+   "de": 14,
+   "pct": 71,
+   "preguntas": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
    ]
   },
   {
    "concepto": "energia de ionizacion",
    "tema": "Sistema periodico y propiedades",
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
-   "preguntas": 3,
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 18,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "catodo",
+   "tema": "Reacciones redox",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 17,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "anodo",
+   "tema": "Reacciones redox",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 15,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "solubilidad",
+   "tema": "Solubilidad y precipitacion",
+   "salio": 9,
+   "de": 14,
+   "pct": 64,
+   "preguntas": 12,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "fuerzas intermoleculares",
+   "tema": "Enlace quimico",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 18,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "hibridacion",
+   "tema": "Enlace quimico",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 15,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "atomo",
+   "tema": "Estructura atomica",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "preguntas": 12,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "base",
+   "tema": "Acidos y bases",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 16,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "covalente",
+   "tema": "Enlace quimico",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 16,
    "anios": [
     "2022 Julio",
     "2022 Junio",
-    "2023 Julio"
+    "2023 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "pila",
+   "tema": "Reacciones redox",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 10,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ionico",
+   "tema": "Enlace quimico",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 10,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "configuracion electronica",
+   "tema": "Estructura atomica",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 9,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "estequiometria",
+   "tema": "Formulacion y estequiometria",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 8,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ester",
+   "tema": "Quimica organica",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 7,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "eliminacion",
+   "tema": "Quimica organica",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 7,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "potencial",
+   "tema": "Reacciones redox",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 11,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ion-electron",
+   "tema": "Reacciones redox",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 9,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "concepto": "catalizador",
+   "tema": "Cinetica quimica",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 8,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "arrhenius",
+   "tema": "Cinetica quimica",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 8,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "le chatelier",
+   "tema": "Equilibrio quimico",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 8,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "polaridad",
+   "tema": "Enlace quimico",
+   "salio": 6,
+   "de": 14,
+   "pct": 43,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "velocidad de reaccion",
+   "tema": "Cinetica quimica",
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "preguntas": 8,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2022 Junio",
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "grado de disociacion",
+   "tema": "Equilibrio quimico",
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "preguntas": 8,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2023 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "radio atomico",
+   "tema": "Sistema periodico y propiedades",
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Julio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "orbital",
+   "tema": "Estructura atomica",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 7,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "rendimiento",
+   "tema": "Formulacion y estequiometria",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "alqueno",
+   "tema": "Quimica organica",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio",
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "redox",
+   "tema": "Reacciones redox",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "energia de activacion",
+   "tema": "Cinetica quimica",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "alcohol",
+   "tema": "Quimica organica",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2022 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "poh",
+   "tema": "Acidos y bases",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 5,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "aldehido",
+   "tema": "Quimica organica",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2022 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "metalico",
+   "tema": "Enlace quimico",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2022 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "producto de solubilidad",
+   "tema": "Solubilidad y precipitacion",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "precipitado",
+   "tema": "Solubilidad y precipitacion",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "lewis",
+   "tema": "Enlace quimico",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2021 Julio",
+    "2023 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "reaccion de adicion",
+   "tema": "Quimica organica",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2022 Junio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "afinidad electronica",
+   "tema": "Sistema periodico y propiedades",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 5,
+   "anios": [
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "cinetica",
+   "tema": "Cinetica quimica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 5,
+   "anios": [
+    "2024 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "neutralizacion",
+   "tema": "Acidos y bases",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 4,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "electrolisis",
+   "tema": "Reacciones redox",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2023 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "numeros cuanticos",
+   "tema": "Estructura atomica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "ecuacion de velocidad",
+   "tema": "Cinetica quimica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2024 Julio"
+   ]
+  },
+  {
+   "concepto": "organica",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "cetona",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "geometria molecular",
+   "tema": "Enlace quimico",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2022 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "molaridad",
+   "tema": "Formulacion y estequiometria",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "entalpia",
+   "tema": "Termoquimica y espontaneidad",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "amina",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
    ]
   }
  ],
  "repetidas": [
   {
-   "tema": "Otros",
-   "texto": "- Desarrollo de la resolución de forma coherente y uso correcto de unidades.",
+   "tema": "Formulacion y estequiometria",
+   "texto": "Uso correcto de formulación, nomenclatura y lenguaje químico",
+   "opciones": {},
+   "correcta": null,
+   "salio": 14,
+   "de": 14,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Reacciones redox",
+   "texto": "(1 punto) Formule y ajuste por el método del ion electrón las semirreacciones de oxidación y reducción",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Reacciones redox",
+   "texto": "Ajuste la reacción iónica y molecular global por el método del ion-electrón",
    "opciones": {},
    "correcta": "E",
-   "salio": 10,
-   "de": 10,
-   "pct": 100,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
    "anios": [
     "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio",
     "2022 Julio",
     "2022 Junio",
-    "2023 Julio",
     "2023 Junio",
-    "2024 Julio",
     "2024 Junio"
    ]
   },
   {
-   "tema": "Formulacion y estequiometria",
-   "texto": "- Uso correcto de formulación, nomenclatura y lenguaje químico.",
+   "tema": "Reacciones redox",
+   "texto": "Reacción de oxidación. (Nota: se admite que el alumno utilice la nomenclatura anterior a 1993) A.3.- Puntuación máxima por apartado:",
    "opciones": {},
-   "correcta": "A",
-   "salio": 10,
-   "de": 10,
-   "pct": 100,
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
    "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
     "2021 Junio",
     "2022 Julio",
     "2022 Junio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio"
+    "2023 Julio"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "- Claridad de comprensión y exposición de conceptos.",
+   "tema": "Sistema periodico y propiedades",
+   "texto": "La afinidad electrónica es la energía que se libera cuando un átomo neutro gaseoso en su estado fundamental incorpora un electrón",
    "opciones": {},
-   "correcta": "A",
-   "salio": 10,
-   "de": 10,
-   "pct": 100,
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
    "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Julio",
-    "2021 Junio",
     "2022 Julio",
     "2022 Junio",
     "2023 Julio",
-    "2023 Junio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Reacciones redox",
+   "texto": "(1 punto) Escriba las reacciones que tienen lugar en el cátodo y en el ánodo, y calcule el potencial de la pila",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Junio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "En las moléculas CH3OH y CH4, el C presenta hibridación sp3 y su geometría es tetraédrica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio",
     "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Cinetica quimica",
+   "texto": "Según la ecuación de Arrhenius, k = A·e–Ea/RT, un aumento de temperatura aumenta la k",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Escriba la configuración electrónica de cada uno de ellos",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "CH3Br: tetraédrica; hibridación en C: sp3; polar: los enlaces son polares porque los elementos que los forman tienen distinta electronegatividad y sus momentos dipolares no se cancelan por geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Escriba la ecuación química del equilibrio de solubilidad de Cu(OH)2, indicando el estado físico de cada especie",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Escriba el equilibrio de solubilidad que tiene lugar, detallando el estado de todas las especies",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "El elemento de menor energía de ionización es el aluminio, B (Z = 13)",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "PF3 es una molécula polar, porque sus enlaces son polares y por la geometría de la molécula no se cancelan, además de poseer un par de electrones no enlazante; tiene fuerzas dipolo-dipolo y fuerzas de dispersión (fuerzas de London)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Un aumento de la presión del sistema implica, por el Principio de Le Châtelier, que el equilibrio se desplaza hacia donde menor número de moles gaseosos hay, en este caso hacia los reactivos (izquierda)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "(1 punto) Justifique, mediante el tipo de enlace y las distintas fuerzas intermoleculares presentes, qué punto de ebullición corresponde a cada molécula: −33,3 °C, −85,1 °C, 1396 °C y −161,6 °C",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "La reacción es endotérmica y, según el Principio de Le Châtelier, al aumentar la temperatura el equilibrio se desplaza hacia donde la reacción absorbe calor, hacia los productos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "BH3: triangular plana; B hibridación sp2; apolar porque, aunque los enlaces son polares, los momentos dipolares de sus enlaces se cancelan por geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "A.5 El permanganato de potasio reacciona con el ácido clorhídrico produciendo cloruro de potasio, cloruro de manganeso(II), agua y cloro molecular",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Exprese el número de moles en equilibrio de los reactivos y del producto, en función de x (cambio de concentración en mol), y calcule sus valores",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Cinetica quimica",
+   "texto": "El catalizador modifica el mecanismo de reacción disminuyendo la energía de activación y, por tanto, aumenta la velocidad de la reacción",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "Explique si aumenta, disminuye o no varía la solubilidad del fluoruro de bario cuando se le añade una disolución de ácido fluorhídrico",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "YZ 4 : enlace covalente apolar por lo que las fuerzas intermoleculares que establece son de dispersión (fuerzas de London)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Indique la hibridación y el número de pares de electrones enlazantes y libres del átomo central de cada una de ellas",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Cinetica quimica",
+   "texto": "Justifique, mediante la ecuación de Arrhenius, cómo afecta un aumento de temperatura a la velocidad de reacción",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Escriba la reacción que transcurre y justifique si el pH de la disolución resultante es ácido, básico o neutro",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Como los tres elementos pertenecen al mismo periodo, el que tiene una mayor energía de ionización es el A. b.2",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Los tres elementos pertenecen al mismo periodo y el radio atómico disminuye al aumentar la carga nuclear",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "Así, las fuerzas intermoleculares que se establecen son dipolo-dipolo y fuerzas de dispersión",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "(1 punto) Calcule la solubilidad molar del hidróxido de calcio y su producto de solubilidad",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "Justifique si la molécula NH3 es polar utilizando la teoría de hibridación y su geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "NH3 es una base débil y su disolución es la que tiene un mayor pH (pH básico)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Ácido propanoico + metanol (medio ácido) → Puntuación máxima por apartado:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "Razone qué efecto tiene lugar y cómo afecta a la solubilidad del hidróxido",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
     "2024 Junio"
    ]
   },
   {
    "tema": "Sistema periodico y propiedades",
-   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio A.1.- 0,5 puntos por apartado. A.2.- 0,5 puntos por apartado. A.3.- 0,5 puntos por apartado. A.4.- 0,5 puntos por apartado. A.5.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.1.- 0,5 puntos por apartado. B.2.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.3.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 0,5 puntos. a) A (Z = 17): 1s22s22p63s23p5; cloro, Cl, grupo 17, tercer periodo. B (Z = 12): 1s22s22p63s2; magnesio, Mg, grupo 2, tercer periodo. b) El elemento de mayor energía de ionización es el cloro, A. La energía de ionización es la energía necesaria para arrancar ",
+   "texto": "El elemento C es el que presenta una mayor energía de ionización. b.2",
    "opciones": {},
-   "correcta": "A",
-   "salio": 9,
-   "de": 10,
-   "pct": 90,
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
    "anios": [
     "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Formulacion y estequiometria",
+   "texto": "Son isómeros, ya que tienen la misma fórmula molecular (C 5 H 12 O):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
     "2021 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Grado de disociación:  = x/c0 = 8,510−3 / 4,0 = 0,0021 (0,21%)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "La solubilidad de ambas sales disminuye por efecto del ion común",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
     "2021 Junio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "HNO3 + NaOH → NaNO3 + H2O, reaccionan un ácido y una base fuerte",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Los aniones (configuración electrónica del periodo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "Cl2, enlace covalente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
     "2022 Junio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio"
+    "2024 Julio"
    ]
   }
  ],
  "simulacro": [
   {
-   "tema": "Otros",
-   "texto": "- Desarrollo de la resolución de forma coherente y uso correcto de unidades.",
+   "tema": "Formulacion y estequiometria",
+   "texto": "Uso correcto de formulación, nomenclatura y lenguaje químico",
    "opciones": {},
-   "correcta": "E",
-   "salio": 10,
-   "de": 10,
+   "correcta": null,
+   "salio": 14,
+   "de": 14,
    "pct": 100,
    "anios": [
     "2020 Julio (ordinaria)",
@@ -529,96 +4675,561 @@
     "2023 Julio",
     "2023 Junio",
     "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Reacciones redox",
+   "texto": "(1 punto) Formule y ajuste por el método del ion electrón las semirreacciones de oxidación y reducción",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 8,
+   "de": 14,
+   "pct": 57,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Reacciones redox",
+   "texto": "Ajuste la reacción iónica y molecular global por el método del ion-electrón",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Junio",
     "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Reacciones redox",
+   "texto": "Reacción de oxidación. (Nota: se admite que el alumno utilice la nomenclatura anterior a 1993) A.3.- Puntuación máxima por apartado:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "La afinidad electrónica es la energía que se libera cuando un átomo neutro gaseoso en su estado fundamental incorpora un electrón",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Reacciones redox",
+   "texto": "(1 punto) Escriba las reacciones que tienen lugar en el cátodo y en el ánodo, y calcule el potencial de la pila",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Junio",
+    "2024 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "En las moléculas CH3OH y CH4, el C presenta hibridación sp3 y su geometría es tetraédrica",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio",
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Cinetica quimica",
+   "texto": "Según la ecuación de Arrhenius, k = A·e–Ea/RT, un aumento de temperatura aumenta la k",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Escriba la configuración electrónica de cada uno de ellos",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "CH3Br: tetraédrica; hibridación en C: sp3; polar: los enlaces son polares porque los elementos que los forman tienen distinta electronegatividad y sus momentos dipolares no se cancelan por geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2022 Junio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Escriba la ecuación química del equilibrio de solubilidad de Cu(OH)2, indicando el estado físico de cada especie",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Escriba el equilibrio de solubilidad que tiene lugar, detallando el estado de todas las especies",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "El elemento de menor energía de ionización es el aluminio, B (Z = 13)",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "PF3 es una molécula polar, porque sus enlaces son polares y por la geometría de la molécula no se cancelan, además de poseer un par de electrones no enlazante; tiene fuerzas dipolo-dipolo y fuerzas de dispersión (fuerzas de London)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Un aumento de la presión del sistema implica, por el Principio de Le Châtelier, que el equilibrio se desplaza hacia donde menor número de moles gaseosos hay, en este caso hacia los reactivos (izquierda)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "(1 punto) Justifique, mediante el tipo de enlace y las distintas fuerzas intermoleculares presentes, qué punto de ebullición corresponde a cada molécula: −33,3 °C, −85,1 °C, 1396 °C y −161,6 °C",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "La reacción es endotérmica y, según el Principio de Le Châtelier, al aumentar la temperatura el equilibrio se desplaza hacia donde la reacción absorbe calor, hacia los productos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "BH3: triangular plana; B hibridación sp2; apolar porque, aunque los enlaces son polares, los momentos dipolares de sus enlaces se cancelan por geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "A.5 El permanganato de potasio reacciona con el ácido clorhídrico produciendo cloruro de potasio, cloruro de manganeso(II), agua y cloro molecular",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Exprese el número de moles en equilibrio de los reactivos y del producto, en función de x (cambio de concentración en mol), y calcule sus valores",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Cinetica quimica",
+   "texto": "El catalizador modifica el mecanismo de reacción disminuyendo la energía de activación y, por tanto, aumenta la velocidad de la reacción",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "Explique si aumenta, disminuye o no varía la solubilidad del fluoruro de bario cuando se le añade una disolución de ácido fluorhídrico",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "YZ 4 : enlace covalente apolar por lo que las fuerzas intermoleculares que establece son de dispersión (fuerzas de London)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Indique la hibridación y el número de pares de electrones enlazantes y libres del átomo central de cada una de ellas",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Cinetica quimica",
+   "texto": "Justifique, mediante la ecuación de Arrhenius, cómo afecta un aumento de temperatura a la velocidad de reacción",
+   "opciones": {},
+   "correcta": "H",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Escriba la reacción que transcurre y justifique si el pH de la disolución resultante es ácido, básico o neutro",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Como los tres elementos pertenecen al mismo periodo, el que tiene una mayor energía de ionización es el A. b.2",
+   "opciones": {},
+   "correcta": "G",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "Los tres elementos pertenecen al mismo periodo y el radio atómico disminuye al aumentar la carga nuclear",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "Así, las fuerzas intermoleculares que se establecen son dipolo-dipolo y fuerzas de dispersión",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "(1 punto) Calcule la solubilidad molar del hidróxido de calcio y su producto de solubilidad",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "Justifique si la molécula NH3 es polar utilizando la teoría de hibridación y su geometría",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "NH3 es una base débil y su disolución es la que tiene un mayor pH (pH básico)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Ácido propanoico + metanol (medio ácido) → Puntuación máxima por apartado:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "Razone qué efecto tiene lugar y cómo afecta a la solubilidad del hidróxido",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "El elemento C es el que presenta una mayor energía de ionización. b.2",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2022 Julio"
    ]
   },
   {
    "tema": "Formulacion y estequiometria",
-   "texto": "- Uso correcto de formulación, nomenclatura y lenguaje químico.",
+   "texto": "Son isómeros, ya que tienen la misma fórmula molecular (C 5 H 12 O):",
    "opciones": {},
-   "correcta": "A",
-   "salio": 10,
-   "de": 10,
-   "pct": 100,
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
    "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
-    "2021 Junio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio"
+    "2025 Junio (coincidentes)"
    ]
   },
   {
-   "tema": "Otros",
-   "texto": "- Claridad de comprensión y exposición de conceptos.",
+   "tema": "Equilibrio quimico",
+   "texto": "Grado de disociación:  = x/c0 = 8,510−3 / 4,0 = 0,0021 (0,21%)",
    "opciones": {},
-   "correcta": "A",
-   "salio": 10,
-   "de": 10,
-   "pct": 100,
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
    "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
     "2021 Julio",
-    "2021 Junio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio"
+    "2026 Junio"
    ]
   },
   {
-   "tema": "Sistema periodico y propiedades",
-   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio A.1.- 0,5 puntos por apartado. A.2.- 0,5 puntos por apartado. A.3.- 0,5 puntos por apartado. A.4.- 0,5 puntos por apartado. A.5.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.1.- 0,5 puntos por apartado. B.2.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.3.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 0,5 puntos. a) A (Z = 17): 1s22s22p63s23p5; cloro, Cl, grupo 17, tercer periodo. B (Z = 12): 1s22s22p63s2; magnesio, Mg, grupo 2, tercer periodo. b) El elemento de mayor energía de ionización es el cloro, A. La energía de ionización es la energía necesaria para arrancar ",
+   "tema": "Solubilidad y precipitacion",
+   "texto": "La solubilidad de ambas sales disminuye por efecto del ion común",
    "opciones": {},
-   "correcta": "A",
-   "salio": 9,
-   "de": 10,
-   "pct": 90,
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
    "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Julio",
     "2021 Junio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Sistema periodico y propiedades",
-   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio: A.1.- 1 punto por apartado. A.2.- 0,5 puntos por apartado. A.3.- 0,5 puntos apartado a); 0,75 puntos apartados b) y c). A.4.- 0,75 puntos apartados a) y c); 0,5 puntos apartado b). A.5.- 1 punto por apartado. B.1.- 1 punto por apartado. B.2.- 0,5 puntos por apartado. B.3.- 1 punto apartado a); 0,5 puntos apartados b) y c). B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 1 punto a) A: Cloro, Cl, 1s22s22p63s23p5; B: Magnesio, Mg, 1s22s22p63s2; C: Azufre, S, 1s22s22p63s23p4. b) b.1. Falsa. La energía de ionización es la energía que se necesita para arrancar un electrón a un átomo en estado gaseoso y nivel fundamental. En un periodo aumenta a medida qu",
-   "opciones": {},
-   "correcta": "E",
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
-   "anios": [
-    "2022 Julio"
-   ],
-   "concepto": "energia de ionizacion"
-  },
-  {
-   "tema": "Sistema periodico y propiedades",
-   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio A.1.- 0,5 puntos por apartado. A.2.- 1 punto por apartado. A.3.- 0,5 puntos apartados a) y c); 1 punto apartado b). A.4.- 0,5 puntos por apartado. A.5.- 0,5 puntos apartado a); 0,75 puntos apartados b) y c). B.1.- 0,5 puntos apartados a) y b); 1 punto apartado c). B.2.- 0,5 puntos por apartado. B.3.- 0,5 puntos por apartado. B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 0,5 puntos. a) A (Z = 9): 1s22s22p5; B (Z = 13): 1s22s22p63s23p1. b) A (Z = 9): Flúor, F, grupo 17, segundo periodo; B (Z = 13): Aluminio, Al, grupo 13, tercer periodo. c) El elemento de menor energía de ionización es el aluminio, B (Z = 13). La energía de ionización es la energía ",
-   "opciones": {},
-   "correcta": "A",
-   "salio": 3,
-   "de": 10,
-   "pct": 30,
-   "anios": [
     "2022 Junio"
-   ],
-   "concepto": "energia de ionizacion"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "HNO3 + NaOH → NaNO3 + H2O, reaccionan un ácido y una base fuerte",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "Los aniones (configuración electrónica del periodo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Junio",
+    "2024 Julio"
+   ]
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "Cl2, enlace covalente",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Junio",
+    "2024 Julio"
+   ]
   }
  ],
  "oficiales": [
@@ -707,26 +5318,16 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 50,
- "datos": {
-  "negativas_pct": 2,
-  "reparto_correctas": {
-   "A": 41,
-   "B": 28,
-   "C": 9,
-   "E": 22
-  },
-  "media_preguntas": 5,
-  "cobertura_conceptos_60": 20
- },
+ "n_preguntas": 490,
+ "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Otros, Formulacion y estequiometria, Sistema periodico y propiedades) suman el 100 % de todas las preguntas: empieza por ellos.",
-  "2 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 20 % de las preguntas.",
-  "Hemos encontrado 4 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
+  "Los 5 temas que más pesan (Formulacion y estequiometria, Enlace quimico, Acidos y bases, Reacciones redox, Equilibrio quimico) suman el 72 % de todas las preguntas: empieza por ellos.",
+  "13 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 64 % de las preguntas.",
+  "Hemos encontrado 41 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Enlace quimico está subiendo en los últimos años (5.4 preguntas de media por examen)."
  ],
  "trampas_es": [
-  "El 2 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
-  "Reparto real de respuestas correctas: A → 41 %, B → 28 %, C → 9 %, E → 22 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "Reparto real de respuestas correctas: A → 28 %, B → 20 %, C → 11 %, E → 12 %, F → 3 %, G → 8 %, H → 17 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -735,16 +5336,44 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-18",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+   "dias": "Días 1-5",
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, nomenclatura, formulacion) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 19-23",
-   "tarea": "Formulacion y estequiometria: conceptos que más salen (nomenclatura, formulacion) y sus preguntas repetidas."
+   "dias": "Días 6-9",
+   "tarea": "Enlace quimico: conceptos que más salen (enlace, fuerzas intermoleculares, covalente) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-13",
+   "tarea": "Acidos y bases: conceptos que más salen (acido, base, poh) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Reacciones redox: conceptos que más salen (reduccion, oxidacion, ajuste) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Equilibrio quimico: conceptos que más salen (equilibrio, le chatelier, grado de disociacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Quimica organica: conceptos que más salen (ester, eliminacion, alcohol) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, radio atomico, afinidad electronica) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Estructura atomica: conceptos que más salen (atomo, configuracion electronica, orbital) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Cinetica quimica: conceptos que más salen (arrhenius, velocidad de reaccion, catalizador) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion) y sus preguntas repetidas."
+   "tarea": "Solubilidad y precipitacion: conceptos que más salen (solubilidad, producto de solubilidad, precipitado) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -756,6 +5385,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 2,
+ "previsibilidad": 5,
  "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
 }

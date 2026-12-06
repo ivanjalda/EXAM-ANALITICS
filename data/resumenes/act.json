@@ -1,0 +1,794 @@
+{
+ "id": "act",
+ "examen": "act",
+ "institucion": "ACT, Inc.",
+ "pais": "US",
+ "prueba_es": "ACT (prueba de acceso a la universidad)",
+ "prueba_en": "ACT",
+ "asignatura_es": "ACT (prueba de acceso a la universidad)",
+ "asignatura_en": "ACT",
+ "fase": "unica",
+ "fuente": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html",
+ "tipo": "test",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+  "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+ ],
+ "estructura_es": "Unas 26 preguntas tipo test por examen (media de 2 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "English: conocimiento del lenguaje (estilo y concisión)",
+   "tema_en": "English: conocimiento del lenguaje (estilo y concisión)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 15.4,
+   "preguntas": 8,
+   "media_por_examen": 4.0,
+   "ultima": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "redundant",
+    "tone",
+    "style"
+   ]
+  },
+  {
+   "tema_es": "Math: geometría",
+   "tema_en": "Math: geometría",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 7.7,
+   "preguntas": 4,
+   "media_por_examen": 2.0,
+   "ultima": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "area",
+    "angle",
+    "circle",
+    "triangle"
+   ]
+  },
+  {
+   "tema_es": "English: producción de la escritura (tema y organización)",
+   "tema_en": "English: producción de la escritura (tema y organización)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 7.7,
+   "preguntas": 4,
+   "media_por_examen": 2.0,
+   "ultima": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "transition",
+    "purpose",
+    "cohesion"
+   ]
+  },
+  {
+   "tema_es": "Reading: integración de conocimientos e ideas (textos emparejados)",
+   "tema_en": "Reading: integración de conocimientos e ideas (textos emparejados)",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 7.7,
+   "preguntas": 4,
+   "media_por_examen": 2.0,
+   "ultima": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "argument",
+    "passage a",
+    "claim"
+   ]
+  },
+  {
+   "tema_es": "Math: modelización y habilidades integradas",
+   "tema_en": "Math: modelización y habilidades integradas",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 5.8,
+   "preguntas": 3,
+   "media_por_examen": 1.5,
+   "ultima": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "cost",
+    "percent"
+   ]
+  },
+  {
+   "tema_es": "Reading: técnica y estructura",
+   "tema_en": "Reading: técnica y estructura",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 3.8,
+   "preguntas": 2,
+   "media_por_examen": 1.0,
+   "ultima": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "narrator",
+    "tone"
+   ]
+  },
+  {
+   "tema_es": "Reading: ideas clave y detalles",
+   "tema_en": "Reading: ideas clave y detalles",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 1.9,
+   "preguntas": 1,
+   "media_por_examen": 0.5,
+   "ultima": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "detail"
+   ]
+  },
+  {
+   "tema_es": "Writing (redacción opcional)",
+   "tema_en": "Writing (redacción opcional)",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 1.9,
+   "preguntas": 1,
+   "media_por_examen": 0.5,
+   "ultima": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "essay"
+   ]
+  },
+  {
+   "tema_es": "Science: investigación científica",
+   "tema_en": "Science: investigación científica",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 1.9,
+   "preguntas": 1,
+   "media_por_examen": 0.5,
+   "ultima": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "control"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 46.2,
+   "preguntas": 24,
+   "media_por_examen": 12.0,
+   "ultima": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 7,
+   "tema": "Reading: ideas clave y detalles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 9,
+   "tema": "Writing (redacción opcional)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 13,
+   "tema": "Math: geometría"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 15,
+   "tema": "Math: modelización y habilidades integradas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 17,
+   "tema": "Reading: integración de conocimientos e ideas (textos emparejados)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 19,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 21,
+   "tema": "Math: modelización y habilidades integradas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 23,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 25,
+   "tema": "Reading: integración de conocimientos e ideas (textos emparejados)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 33,
+   "tema": "Reading: integración de conocimientos e ideas (textos emparejados)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 35,
+   "tema": "English: producción de la escritura (tema y organización)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 39,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 41,
+   "tema": "Reading: técnica y estructura"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 45,
+   "tema": "Reading: técnica y estructura"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 47,
+   "tema": "Science: investigación científica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 49,
+   "tema": "Reading: integración de conocimientos e ideas (textos emparejados)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "n": 50,
+   "tema": "Math: geometría"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 7,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 13,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 17,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 19,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 23,
+   "tema": "English: producción de la escritura (tema y organización)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 25,
+   "tema": "Math: modelización y habilidades integradas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 33,
+   "tema": "Math: geometría"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 35,
+   "tema": "English: producción de la escritura (tema y organización)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 39,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 41,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 43,
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 47,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 49,
+   "tema": "English: producción de la escritura (tema y organización)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "n": 50,
+   "tema": "Math: geometría"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "redundant",
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "concepto": "tone",
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "concepto": "area",
+   "tema": "Math: geometría",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Writing (redacción opcional)",
+   "texto": "The writer wants to add the following sentence to the essay: Players cannot touch the ball with their hands. The sentence would most logically be placed at:",
+   "opciones": {
+    "A": "Point A in Paragraph 1.",
+    "B": "Point B in Paragraph 2.",
+    "C": "Point C in Paragraph 4.",
+    "D": "Point D in Paragraph 5."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "Reading: técnica y estructura",
+   "texto": "The writer is considering deleting the preceding sentence. Should the sentence be kept or deleted?",
+   "opciones": {
+    "A": "Kept, because it elaborates on why the narrator is capable of using averted vision when looking at the night sky.",
+    "B": "Kept, because it explains the principle that allowed the narrator to see the nebula more clearly.",
+    "C": "Deleted, because it adds a level of technical detail that is inappropriate for the tone of the essay.",
+    "D": "Deleted, because it digresses from the main point of the paragraph."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "Reading: integración de conocimientos e ideas (textos emparejados)",
+   "texto": "For the sake of the logic and cohesion of this paragraph, Sentence 3 should be placed:",
+   "opciones": {
+    "A": "where it is now.",
+    "B": "after Sentence 1.",
+    "C": "after Sentence 4.",
+    "D": "after Sentence 5. Question 50 asks about the preceding passage as a whole."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "Math: modelización y habilidades integradas",
+   "texto": "Which choice makes the sentence most grammatically acceptable?",
+   "opciones": {
+    "A": "No Change",
+    "B": "stay and,",
+    "C": "stay;",
+    "D": "stay filmmakers. PASSAGE III Retire the Penny During the early twentieth century, many goods cost a few pennies or less. Candy lovers could buy a gumball or Tootsie Roll for a penny; moviegoers could watch a reel of a Charlie Chaplin film for a penny or two. Today, though, with the cumulative effects of inflation, the penny has almost zero purchasing power. Think about it: when’s the last time you"
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)",
+   "texto": "Which choice most effectively maintains the essay’s tone?",
+   "opciones": {
+    "A": "No Change",
+    "B": "have been reluctant to act.",
+    "C": "haven’t closed the deal.",
+    "D": "haven’t ratified a thing."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Writing (redacción opcional)",
+   "texto": "The writer wants to add the following sentence to the essay: Players cannot touch the ball with their hands. The sentence would most logically be placed at:",
+   "opciones": {
+    "A": "Point A in Paragraph 1.",
+    "B": "Point B in Paragraph 2.",
+    "C": "Point C in Paragraph 4.",
+    "D": "Point D in Paragraph 5."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "Reading: técnica y estructura",
+   "texto": "The writer is considering deleting the preceding sentence. Should the sentence be kept or deleted?",
+   "opciones": {
+    "A": "Kept, because it elaborates on why the narrator is capable of using averted vision when looking at the night sky.",
+    "B": "Kept, because it explains the principle that allowed the narrator to see the nebula more clearly.",
+    "C": "Deleted, because it adds a level of technical detail that is inappropriate for the tone of the essay.",
+    "D": "Deleted, because it digresses from the main point of the paragraph."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "Reading: integración de conocimientos e ideas (textos emparejados)",
+   "texto": "For the sake of the logic and cohesion of this paragraph, Sentence 3 should be placed:",
+   "opciones": {
+    "A": "where it is now.",
+    "B": "after Sentence 1.",
+    "C": "after Sentence 4.",
+    "D": "after Sentence 5. Question 50 asks about the preceding passage as a whole."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "Math: modelización y habilidades integradas",
+   "texto": "Which choice makes the sentence most grammatically acceptable?",
+   "opciones": {
+    "A": "No Change",
+    "B": "stay and,",
+    "C": "stay;",
+    "D": "stay filmmakers. PASSAGE III Retire the Penny During the early twentieth century, many goods cost a few pennies or less. Candy lovers could buy a gumball or Tootsie Roll for a penny; moviegoers could watch a reel of a Charlie Chaplin film for a penny or two. Today, though, with the cumulative effects of inflation, the penny has almost zero purchasing power. Think about it: when’s the last time you"
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  },
+  {
+   "tema": "English: conocimiento del lenguaje (estilo y concisión)",
+   "texto": "Which choice most effectively maintains the essay’s tone?",
+   "opciones": {
+    "A": "No Change",
+    "B": "have been reluctant to act.",
+    "C": "haven’t closed the deal.",
+    "D": "haven’t ratified a thing."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "2025 Preparing for the ACT Test 2025-2026 (Practice Test 1)"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2025,
+   "conv": "ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+   "examen": "https://www.act.org/content/dam/act/unsecured/documents/ACT-Test-Prep-ACT-Practice-Test-2-Form.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+   "examen": "https://www.act.org/content/dam/act/unsecured/documents/Preparing-for-the-ACT.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 52,
+ "datos": {
+  "negativas_pct": 4,
+  "reparto_correctas": {},
+  "media_preguntas": 26,
+  "cobertura_conceptos_60": 19
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (English: conocimiento del lenguaje (estilo y concisión), Math: geometría, English: producción de la escritura (tema y organización), Reading: integración de conocimientos e ideas (textos emparejados), Math: modelización y habilidades integradas) suman el 44 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 19 % de las preguntas.",
+  "Hemos encontrado 5 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
+ ],
+ "trampas_es": [
+  "El 4 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-4",
+   "tarea": "English: conocimiento del lenguaje (estilo y concisión): conceptos que más salen (redundant, tone, style) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 5-6",
+   "tarea": "Math: geometría: conceptos que más salen (area, angle, circle) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-8",
+   "tarea": "English: producción de la escritura (tema y organización): conceptos que más salen (transition, purpose, cohesion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-10",
+   "tarea": "Reading: integración de conocimientos e ideas (textos emparejados): conceptos que más salen (argument, passage a, claim) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 11",
+   "tarea": "Math: modelización y habilidades integradas: conceptos que más salen (cost, percent) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 12",
+   "tarea": "Reading: técnica y estructura: conceptos que más salen (narrator, tone) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 13",
+   "tarea": "Reading: ideas clave y detalles: conceptos que más salen (detail) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 14",
+   "tarea": "Writing (redacción opcional): conceptos que más salen (essay) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 15",
+   "tarea": "Science: investigación científica: conceptos que más salen (control) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-24",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "muestra oficial: ACT publica pruebas de práctica completas, no los exámenes reales. English y Reading con opciones A-D (en el ACT alternan A-D y F-J), Math con 4 opciones desde 2025, Science opcional desde 2025. Las respuestas están dentro del mismo PDF (campo 'respuestas' = null)."
+}

@@ -1,7 +1,32 @@
 {
  "fecha": "2026-12-06",
- "nuevos": {},
+ "nuevos": {
+  "ehu-m25-fisica": [
+   "fisica_23.pdf"
+  ],
+  "ehu-m25-economia-empresa": [
+   "economia_empresa_23.pdf"
+  ],
+  "ehu-m25-matematicas": [
+   "matematicas_23.pdf",
+   "matematicas_24-pdf.pdf"
+  ],
+  "ehu-m25-matematicas-ccss-salud": [
+   "matematicas_ccss_salud_23.pdf",
+   "matematicas_ccss_salud_24.pdf"
+  ],
+  "ehu-m25-dibujo-tecnico": [
+   "dibujo_tecnico_23.pdf",
+   "dibujo_tecnico_24.pdf"
+  ]
+ },
  "ia": [],
  "fallos": [],
- "errores": []
+ "errores": [
+  {
+   "id": "ehu-m25-economia-empresa",
+   "url": "https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/economia_empresa_24",
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  }
+ ]
 }
