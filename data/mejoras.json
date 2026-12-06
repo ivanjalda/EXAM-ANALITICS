@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-06",
- "calidad_media": 58.6,
+ "calidad_media": 60.3,
  "fichas": [
   {
    "id": "aptis",
@@ -21,6 +21,26 @@
    "id": "us-fafsa",
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
    "nota": 35
+  },
+  {
+   "id": "policia-local",
+   "nombre": "Policía Local",
+   "nota": 40
+  },
+  {
+   "id": "bomberos",
+   "nombre": "Bombero/a",
+   "nota": 40
+  },
+  {
+   "id": "ope-sanidad",
+   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
+   "nota": 40
+  },
+  {
+   "id": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
+   "nota": 40
   },
   {
    "id": "mayores-udima",
@@ -153,11 +173,6 @@
    "nota": 55
   },
   {
-   "id": "indfodsretsproven",
-   "nombre": "Examen de ciudadanía danesa (Indfødsretsprøven)",
-   "nota": 55
-  },
-  {
    "id": "se-medborgarskapsprov",
    "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
    "nota": 55
@@ -173,43 +188,8 @@
    "nota": 55
   },
   {
-   "id": "mir",
-   "nombre": "MIR – Médico Interno Residente",
-   "nota": 60
-  },
-  {
-   "id": "pir",
-   "nombre": "PIR – Psicólogo Interno Residente",
-   "nota": 60
-  },
-  {
-   "id": "eir",
-   "nombre": "EIR – Enfermero Interno Residente",
-   "nota": 60
-  },
-  {
-   "id": "fir",
-   "nombre": "FIR – Farmacéutico Interno Residente",
-   "nota": 60
-  },
-  {
    "id": "bir-qir",
    "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
-   "nota": 60
-  },
-  {
-   "id": "guardia-civil",
-   "nombre": "Guardia Civil – Cabos y Guardias",
-   "nota": 60
-  },
-  {
-   "id": "auxiliar-estado",
-   "nombre": "Auxiliar Administrativo del Estado",
-   "nota": 60
-  },
-  {
-   "id": "administrativo-estado",
-   "nombre": "Administrativo del Estado",
    "nota": 60
   },
   {
@@ -263,23 +243,8 @@
    "nota": 60
   },
   {
-   "id": "ielts",
-   "nombre": "IELTS",
-   "nota": 60
-  },
-  {
-   "id": "toefl",
-   "nombre": "TOEFL iBT",
-   "nota": 60
-  },
-  {
    "id": "homologacion",
    "nombre": "Homologación de títulos universitarios extranjeros",
-   "nota": 60
-  },
-  {
-   "id": "usmle",
-   "nombre": "USMLE – Step 1, Step 2 CK y Step 3",
    "nota": 60
   },
   {
@@ -323,28 +288,8 @@
    "nota": 60
   },
   {
-   "id": "act",
-   "nombre": "ACT",
-   "nota": 60
-  },
-  {
-   "id": "gre",
-   "nombre": "GRE General Test",
-   "nota": 60
-  },
-  {
    "id": "gmat",
    "nombre": "GMAT",
-   "nota": 60
-  },
-  {
-   "id": "lsat",
-   "nombre": "LSAT – acceso a Derecho",
-   "nota": 60
-  },
-  {
-   "id": "ube",
-   "nombre": "Bar Exam (UBE)",
    "nota": 60
   },
   {
@@ -375,16 +320,6 @@
   {
    "id": "ertzaintza",
    "nombre": "Ertzaintza (agente escala básica)",
-   "nota": 60
-  },
-  {
-   "id": "policia-local",
-   "nombre": "Policía Local",
-   "nota": 60
-  },
-  {
-   "id": "bomberos",
-   "nombre": "Bombero/a",
    "nota": 60
   },
   {
@@ -420,11 +355,6 @@
   {
    "id": "profesores-secundaria",
    "nombre": "Profesores de Enseñanza Secundaria",
-   "nota": 60
-  },
-  {
-   "id": "ope-sanidad",
-   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
    "nota": 60
   },
   {
@@ -548,11 +478,6 @@
    "nota": 60
   },
   {
-   "id": "gre-subject",
-   "nombre": "GRE Subject Tests (Matemáticas, Física, Psicología)",
-   "nota": 60
-  },
-  {
    "id": "inbde",
    "nombre": "INBDE (licencia de Odontología)",
    "nota": 60
@@ -643,11 +568,6 @@
    "nota": 60
   },
   {
-   "id": "mpre",
-   "nombre": "MPRE (ética profesional para abogados)",
-   "nota": 60
-  },
-  {
    "id": "usps-vea",
    "nombre": "Examen de acceso a Correos de EE. UU. (USPS)",
    "nota": 60
@@ -670,11 +590,6 @@
   {
    "id": "pau-aragon",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
-   "nota": 60
-  },
-  {
-   "id": "pau-asturias",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
    "nota": 60
   },
   {
@@ -868,11 +783,6 @@
    "nota": 60
   },
   {
-   "id": "us-naturalization-test",
-   "nombre": "Examen de naturalización: cívica e inglés",
-   "nota": 60
-  },
-  {
    "id": "life-in-the-uk-test",
    "nombre": "Life in the UK Test (examen de ciudadanía británica)",
    "nota": 60
@@ -933,16 +843,6 @@
    "nota": 60
   },
   {
-   "id": "lv-naturalizacija",
-   "nombre": "Pruebas de naturalización de Letonia",
-   "nota": 60
-  },
-  {
-   "id": "gr-pegp",
-   "nombre": "Certificado de conocimientos para la naturalización griega (ΠΕΓΠ)",
-   "nota": 60
-  },
-  {
    "id": "lu-sproochentest",
    "nombre": "Sproochentest (prueba de luxemburgués para la nacionalidad)",
    "nota": 60
@@ -951,10 +851,164 @@
    "id": "cz-zkouska-obcanstvi",
    "nombre": "Exámenes para la ciudadanía checa (checo B1 y realidades checas)",
    "nota": 60
+  },
+  {
+   "id": "indfodsretsproven",
+   "nombre": "Examen de ciudadanía danesa (Indfødsretsprøven)",
+   "nota": 75
+  },
+  {
+   "id": "mir",
+   "nombre": "MIR – Médico Interno Residente",
+   "nota": 80
+  },
+  {
+   "id": "pir",
+   "nombre": "PIR – Psicólogo Interno Residente",
+   "nota": 80
+  },
+  {
+   "id": "eir",
+   "nombre": "EIR – Enfermero Interno Residente",
+   "nota": 80
+  },
+  {
+   "id": "fir",
+   "nombre": "FIR – Farmacéutico Interno Residente",
+   "nota": 80
+  },
+  {
+   "id": "guardia-civil",
+   "nombre": "Guardia Civil – Cabos y Guardias",
+   "nota": 80
+  },
+  {
+   "id": "auxiliar-estado",
+   "nombre": "Auxiliar Administrativo del Estado",
+   "nota": 80
+  },
+  {
+   "id": "administrativo-estado",
+   "nombre": "Administrativo del Estado",
+   "nota": 80
+  },
+  {
+   "id": "ielts",
+   "nombre": "IELTS",
+   "nota": 80
+  },
+  {
+   "id": "toefl",
+   "nombre": "TOEFL iBT",
+   "nota": 80
+  },
+  {
+   "id": "usmle",
+   "nombre": "USMLE – Step 1, Step 2 CK y Step 3",
+   "nota": 80
+  },
+  {
+   "id": "act",
+   "nombre": "ACT",
+   "nota": 80
+  },
+  {
+   "id": "gre",
+   "nombre": "GRE General Test",
+   "nota": 80
+  },
+  {
+   "id": "lsat",
+   "nombre": "LSAT – acceso a Derecho",
+   "nota": 80
+  },
+  {
+   "id": "ube",
+   "nombre": "Bar Exam (UBE)",
+   "nota": 80
+  },
+  {
+   "id": "gre-subject",
+   "nombre": "GRE Subject Tests (Matemáticas, Física, Psicología)",
+   "nota": 80
+  },
+  {
+   "id": "mpre",
+   "nombre": "MPRE (ética profesional para abogados)",
+   "nota": 80
+  },
+  {
+   "id": "us-naturalization-test",
+   "nombre": "Examen de naturalización: cívica e inglés",
+   "nota": 80
+  },
+  {
+   "id": "lv-naturalizacija",
+   "nombre": "Pruebas de naturalización de Letonia",
+   "nota": 80
+  },
+  {
+   "id": "gr-pegp",
+   "nombre": "Certificado de conocimientos para la naturalización griega (ΠΕΓΠ)",
+   "nota": 80
   }
  ],
  "tareas": [
   {
+   "examen": "policia-local",
+   "nombre": "Policía Local",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 300
+  },
+  {
+   "examen": "policia-local",
+   "nombre": "Policía Local",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 300
+  },
+  {
+   "examen": "policia-local",
+   "nombre": "Policía Local",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 300
+  },
+  {
+   "examen": "bomberos",
+   "nombre": "Bombero/a",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 300
+  },
+  {
+   "examen": "bomberos",
+   "nombre": "Bombero/a",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 300
+  },
+  {
+   "examen": "bomberos",
+   "nombre": "Bombero/a",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 300
+  },
+  {
+   "examen": "ope-sanidad",
+   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 300
+  },
+  {
+   "examen": "ope-sanidad",
+   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 300
+  },
+  {
+   "examen": "ope-sanidad",
+   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 300
+  },
+  {
    "examen": "aptis",
    "nombre": "Aptis – British Council",
    "tarea": "revisar enlace oficial",
@@ -1027,82 +1081,28 @@
    "prioridad": 260
   },
   {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "examen": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
    "tarea": "revisar enlace oficial",
    "prioridad": 240
   },
   {
-   "examen": "mayores-udima",
-   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "examen": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 240
+  },
+  {
+   "examen": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 240
   },
   {
    "examen": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "tarea": "revisar enlace oficial",
    "prioridad": 240
-  },
-  {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "policia-nacional",
-   "nombre": "Policía Nacional – Escala Básica",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "naplex",
-   "nombre": "NAPLEX – Farmacia",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "naplex",
-   "nombre": "NAPLEX – Farmacia",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "ayudante-penitenciarias",
-   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "ayudante-penitenciarias",
-   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "mpje",
-   "nombre": "MPJE (legislación farmacéutica por estado)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "mpje",
-   "nombre": "MPJE (legislación farmacéutica por estado)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "mir",
-   "nombre": "MIR – Médico Interno Residente",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 200
-  },
-  {
-   "examen": "mir",
-   "nombre": "MIR – Médico Interno Residente",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 200
   }
  ]
 }

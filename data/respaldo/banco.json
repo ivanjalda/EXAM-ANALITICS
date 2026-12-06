@@ -1,0 +1,1030 @@
+{
+ "fecha": "2026-12-06",
+ "pruebas": 90,
+ "hechas": [
+  {
+   "id": "mir",
+   "convocatorias": 7,
+   "preguntas": 1208
+  },
+  {
+   "id": "eir",
+   "convocatorias": 8,
+   "preguntas": 946
+  },
+  {
+   "id": "pir",
+   "convocatorias": 7,
+   "preguntas": 1316
+  },
+  {
+   "id": "fir",
+   "convocatorias": 7,
+   "preguntas": 1176
+  },
+  {
+   "id": "bir",
+   "convocatorias": 6,
+   "preguntas": 720
+  },
+  {
+   "id": "qir",
+   "convocatorias": 6,
+   "preguntas": 739
+  },
+  {
+   "id": "rfir",
+   "convocatorias": 6,
+   "preguntas": 993
+  },
+  {
+   "id": "ope-sanidad-madrid-tcae",
+   "convocatorias": 2,
+   "preguntas": 200
+  },
+  {
+   "id": "ope-sanidad-sacyl-enfermeria",
+   "convocatorias": 1,
+   "preguntas": 99
+  },
+  {
+   "id": "pau-madrid-historia-espana",
+   "convocatorias": 18,
+   "preguntas": 497
+  },
+  {
+   "id": "pau-madrid-lengua",
+   "convocatorias": 22,
+   "preguntas": 323
+  },
+  {
+   "id": "pau-madrid-ingles",
+   "convocatorias": 21,
+   "preguntas": 512
+  },
+  {
+   "id": "pau-madrid-matematicas-ii",
+   "convocatorias": 14,
+   "preguntas": 732
+  },
+  {
+   "id": "pau-madrid-matematicas-ccss",
+   "convocatorias": 14,
+   "preguntas": 957
+  },
+  {
+   "id": "pau-madrid-biologia",
+   "convocatorias": 14,
+   "preguntas": 526
+  },
+  {
+   "id": "pau-madrid-quimica",
+   "convocatorias": 14,
+   "preguntas": 489
+  },
+  {
+   "id": "pau-madrid-fisica",
+   "convocatorias": 14,
+   "preguntas": 934
+  },
+  {
+   "id": "pau-madrid-filosofia",
+   "convocatorias": 16,
+   "preguntas": 353
+  },
+  {
+   "id": "pau-galicia-historia-espana",
+   "convocatorias": 7,
+   "preguntas": 738
+  },
+  {
+   "id": "pau-galicia-lengua",
+   "convocatorias": 7,
+   "preguntas": 319
+  },
+  {
+   "id": "pau-galicia-ingles",
+   "convocatorias": 7,
+   "preguntas": 582
+  },
+  {
+   "id": "pau-galicia-matematicas-ii",
+   "convocatorias": 7,
+   "preguntas": 755
+  },
+  {
+   "id": "pau-galicia-matematicas-ccss",
+   "convocatorias": 7,
+   "preguntas": 896
+  },
+  {
+   "id": "pau-galicia-biologia",
+   "convocatorias": 7,
+   "preguntas": 1127
+  },
+  {
+   "id": "pau-galicia-quimica",
+   "convocatorias": 7,
+   "preguntas": 899
+  },
+  {
+   "id": "pau-galicia-fisica",
+   "convocatorias": 7,
+   "preguntas": 858
+  },
+  {
+   "id": "pau-galicia-filosofia",
+   "convocatorias": 7,
+   "preguntas": 679
+  },
+  {
+   "id": "pau-canarias-historia-espana",
+   "convocatorias": 25,
+   "preguntas": 280
+  },
+  {
+   "id": "pau-canarias-matematicas-ii",
+   "convocatorias": 20,
+   "preguntas": 355
+  },
+  {
+   "id": "pau-canarias-lengua",
+   "convocatorias": 21,
+   "preguntas": 148
+  },
+  {
+   "id": "pau-canarias-ingles",
+   "convocatorias": 15,
+   "preguntas": 482
+  },
+  {
+   "id": "pau-canarias-matematicas-ccss",
+   "convocatorias": 20,
+   "preguntas": 430
+  },
+  {
+   "id": "pau-canarias-biologia",
+   "convocatorias": 19,
+   "preguntas": 1091
+  },
+  {
+   "id": "pau-canarias-quimica",
+   "convocatorias": 19,
+   "preguntas": 533
+  },
+  {
+   "id": "pau-canarias-fisica",
+   "convocatorias": 20,
+   "preguntas": 595
+  },
+  {
+   "id": "pau-canarias-filosofia",
+   "convocatorias": 21,
+   "preguntas": 150
+  },
+  {
+   "id": "mayores25-uc3m-comentario",
+   "convocatorias": 7,
+   "preguntas": 29
+  },
+  {
+   "id": "mayores25-uc3m-lengua",
+   "convocatorias": 7,
+   "preguntas": 67
+  },
+  {
+   "id": "mayores25-uc3m-ingles",
+   "convocatorias": 10,
+   "preguntas": 152
+  },
+  {
+   "id": "mayores25-uc3m-historia-espana",
+   "convocatorias": 10,
+   "preguntas": 230
+  },
+  {
+   "id": "mayores25-uc3m-filosofia",
+   "convocatorias": 10,
+   "preguntas": 168
+  },
+  {
+   "id": "mayores25-uc3m-matematicas",
+   "convocatorias": 9,
+   "preguntas": 224
+  },
+  {
+   "id": "mayores25-uc3m-matematicas-ccss",
+   "convocatorias": 9,
+   "preguntas": 252
+  },
+  {
+   "id": "mayores25-uc3m-fisica",
+   "convocatorias": 10,
+   "preguntas": 389
+  },
+  {
+   "id": "mayores25-uc3m-quimica",
+   "convocatorias": 6,
+   "preguntas": 208
+  },
+  {
+   "id": "mayores25-uc3m-biologia",
+   "convocatorias": 2,
+   "preguntas": 108
+  },
+  {
+   "id": "mayores25-uc3m-geografia",
+   "convocatorias": 8,
+   "preguntas": 66
+  },
+  {
+   "id": "auxiliar-estado",
+   "convocatorias": 2,
+   "preguntas": 120
+  },
+  {
+   "id": "administrativo-estado",
+   "convocatorias": 9,
+   "preguntas": 563
+  },
+  {
+   "id": "guardia-civil",
+   "convocatorias": 2,
+   "preguntas": 200
+  },
+  {
+   "id": "eoi-euskadi-ingles",
+   "convocatorias": 3,
+   "preguntas": 157
+  },
+  {
+   "id": "act",
+   "convocatorias": 2,
+   "preguntas": 52
+  },
+  {
+   "id": "ap-exams-calculus-ab",
+   "convocatorias": 4,
+   "preguntas": 86
+  },
+  {
+   "id": "ap-exams-calculus-bc",
+   "convocatorias": 4,
+   "preguntas": 76
+  },
+  {
+   "id": "ap-exams-biology",
+   "convocatorias": 4,
+   "preguntas": 208
+  },
+  {
+   "id": "ap-exams-chemistry",
+   "convocatorias": 4,
+   "preguntas": 243
+  },
+  {
+   "id": "ap-exams-statistics",
+   "convocatorias": 4,
+   "preguntas": 210
+  },
+  {
+   "id": "ap-exams-us-history",
+   "convocatorias": 7,
+   "preguntas": 198
+  },
+  {
+   "id": "ap-exams-psychology",
+   "convocatorias": 6,
+   "preguntas": 118
+  },
+  {
+   "id": "ap-exams-english-language",
+   "convocatorias": 7,
+   "preguntas": 259
+  },
+  {
+   "id": "ap-exams-physics-1",
+   "convocatorias": 4,
+   "preguntas": 181
+  },
+  {
+   "id": "ap-exams-macroeconomics",
+   "convocatorias": 7,
+   "preguntas": 119
+  },
+  {
+   "id": "gre",
+   "convocatorias": 1,
+   "preguntas": 19
+  },
+  {
+   "id": "gre-subject",
+   "convocatorias": 2,
+   "preguntas": 81
+  },
+  {
+   "id": "lsat",
+   "convocatorias": 3,
+   "preguntas": 72
+  },
+  {
+   "id": "usmle",
+   "convocatorias": 2,
+   "preguntas": 239
+  },
+  {
+   "id": "ube",
+   "convocatorias": 1,
+   "preguntas": 21
+  },
+  {
+   "id": "ube-mee",
+   "convocatorias": 11,
+   "preguntas": 3056
+  },
+  {
+   "id": "mpre",
+   "convocatorias": 1,
+   "preguntas": 15
+  },
+  {
+   "id": "toefl",
+   "convocatorias": 5,
+   "preguntas": 86
+  },
+  {
+   "id": "ielts",
+   "convocatorias": 3,
+   "preguntas": 38
+  },
+  {
+   "id": "us-naturalization-test",
+   "convocatorias": 2,
+   "preguntas": 253
+  },
+  {
+   "id": "indfodsretsproven",
+   "convocatorias": 14,
+   "preguntas": 615
+  },
+  {
+   "id": "gr-pegp",
+   "convocatorias": 4,
+   "preguntas": 162
+  },
+  {
+   "id": "lv-naturalizacija",
+   "convocatorias": 1,
+   "preguntas": 10
+  }
+ ],
+ "pendientes": [
+  {
+   "id": "ope-sanidad-sas-enfermeria",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 79158 letras, 0 preguntas"
+   ]
+  },
+  {
+   "id": "ope-sanidad-sas-celador",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 26768 letras, 0 preguntas"
+   ]
+  },
+  {
+   "id": "justicia-tramitacion",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "no es PDF (149868 bytes)",
+    "no es PDF (149868 bytes)",
+    "no es PDF (149868 bytes)",
+    "no es PDF (149868 bytes)"
+   ]
+  },
+  {
+   "id": "justicia-auxilio",
+   "error": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  {
+   "id": "ccse-nacionalidad",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 163663 letras, 3 preguntas"
+   ]
+  },
+  {
+   "id": "dele-muestras",
+   "error": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  {
+   "id": "dele-a2-nacionalidad",
+   "error": "'<' not supported between instances of 'int' and 'NoneType'"
+  },
+  {
+   "id": "sat",
+   "error": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  {
+   "id": "psat-nmsqt",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 87285 letras, 1 preguntas",
+    "texto 88265 letras, 2 preguntas",
+    "texto 83387 letras, 1 preguntas",
+    "texto 86973 letras, 1 preguntas",
+    "texto 87855 letras, 2 preguntas",
+    "texto 86248 letras, 1 preguntas"
+   ]
+  },
+  {
+   "id": "hiset",
+   "error": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  {
+   "id": "praxis",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 101789 letras, 8 preguntas"
+   ]
+  },
+  {
+   "id": "faa-private-pilot",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "error HTTP Error 403: Forbidden"
+   ]
+  },
+  {
+   "id": "einbuergerungstest",
+   "error": "'<' not supported between instances of 'NoneType' and 'int'"
+  },
+  {
+   "id": "cz-zkouska-obcanstvi",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found"
+   ]
+  },
+  {
+   "id": "examen-civique-naturalisation",
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "no es PDF (95884 bytes)"
+   ]
+  }
+ ],
+ "muestras": {
+  "ope-sanidad-sas-enfermeria": [
+   "'• Esta prueba consta de 50 preguntas, numeradas de la 101 a la 150.'",
+   "'o Las preguntas de esta prueba práctica deben ser contestadas en la ‹‹Hoja de'",
+   "'Respuestas››, en las filas de celdillas numeradas de la 101 a la 150.'",
+   "'• Todas las preguntas de esta prueba tienen el mismo valor y sumarían un máximo de 50 punt'",
+   "'• Las contestaciones erróneas se penalizarán con ¼ del valor del acierto.'",
+   "'SOBRE LA FORMA DE CONTESTAR SU ‹‹HOJA DE RESPUESTAS››, LEA MUY ATENTAMENTE'",
+   "'LAS INSTRUCCIONES QUE FIGURAN AL DORSO DE LA MISMA.'",
+   "'ESTE CUADERNILLO DE EXAMEN DEBERÁ ENTREGARSE EN'",
+   "'SU TOTALIDAD AL FINALIZAR EL EJERCICIO. Si desea un'",
+   "'ejemplar puede obtenerlo en la página web del Organismo.'",
+   "'CONTINÚA EN LA'",
+   "'CONTRAPORTADA'",
+   "'ABRIR SOLAMENTE A LA INDICACIÓN DE LA PERSONA RESPONSABLE DEL AULA'",
+   "'TRIBUNAL'",
+   "'ENFERMERO/A – PRUEBA APLAZADA'",
+   "'SAS_ENFERMERO/A 2025 /'",
+   "'PRUEBA APLAZADA'",
+   "'CUESTIONARIO'",
+   "'TEÓRICO'",
+   "'PREGUNTAS ACCESO LIBRE'",
+   "'¿Qué derecho fundamental reconoce el artículo 15 de la Constitución Española?'",
+   "'A) Derecho a la educación.'",
+   "'B) Derecho a la vida.'",
+   "'C) Derecho al trabajo.'",
+   "'D) Derecho a la libertad religiosa.'",
+   "'Según la Ley 14/1986, de 25 de abril, General de Sanidad, ¿cuál es la unidad básica'",
+   "'del sistema sanitario público en el ámbito territorial?'",
+   "'A) El municipio.'",
+   "'B) El distrito sanitario.'",
+   "'C) El área de salud.'",
+   "'D) La provincia sanitaria.'",
+   "'¿A partir de qué edad puede un menor prestar por sí mismo su consentimiento al'",
+   "'tratamiento de datos personales, según la Ley Orgánica 3/2018, de 5 de diciembre,'",
+   "'de Protección de Datos Personales y garantía de los derechos digitales?'",
+   "'A) 13 años.'",
+   "'B) 14 años.'",
+   "'C) 16 años.'",
+   "'D) 18 años.'",
+   "'Según la Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales,'",
+   "'¿cuál es uno de los principios básico de la acción preventiva?'",
+   "'A) Fomentar la actividad sindical en el entorno laboral.'",
+   "'B) Adoptar medidas que antepongan la protección individual a la colectiva.'",
+   "'C) Evitar los riesgos en su origen y evaluar los que no se puedan evitar.'",
+   "'D) Priorizar los intereses económicos de la empresa sobre la seguridad laboral.'",
+   "'Respecto al acceso a la historia clínica, ¿quién tiene derecho a acceder a la misma'",
+   "'según la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del'",
+   "'paciente y de derechos y obligaciones en materia de información y documentación'",
+   "'clínica?'",
+   "'A) Solo el médico responsable y el director del centro.'",
+   "'B) Cualquier familiar del paciente.'",
+   "'C) El paciente y el personal sanitario directamente implicado en su proceso.'",
+   "'D) Todas las opciones anteriores son correctas.'",
+   "'¿Qué derecho individual se reconoce al personal estatutario en el artículo 17 de la'",
+   "'Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los'",
+   "'servicios de salud?'",
+   "'A) El derecho a solicitar traslado a cualquier Comunidad Autónoma sin oposición.'",
+   "'B) El derecho a la promoción interna y desarrollo profesional.'",
+   "'C) El derecho a rechazar los turnos rotatorios por razones personales.'",
+   "'D) El derecho a negociar directamente con la Administración condiciones salariales'",
+   "'individuales.'",
+   "'¿Qué herramienta utiliza la Agencia de Calidad Sanitaria de Andalucía (ACSA) para'",
+   "'gestionar la autoevaluación de las Unidades de Gestión, donde se pueden recoger'",
+   "'las evidencias positivas, las áreas de mejora y los documentos que dan respuesta a'",
+   "'los estándares?'",
+   "'A) EVal.'",
+   "'B) SISQual.'",
+   "'C) Mejora_P.'",
+   "'D) ME_jora C.'",
+   "'¿Cuál es uno de los objetivos principales del escenario denominado \"Ciudadanía\"'",
+   "'en el Plan de Calidad?'"
+  ],
+  "ope-sanidad-sas-celador": [
+   "'SOBRE LA FORMA DE CONTESTAR SU ‹‹HOJA DE RESPUESTAS››, LEA MUY ATENTAMENTE'",
+   "'LAS INSTRUCCIONES QUE FIGURAN AL DORSO DE LA MISMA.'",
+   "'ESTE CUADERNILLO DE EXAMEN DEBERÁ ENTREGARSE EN'",
+   "'SU TOTALIDAD AL FINALIZAR EL EJERCICIO. Si desea un'",
+   "'ejemplar puede obtenerlo en la página web del Organismo.'",
+   "'CONTINÚA EN LA'",
+   "'CONTRAPORTADA'",
+   "'ABRIR SOLAMENTE A LA INDICACIÓN DE LA PERSONA RESPONSABLE DEL AULA'",
+   "'TRIBUNAL'",
+   "'CELADOR/A - PRUEBA APLAZADA'",
+   "'SAS_CELADOR/A 2025 /'",
+   "'PRUEBA APLAZADA'",
+   "'CUESTIONARIO'",
+   "'TEÓRICOPRÁCTICO'",
+   "'PREGUNTAS ACCESO LIBRE'",
+   "'1 ¿En qué artículo de la Constitución se reconoce el derecho a la protección de la'",
+   "'salud?'",
+   "'A) Art. 51.'",
+   "'B) Art. 14.'",
+   "'C) Art. 43.'",
+   "'D) Art. 50.'",
+   "'2 ¿En qué artículo del Estatuto de Autonomía para Andalucía viene regulado el'",
+   "'derecho a la protección de la salud?'",
+   "'A) Art. 20.'",
+   "'B) Art. 43.'",
+   "'C) Art. 22.'",
+   "'D) Art. 50.'",
+   "'3 Conforme al artículo 10 de la Ley 2/1998 de Salud de Andalucía, los centros y'",
+   "'establecimientos sanitarios, públicos y privados, deberán disponer y, en su caso,'",
+   "'tener permanentemente a disposición de los usuarios:'",
+   "'A) Información accesible, suficiente y comprensible sobre los derechos y deberes de los'",
+   "'usuarios.'",
+   "'B) Formularios de sugerencias y reclamaciones.'",
+   "'C) Personal y locales bien identificados para la atención de la información, reclamaciones'",
+   "'sugerencias del público.'",
+   "'D) Todas las respuestas anteriores son correctas.'",
+   "'4 Cuidar las instalaciones y colaborar en el mantenimiento de la habitabilidad de los'",
+   "'centros:'",
+   "'A) Es un principio recogido en la Ley 2/1998, de Salud de Andalucía.'",
+   "'B) No viene contemplado en la Ley 2/1998, de Salud de Andalucía.'",
+   "'C) Es un deber individual de los ciudadanos recogida en la Ley 2/1998, de Salud de'",
+   "'Andalucía.'",
+   "'D) Es una recomendación recogida en la Ley 2/1998, de Salud de Andalucía.'",
+   "'5 ¿Cuál de los siguientes NO es un órgano directivo del Servicio Andaluz de Salud?'",
+   "'A) Dirección General de Sistemas de Información y Comunicaciones.'",
+   "'B) Dirección General de Asistencia Sanitaria y Resultados en Salud.'",
+   "'C) Dirección General de Cuidados y Atención Sociosanitaria.'",
+   "'D) Dirección General de Gestión Económica y Servicios.'",
+   "'6 Según el Art. 7 de la Ley Orgánica 3/2018, de Protección de Datos personales y'",
+   "'garantía de los derechos digitales, el tratamiento de los datos personales de un'",
+   "'menor de edad únicamente podrá fundarse en su consentimiento:'",
+   "'A) Cuando sea mayor de quince años.'",
+   "'B) Cuando sea mayor de veinte años.'",
+   "'C) Cuando sea mayor de dieciocho años.'",
+   "'D) Cuando sea mayor de catorce años.'",
+   "'7 El Art. 11 de la Ley 1/2014, de Transparencia Pública de Andalucía, establece que'",
+   "'deberán hacer pública la siguiente información:'",
+   "'A) La identificación de los altos cargos incluidos en el ámbito de aplicación de la normat'",
+   "'sobre incompatibilidades de altos cargos de la Administración de la Junta de Andalucía.'",
+   "'B) Las retribuciones de cualquier naturaleza percibidas anualmente por los altos cargos y'",
+   "'por las personas que ejerzan la máxima responsabilidad en las entidades incluidas en el'",
+   "'ámbito de la aplicación de esta ley.'",
+   "'C) Las indemnizaciones percibidas, en su caso, con ocasión del cese en el cargo.'",
+   "'D) Todas las respuestas anteriores son correctas.'",
+   "'8 El derecho a la protección frente a los riesgos laborales, recogido en la Ley 31/1995,'",
+   "'de 8 de noviembre, de Prevención de Riesgos Laborales, establece que:'",
+   "'A) El empresario, a veces, deberá cumplir las obligaciones establecidas en la normativa'",
+   "'sobre prevención de riesgos laborales.'",
+   "'B) Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud'",
+   "'en el trabajo.'"
+  ],
+  "pau-canarias-historia-espana": [
+   "'1- Analiza la gráfica y explica el concepto y los objetivos generales de la desamortizació'",
+   "'(1 punto)'",
+   "'2- Compara a través de la gráfica las desamortizaciones de Mendizábal y Madoz, indicando'",
+   "'cuáles fueron los objetivos específicos de cada una de ellas. (1,5 puntos)'",
+   "'B-2.- (2,5 Puntos)'",
+   "'Explica la evolución de la industria española a lo largo del siglo XIX, especialmente sus '",
+   "'textil, siderúrgico y minero.'",
+   "'B-3.- (2,5 Puntos)'",
+   "'Describe las principales consecuencias de la Guerra Civil.'",
+   "'B-4.- (2,5 Puntos)'",
+   "'Resume las principales medidas impulsadas para la reforma del régimen franquista hasta las'",
+   "'elecciones democráticas de 1977.'"
+  ],
+  "pau-canarias-lengua": [
+   "'MATERIA: LENGUA Y LITERATURA CASTELLANA II'",
+   "'Convocatoria:'",
+   "'(2)'",
+   "'JULIO'",
+   "'Los alumnos deben escoger una de las opciones: A o B'",
+   "'OPCIÓN B'",
+   "'Me busco y no me encuentro.'",
+   "'Rondo por las oscuras paredes de mí misma,'",
+   "'interrogo al silencio y a este torpe vacío'",
+   "'y no acierto en el eco de mis incertidumbres.'",
+   "'No me encuentro a mí misma.'",
+   "'Y ahora voy como dormida en las tinieblas,'",
+   "'tanteando la noche de todas las esquinas.'",
+   "'Y no pude ser tierra, ni esencia, ni armonía,'",
+   "'que son fruto, sonido, creacion, universo.'",
+   "'No este desalentado y lento desgranarse'",
+   "'que convierte en preguntas todo cuanto es herida.'",
+   "'Y rondo por las sordas paredes de mí misma'",
+   "'esperando el momento de descubrir mi sombra.'",
+   "'Josefina de la Torre, “Me busco y no me encuentro” (de su poemario Marzo incompleto)'",
+   "'Pregunta 1. Análisis y comentario del texto propuesto'",
+   "'Pregunta 2. Para gran parte de la crítica, el desgarro vital de Josefina de la Torre en es'",
+   "'poemario) tiene su origen en la maternidad frustrada: ¿Crees que en la actualidad esa vinc'",
+   "'mujer con la procreación sigue funcionando como elemento esencial de la identidad femenina'"
+  ],
+  "pau-canarias-filosofia": [],
+  "mayores25-uc3m-comentario": [
+   "'Escuchábamos la desolada voz de los clientes a los que tratábamos de tranquilizar. Estábam'",
+   "'éramos voces automatizadas, no éramos laberintos de teclas y números, no éramos la desolac'",
+   "'las pantallas programadas.'",
+   "'[Ana Merino, Realidades automatizadas, en El País, 4 de septiembre de 2017]'"
+  ],
+  "mayores25-uc3m-lengua": [
+   "'Cuando me desperté era ya tarde y había en toda la casa un extraño silencio, tan nítido qu'",
+   "'su extensión y hondura uno podía recorrer con la mente los pasillos.'",
+   "'[Luis Landero, La vida negociable, Barcelona, Tusquets, 2017, pág. 133]'",
+   "'Explique por qué llevan tilde las palabras siguientes: desperté, había, nítido, través, ex'",
+   "'2. Señale cuál es el núcleo de estas construcciones, qué tipos de sintagmas constituyen y '",
+   "'estructura:'",
+   "'a) La ciudad de sus sueños.'",
+   "'b) Fiel a sus principios.'",
+   "'c) Después de la reunión.'",
+   "'d) Hablaban de política.'",
+   "'3. Analice sintácticamente las siguientes oraciones:'",
+   "'a) Su amiga estaba frustrada porque no había conseguido el puesto de secretaria.'",
+   "'b) El decano ha convocado a los profesores para que asistan a una reunión el próximo lunes'",
+   "'c) Ese jugador es muy bueno pero tiene muchas lesiones.'",
+   "'d) Hemos visitado las nuevas instalaciones deportivas y hemos hablado con los usuarios.'",
+   "'4. Explique los valores que tienen las formas verbales que aparecen subrayadas en los sigu'",
+   "'enunciados:'",
+   "'a) Detesto el ruido.'",
+   "'b) Le querría pedir un favor.'",
+   "'c) Ahora estará en la oficina.'",
+   "'d) Todos los días estudiaba durante seis horas.'",
+   "'5. Desarrolle el siguiente tema: El español de América.'"
+  ],
+  "psat-nmsqt": [
+   "'southern United States, became the first artist to'",
+   "'drape painted canvases into flowing shapes. He later'",
+   "'explored a different style, _______ quilt-like'",
+   "'paintings inspired by the patchwork quilting'",
+   "'tradition of Black communities in the South.'",
+   "'Which choice completes the text with the most'",
+   "'logical and precise word or phrase?'",
+   "'A) predicting'",
+   "'B) refusing'",
+   "'C) hiding'",
+   "'D) creating'",
+   "'CO NTI N U E'",
+   "'Module'",
+   "'Studying how workload affects productivity,'",
+   "'Maryam Kouchaki and colleagues found that people'",
+   "'who chose to do relatively easy tasks first were less'",
+   "'_______ compared to those who did hard tasks first.'",
+   "'Finishing easy tasks gave participants a sense of'",
+   "'accomplishment, but those who tackled hard tasks'",
+   "'first actually became more skilled and productive'",
+   "'workers over time.'",
+   "'Which choice completes the text with the most'",
+   "'logical and precise word or phrase?'",
+   "'A) secretive'",
+   "'B) efficient'",
+   "'C) outgoing'",
+   "'D) unsympathetic'",
+   "'The following text is from Bram Stoker’s 1897 novel'",
+   "'Dracula. The narrator is being driven in a carriage'",
+   "'through a remote region at night.'",
+   "'The baying of the wolves sounded nearer and'",
+   "'nearer, as though they were closing round on us'",
+   "'from every side. I grew dreadfully afraid, and the'",
+   "'horses shared my fear. The driver, however, was'",
+   "'not in the least disturbed; he kept turning his'",
+   "'head to left and right, but I could not see'",
+   "'anything through the darkness.'",
+   "'As used in the text, what does the word “disturbed”'",
+   "'most nearly mean?'",
+   "'A) Disorganized'",
+   "'B) Alarmed'",
+   "'C) Offended'",
+   "'D) Interrupted'",
+   "'Unauthorized copying or reuse of any part of this page is illegal.'",
+   "'..........................................................................................'",
+   "'The following text is adapted from Sadakichi'",
+   "'Hartmann’s 1894 short story “Magnolia Blossoms.”'",
+   "'The narrator is standing on the deck of a boat.'",
+   "'What a night it was! My soul had left its body to'",
+   "'lose itself in the wild unrestrained beauty around'",
+   "'me—from where it came—and only left a'",
+   "'trembling suggestion of its existence within me.'",
+   "'The other passengers moved around me like'",
+   "'shadows, and again and again my eyes drank in'",
+   "'all the glory and wealth of that night.'",
+   "'As used in the text, what does the word “suggestion”'",
+   "'most nearly mean?'",
+   "'A) Trace'",
+   "'B) Opinion'",
+   "'C) Dispute'",
+   "'D) Command'",
+   "'CO NTI N U E'",
+   "'Module'",
+   "'The following text is from Lucy Maud Montgomery’s'",
+   "'1908 novel Anne of Green Gables. Anne, an elevenyear-old girl, has come to live on a farm '",
+   "'woman named Marilla in Nova Scotia, Canada.'",
+   "'Anne reveled in the world of color about her.'",
+   "'“Oh, Marilla,” she exclaimed one Saturday'",
+   "'morning, coming dancing in with her arms full'",
+   "'of gorgeous boughs, “I’m so glad I live in a world'"
+  ],
+  "ap-exams-psychology": [
+   "'2. Mobile Gamer Central (MGC) is preparing to launch a new game app. The advertisements fo'",
+   "'are brightly colored, have lively music, and feature celebrities playing the game. To gene'",
+   "'game, MGC pays to have these advertisements pop up multiple times while people are using o'",
+   "'phone. The marketing director is pleased with the advertising campaign and thinks the game'",
+   "'play.'",
+   "'Part A'",
+   "'Explain how each of the following concepts relates to the scenario.'",
+   "'• Peripheral route to persuasion'",
+   "'• False consensus effect'",
+   "'• Mere-exposure effect'",
+   "'Part B'",
+   "'After a few weeks with moderate success, MGC’s marketing director decides to test the most'",
+   "'increase sales of the game. Marketing researchers recruit 100 people to play the new game.'",
+   "'assign half of the people to observe someone demonstrating how the game is played and assi'",
+   "'the people to play the video game themselves. Participants rate how likely they are to buy'",
+   "'of 1 (not likely) through 10 (very likely). Results are presented in the table.'",
+   "'Participants’ Rating'",
+   "'Observed Game Demonstration'",
+   "'(n = 50)'",
+   "'Personally Played Game'",
+   "'(n = 50)'",
+   "'Mean'",
+   "'6 . 31'",
+   "'2 . 04'",
+   "'Standard Deviation'",
+   "'1 . 25'",
+   "'0 . 80'",
+   "'p value'",
+   "'< 0 . 001'",
+   "'• Identify the operational definition of the dependent variable in the study.'",
+   "'• Explain what the difference between the standard deviations in the study indicates.'",
+   "'• Explain why random assignment is necessary for determining cause and effect in the study'",
+   "'• Explain what the p value allows MGC to conclude about the study.'",
+   "'__________________________________________________________'",
+   "'Begin your response to this question at the top of a new page in the separate Free Respons'",
+   "'and fill in the appropriate circle at the top of each page to indicate the question number'",
+   "'© 2023 College Board.'",
+   "'Visit College Board on the web: collegeboard.org.'",
+   "'GO ON TO THE NEXT PAGE.'",
+   "'AP® Psychology 2023 Free-Response Questions'",
+   "'STOP'",
+   "'END OF EXAM'",
+   "'© 2023 College Board.'",
+   "'Visit College Board on the web: collegeboard.org.'"
+  ],
+  "gre-subject": [
+   "'Gain familiarity with the question types'",
+   "'Review test-taking strategies'",
+   "'Understand scoring'",
+   "'Practice taking the test'",
+   "'To learn more about the GRE Subject Tests, and'",
+   "'their computer-based administration beginning in'",
+   "'September 2023, visit www.ets.org/gre/test-takers/'",
+   "'subject-tests/about.html.'",
+   "'Test Content'",
+   "'The questions in the Psychology Test are drawn from'",
+   "'the core of knowledge most commonly encountered'",
+   "'in courses offered at the undergraduate level within'",
+   "'the broadly defined field of psychology. A question'",
+   "'may require recalling factual information, analyzing'",
+   "'relationships, applying principles, drawing conclusions'",
+   "'from data, and/or evaluating a research design.'",
+   "'The Psychology Test administered beginning in'",
+   "'September 2023 yields a total scaled score and'",
+   "'six percent correct scores in the following content areas:'",
+   "'Biological'",
+   "'Cognitive'",
+   "'Social'",
+   "'Developmental'",
+   "'Clinical'",
+   "'Measurement, Methodology and Other'",
+   "'The questions on which percent correct scores are'",
+   "'based are distributed throughout the test; they are not set'",
+   "'aside and labeled separately, although several questions'",
+   "'from a single content area may appear consecutively.'",
+   "'There are questions in six major content'",
+   "'categories:'",
+   "'I. Biological – 30 questions'",
+   "'A. Sensation and Perception (9–11 questions)'",
+   "'1. Psychophysics, Signal Detection'",
+   "'2. Attention'",
+   "'3. Perceptual Organization'",
+   "'4. Vision'",
+   "'5. Audition'",
+   "'6. Gustation'",
+   "'7. Olfaction'",
+   "'8. Somatosenses'",
+   "'9. Vestibular and Kinesthetic Senses'",
+   "'10. Theories, Applications and Issues'",
+   "'B. Physiological/Behavioral Neuroscience'",
+   "'(19–21 questions)'",
+   "'1. Neurons'",
+   "'2. Sensory Structures and Processes'",
+   "'3. Motor Structures and Functions'",
+   "'4. Central Structures and Processes'",
+   "'5. Motivation, Arousal, Emotion'",
+   "'6. Cognitive Neuroscience'",
+   "'7. Neuromodulators and Drugs'",
+   "'8. Hormonal Factors'",
+   "'9. Comparative and Ethology'",
+   "'10. States of Consciousness'",
+   "'11. Theories, Applications and Issues'",
+   "'II. Cognitive – 29 questions'",
+   "'A. Learning (6−8 questions)'",
+   "'1. Classical Conditioning'",
+   "'2. Instrumental Conditioning'",
+   "'3. Observational Learning, Modeling'",
+   "'4. Theories, Applications and Issues'",
+   "'B. Language (4−6 questions)'",
+   "'1. Units (phonemes, morphemes, phrases)'",
+   "'2. Syntax'",
+   "'3. Meaning'",
+   "'4. Speech Perception and Processing'",
+   "'GRE ® Psychology Test Practice Book'",
+   "'Page'",
+   "'5. Reading Processes'"
+  ],
+  "usmle": [
+   "'Test'",
+   "'Questions'",
+   "'...........................................'",
+   "'USMLE'",
+   "'Step'",
+   "'3 Normal'",
+   "'Laboratory'",
+   "'Values'",
+   "'...............................................................'",
+   "'USMLE'",
+   "'Step'",
+   "'3 Normal'",
+   "'Laboratory'",
+   "'Values'",
+   "'...............................................................'",
+   "'Answer'",
+   "'Form'",
+   "'forfor'",
+   "'USMLE'",
+   "'Step'",
+   "'Sample'",
+   "'Questions'",
+   "'................................................'",
+   "'Answer'",
+   "'Form'",
+   "'USMLE'",
+   "'Step'",
+   "'Sample'",
+   "'Questions'",
+   "'................................................'",
+   "'USMLE'",
+   "'Step'",
+   "'3 Sample'",
+   "'Test'",
+   "'Questions'",
+   "'......................................................................'",
+   "'1111'",
+   "'USMLE'",
+   "'Step'",
+   "'3 Sample'",
+   "'Test'",
+   "'Questions'",
+   "'Answer'",
+   "'Key for'",
+   "'USMLE'",
+   "'Step 3 Sample Questions'",
+   "'Answer Key for'",
+   "'USMLE'",
+   "'Step 3'",
+   "'Sample'",
+   "'Questions……………………………………………….90'",
+   "'USMLE STEP 3 MULTIPLE-CHOICE TEST QUESTION FORMATS'",
+   "'The following are strategies for answering one-best-answer questions (eg, Single Items, Mu'",
+   "'Sets, and Sequential Item Sets):'",
+   "'● Read each patient vignette and question carefully. It is important to understand what is'",
+   "'● Try to generate an answer and then look for it in the option list.'",
+   "'● Alternatively, read each option carefully, eliminating those that are clearly incorrect.'",
+   "'options, select the one that is most correct.'",
+   "'● If unsure about an answer, it is better to guess since unanswered questions are automati'",
+   "'as wrong answers.'",
+   "'Patient Scenario Formats'",
+   "'Patient scenarios for any Single Item or Sequential Item Set may be provided in either Vig'",
+   "'(paragraph) format, or in Chart/Tabular format. Questions written in Chart/Tabular format '",
+   "'relevant patient information in list form, organized in clearly marked sections for ease o'",
+   "'medical abbreviations may be used within Chart/Tabular format questions.'",
+   "'Single-Item Questions'",
+   "'A single patient-centered scenario is associated with one question followed by four or mor'",
+   "'options. The response options for all questions are lettered (ie, A, B, C, D, E). You are '",
+   "'the best answer to the question. Other options may be partially correct, but there is only'",
+   "'answer. This is the traditional, most frequently used multiple-choice question format on t'"
+  ],
+  "gr-pegp": [
+   "'είχε προβλήματα υγείας/ήταν'",
+   "'μοίρασε…περίσσεψε'",
+   "'παρά'",
+   "'ανέλαβε'",
+   "'θα μπορούσα'",
+   "'ΘΕΜΑ 3'",
+   "'ΜΕΡΟΣ Α'",
+   "'ΜΕΡΟΣ Β'",
+   "'καλύπτονται'",
+   "'να φτάσουμε'",
+   "'λειτουργεί'",
+   "'εξυπηρετούνται'",
+   "'σύνδεση'",
+   "'ΤΡΑΠΕΖΑ ΘΕΜΑΤΩΝ Π.Ε.Γ.Π. – ΝΟΕΜΒΡΙΟΣ 2026'",
+   "'Σελίδα 2 από 35'",
+   "'άρρωστος'",
+   "'ΚΑΤΑΝΟΗΣΗ ΚΑΙ ΠΑΡΑΓΩΓΗ ΓΡΑΠΤΟΥ ΛΟΓΟΥ'",
+   "'ΘΕΜΑ 4'",
+   "'ΜΕΡΟΣ Α'",
+   "'ΜΕΡΟΣ Β'",
+   "'μείωση των θανάτων'",
+   "'να κατασκευαστούν'",
+   "'δρόμοι'",
+   "'της υπερβολικής ταχύτητας'",
+   "'την αποφυγή'",
+   "'αν κάνουν'",
+   "'ΘΕΜΑ 5'",
+   "'ΜΕΡΟΣ Α'",
+   "'ΜΕΡΟΣ Β'",
+   "'ασφαλή (μετα)κίνηση'",
+   "'κρατήσεις – σου'",
+   "'θα (του) αποσπάσεις'",
+   "'να περπατάει'",
+   "'Φωνάζουμε'",
+   "'άθελά του'",
+   "'ΘΕΜΑ 6'",
+   "'ΜΕΡΟΣ Α'",
+   "'ΜΕΡΟΣ Β'",
+   "'από πολλούς νέους'",
+   "'να βελτιωθεί'",
+   "'για την εξέλιξη / στην'",
+   "'εξέλιξη'",
+   "'από τη δήλωση'",
+   "'να ξεπεράσουν'",
+   "'ΤΡΑΠΕΖΑ ΘΕΜΑΤΩΝ Π.Ε.Γ.Π. – ΝΟΕΜΒΡΙΟΣ 2026'",
+   "'Σελίδα 3 από 35'",
+   "'ΚΑΤΑΝΟΗΣΗ ΚΑΙ ΠΑΡΑΓΩΓΗ ΓΡΑΠΤΟΥ ΛΟΓΟΥ'",
+   "'ΘΕΜΑ 7'",
+   "'ΜΕΡΟΣ Α'",
+   "'ΜΕΡΟΣ Β'",
+   "'εκφράζει'",
+   "'μειώνει'",
+   "'αγοράζεις'",
+   "'φροντίδα'",
+   "'βρεθεί'",
+   "'ΘΕΜΑ 8'",
+   "'ΜΕΡΟΣ Α'",
+   "'ΜΕΡΟΣ Β'",
+   "'να παίξουμε'",
+   "'ο χρόνος περνούσε'",
+   "'π ου τελείωσε / έληξε / σταμάτησε'",
+   "'αν δεν είχαμε'",
+   "'να αφιερωθεί'",
+   "'ΘΕΜΑ 9'",
+   "'ΜΕΡΟΣ Α'",
+   "'ΜΕΡΟΣ Β'",
+   "'πετύχει'",
+   "'ετοιμάσεις'",
+   "'φτιαγμένη'",
+   "'θυμάσαι'"
+  ]
+ }
+}
