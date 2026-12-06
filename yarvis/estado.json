@@ -1,0 +1,91 @@
+{
+ "negocio": "Study Analytic",
+ "repo": "EXAM-ANALITICS",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:28+00:00",
+ "dominio": "studyanalytic.com",
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": false,
+  "redes_enlazadas": {
+   "instagram": false,
+   "facebook": false,
+   "tiktok": false,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://studyanalytic.com/"
+ },
+ "canales": {
+  "stripe": false,
+  "meta": false,
+  "threads": false,
+  "tiktok": false,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": false,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "diagnostico.yml": [],
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "exam_update.yml": [
+   "23 5 * * *"
+  ],
+  "mantenimiento_mejora.yml": [
+   "41 */6 * * *"
+  ]
+ },
+ "ejecuciones": {
+  "exam_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T14:37:30Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento_mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T08:14:38Z",
+   "fallos_recientes": 0
+  },
+  "diagnostico.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T06:21:56Z",
+   "fallos_recientes": 1
+  }
+ },
+ "problemas": [],
+ "pendientes": [
+  {
+   "codigo": "cobro",
+   "texto": "Falta un sistema de cobro"
+  },
+  {
+   "codigo": "meta",
+   "texto": "Falta publicación automática en Instagram y Facebook"
+  },
+  {
+   "codigo": "tiktok",
+   "texto": "Falta publicación automática en TikTok"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
