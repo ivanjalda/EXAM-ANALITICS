@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-06",
- "calidad_media": 60.3,
+ "calidad_media": 60.7,
  "fichas": [
   {
    "id": "aptis",
@@ -21,26 +21,6 @@
    "id": "us-fafsa",
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
    "nota": 35
-  },
-  {
-   "id": "policia-local",
-   "nombre": "Policía Local",
-   "nota": 40
-  },
-  {
-   "id": "bomberos",
-   "nombre": "Bombero/a",
-   "nota": 40
-  },
-  {
-   "id": "ope-sanidad",
-   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
-   "nota": 40
-  },
-  {
-   "id": "pau-asturias",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
-   "nota": 40
   },
   {
    "id": "mayores-udima",
@@ -323,6 +303,16 @@
    "nota": 60
   },
   {
+   "id": "policia-local",
+   "nombre": "Policía Local",
+   "nota": 60
+  },
+  {
+   "id": "bomberos",
+   "nombre": "Bombero/a",
+   "nota": 60
+  },
+  {
    "id": "tecnico-hacienda",
    "nombre": "Cuerpo Técnico de Hacienda",
    "nota": 60
@@ -355,6 +345,11 @@
   {
    "id": "profesores-secundaria",
    "nombre": "Profesores de Enseñanza Secundaria",
+   "nota": 60
+  },
+  {
+   "id": "ope-sanidad",
+   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
    "nota": 60
   },
   {
@@ -590,6 +585,11 @@
   {
    "id": "pau-aragon",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Aragón)",
+   "nota": 60
+  },
+  {
+   "id": "pau-asturias",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
    "nota": 60
   },
   {
@@ -955,60 +955,6 @@
  ],
  "tareas": [
   {
-   "examen": "policia-local",
-   "nombre": "Policía Local",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 300
-  },
-  {
-   "examen": "policia-local",
-   "nombre": "Policía Local",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 300
-  },
-  {
-   "examen": "policia-local",
-   "nombre": "Policía Local",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 300
-  },
-  {
-   "examen": "bomberos",
-   "nombre": "Bombero/a",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 300
-  },
-  {
-   "examen": "bomberos",
-   "nombre": "Bombero/a",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 300
-  },
-  {
-   "examen": "bomberos",
-   "nombre": "Bombero/a",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 300
-  },
-  {
-   "examen": "ope-sanidad",
-   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 300
-  },
-  {
-   "examen": "ope-sanidad",
-   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 300
-  },
-  {
-   "examen": "ope-sanidad",
-   "nombre": "OPE de los servicios de salud (Celador, TCAE, Enfermería)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 300
-  },
-  {
    "examen": "aptis",
    "nombre": "Aptis – British Council",
    "tarea": "revisar enlace oficial",
@@ -1079,30 +1025,84 @@
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 260
-  },
-  {
-   "examen": "pau-asturias",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-asturias",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-asturias",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Principado de Asturias)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 240
   },
   {
    "examen": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "tarea": "revisar enlace oficial",
    "prioridad": 240
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 240
+  },
+  {
+   "examen": "mayores-udima",
+   "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 240
+  },
+  {
+   "examen": "policia-nacional",
+   "nombre": "Policía Nacional – Escala Básica",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "policia-nacional",
+   "nombre": "Policía Nacional – Escala Básica",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "naplex",
+   "nombre": "NAPLEX – Farmacia",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "naplex",
+   "nombre": "NAPLEX – Farmacia",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "bir-qir",
+   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 200
+  },
+  {
+   "examen": "bir-qir",
+   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 200
   }
  ]
 }
