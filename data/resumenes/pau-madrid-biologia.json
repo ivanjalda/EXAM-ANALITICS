@@ -61,7 +61,7 @@
     "adn",
     "arn",
     "arn mensajero",
-    "acidos nucleicos"
+    "nucleotido"
    ]
   },
   {
@@ -76,8 +76,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "gen",
-    "traduccion",
     "transcripcion",
+    "traduccion",
     "replicacion"
    ]
   },
@@ -109,10 +109,10 @@
    "ultima": "2026 Junio",
    "tendencia": "sube",
    "ejemplos_es": [
-    "fermentacion",
     "atp",
+    "fermentacion",
     "glucolisis",
-    "fosforilacion oxidativa"
+    "metabolismo"
    ]
   },
   {
@@ -146,7 +146,7 @@
     "enzima",
     "proteinas",
     "centro activo",
-    "aminoacidos"
+    "desnaturalizacion"
    ]
   },
   {
@@ -161,8 +161,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "antigeno",
-    "linfocitos",
     "anticuerpo",
+    "linfocitos",
     "sistema inmunitario"
    ]
   },
@@ -262,10 +262,10 @@
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "biotecnologia",
     "adn recombinante",
-    "ingenieria genetica",
-    "clonacion"
+    "biotecnologia",
+    "clonacion",
+    "ingenieria genetica"
    ]
   },
   {
@@ -282,7 +282,7 @@
     "agua",
     "puente de hidrogeno",
     "osmosis",
-    "tampon"
+    "sales minerales"
    ]
   },
   {
@@ -3796,23 +3796,6 @@
    ]
   },
   {
-   "concepto": "traduccion",
-   "tema": "Genetica molecular",
-   "salio": 7,
-   "de": 14,
-   "pct": 50,
-   "preguntas": 8,
-   "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Junio",
-    "2023 Junio",
-    "2024 Junio",
-    "2025 Julio",
-    "2025 Junio"
-   ]
-  },
-  {
    "concepto": "transcripcion",
    "tema": "Genetica molecular",
    "salio": 7,
@@ -3827,6 +3810,23 @@
     "2024 Julio",
     "2024 Junio",
     "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "traduccion",
+   "tema": "Genetica molecular",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 8,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio"
    ]
   },
   {
@@ -4932,7 +4932,7 @@
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Genetica molecular: conceptos que más salen (gen, traduccion, transcripcion) y sus preguntas repetidas."
+   "tarea": "Genetica molecular: conceptos que más salen (gen, transcripcion, traduccion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
@@ -4940,7 +4940,7 @@
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Metabolismo: catabolismo: conceptos que más salen (fermentacion, atp, glucolisis) y sus preguntas repetidas."
+   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, fermentacion, glucolisis) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-15",
@@ -4952,7 +4952,7 @@
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Inmunologia: conceptos que más salen (antigeno, linfocitos, anticuerpo) y sus preguntas repetidas."
+   "tarea": "Inmunologia: conceptos que más salen (antigeno, anticuerpo, linfocitos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 20-21",

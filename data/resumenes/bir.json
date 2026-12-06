@@ -15,54 +15,40 @@
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-  "2023 Convocatoria 2023/2024 (examen enero 2024)"
+  "2021 Convocatoria 2021/2022",
+  "2022 Convocatoria 2022/2023",
+  "2023 Convocatoria 2023/2024 (examen enero 2024)",
+  "2025 Convocatoria 2025/2026"
  ],
- "estructura_es": "Unas 72 preguntas tipo test por examen (media de 3 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 120 preguntas tipo test por examen (media de 6 convocatorias oficiales analizadas).",
  "temas": [
-  {
-   "tema_es": "Biología molecular y genética",
-   "tema_en": "Biología molecular y genética",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 15.8,
-   "preguntas": 34,
-   "media_por_examen": 11.3,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "adn",
-    "cromosoma",
-    "transcripcion",
-    "mutacion"
-   ]
-  },
   {
    "tema_es": "Biología celular e histología",
    "tema_en": "Biología celular e histología",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 13.5,
-   "preguntas": 29,
-   "media_por_examen": 9.7,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 17.2,
+   "preguntas": 124,
+   "media_por_examen": 20.7,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
    "ejemplos_es": [
     "celula",
-    "tejido",
     "membrana",
-    "aparato de golgi"
+    "tejido",
+    "epitelio"
    ]
   },
   {
    "tema_es": "Bioquímica",
    "tema_en": "Bioquímica",
-   "convocatorias_con_tema": 3,
+   "convocatorias_con_tema": 6,
    "porcentaje": 100,
-   "peso": 11.6,
-   "preguntas": 25,
-   "media_por_examen": 8.3,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "tendencia": "estable",
+   "peso": 14.2,
+   "preguntas": 102,
+   "media_por_examen": 17.0,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
    "ejemplos_es": [
     "proteina",
     "hormona",
@@ -71,126 +57,150 @@
    ]
   },
   {
-   "tema_es": "Inmunología",
-   "tema_en": "Inmunología",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 7.4,
-   "preguntas": 16,
-   "media_por_examen": 5.3,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "tendencia": "estable",
+   "tema_es": "Biología molecular y genética",
+   "tema_en": "Biología molecular y genética",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 12.9,
+   "preguntas": 93,
+   "media_por_examen": 15.5,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
    "ejemplos_es": [
-    "antigeno",
-    "linfocito b",
-    "anticuerpo",
-    "linfocito t"
+    "adn",
+    "arn",
+    "cromosoma",
+    "mutacion"
    ]
   },
   {
    "tema_es": "Microbiología",
    "tema_en": "Microbiología",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 7.0,
-   "preguntas": 15,
-   "media_por_examen": 5.0,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 8.3,
+   "preguntas": 60,
+   "media_por_examen": 10.0,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
    "ejemplos_es": [
     "bacteria",
-    "hongo",
     "resistencia",
+    "gram",
     "virus"
+   ]
+  },
+  {
+   "tema_es": "Inmunología",
+   "tema_en": "Inmunología",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 7.5,
+   "preguntas": 54,
+   "media_por_examen": 9.0,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "antigeno",
+    "anticuerpo",
+    "inmunoglobulina",
+    "linfocito t"
    ]
   },
   {
    "tema_es": "Fisiología",
    "tema_en": "Fisiología",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
    "peso": 6.0,
-   "preguntas": 13,
-   "media_por_examen": 4.3,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "preguntas": 43,
+   "media_por_examen": 7.2,
+   "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "hormona",
     "hipofisis",
-    "potencial de accion",
-    "filtracion"
+    "corazon",
+    "filtracion",
+    "musculo"
    ]
   },
   {
    "tema_es": "Análisis clínicos y bioquímica clínica",
    "tema_en": "Análisis clínicos y bioquímica clínica",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 1.9,
-   "preguntas": 4,
-   "media_por_examen": 1.3,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "tendencia": "estable",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 3.2,
+   "preguntas": 23,
+   "media_por_examen": 3.8,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
    "ejemplos_es": [
     "orina",
-    "electrolitos",
-    "glucosa"
-   ]
-  },
-  {
-   "tema_es": "Bioestadística, epidemiología y legislación",
-   "tema_en": "Bioestadística, epidemiología y legislación",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 1.9,
-   "preguntas": 4,
-   "media_por_examen": 1.3,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "estadistica",
-    "sensibilidad",
-    "especificidad"
-   ]
-  },
-  {
-   "tema_es": "Ecología, botánica y zoología",
-   "tema_en": "Ecología, botánica y zoología",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 1.4,
-   "preguntas": 3,
-   "media_por_examen": 1.0,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "especie"
+    "glucosa",
+    "urea",
+    "troponina"
    ]
   },
   {
    "tema_es": "Hematología",
    "tema_en": "Hematología",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 1.4,
-   "preguntas": 3,
-   "media_por_examen": 1.0,
-   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 2.5,
+   "preguntas": 18,
+   "media_por_examen": 3.0,
+   "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "medula osea"
+    "medula osea",
+    "hemoglobina",
+    "anemia",
+    "coagulacion"
+   ]
+  },
+  {
+   "tema_es": "Ecología, botánica y zoología",
+   "tema_en": "Ecología, botánica y zoología",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 67,
+   "peso": 1.4,
+   "preguntas": 10,
+   "media_por_examen": 1.7,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "especie",
+    "poblacion",
+    "seleccion natural"
+   ]
+  },
+  {
+   "tema_es": "Bioestadística, epidemiología y legislación",
+   "tema_en": "Bioestadística, epidemiología y legislación",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 67,
+   "peso": 1.1,
+   "preguntas": 8,
+   "media_por_examen": 1.3,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "estadistica",
+    "intervalo de confianza",
+    "sensibilidad",
+    "especificidad"
    ]
   },
   {
    "tema_es": "Genética médica y reproducción",
    "tema_en": "Genética médica y reproducción",
-   "convocatorias_con_tema": 2,
+   "convocatorias_con_tema": 4,
    "porcentaje": 67,
-   "peso": 0.9,
-   "preguntas": 2,
+   "peso": 0.6,
+   "preguntas": 4,
    "media_por_examen": 0.7,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "tendencia": "estable",
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
    "ejemplos_es": [
     "embrion"
    ]
@@ -198,12 +208,12 @@
   {
    "tema_es": "Otros",
    "tema_en": "Otros",
-   "convocatorias_con_tema": 3,
+   "convocatorias_con_tema": 6,
    "porcentaje": 100,
-   "peso": 31.2,
-   "preguntas": 67,
-   "media_por_examen": 22.3,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "peso": 25.1,
+   "preguntas": 181,
+   "media_por_examen": 30.2,
+   "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": []
   }
@@ -1476,6 +1486,1800 @@
    "tema": "Bioestadística, epidemiología y legislación"
   },
   {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 5,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 6,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 7,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 8,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 9,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 10,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 11,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 13,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 17,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 18,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 20,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 21,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 22,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 24,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 25,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 26,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 27,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 28,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 29,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 30,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 32,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 34,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 35,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 36,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 39,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 40,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 41,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 42,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 43,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 44,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 45,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 46,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 47,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 50,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 51,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 52,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 53,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 54,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 55,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 56,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 57,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 58,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 59,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 60,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 61,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 62,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 63,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 64,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 65,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 66,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 67,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 68,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 69,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 70,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 71,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 72,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 73,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 74,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 75,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 76,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 77,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 78,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 79,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 81,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 82,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 83,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 84,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 85,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 86,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 87,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 88,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 89,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 90,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 91,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 92,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 93,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 94,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 95,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 96,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 97,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 6,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 7,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 8,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 9,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 10,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 11,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 12,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 14,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 16,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 18,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 23,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 24,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 25,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 26,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 27,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 28,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 29,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 30,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 32,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 34,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 38,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 39,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 41,
+   "tema": "Genética médica y reproducción"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 42,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 43,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 44,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 46,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 47,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 48,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 49,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 50,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 51,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 52,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 53,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 54,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 55,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 56,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 57,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 58,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 59,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 60,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 61,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 62,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 63,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 64,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 65,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 66,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 67,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 68,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 69,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 70,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 71,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 72,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 73,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 74,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 75,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 76,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 78,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 79,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 80,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 81,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 82,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 83,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 84,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 85,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 86,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 87,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 88,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 89,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 90,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 91,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 92,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 93,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 94,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 95,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 96,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 97,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 98,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 99,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 100,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 101,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 102,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 103,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 104,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 105,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 106,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 107,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 108,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 109,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 110,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 111,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 112,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 113,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 114,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 115,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 116,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 117,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 118,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 120,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 121,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 122,
+   "tema": "Bioestadística, epidemiología y legislación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 123,
+   "tema": "Bioestadística, epidemiología y legislación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 124,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 125,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 126,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 127,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 128,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 129,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 130,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 131,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 132,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 133,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 134,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 135,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 136,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 137,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 138,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 139,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 140,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 141,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 142,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 143,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 144,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 145,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 146,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 147,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 148,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 149,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 150,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 151,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 152,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 153,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 154,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 155,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 156,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 157,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 158,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 159,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 160,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 161,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 162,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 163,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 164,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 165,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 166,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 167,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 168,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 169,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 170,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 171,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 172,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 173,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 174,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 175,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 176,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 177,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 178,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 179,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 180,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 181,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 182,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 183,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 184,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 185,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 186,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 187,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 188,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 189,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 190,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 191,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 192,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 193,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 194,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 195,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 196,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 197,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 198,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 199,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 200,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 201,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 202,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 203,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 204,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 205,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 206,
+   "tema": "Bioestadística, epidemiología y legislación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 207,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 208,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 209,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 210,
+   "tema": "Microbiología"
+  },
+  {
    "anio": 2023,
    "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "n": 1,
@@ -1498,173 +3302,2031 @@
    "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "n": 4,
    "tema": "Genética médica y reproducción"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 5,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 6,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 7,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 9,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 10,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 11,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 13,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 14,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 15,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 16,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 18,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 19,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 20,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 23,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 24,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 25,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 26,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 27,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 28,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 29,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 30,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 33,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 34,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 35,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 37,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 39,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 40,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 41,
+   "tema": "Genética médica y reproducción"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 42,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 44,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 46,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 47,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 48,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 49,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 50,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 51,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 52,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 53,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 54,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 55,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 56,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 58,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 59,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 60,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 61,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 62,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 63,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 65,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 66,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 67,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 68,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 69,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 70,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 71,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 72,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 73,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 74,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 75,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 76,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 77,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 78,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 79,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 80,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 81,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 82,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 83,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 84,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 85,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 86,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 87,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 88,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 89,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 90,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 91,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 92,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 93,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 94,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 95,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 96,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 97,
+   "tema": "Bioestadística, epidemiología y legislación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 98,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 99,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 100,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 101,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 102,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 103,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 104,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 105,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 106,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 107,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 108,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 109,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 110,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 111,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 112,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 113,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 114,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 115,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 116,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 117,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 118,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 120,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 121,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 122,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 123,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 124,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 125,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 126,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 127,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 128,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 129,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 130,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 131,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 132,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 133,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 134,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 135,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 136,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 137,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 138,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 139,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 140,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 141,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 142,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 143,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 144,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 145,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 146,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 147,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 148,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 149,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 150,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 151,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 152,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 153,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 154,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 155,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 156,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 157,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 158,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 159,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 160,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 161,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 162,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 163,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 164,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 165,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 166,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 167,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 168,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 169,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 170,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 171,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 172,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 173,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 174,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 175,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 176,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 177,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 178,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 179,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 180,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 181,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 182,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 183,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 184,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 185,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 186,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 187,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 188,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 189,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 190,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 191,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 192,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 193,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 194,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 195,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 196,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 197,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 198,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 199,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 200,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 201,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 202,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 203,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 204,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 205,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 206,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 207,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 208,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 209,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 210,
+   "tema": "Biología molecular y genética"
   }
  ],
  "subtemas": [
   {
    "concepto": "proteina",
    "tema": "Bioquímica",
-   "salio": 3,
-   "de": 3,
+   "salio": 6,
+   "de": 6,
    "pct": 100,
-   "preguntas": 14,
+   "preguntas": 48,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
     "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
    "concepto": "hormona",
    "tema": "Bioquímica",
-   "salio": 3,
-   "de": 3,
+   "salio": 6,
+   "de": 6,
    "pct": 100,
-   "preguntas": 11,
+   "preguntas": 30,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
     "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
    "concepto": "celula",
    "tema": "Biología celular e histología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 22,
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 92,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
    "concepto": "adn",
    "tema": "Biología molecular y genética",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 11,
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 33,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
    "concepto": "cromosoma",
    "tema": "Biología molecular y genética",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 9,
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 23,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
-   "concepto": "transcripcion",
-   "tema": "Biología molecular y genética",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 8,
+   "concepto": "membrana",
+   "tema": "Biología celular e histología",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 23,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "bacteria",
-   "tema": "Microbiología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 8,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "mutacion",
-   "tema": "Biología molecular y genética",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 7,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "arn",
-   "tema": "Biología molecular y genética",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 6,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "enzima",
-   "tema": "Bioquímica",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 5,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
    "concepto": "antigeno",
    "tema": "Inmunología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 5,
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 21,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "mutacion",
+   "tema": "Biología molecular y genética",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 21,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
    "concepto": "tejido",
    "tema": "Biología celular e histología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 4,
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 19,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "transcripcion",
+   "tema": "Biología molecular y genética",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 16,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "enzima",
+   "tema": "Bioquímica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 15,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "aminoacido",
+   "tema": "Bioquímica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 12,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "inmunoglobulina",
+   "tema": "Inmunología",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 9,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "orina",
+   "tema": "Análisis clínicos y bioquímica clínica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "arn",
+   "tema": "Biología molecular y genética",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 23,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "bacteria",
+   "tema": "Microbiología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 21,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "epitelio",
+   "tema": "Biología celular e histología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 15,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "anticuerpo",
+   "tema": "Inmunología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 14,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "resistencia",
+   "tema": "Microbiología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 12,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "replicacion",
+   "tema": "Biología molecular y genética",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 9,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
    "concepto": "hipofisis",
    "tema": "Fisiología",
-   "salio": 2,
-   "de": 3,
+   "salio": 4,
+   "de": 6,
    "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "medula osea",
+   "tema": "Hematología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "colesterol",
+   "tema": "Bioquímica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "corazon",
+   "tema": "Fisiología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 7,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "especie",
+   "tema": "Ecología, botánica y zoología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "linfocito t",
+   "tema": "Inmunología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "apoptosis",
+   "tema": "Biología celular e histología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "linfocito b",
+   "tema": "Inmunología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "presion arterial",
+   "tema": "Fisiología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "embrion",
+   "tema": "Genética médica y reproducción",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "inmunodeficiencia",
+   "tema": "Inmunología",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "gram",
+   "tema": "Microbiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 10,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "virus",
+   "tema": "Microbiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 9,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "musculo",
+   "tema": "Fisiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "ciclo celular",
+   "tema": "Biología celular e histología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "vitamina",
+   "tema": "Bioquímica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "filtracion",
+   "tema": "Fisiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "streptococcus",
+   "tema": "Microbiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "cultivo",
+   "tema": "Microbiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "potencial de accion",
+   "tema": "Fisiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "riñon",
+   "tema": "Fisiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "hipersensibilidad",
+   "tema": "Inmunología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "staphylococcus",
+   "tema": "Microbiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "hongo",
+   "tema": "Microbiología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "mitocondria",
+   "tema": "Biología celular e histología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "hemoglobina",
+   "tema": "Hematología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "complemento",
+   "tema": "Inmunología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "matriz extracelular",
+   "tema": "Biología celular e histología",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
    "preguntas": 3,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "cariotipo",
+   "tema": "Biología molecular y genética",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "glucosa",
+   "tema": "Análisis clínicos y bioquímica clínica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 7,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "antibiotico",
+   "tema": "Microbiología",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 6,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "reticulo endoplasmatico",
+   "tema": "Biología celular e histología",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 5,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "lisosoma",
+   "tema": "Biología celular e histología",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "urea",
+   "tema": "Análisis clínicos y bioquímica clínica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "poblacion",
+   "tema": "Ecología, botánica y zoología",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "vacuna",
+   "tema": "Inmunología",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "metabolismo",
+   "tema": "Bioquímica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022"
    ]
   },
   {
    "concepto": "aparato de golgi",
    "tema": "Biología celular e histología",
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "preguntas": 3,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
@@ -1672,176 +5334,87 @@
    ]
   },
   {
-   "concepto": "membrana",
-   "tema": "Biología celular e histología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 3,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "linfocito b",
+   "concepto": "elisa",
    "tema": "Inmunología",
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "preguntas": 3,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2022 Convocatoria 2022/2023"
    ]
   },
   {
-   "concepto": "especie",
-   "tema": "Ecología, botánica y zoología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 3,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "medula osea",
-   "tema": "Hematología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 3,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "linfocito t",
+   "concepto": "citoquina",
    "tema": "Inmunología",
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "preguntas": 3,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "traduccion",
-   "tema": "Biología molecular y genética",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 3,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "aminoacido",
-   "tema": "Bioquímica",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 3,
-   "anios": [
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-    "2023 Convocatoria 2023/2024 (examen enero 2024)"
-   ]
-  },
-  {
-   "concepto": "embrion",
-   "tema": "Genética médica y reproducción",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 2,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2023 Convocatoria 2023/2024 (examen enero 2024)"
-   ]
-  },
-  {
-   "concepto": "orina",
-   "tema": "Análisis clínicos y bioquímica clínica",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 2,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "inmunoglobulina",
-   "tema": "Inmunología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 2,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "inmunodeficiencia",
-   "tema": "Inmunología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 2,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "estadistica",
-   "tema": "Bioestadística, epidemiología y legislación",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 2,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "cariotipo",
-   "tema": "Biología molecular y genética",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 2,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
-   ]
-  },
-  {
-   "concepto": "hongo",
-   "tema": "Microbiología",
-   "salio": 2,
-   "de": 3,
-   "pct": 67,
-   "preguntas": 2,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2021 Convocatoria 2021/2022"
    ]
   }
  ],
  "repetidas": [
   {
+   "tema": "Biología molecular y genética",
+   "texto": "¿Cuál de las siguientes enfermedades NO se considera una inmunodeficiencia primaria aso- ciada a un defecto monogénico que afecta a los linfocitos T?:",
+   "opciones": {
+    "1": "Síndrome linfoproliferativo autoinmune (ALPS).",
+    "2": "Síndrome de inmunodesregulación, poliendo- crinopatía y enteropatía ligada al cromosoma X (IPEX).",
+    "3": "Síndrome de Job o de Hiper IgE.",
+    "4": "Inmunodeficiencia común variable (IDCV)."
+   },
+   "correcta": "4",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Qué tipo de linfocitos se expanden pre- dominantemente y se asocian con la res- puesta inmunitaria adaptativa inicial, es- pecífica frente a péptidos del VIH, en la infección por este retrovirus?:",
+   "opciones": {
+    "1": "T CD4+.",
+    "2": "NK.",
+    "3": "T CD8+.",
+    "4": "T CD4+ naïve."
+   },
+   "correcta": "3",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Biología molecular y genética",
+   "texto": "Respecto al diagnóstico genético en el tejido canceroso de mutaciones asociadas a tratamientos dirigidos o resistencia a los mismos:",
+   "opciones": {
+    "1": "Se debe hacer, en cualquier cáncer extir- pado, toda la batería de mutaciones co- nocidas para cualquier cáncer.",
+    "2": "Se recomienda hacer test genéticos diri- gidos en el tejido canceroso biopsiado para decidir el tratamiento más adecuado y valorar pronóstico, especialmente cuando se conocen las mutaciones bus- cadas y el beneficio de conocerlas.",
+    "3": "Se recomienda hacer el exoma completo a cualquier paciente que haya sufrido un cáncer.",
+    "4": "Se recomienda hacer el genoma comple- to a todo paciente de cáncer para decidir el tratamiento."
+   },
+   "correcta": "2",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
    "tema": "Bioestadística, epidemiología y legislación",
    "texto": "¿Qué prueba estadística paramétrica se usará para testar la hipótesis de 2 variables categóri- cas de una muestra independiente?:",
    "opciones": {
@@ -1852,29 +5425,101 @@
    },
    "correcta": null,
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
     "2020 Convocatoria 2020/2021 (examen marzo 2021)"
    ]
   },
   {
-   "tema": "Inmunología",
-   "texto": "NO se considera una inmunodeficiencia prima- ria asociada a un defecto monogénico que afecta a los linfocitos T:",
+   "tema": "Bioestadística, epidemiología y legislación",
+   "texto": "¿Cuál de las siguientes enfermedades de base inmunológica se asocia a una reacción de hiper- sensibilidad inmediata o de tipo I?:",
    "opciones": {
-    "1": "Síndrome de DiGeorge.",
-    "2": "Síndrome de Wiskott-Aldrich.",
-    "3": "Síndrome de Good.",
-    "4": "Síndrome de Job o de Hiper IgE."
+    "1": "Diabetes tipo I.",
+    "2": "Asma bronquial atópica.",
+    "3": "Esclerosis múltiple.",
+    "4": "Necrolisis epidérmica tóxica."
    },
-   "correcta": null,
+   "correcta": "2",
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Cómo se denomina al injerto trasplantado entre dos sujetos con una composición génica idéntica?:",
+   "opciones": {
+    "1": "Autógeno.",
+    "2": "Alógeno.",
+    "3": "Xenógeno.",
+    "4": "Singénico"
+   },
+   "correcta": "4",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Biología celular e histología",
+   "texto": "En relación con los mecanismos de repa- ración del ADN dañado por apareamientos erróneos:",
+   "opciones": {
+    "1": "Los sistemas de reparación por escisión de bases retiran de manera directa la ba- se dañada (interpretada como la última sintetizada, tomando de molde la más antigua) y la sustituyen en el ADN.",
+    "2": "El ADN dañado es eliminado producien- do deleciones cromosómicas que al no ocurrir en las gónadas no se heredarán.",
+    "3": "El ADN dañado es testado por la célula produciendo proteínas que, si proporcio- nan ventajas evolutivas, se conservarán.",
+    "4": "Cuando el ADN es dañado por un cambio de base mal apareada, se induce la apoptosis celular."
+   },
+   "correcta": "1",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Fisiología",
+   "texto": "Durante la primera fase de despolarización del potencial de acción cardiaco ventricular:",
+   "opciones": {
+    "1": "Se abren los canales de Na+.",
+    "2": "Se abren los canales de Ca2+.",
+    "3": "Se abren los canales de Cl-.",
+    "4": "Se abren los canales de K+."
+   },
+   "correcta": "1",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Los sistemas sensoriales codifican la intensidad de un estímulo en función de:",
+   "opciones": {
+    "1": "La amplitud de los potenciales de acción.",
+    "2": "La frecuencia de los potenciales de acción.",
+    "3": "El grado de adaptación del receptor.",
+    "4": "La duración de los potenciales de acción."
+   },
+   "correcta": "2",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
    ]
   },
   {
@@ -1888,34 +5533,107 @@
    },
    "correcta": null,
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
     "2020 Convocatoria 2020/2021 (examen marzo 2021)"
    ]
   },
   {
-   "tema": "Biología celular e histología",
-   "texto": "¿Qué células NO son de estirpe mieloide?:",
+   "tema": "Biología molecular y genética",
+   "texto": "Señale la respuesta CORRECTA respecto al SARS-CoV-2:",
    "opciones": {
-    "1": "Basófilos.",
-    "2": "Células NK.",
-    "3": "Eritrocitos.",
-    "4": "Monocitos."
+    "1": "Es un virus con alta estacionalidad.",
+    "2": "Patógeno estrictamente humano.",
+    "3": "Virus ARN monocatenario de polaridad positiva.",
+    "4": "Virus ARN bicatenario de polaridad nega- tiva."
    },
-   "correcta": null,
+   "correcta": "3",
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Las Placas de Peyer son propias de:",
+   "opciones": {
+    "1": "Estómago.",
+    "2": "Esófago.",
+    "3": "Íleon.",
+    "4": "Colon."
+   },
+   "correcta": "3",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
   }
  ],
  "simulacro": [
   {
+   "tema": "Biología molecular y genética",
+   "texto": "¿Cuál de las siguientes enfermedades NO se considera una inmunodeficiencia primaria aso- ciada a un defecto monogénico que afecta a los linfocitos T?:",
+   "opciones": {
+    "1": "Síndrome linfoproliferativo autoinmune (ALPS).",
+    "2": "Síndrome de inmunodesregulación, poliendo- crinopatía y enteropatía ligada al cromosoma X (IPEX).",
+    "3": "Síndrome de Job o de Hiper IgE.",
+    "4": "Inmunodeficiencia común variable (IDCV)."
+   },
+   "correcta": "4",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Qué tipo de linfocitos se expanden pre- dominantemente y se asocian con la res- puesta inmunitaria adaptativa inicial, es- pecífica frente a péptidos del VIH, en la infección por este retrovirus?:",
+   "opciones": {
+    "1": "T CD4+.",
+    "2": "NK.",
+    "3": "T CD8+.",
+    "4": "T CD4+ naïve."
+   },
+   "correcta": "3",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Biología molecular y genética",
+   "texto": "Respecto al diagnóstico genético en el tejido canceroso de mutaciones asociadas a tratamientos dirigidos o resistencia a los mismos:",
+   "opciones": {
+    "1": "Se debe hacer, en cualquier cáncer extir- pado, toda la batería de mutaciones co- nocidas para cualquier cáncer.",
+    "2": "Se recomienda hacer test genéticos diri- gidos en el tejido canceroso biopsiado para decidir el tratamiento más adecuado y valorar pronóstico, especialmente cuando se conocen las mutaciones bus- cadas y el beneficio de conocerlas.",
+    "3": "Se recomienda hacer el exoma completo a cualquier paciente que haya sufrido un cáncer.",
+    "4": "Se recomienda hacer el genoma comple- to a todo paciente de cáncer para decidir el tratamiento."
+   },
+   "correcta": "2",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
    "tema": "Bioestadística, epidemiología y legislación",
    "texto": "¿Qué prueba estadística paramétrica se usará para testar la hipótesis de 2 variables categóri- cas de una muestra independiente?:",
    "opciones": {
@@ -1926,29 +5644,101 @@
    },
    "correcta": null,
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
     "2020 Convocatoria 2020/2021 (examen marzo 2021)"
    ]
   },
   {
-   "tema": "Inmunología",
-   "texto": "NO se considera una inmunodeficiencia prima- ria asociada a un defecto monogénico que afecta a los linfocitos T:",
+   "tema": "Bioestadística, epidemiología y legislación",
+   "texto": "¿Cuál de las siguientes enfermedades de base inmunológica se asocia a una reacción de hiper- sensibilidad inmediata o de tipo I?:",
    "opciones": {
-    "1": "Síndrome de DiGeorge.",
-    "2": "Síndrome de Wiskott-Aldrich.",
-    "3": "Síndrome de Good.",
-    "4": "Síndrome de Job o de Hiper IgE."
+    "1": "Diabetes tipo I.",
+    "2": "Asma bronquial atópica.",
+    "3": "Esclerosis múltiple.",
+    "4": "Necrolisis epidérmica tóxica."
    },
-   "correcta": null,
+   "correcta": "2",
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Cómo se denomina al injerto trasplantado entre dos sujetos con una composición génica idéntica?:",
+   "opciones": {
+    "1": "Autógeno.",
+    "2": "Alógeno.",
+    "3": "Xenógeno.",
+    "4": "Singénico"
+   },
+   "correcta": "4",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Biología celular e histología",
+   "texto": "En relación con los mecanismos de repa- ración del ADN dañado por apareamientos erróneos:",
+   "opciones": {
+    "1": "Los sistemas de reparación por escisión de bases retiran de manera directa la ba- se dañada (interpretada como la última sintetizada, tomando de molde la más antigua) y la sustituyen en el ADN.",
+    "2": "El ADN dañado es eliminado producien- do deleciones cromosómicas que al no ocurrir en las gónadas no se heredarán.",
+    "3": "El ADN dañado es testado por la célula produciendo proteínas que, si proporcio- nan ventajas evolutivas, se conservarán.",
+    "4": "Cuando el ADN es dañado por un cambio de base mal apareada, se induce la apoptosis celular."
+   },
+   "correcta": "1",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Fisiología",
+   "texto": "Durante la primera fase de despolarización del potencial de acción cardiaco ventricular:",
+   "opciones": {
+    "1": "Se abren los canales de Na+.",
+    "2": "Se abren los canales de Ca2+.",
+    "3": "Se abren los canales de Cl-.",
+    "4": "Se abren los canales de K+."
+   },
+   "correcta": "1",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Los sistemas sensoriales codifican la intensidad de un estímulo en función de:",
+   "opciones": {
+    "1": "La amplitud de los potenciales de acción.",
+    "2": "La frecuencia de los potenciales de acción.",
+    "3": "El grado de adaptación del receptor.",
+    "4": "La duración de los potenciales de acción."
+   },
+   "correcta": "2",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
    ]
   },
   {
@@ -1962,30 +5752,912 @@
    },
    "correcta": null,
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
     "2020 Convocatoria 2020/2021 (examen marzo 2021)"
    ]
   },
   {
-   "tema": "Biología celular e histología",
-   "texto": "¿Qué células NO son de estirpe mieloide?:",
+   "tema": "Biología molecular y genética",
+   "texto": "Señale la respuesta CORRECTA respecto al SARS-CoV-2:",
    "opciones": {
-    "1": "Basófilos.",
-    "2": "Células NK.",
-    "3": "Eritrocitos.",
-    "4": "Monocitos."
+    "1": "Es un virus con alta estacionalidad.",
+    "2": "Patógeno estrictamente humano.",
+    "3": "Virus ARN monocatenario de polaridad positiva.",
+    "4": "Virus ARN bicatenario de polaridad nega- tiva."
    },
-   "correcta": null,
+   "correcta": "3",
    "salio": 2,
-   "de": 3,
-   "pct": 67,
+   "de": 6,
+   "pct": 33,
    "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
    ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Las Placas de Peyer son propias de:",
+   "opciones": {
+    "1": "Estómago.",
+    "2": "Esófago.",
+    "3": "Íleon.",
+    "4": "Colon."
+   },
+   "correcta": "3",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "La hormona liberadora de tirotropina (TRH) activa la secreción de:",
+   "opciones": {
+    "1": "Hormona adrenocorticotropa (ACTH).",
+    "2": "Hormona luteinizante (LH).",
+    "3": "Prolactina (PRL).",
+    "4": "Hormona de crecimiento (GH)."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "La estructura de la hormona tiroxina (T4) contiene:",
+   "opciones": {
+    "1": "Boro (B).",
+    "2": "Flúor (F).",
+    "3": "Yodo (I).",
+    "4": "Litio (Li)."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Qué hormona se secreta en la corteza suprarrenal?:",
+   "opciones": {
+    "1": "Oxitocina.",
+    "2": "Progesterona.",
+    "3": "Glucagón.",
+    "4": "Aldosterona."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Las células de Sertoli:",
+   "opciones": {
+    "1": "Inhiben la espermatogénesis.",
+    "2": "Carecen de receptores para la hormona folículo estimulante (FSH).",
+    "3": "Secretan inhibina.",
+    "4": "Facilitan la difusión libre de solutos plas- máticos hasta las espermátidas."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "La secreción de hormona luteinizante (LH) se inhibe por:",
+   "opciones": {
+    "1": "Testosterona.",
+    "2": "Activina.",
+    "3": "Estradiol al final de la fase folicular ovári- ca.",
+    "4": "La secreción pulsátil de hormona libera- dora de gonadotropinas (GnRH)."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "La progesterona:",
+   "opciones": {
+    "1": "Reduce la actividad contráctil uterina.",
+    "2": "Potencia la galactopoyesis inducida por la prolactina.",
+    "3": "Circula disuelta libre en plasma en un 90%.",
+    "4": "En el embrión, es la hormona responsa- ble del desarrollo testicular."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Señale la sustancia fisiológicamente más importante para regular la osmolaridad del plasma:",
+   "opciones": {
+    "1": "Arginina vasopresina u hormona antidiu- rética (ADH).",
+    "2": "Péptido natriurético atrial.",
+    "3": "Aldosterona.",
+    "4": "Angiotensina II."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál de las siguientes proteínas nuclea la generación de ramificaciones en los fila- mentos de actina?:",
+   "opciones": {
+    "1": "La -actinina.",
+    "2": "El complejo Arp2/3.",
+    "3": "La profilina.",
+    "4": "La cofilina."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "En el contexto de la señalización celular, ¿cómo se activan las proteínas de unión a GTP o proteínas G?:",
+   "opciones": {
+    "1": "Por la acción de proteínas quinasas es- pecíficas, que fosforilan a la proteína G.",
+    "2": "Por la acción de las GAP (proteína acti- vadora de la actividad GTPasa), que promueven un aumento de la actividad GTPasa de la proteína G.",
+    "3": "Por la acción de las GEF (factor inter- cambiador de nucleótidos de guanina), que promueven que la proteína G se di- socie de GDP.",
+    "4": "La activación de las proteínas G NO está regulada, ya que son activas de forma constitutiva."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "En el contexto del tráfico vesicular, ¿qué mecanismo regula que una vesícula se dirija a un compartimento diana específi- co?:",
+   "opciones": {
+    "1": "Las proteínas de cubierta como la clatri- na se unen a receptores del comparti- mento diana.",
+    "2": "La interacción de proteínas Rab activas con efectores presentes en el comparti- mento diana.",
+    "3": "El reconocimiento directo de proteínas de carga por receptores de membrana del compartimento diana.",
+    "4": "El transporte vesicular NO requiere me- canismos específicos de direccionamien- to."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "La proteína clave que nuclea el ensamblaje de microtúbulos en el centrosoma es:",
+   "opciones": {
+    "1": "La β-tubulina.",
+    "2": "La α- tubulina.",
+    "3": "La γ-tubulina.",
+    "4": "La αβ-tubulina."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "El experimento de Alfred Hershey y Martha Chase demostró:",
+   "opciones": {
+    "1": "Con arqueas que el material genético se localiza en el ADN.",
+    "2": "Con bacteriófagos que el material genéti- co se localiza en las proteínas.",
+    "3": "Que el ADN es de doble cadena.",
+    "4": "Con bacteriófagos que el material genéti- co se localiza en el ADN."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál de las siguientes afirmaciones sobre el colágeno es CORRECTA?:",
+   "opciones": {
+    "1": "Solo contiene residuos de prolina no hi- droxilados.",
+    "2": "Es una proteína globular intracelular.",
+    "3": "En su modificación postraduccional inter- viene la vitamina A.",
+    "4": "Está formado por tres cadenas polipeptí- dicas que se enrollan entre sí formando una estructura helicoidal estable."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "En el cribado prenatal de cromosomopa- tías del primer trimestre del embarazo, ¿Qué marcadores bioquímicos de utili- zan?:",
+   "opciones": {
+    "1": "La α-fetoproteina (AFP) y la fracción libre de la β-gonadotropina coriónica humana (β-HCG).",
+    "2": "La proteína plasmática asociada al em- barazo (PAPP-A) y la fracción libre de la β-HCG.",
+    "3": "La AFP y la PAPP-A.",
+    "4": "La AFP y el estriol no conjugado (uE3)."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Paciente de 39 años que consulta para conocer su riesgo vascular. Su padre su- frió un infarto de miocardio sin aparentes factores de riesgo a edad temprana. En el perfil lipídico la lipoproteína (a) está muy elevada, 600 nmol/L (valor normal hasta 125 nmol/L). Respecto a esta lipoproteína, señale la respuesta INCORRECTA:",
+   "opciones": {
+    "1": "Es un factor de riesgo independiente pa- ra la enfermedad vascular ateroscleróti- ca.",
+    "2": "Las concentraciones plasmáticas eleva- das habitualmente son de origen genéti- co.",
+    "3": "El tratamiento con dieta y ejercicio redu- ce las concentraciones plasmáticas de la lipoproteína (a) a valores normales.",
+    "4": "Dado que es un factor heredable habi- tualmente sólo se necesita medir una vez en la vida."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "El cortisol:",
+   "opciones": {
+    "1": "Se une a receptores intracelulares de las células diana.",
+    "2": "Es una molécula señalizadora pequeña e hidrofílica.",
+    "3": "Es el segundo mensajero en la señaliza- ción paracrina.",
+    "4": "Activa la cascada de la proteína quinasa activada por mitógenos (MAPK)."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Qué tipo de proteína es la quinesina?:",
+   "opciones": {
+    "1": "Proteína motora asociada a microfilamentos.",
+    "2": "Proteína motora asociada a microtúbulos.",
+    "3": "Proteína estabilizadora de los microtúbu- los.",
+    "4": "Proteína de anclaje de los filamentos de actina."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál es el mecanismo de acción de las equinocandinas?:",
+   "opciones": {
+    "1": "Inhibición de la síntesis de 1,3-β-D- glucano.",
+    "2": "Inhibición de la síntesis de ergosterol.",
+    "3": "Inhibición de la síntesis de ADN.",
+    "4": "Inhibición de la síntesis de proteínas."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Señale la afirmación INCORRECTA de en- tre las siguientes:",
+   "opciones": {
+    "1": "El virus de la hepatitis delta (VHD) con- tiene ARN monocatenario con actividad ribozima.",
+    "2": "La superficie de la partícula infectiva del VHD es la proteína HBsAg del virus de la Hepatitis B.",
+    "3": "La detección de ARN del VHD en el plasma es un signo de infección activa por este virus.",
+    "4": "El VHD utiliza una polimerasa codificada en su genoma para replicarse."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Fisiología",
+   "texto": "En el hipotiroidismo autoinmune, uno de los primeros hallazgos analíticos, son los valores de la hormona estimulante del tiroides (TSH):",
+   "opciones": {
+    "1": "Elevados.",
+    "2": "Disminuidos.",
+    "3": "Indetectables.",
+    "4": "Normales."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "El radioinmunoanálisis (RIA) aplicado a la determinación hormonal:",
+   "opciones": {
+    "1": "Utiliza marcadores fluorescentes para medir las concentraciones de las hormonas.",
+    "2": "Necesita anticuerpos que unan la hormona a medir.",
+    "3": "Determina cantidades de hormona siempre que sean superiores a 1 microgramo/decilitro.",
+    "4": "No es cuantitativo."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Las hormonas tiroideas:",
+   "opciones": {
+    "1": "Disminuyen el gasto cardiaco.",
+    "2": "Disminuyen la lipolisis.",
+    "3": "Aumentan la síntesis de nuevas proteínas.",
+    "4": "Inducen el aumento de peso corporal."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "En el ciclo menstrual, el pico de hormona lutei- nizante (LH) promueve la:",
+   "opciones": {
+    "1": "Menstruación.",
+    "2": "Proliferación endometrial.",
+    "3": "Ovulación.",
+    "4": "Atresia de folículos primordiales."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cómo transmiten la señal los receptores de membrana acoplados a proteínas G?:",
+   "opciones": {
+    "1": "El ligando se une al receptor de siete domi- nios transmembrana que está asociado a una proteína G heterotrimérica.",
+    "2": "Sus ligandos, de naturaleza hidrofóbica, atra- viesan directamente la membrana activando a una pequeña GTPasa intracelular.",
+    "3": "El ligando extracelular se une al receptor con actividad tirosina cinasa que está asociado a una proteína G.",
+    "4": "El propio receptor, tras su unión a ligando, hidroliza GTP y transmite la señal al siguiente efector."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Las chaperonas moleculares intervienen en:",
+   "opciones": {
+    "1": "El plegamiento de proteínas.",
+    "2": "La fusión de vesículas sinápticas.",
+    "3": "El bloqueo de filamentos de actina.",
+    "4": "La organización de los centrómeros."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "En relación a los receptores acoplados a proteí- na G:",
+   "opciones": {
+    "1": "Son transportadores iónicos.",
+    "2": "Pueden activar el aumento de AMPc en el citosol.",
+    "3": "Dependen de ATP para su activación.",
+    "4": "Una de las subunidades de la proteína G es una adenilato ciclasa."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Una ribozima es:",
+   "opciones": {
+    "1": "Un complejo formado por ARN y proteínas.",
+    "2": "Un ARN que codifica una proteína con fun- ciones enzimáticas.",
+    "3": "Una molécula de ARN con funciones catalíti- cas.",
+    "4": "Una proteína que degrada moléculas de ARN."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál de los siguientes marcadores tumorales excluye el diagnóstico de tumor germinal semi- noma puro, salvo que exista componente mix- to?:",
+   "opciones": {
+    "1": "Beta-gonadotropina coriónica humana.",
+    "2": "Fosfatasa alcalina placentaria.",
+    "3": "Lactato deshidrogenasa.",
+    "4": "Alfa fetoproteína."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Una de las siguientes afirmaciones sobre la insulina NO es correcta:",
+   "opciones": {
+    "1": "Activa la glucolisis y lipolisis.",
+    "2": "Estimula la captación de glucosa por el tejido adiposo.",
+    "3": "Estimula la síntesis de glucógeno y proteínas.",
+    "4": "Estimula la captación intracelular de potasio."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Qué efecto tendrá sobre la carga global de la proteína la conversión de una prolina en hidro- xiprolina a pH 7,0?:",
+   "opciones": {
+    "1": "Se volverá más negativa.",
+    "2": "Se volverá más positiva.",
+    "3": "Se mantendrá igual.",
+    "4": "Depende de la concentración de sal."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál de las siguientes afirmaciones NO es cierta?:",
+   "opciones": {
+    "1": "El colágeno es una proteína en la que los po- lipéptidos se encuentran principalmente en la conformación de alfa hélice.",
+    "2": "Los enlaces disulfuro son importantes para la estructura de la queratina.",
+    "3": "Los residuos de Gly son particularmente abundantes en el colágeno.",
+    "4": "La fibroína de seda es una proteína en la que el polipéptido se encuentra casi por completo en la conformación beta."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2022 Convocatoria 2022/2023"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál de las siguientes hormonas inhibe la formación de hueso?:",
+   "opciones": {
+    "1": "Hormonas tiroideas.",
+    "2": "Cortisol.",
+    "3": "Hormona de crecimiento.",
+    "4": "Insulina."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál de estos factores estimula la secreción de hormona de crecimiento?:",
+   "opciones": {
+    "1": "Aumento de la glucemia.",
+    "2": "Envejecimiento.",
+    "3": "Ejercicio físico.",
+    "4": "Obesidad."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Sobre el mecanismo de acción de las hormonas tiroideas:",
+   "opciones": {
+    "1": "Se activa la adenilato ciclasa.",
+    "2": "Se activa primero un receptor intracelular.",
+    "3": "El segundo mensajero implicado es el GMPc.",
+    "4": "Se produce aumento de IP3."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Sobre la regulación renal de la concentración iónica en el medio extracelular:",
+   "opciones": {
+    "1": "La concentración plasmática de sodio es man- tenida independientemente de la actividad de la aldosterona.",
+    "2": "La angiotensina II estimula la reabsorción de sodio a lo largo de los segmentos de la nefro- na.",
+    "3": "La concentración plasmática de sodio es man- tenida independientemente de la actividad de la hormona antidiurética.",
+    "4": "La concentración plasmática de sodio es ele- vada por acción del péptido natriurético atrial."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál es la forma mayoritaria de transporte del anhídrido carbónico por la sangre?:",
+   "opciones": {
+    "1": "Unido a albúmina y globulinas.",
+    "2": "Disuelto en el plasma sanguíneo.",
+    "3": "En forma de ion bicarbonato.",
+    "4": "Unido a proteínas intraeritrocitarias."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cuál de las siguientes proteínas interviene en las uniones adherentes de las células?:",
+   "opciones": {
+    "1": "Titina.",
+    "2": "Cateninas.",
+    "3": "Conexina.",
+    "4": "Troponina."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Qué proteína determina la longitud precisa de los filamentos de actina en el sarcómero?:",
+   "opciones": {
+    "1": "Troponina.",
+    "2": "Titina.",
+    "3": "Tropomiosina.",
+    "4": "Nebulina."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Qué función NO es propia del retículo endo- plásmico liso?:",
+   "opciones": {
+    "1": "Síntesis de hormonas esteroideas.",
+    "2": "Síntesis de lípidos.",
+    "3": "Detoxificación.",
+    "4": "Proteólisis."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "hormona"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "Los receptores acoplados a proteína G:",
+   "opciones": {
+    "1": "Son receptores intracelulares que activan ci- nasas.",
+    "2": "Son transductores de señales que activan, entre otras rutas, vías metabólicas.",
+    "3": "Intervienen en el transporte pasivo.",
+    "4": "Actúan como intercambiadores iónicos."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "En la mucosa gástrica las células de Paneth tienen la misión de:",
+   "opciones": {
+    "1": "Producir y secretar proteínas antimicrobianas.",
+    "2": "Producir ácido clorhídrico.",
+    "3": "Producir hormonas endocrinas y paracrinas.",
+    "4": "Secretar moco para la protección de la pared gástrica."
+   },
+   "correcta": "1",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Qué función tienen las células caliciformes del intestino?:",
+   "opciones": {
+    "1": "Intervienen en la regeneración intestinal.",
+    "2": "Producen mucinógeno, como precursor de integrantes del moco, con acción protectora.",
+    "3": "Aumentan la superficie de absorción intesti- nal.",
+    "4": "Producen una proteína de acción bactericida llamada lisozima."
+   },
+   "correcta": "2",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿A través de que vía estimula las respuestas inmunitarias innatas el ADN microbiano?:",
+   "opciones": {
+    "1": "TLR9 de la membrana plasmática que condu- ce a la activación de NF-κB.",
+    "2": "Lectina de unión a manosa (MB) de la mem- brana plasmática que conduce a la activación del complemento.",
+    "3": "Receptores citosólicos tipo dinucleótidos cíclicos y STING que conducen a la activa- ción de los factores reguladores del interferón (IRF).",
+    "4": "La proteína C reactiva de la sangre (PCR) que conduce a la activación del complemento."
+   },
+   "correcta": "3",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "¿Cómo puede evadir una célula tumoral el re- conocimiento inmunitario?:",
+   "opciones": {
+    "1": "Fagocitando linfocitos T.",
+    "2": "Aumentando su expresión de MHC I.",
+    "3": "Reduciendo su expresión de PD-L1 (ligando 1 de la proteína de muerte programada).",
+    "4": "Secretando proteínas supresoras como TGF-β (factor de crecimiento transformante β)."
+   },
+   "correcta": "4",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2021 Convocatoria 2021/2022"
+   ],
+   "concepto": "proteina"
+  },
+  {
+   "tema": "Biología celular e histología",
+   "texto": "El líquido cefalorraquídeo:",
+   "opciones": {
+    "1": "Tiene una composición idéntica a la del plasma sanguíneo.",
+    "2": "Es secretado por las células epiteliales de los plexos coroideos.",
+    "3": "En humanos se producen 100 mL/día.",
+    "4": "NO intercambia sustancias con el líquido intersticial del encéfalo."
+   },
+   "correcta": "2",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Biología celular e histología",
+   "texto": "El receptor de la hormona liberadora de hormona de crecimiento (GHRH):",
+   "opciones": {
+    "1": "Es un receptor intracelular nuclear espe- cífico.",
+    "2": "Tiene como segundo mensajero principal al GMPc citosólico.",
+    "3": "Se asocia con actividad tirosina quinasa de la membrana celular.",
+    "4": "Su activación produce un aumento de la concentración de calcio citosólico."
+   },
+   "correcta": "4",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "membrana"
+  },
+  {
+   "tema": "Bioquímica",
+   "texto": "La obstrucción de los conductos pancreá- ticos por tapones mucosos en la fibrosis quística se debe a:",
+   "opciones": {
+    "1": "Un aumento de la secreción hidroelectro- lítica pancreática.",
+    "2": "Un déficit congénito de canales epitelia- les de Cl- en la membrana apical.",
+    "3": "Un incremento de la secreción pancreáti- ca orgánica, fundamentalmente de bicar- bonato.",
+    "4": "Un exceso del componente enzimático de la secreción pancreática."
+   },
+   "correcta": "2",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "enzima"
+  },
+  {
+   "tema": "Biología celular e histología",
+   "texto": "A nivel intestinal, es CIERTO que:",
+   "opciones": {
+    "1": "En el íleon y el intestino grueso se pro- duce secreción de bicarbonato y absor- ción de Cl-.",
+    "2": "En diarreas extremas, secretoras o infec- ciosas, se inhibe la formación de AMPc, lo que potencia la apertura de canales de Cl- en el epitelio intestinal.",
+    "3": "A nivel intestinal, la aldosterona potencia la absorción de K+ y la secreción de Na+.",
+    "4": "El Na+ es transportado pasivamente a través de la membrana intestinal."
+   },
+   "correcta": "1",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "anios": [
+    "2025 Convocatoria 2025/2026"
+   ],
+   "concepto": "membrana"
   }
  ],
  "oficiales": [
@@ -2002,25 +6674,56 @@
    "respuestas": null
   },
   {
+   "anio": 2021,
+   "conv": "Convocatoria 2021/2022",
+   "examen": "https://www.consalud.es/uploads/s1/18/11/14/0/cuaderno-2021-biologia-0-c-2.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Convocatoria 2022/2023",
+   "examen": "https://www.consalud.es/uploads/s1/21/84/93/6/examen-bir-2023-version-0.pdf",
+   "respuestas": null
+  },
+  {
    "anio": 2023,
    "conv": "Convocatoria 2023/2024 (examen enero 2024)",
    "examen": "https://www.consalud.es/uploads/s1/27/49/81/3/examen-bir-2024-version-1-consalud-es.pdf",
    "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Convocatoria 2025/2026",
+   "examen": "https://doihojqqs770p.cloudfront.net/articulos_archivos/articulos-49.pdf",
+   "respuestas": null
   }
  ],
- "n_preguntas": 215,
+ "n_preguntas": 720,
  "datos": {
-  "negativas_pct": 2,
-  "reparto_correctas": {},
-  "media_preguntas": 72,
-  "cobertura_conceptos_60": 56
+  "negativas_pct": 3,
+  "reparto_correctas": {
+   "1": 22,
+   "2": 27,
+   "3": 30,
+   "4": 21
+  },
+  "media_preguntas": 120,
+  "cobertura_conceptos_60": 58
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Biología molecular y genética, Biología celular e histología, Bioquímica, Inmunología, Microbiología) suman el 55 % de todas las preguntas: empieza por ellos.",
-  "28 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 56 % de las preguntas.",
-  "Hemos encontrado 4 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
+  "Los 5 temas que más pesan (Biología celular e histología, Bioquímica, Biología molecular y genética, Microbiología, Inmunología) suman el 60 % de todas las preguntas: empieza por ellos.",
+  "31 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 58 % de las preguntas.",
+  "Hemos encontrado 12 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Biología celular e histología está subiendo en los últimos años (20.7 preguntas de media por examen).",
+  "Bioquímica está subiendo en los últimos años (17.0 preguntas de media por examen).",
+  "Biología molecular y genética está subiendo en los últimos años (15.5 preguntas de media por examen).",
+  "Microbiología está subiendo en los últimos años (10.0 preguntas de media por examen).",
+  "Análisis clínicos y bioquímica clínica está subiendo en los últimos años (3.8 preguntas de media por examen)."
  ],
- "trampas_es": [],
+ "trampas_es": [
+  "El 3 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: 1 → 22 %, 2 → 27 %, 3 → 30 %, 4 → 21 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
   "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
@@ -2029,43 +6732,43 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Biología molecular y genética: conceptos que más salen (adn, cromosoma, transcripcion) y sus preguntas repetidas."
+   "tarea": "Biología celular e histología: conceptos que más salen (celula, membrana, tejido) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Biología celular e histología: conceptos que más salen (celula, tejido, membrana) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 8-10",
    "tarea": "Bioquímica: conceptos que más salen (proteina, hormona, enzima) y sus preguntas repetidas."
   },
   {
+   "dias": "Días 8-10",
+   "tarea": "Biología molecular y genética: conceptos que más salen (adn, arn, cromosoma) y sus preguntas repetidas."
+  },
+  {
    "dias": "Días 11-12",
-   "tarea": "Inmunología: conceptos que más salen (antigeno, linfocito b, anticuerpo) y sus preguntas repetidas."
+   "tarea": "Microbiología: conceptos que más salen (bacteria, resistencia, gram) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
-   "tarea": "Microbiología: conceptos que más salen (bacteria, hongo, resistencia) y sus preguntas repetidas."
+   "tarea": "Inmunología: conceptos que más salen (antigeno, anticuerpo, inmunoglobulina) y sus preguntas repetidas."
   },
   {
    "dias": "Día 15",
-   "tarea": "Fisiología: conceptos que más salen (hormona, hipofisis, potencial de accion) y sus preguntas repetidas."
+   "tarea": "Fisiología: conceptos que más salen (hipofisis, corazon, filtracion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 16",
-   "tarea": "Análisis clínicos y bioquímica clínica: conceptos que más salen (orina, electrolitos, glucosa) y sus preguntas repetidas."
+   "tarea": "Análisis clínicos y bioquímica clínica: conceptos que más salen (orina, glucosa, urea) y sus preguntas repetidas."
   },
   {
    "dias": "Día 17",
-   "tarea": "Bioestadística, epidemiología y legislación: conceptos que más salen (estadistica, sensibilidad, especificidad) y sus preguntas repetidas."
+   "tarea": "Hematología: conceptos que más salen (medula osea, hemoglobina, anemia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 18",
-   "tarea": "Ecología, botánica y zoología: conceptos que más salen (especie) y sus preguntas repetidas."
+   "tarea": "Ecología, botánica y zoología: conceptos que más salen (especie, poblacion, seleccion natural) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
-   "tarea": "Hematología: conceptos que más salen (medula osea) y sus preguntas repetidas."
+   "tarea": "Bioestadística, epidemiología y legislación: conceptos que más salen (estadistica, intervalo de confianza, sensibilidad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",

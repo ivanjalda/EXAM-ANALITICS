@@ -68,9 +68,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "acido",
-    "neutralizacion",
     "base",
-    "poh"
+    "neutralizacion",
+    "hidrolisis"
    ]
   },
   {
@@ -104,7 +104,7 @@
     "anodo",
     "catodo",
     "oxidacion",
-    "pila"
+    "reduccion"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "geometria molecular"
+    "polaridad"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ejemplos_es": [
     "cinetica",
     "catalizador",
-    "ecuacion de velocidad",
-    "velocidad de reaccion"
+    "velocidad de reaccion",
+    "ecuacion de velocidad"
    ]
   },
   {
@@ -170,9 +170,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "cetona",
     "grupo funcional",
-    "aldehido"
+    "cetona",
+    "ester"
    ]
   },
   {
@@ -186,10 +186,10 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "exotermica",
     "endotermica",
-    "entalpia",
-    "energia libre"
+    "exotermica",
+    "energia libre",
+    "entalpia"
    ]
   },
   {
@@ -1856,6 +1856,18 @@
    ]
   },
   {
+   "concepto": "aldehido",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
    "concepto": "grupo funcional",
    "tema": "Quimica organica",
    "salio": 2,
@@ -1869,18 +1881,6 @@
   },
   {
    "concepto": "cetona",
-   "tema": "Quimica organica",
-   "salio": 2,
-   "de": 6,
-   "pct": 33,
-   "preguntas": 2,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
-   "concepto": "aldehido",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2555,7 +2555,7 @@
   },
   {
    "dias": "Días 10-12",
-   "tarea": "Acidos y bases: conceptos que más salen (acido, neutralizacion, base) y sus preguntas repetidas."
+   "tarea": "Acidos y bases: conceptos que más salen (acido, base, neutralizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -2575,15 +2575,15 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, ecuacion de velocidad) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, velocidad de reaccion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, grupo funcional) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, cetona) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, entalpia) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (endotermica, exotermica, energia libre) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

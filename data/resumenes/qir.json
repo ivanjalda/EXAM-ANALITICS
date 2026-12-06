@@ -1,0 +1,6165 @@
+{
+ "id": "qir",
+ "examen": "bir-qir",
+ "institucion": "Ministerio de Sanidad",
+ "pais": "ES",
+ "prueba_es": "QIR – Química",
+ "prueba_en": "QIR – Chemistry (Spanish residency exam)",
+ "asignatura_es": "QIR – Química",
+ "asignatura_en": "QIR – Chemistry (Spanish residency exam)",
+ "fase": "unica",
+ "fuente": "https://fse.sanidad.gob.es/fseweb/",
+ "tipo": "test",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2019 Convocatoria 2019/2020 (examen enero 2020)",
+  "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+  "2021 Convocatoria 2021/2022",
+  "2022 Convocatoria 2022/2023",
+  "2023 Convocatoria 2023/2024 (examen enero 2024)",
+  "2025 Convocatoria 2025/2026"
+ ],
+ "estructura_es": "Unas 123 preguntas tipo test por examen (media de 6 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Química general e inorgánica",
+   "tema_en": "Química general e inorgánica",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 29.8,
+   "preguntas": 220,
+   "media_por_examen": 36.7,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "molecula",
+    "acido",
+    "atomo",
+    "enlace"
+   ]
+  },
+  {
+   "tema_es": "Química analítica e instrumental",
+   "tema_en": "Química analítica e instrumental",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 8.7,
+   "preguntas": 64,
+   "media_por_examen": 10.7,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "cromatografia",
+    "espectrometria de masas",
+    "electrodo",
+    "exactitud"
+   ]
+  },
+  {
+   "tema_es": "Química física",
+   "tema_en": "Química física",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 7.4,
+   "preguntas": 55,
+   "media_por_examen": 9.2,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "entalpia",
+    "cinetica",
+    "potencial",
+    "entropia"
+   ]
+  },
+  {
+   "tema_es": "Bioquímica",
+   "tema_en": "Bioquímica",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 67,
+   "peso": 6.8,
+   "preguntas": 50,
+   "media_por_examen": 8.3,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "enzima",
+    "proteina",
+    "aminoacido",
+    "glucolisis"
+   ]
+  },
+  {
+   "tema_es": "Química orgánica",
+   "tema_en": "Química orgánica",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 6.1,
+   "preguntas": 45,
+   "media_por_examen": 7.5,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "alcohol",
+    "amina",
+    "aldehido",
+    "benceno"
+   ]
+  },
+  {
+   "tema_es": "Microbiología y genética",
+   "tema_en": "Microbiología y genética",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 67,
+   "peso": 1.1,
+   "preguntas": 8,
+   "media_por_examen": 1.3,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "virus",
+    "bacteria",
+    "gram",
+    "cromosoma"
+   ]
+  },
+  {
+   "tema_es": "Estadística y legislación",
+   "tema_en": "Estadística y legislación",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 50,
+   "peso": 1.1,
+   "preguntas": 8,
+   "media_por_examen": 1.3,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "estadistica",
+    "sensibilidad",
+    "media aritmetica",
+    "intervalo de confianza"
+   ]
+  },
+  {
+   "tema_es": "Análisis clínicos y bioquímica clínica",
+   "tema_en": "Análisis clínicos y bioquímica clínica",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 33,
+   "peso": 0.8,
+   "preguntas": 6,
+   "media_por_examen": 1.0,
+   "ultima": "2022 Convocatoria 2022/2023",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "electrolitos",
+    "valor de referencia",
+    "inmunoensayo"
+   ]
+  },
+  {
+   "tema_es": "Hematología e inmunología",
+   "tema_en": "Hematología e inmunología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 17,
+   "peso": 0.1,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "anemia"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 38.2,
+   "preguntas": 282,
+   "media_por_examen": 47.0,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "baja",
+   "ejemplos_es": []
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 5,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 6,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 7,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 8,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 9,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 10,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 11,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 12,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 13,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 14,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 15,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 17,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 19,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 21,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 23,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 24,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 26,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 27,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 30,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 31,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 32,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 33,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 34,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 38,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 39,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 41,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 42,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 43,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 44,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 47,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 49,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 50,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 51,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 52,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 53,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 54,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 55,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 56,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 58,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 59,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 60,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 61,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 62,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 63,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 64,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 65,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 66,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 67,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 68,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 70,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 71,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 72,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 73,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 74,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 75,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 76,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 77,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 78,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 79,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 80,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 81,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 82,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 83,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 85,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 86,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 87,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 88,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 89,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 90,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 91,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 92,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 93,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 94,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 95,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 96,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 97,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 98,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 99,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 100,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 101,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 102,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 103,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 104,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 105,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 106,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 107,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 108,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 109,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 110,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 111,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 112,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 113,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 114,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 115,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 116,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 117,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 118,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 120,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 121,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 122,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 123,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 124,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 125,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 126,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 127,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 128,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 129,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 130,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 131,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 132,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 133,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 134,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 135,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 136,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 137,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 5,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 6,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 7,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 8,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 9,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 10,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 12,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 14,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 15,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 18,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 19,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 21,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 23,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 24,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 25,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 29,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 30,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 31,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 32,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 33,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 34,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 35,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 36,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 37,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 38,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 39,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 40,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 41,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 42,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 43,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 44,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 45,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 46,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 47,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 48,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 49,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 50,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 51,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 52,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 53,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 54,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 55,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 56,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 58,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 59,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 60,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 61,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 62,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 63,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 65,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 66,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 67,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 68,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 69,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 70,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 71,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 72,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 73,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 74,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 75,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 76,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 77,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 78,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 79,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 81,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 82,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 83,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 84,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 85,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 86,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 87,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 88,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 89,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 90,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 91,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 92,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 93,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 94,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 95,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 96,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 97,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 99,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 100,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 101,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 102,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 103,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 104,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 105,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 106,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 107,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 108,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 109,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 110,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 111,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 112,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 113,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 114,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 115,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 116,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 117,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 118,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 120,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 121,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 122,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 123,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 124,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 125,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 126,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 127,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 128,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 129,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 130,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 131,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 132,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 133,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 134,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 135,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 136,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 137,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 138,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 139,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 140,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 141,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 142,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 143,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 144,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 145,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 146,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 147,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 148,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 149,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 150,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 151,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 152,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 153,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 154,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 155,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 156,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 157,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 158,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 159,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 160,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 161,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 162,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 163,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 164,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 165,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 166,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 167,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 168,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 169,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 170,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 171,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 172,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 173,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 174,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 175,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 176,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 177,
+   "tema": "Hematología e inmunología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 178,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 179,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 180,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 181,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 182,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 183,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 184,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 185,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 12,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 16,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 22,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 24,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 30,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 34,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 36,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 39,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 41,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 42,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 43,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 44,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 45,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 47,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 50,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 51,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 52,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 53,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 54,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 55,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 56,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 58,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 59,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 60,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 61,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 62,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 63,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 65,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 66,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 67,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 68,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 69,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 70,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 71,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 72,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 73,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 74,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 75,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 78,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 79,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 80,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 81,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 82,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 83,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 85,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 86,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 87,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 88,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 89,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 90,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 91,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 92,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 93,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 5,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 6,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 7,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 8,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 9,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 10,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 11,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 12,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 13,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 14,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 15,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 17,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 18,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 20,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 21,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 22,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 24,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 25,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 26,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 27,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 28,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 30,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 32,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 33,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 34,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 35,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 36,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 37,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 38,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 39,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 41,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 42,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 44,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 47,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 50,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 51,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 52,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 53,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 54,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 55,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 56,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 57,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 58,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 59,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 60,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 61,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 62,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 63,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 65,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 66,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 67,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 68,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 70,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 71,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 72,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 73,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 74,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 75,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 76,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 78,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 79,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 80,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 81,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 82,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 83,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 85,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 86,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 87,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 88,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 89,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 90,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 91,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 92,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 93,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 94,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 95,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 96,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 97,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 98,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 99,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 100,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 101,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 102,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 103,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 104,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 105,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 106,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 107,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 108,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 109,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 110,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 111,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 112,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 113,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 114,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 115,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 116,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 117,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 118,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 119,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 120,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 121,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 122,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 123,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 124,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 125,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 126,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 127,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 128,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 129,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 130,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 1,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 2,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 4,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 5,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 5,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 7,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 10,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 11,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 16,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 17,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 23,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 24,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 27,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 30,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 31,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 34,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 37,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 39,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 40,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 41,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 42,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 43,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 44,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 45,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 46,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 47,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 48,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 49,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 50,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 51,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 52,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 53,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 54,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 55,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 56,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 57,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 58,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 59,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 60,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 61,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 62,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 63,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 65,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 66,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 67,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 68,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 69,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 70,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 71,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 72,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 73,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 74,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 75,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 78,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 79,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 81,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 82,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 83,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 84,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 85,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 86,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 87,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 88,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 89,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 90,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 91,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 92,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 93,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 94,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 95,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 96,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 97,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 99,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 100,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 101,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 102,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 103,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 104,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 105,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 106,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 107,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 108,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 109,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 110,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 111,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 112,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 113,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 114,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 115,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 116,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 117,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 118,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 119,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 120,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 121,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 122,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 123,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 124,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 125,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 126,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 127,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 128,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 129,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 130,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 131,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 132,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 133,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 134,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 135,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 136,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 137,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 138,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 139,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 140,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 141,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 142,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 143,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 144,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 145,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 146,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 147,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 148,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 149,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 150,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 151,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 152,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 153,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 154,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 155,
+   "tema": "Química analítica e instrumental"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 156,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 157,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 158,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 159,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 160,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 161,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 162,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 163,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 164,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 165,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 166,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 167,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 168,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 169,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 170,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 171,
+   "tema": "Microbiología y genética"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 172,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 173,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 174,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 175,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 176,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 177,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 178,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 179,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 180,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 181,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 182,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 183,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 184,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 185,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 186,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 187,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 188,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 189,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 190,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 191,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 192,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 193,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 194,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 195,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 196,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 197,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 198,
+   "tema": "Estadística y legislación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 199,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 200,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 201,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 202,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 203,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 204,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 205,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 206,
+   "tema": "Química general e inorgánica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 207,
+   "tema": "Química física"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 208,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 209,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 210,
+   "tema": "Química general e inorgánica"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "molecula",
+   "tema": "Química general e inorgánica",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 75,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "acido",
+   "tema": "Química general e inorgánica",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 70,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "atomo",
+   "tema": "Química general e inorgánica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 30,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "enlace",
+   "tema": "Química general e inorgánica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 30,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "cromatografia",
+   "tema": "Química analítica e instrumental",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 27,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "base",
+   "tema": "Química general e inorgánica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 21,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "oxidacion",
+   "tema": "Química general e inorgánica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 17,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "orbital",
+   "tema": "Química general e inorgánica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 17,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "entalpia",
+   "tema": "Química física",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 17,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "cinetica",
+   "tema": "Química física",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 13,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "ligando",
+   "tema": "Química general e inorgánica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 11,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "alcohol",
+   "tema": "Química orgánica",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 9,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "adsorcion",
+   "tema": "Química física",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "enzima",
+   "tema": "Bioquímica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 20,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "proteina",
+   "tema": "Bioquímica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 19,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "aminoacido",
+   "tema": "Bioquímica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 11,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "solubilidad",
+   "tema": "Química general e inorgánica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 9,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "valencia",
+   "tema": "Química general e inorgánica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 9,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "espectrometria de masas",
+   "tema": "Química analítica e instrumental",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "amina",
+   "tema": "Química orgánica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "entropia",
+   "tema": "Química física",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "aldehido",
+   "tema": "Química orgánica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 7,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "glucolisis",
+   "tema": "Bioquímica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 7,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "electrodo",
+   "tema": "Química analítica e instrumental",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "adicion",
+   "tema": "Química orgánica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "polimero",
+   "tema": "Química orgánica",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "energia de activacion",
+   "tema": "Química física",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "potencial",
+   "tema": "Química física",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 10,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "reduccion",
+   "tema": "Química general e inorgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 10,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "benceno",
+   "tema": "Química orgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "colesterol",
+   "tema": "Bioquímica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "exactitud",
+   "tema": "Química analítica e instrumental",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "cromatografia de gases",
+   "tema": "Química analítica e instrumental",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "ester",
+   "tema": "Química orgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "cetona",
+   "tema": "Química orgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "infrarrojo",
+   "tema": "Química analítica e instrumental",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "energia libre",
+   "tema": "Química física",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "calibracion",
+   "tema": "Química analítica e instrumental",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "amida",
+   "tema": "Química orgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "eliminacion",
+   "tema": "Química orgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "aromatico",
+   "tema": "Química orgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "metabolismo",
+   "tema": "Bioquímica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "alcano",
+   "tema": "Química orgánica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "valor de ph",
+   "tema": "Química analítica e instrumental",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "termodinamica",
+   "tema": "Química física",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "sensibilidad",
+   "tema": "Estadística y legislación",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "limite de deteccion",
+   "tema": "Química analítica e instrumental",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "velocidad de reaccion",
+   "tema": "Química física",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "electrolitos",
+   "tema": "Análisis clínicos y bioquímica clínica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "estadistica",
+   "tema": "Estadística y legislación",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "valoracion",
+   "tema": "Química analítica e instrumental",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "precision",
+   "tema": "Química analítica e instrumental",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "configuracion electronica",
+   "tema": "Química general e inorgánica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 3,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "hormona",
+   "tema": "Bioquímica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "cromosoma",
+   "tema": "Microbiología y genética",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "ciclo de krebs",
+   "tema": "Bioquímica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "tabla periodica",
+   "tema": "Química general e inorgánica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "mutacion",
+   "tema": "Microbiología y genética",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "gram",
+   "tema": "Microbiología y genética",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "absorcion atomica",
+   "tema": "Química analítica e instrumental",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "En presencia de complejos solubles de metales como el Ni y el Pd, los haluros de alquenilo expe- rimentan una reacción de formación de enlace carbono-carbono con alquenos para dar dienos. Este proceso se denomina como reacción de:",
+   "opciones": {
+    "1": "Heck.",
+    "2": "Sonogashira.",
+    "3": "Suzuki.",
+    "4": "Metátesis."
+   },
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "La constante de velocidad de primer orden de una reacción posee unidades de:",
+   "opciones": {
+    "1": "mol·dm3·s-1.",
+    "2": "mol-1·s-1.",
+    "3": "dm3·mol-1·s-1.",
+    "4": "s-1."
+   },
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "En la espectrometría de masas con plasma de acoplamiento inductivo (ICP/MS), ¿en la cuanti- ficación de qué isótopo afecta la presencia de la interferencia poliatómica ArO+?:",
+   "opciones": {
+    "1": "Cr+.",
+    "2": "Fe+.",
+    "3": "Cu+.",
+    "4": "As+."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "¿Cuál de las siguientes afirmaciones acerca de la espectrometría de masas con ionización por electronebulización (ESI/MS) es correcta?:",
+   "opciones": {
+    "1": "Los aditivos no volátiles de la fase móvil (como el tampón fosfato) no interfieren en la ionización y está recomendado su uso.",
+    "2": "En la espectrometría de masas de iones nega- tivos todos los voltajes son positivos mientras que para los iones positivos se utilizan volta- jes negativos.",
+    "3": "Se recomienda la utilización de aditivos de baja fuerza iónica para que se pueda producir la ionización y detección del ion del analito.",
+    "4": "El electrospray puede crear moléculas nuevas, que no existían en la disolución acuosa pre- via."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química orgánica",
+   "texto": "¿Cuál de las siguientes afirmaciones NO ES CIERTA de un procedimiento de calibración mediante el método de adición estándar?:",
+   "opciones": {
+    "1": "Se puede utilizar para corregir las pérdidas de señal debida a la preparación de la muestra.",
+    "2": "La curva de calibración debe ser siempre li- neal en la matriz de la muestra.",
+    "3": "Se compensan los efectos de interferencia complejos debido a la matriz.",
+    "4": "Es compatible con el uso de un estándar in- terno."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "¿Qué tipo de detectores se utilizan en la técnica de cromatografía iónica con columnas supreso- ras?:",
+   "opciones": {
+    "1": "Amperométricos.",
+    "2": "Espectrofotométricos.",
+    "3": "De conductividad.",
+    "4": "De ionización de llama."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "¿En qué consiste la elución en gradiente en cromatografía líquida de alta resolución (HPLC)?:",
+   "opciones": {
+    "1": "En la variación de la temperatura de la co- lumna cromatográfica durante el análisis de forma continua y escalonada.",
+    "2": "En la variación del flujo de la fase móvil du- rante la separación cromatográfica.",
+    "3": "En la separación de los diferentes analitos en función de su polaridad.",
+    "4": "En la variación de la composición de la fase móvil durante el análisis de forma continua y/o escalonada."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿Cuál es el estado de oxidación del átomo de carbono en el formaldehido (metanal)?:",
+   "opciones": {
+    "1": "4.",
+    "2": "2.",
+    "3": "0.",
+    "4": "-2."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿A cuál de estos grupos de simetría puede per- tenecer una molécula quiral?:",
+   "opciones": {
+    "1": "Ci.",
+    "2": "C1.",
+    "3": "Cs.",
+    "4": "Td."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "En la cromatografía líquida en columna deno- minamos tiempo muerto a:",
+   "opciones": {
+    "1": "Tiempo que el soluto pasa absorbido dentro del empaquetamiento de la columna.",
+    "2": "Tiempo que el soluto está fuera del empaque- tamiento de la columna.",
+    "3": "Tiempo que tarda una sustancia fuertemente retenida en eluir y llegar al detector.",
+    "4": "Tiempo que tarda una sustancia no retenida por la columna en llegar hasta el detector."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "En la técnica de cromatografía líquida de re- parto en fase normal:",
+   "opciones": {
+    "1": "La fase estacionaria tiene la misma polaridad que la fase móvil.",
+    "2": "La fase estacionaria es polar y la fase móvil es no polar.",
+    "3": "La fase móvil es una disolución reguladora del pH.",
+    "4": "La fase estacionaria es menos polar que la fase móvil."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "La resolución en cromatografía líquida de alta efica- cia aumenta:",
+   "opciones": {
+    "1": "Al disminuir la longitud de la columna cromatográ- fica.",
+    "2": "El aumentar el volumen de muestra introducida en el sistema cromatográfico.",
+    "3": "Al utilizar velocidades de fase móvil muy bajas.",
+    "4": "Al reducir el tamaño de partícula homogénea em- paquetada en la columna cromatográfica."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Química orgánica",
+   "texto": "La reacción de aldehídos y cetonas con aminas primarias conduce a:",
+   "opciones": {
+    "1": "Iminas.",
+    "2": "Aminas secundarias.",
+    "3": "Aminas terciarias.",
+    "4": "Nitrilos."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Cuántos electrones desapareados tiene el catión Fe3+?:",
+   "opciones": {
+    "1": "2.",
+    "2": "3.",
+    "3": "4.",
+    "4": "5."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿Qué forma geométrica tiene la molécula de CO2?:",
+   "opciones": {
+    "1": "Plana triangular.",
+    "2": "Pirámide triangular.",
+    "3": "Lineal.",
+    "4": "Tetraédrica."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿Qué es un enlace de hidrógeno?:",
+   "opciones": {
+    "1": "Una interacción entre iones.",
+    "2": "Un enlace covalente entre un átomo de hidró- geno y un átomo electronegativo.",
+    "3": "Un tipo de enlace entre las proteínas y los lípidos que forman parte de las membranas biológicas.",
+    "4": "Una interacción entre un átomo electronegati- vo de una molécula y un átomo de hidrógeno enlazado a un átomo electronegativo de otra molécula."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022"
+   ]
+  },
+  {
+   "tema": "Química física",
+   "texto": "El potencial químico, μi:",
+   "opciones": {
+    "1": "Se puede utilizar como un criterio de equili- brio.",
+    "2": "Es función de la temperatura y presión.",
+    "3": "Es función de la temperatura y composición.",
+    "4": "Se puede considerar como una propiedad ex- tensiva."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "En presencia de complejos solubles de metales como el Ni y el Pd, los haluros de alquenilo expe- rimentan una reacción de formación de enlace carbono-carbono con alquenos para dar dienos. Este proceso se denomina como reacción de:",
+   "opciones": {
+    "1": "Heck.",
+    "2": "Sonogashira.",
+    "3": "Suzuki.",
+    "4": "Metátesis."
+   },
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "La constante de velocidad de primer orden de una reacción posee unidades de:",
+   "opciones": {
+    "1": "mol·dm3·s-1.",
+    "2": "mol-1·s-1.",
+    "3": "dm3·mol-1·s-1.",
+    "4": "s-1."
+   },
+   "correcta": null,
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "En la espectrometría de masas con plasma de acoplamiento inductivo (ICP/MS), ¿en la cuanti- ficación de qué isótopo afecta la presencia de la interferencia poliatómica ArO+?:",
+   "opciones": {
+    "1": "Cr+.",
+    "2": "Fe+.",
+    "3": "Cu+.",
+    "4": "As+."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "¿Cuál de las siguientes afirmaciones acerca de la espectrometría de masas con ionización por electronebulización (ESI/MS) es correcta?:",
+   "opciones": {
+    "1": "Los aditivos no volátiles de la fase móvil (como el tampón fosfato) no interfieren en la ionización y está recomendado su uso.",
+    "2": "En la espectrometría de masas de iones nega- tivos todos los voltajes son positivos mientras que para los iones positivos se utilizan volta- jes negativos.",
+    "3": "Se recomienda la utilización de aditivos de baja fuerza iónica para que se pueda producir la ionización y detección del ion del analito.",
+    "4": "El electrospray puede crear moléculas nuevas, que no existían en la disolución acuosa pre- via."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química orgánica",
+   "texto": "¿Cuál de las siguientes afirmaciones NO ES CIERTA de un procedimiento de calibración mediante el método de adición estándar?:",
+   "opciones": {
+    "1": "Se puede utilizar para corregir las pérdidas de señal debida a la preparación de la muestra.",
+    "2": "La curva de calibración debe ser siempre li- neal en la matriz de la muestra.",
+    "3": "Se compensan los efectos de interferencia complejos debido a la matriz.",
+    "4": "Es compatible con el uso de un estándar in- terno."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "¿Qué tipo de detectores se utilizan en la técnica de cromatografía iónica con columnas supreso- ras?:",
+   "opciones": {
+    "1": "Amperométricos.",
+    "2": "Espectrofotométricos.",
+    "3": "De conductividad.",
+    "4": "De ionización de llama."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "¿En qué consiste la elución en gradiente en cromatografía líquida de alta resolución (HPLC)?:",
+   "opciones": {
+    "1": "En la variación de la temperatura de la co- lumna cromatográfica durante el análisis de forma continua y escalonada.",
+    "2": "En la variación del flujo de la fase móvil du- rante la separación cromatográfica.",
+    "3": "En la separación de los diferentes analitos en función de su polaridad.",
+    "4": "En la variación de la composición de la fase móvil durante el análisis de forma continua y/o escalonada."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿Cuál es el estado de oxidación del átomo de carbono en el formaldehido (metanal)?:",
+   "opciones": {
+    "1": "4.",
+    "2": "2.",
+    "3": "0.",
+    "4": "-2."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿A cuál de estos grupos de simetría puede per- tenecer una molécula quiral?:",
+   "opciones": {
+    "1": "Ci.",
+    "2": "C1.",
+    "3": "Cs.",
+    "4": "Td."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "En la cromatografía líquida en columna deno- minamos tiempo muerto a:",
+   "opciones": {
+    "1": "Tiempo que el soluto pasa absorbido dentro del empaquetamiento de la columna.",
+    "2": "Tiempo que el soluto está fuera del empaque- tamiento de la columna.",
+    "3": "Tiempo que tarda una sustancia fuertemente retenida en eluir y llegar al detector.",
+    "4": "Tiempo que tarda una sustancia no retenida por la columna en llegar hasta el detector."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "En la técnica de cromatografía líquida de re- parto en fase normal:",
+   "opciones": {
+    "1": "La fase estacionaria tiene la misma polaridad que la fase móvil.",
+    "2": "La fase estacionaria es polar y la fase móvil es no polar.",
+    "3": "La fase móvil es una disolución reguladora del pH.",
+    "4": "La fase estacionaria es menos polar que la fase móvil."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Química analítica e instrumental",
+   "texto": "La resolución en cromatografía líquida de alta efica- cia aumenta:",
+   "opciones": {
+    "1": "Al disminuir la longitud de la columna cromatográ- fica.",
+    "2": "El aumentar el volumen de muestra introducida en el sistema cromatográfico.",
+    "3": "Al utilizar velocidades de fase móvil muy bajas.",
+    "4": "Al reducir el tamaño de partícula homogénea em- paquetada en la columna cromatográfica."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Química orgánica",
+   "texto": "La reacción de aldehídos y cetonas con aminas primarias conduce a:",
+   "opciones": {
+    "1": "Iminas.",
+    "2": "Aminas secundarias.",
+    "3": "Aminas terciarias.",
+    "4": "Nitrilos."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Cuántos electrones desapareados tiene el catión Fe3+?:",
+   "opciones": {
+    "1": "2.",
+    "2": "3.",
+    "3": "4.",
+    "4": "5."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿Qué forma geométrica tiene la molécula de CO2?:",
+   "opciones": {
+    "1": "Plana triangular.",
+    "2": "Pirámide triangular.",
+    "3": "Lineal.",
+    "4": "Tetraédrica."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Química general e inorgánica",
+   "texto": "¿Qué es un enlace de hidrógeno?:",
+   "opciones": {
+    "1": "Una interacción entre iones.",
+    "2": "Un enlace covalente entre un átomo de hidró- geno y un átomo electronegativo.",
+    "3": "Un tipo de enlace entre las proteínas y los lípidos que forman parte de las membranas biológicas.",
+    "4": "Una interacción entre un átomo electronegati- vo de una molécula y un átomo de hidrógeno enlazado a un átomo electronegativo de otra molécula."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022"
+   ]
+  },
+  {
+   "tema": "Química física",
+   "texto": "El potencial químico, μi:",
+   "opciones": {
+    "1": "Se puede utilizar como un criterio de equili- brio.",
+    "2": "Es función de la temperatura y presión.",
+    "3": "Es función de la temperatura y composición.",
+    "4": "Se puede considerar como una propiedad ex- tensiva."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2019,
+   "conv": "Convocatoria 2019/2020 (examen enero 2020)",
+   "examen": "https://www.consalud.es/uploads/s1/12/19/73/0/qir-2020-preguntas.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Convocatoria 2020/2021 (examen marzo 2021)",
+   "examen": "https://www.consalud.es/uploads/s1/15/58/94/2/cuaderno-2020-quimica-0-c.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Convocatoria 2021/2022",
+   "examen": "https://www.consalud.es/uploads/s1/18/11/14/2/cuaderno-2021-quimica-0-c.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Convocatoria 2022/2023",
+   "examen": "https://www.consalud.es/uploads/s1/21/84/93/1/examen-qir-2023.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Convocatoria 2023/2024 (examen enero 2024)",
+   "examen": "https://www.consalud.es/uploads/s1/27/49/80/9/examen-qir-2024-consalud-es.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Convocatoria 2025/2026",
+   "examen": "https://doihojqqs770p.cloudfront.net/articulos_archivos/articulos-55.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 739,
+ "datos": {
+  "negativas_pct": 5,
+  "reparto_correctas": {},
+  "media_preguntas": 123,
+  "cobertura_conceptos_60": 49
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Química general e inorgánica, Química analítica e instrumental, Química física, Bioquímica, Química orgánica) suman el 59 % de todas las preguntas: empieza por ellos.",
+  "27 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 49 % de las preguntas.",
+  "Hemos encontrado 17 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Estadística y legislación está subiendo en los últimos años (1.3 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 5 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-7",
+   "tarea": "Química general e inorgánica: conceptos que más salen (molecula, acido, atomo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 8-9",
+   "tarea": "Química analítica e instrumental: conceptos que más salen (cromatografia, espectrometria de masas, electrodo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-11",
+   "tarea": "Química física: conceptos que más salen (entalpia, cinetica, potencial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Bioquímica: conceptos que más salen (enzima, proteina, aminoacido) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 14",
+   "tarea": "Química orgánica: conceptos que más salen (alcohol, amina, aldehido) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 15",
+   "tarea": "Microbiología y genética: conceptos que más salen (virus, bacteria, gram) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 16",
+   "tarea": "Estadística y legislación: conceptos que más salen (estadistica, sensibilidad, media aritmetica) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 17",
+   "tarea": "Análisis clínicos y bioquímica clínica: conceptos que más salen (electrolitos, valor de referencia, inmunoensayo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 18",
+   "tarea": "Hematología e inmunología: conceptos que más salen (anemia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-24",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "Cuadernos oficiales del Ministerio de Sanidad copiados sin cambios por prensa sanitaria (redaccionmedica.com, consalud.es), sindicato (satse.es) o, si no habia otra copia, academias que alojan el PDF oficial intacto (grupocto.es). El año del campo 'anio' es el de la cabecera del cuaderno (convocatoria); el examen se celebra en enero del año siguiente (2020: marzo de 2021). Preguntas numeradas, 4 opciones numeradas 1-4; las 10 ultimas son de reserva. Las versiones (0-4) tienen las mismas preguntas en distinto orden, por eso la plantilla solo vale para su misma version. Las imagenes van en un cuadernillo aparte (o al final). Las plantillas oficiales (provisional y definitiva, con anuladas) se publican por version en fse.sanidad.gob.es, que no permite descarga directa sin navegador. QIR: 200+10 preguntas (antes 225+10). Faltan 2012-2018, 2021, 2022, 2024 y 2025."
+}

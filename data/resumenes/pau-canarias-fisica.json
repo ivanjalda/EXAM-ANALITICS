@@ -66,8 +66,8 @@
    "ejemplos_es": [
     "satelite",
     "orbita",
-    "campo gravitatorio",
-    "gravitatorio"
+    "gravitatorio",
+    "campo gravitatorio"
    ]
   },
   {
@@ -151,8 +151,8 @@
    "ejemplos_es": [
     "trabajo de extraccion",
     "foton",
-    "frecuencia umbral",
-    "de broglie"
+    "de broglie",
+    "frecuencia umbral"
    ]
   },
   {
@@ -4388,7 +4388,7 @@
    ]
   },
   {
-   "concepto": "lenz",
+   "concepto": "faraday",
    "tema": "Induccion electromagnetica",
    "salio": 4,
    "de": 20,
@@ -4402,7 +4402,7 @@
    ]
   },
   {
-   "concepto": "faraday",
+   "concepto": "lenz",
    "tema": "Induccion electromagnetica",
    "salio": 4,
    "de": 20,
@@ -4442,19 +4442,6 @@
    ]
   },
   {
-   "concepto": "newton",
-   "tema": "Interaccion gravitatoria",
-   "salio": 3,
-   "de": 20,
-   "pct": 15,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2018 Julio",
-    "2022 Julio"
-   ]
-  },
-  {
    "concepto": "gravitacion",
    "tema": "Interaccion gravitatoria",
    "salio": 3,
@@ -4465,6 +4452,19 @@
     "2017 Julio",
     "2018 Julio",
     "2018 Junio"
+   ]
+  },
+  {
+   "concepto": "newton",
+   "tema": "Interaccion gravitatoria",
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2022 Julio"
    ]
   },
   {
@@ -4639,23 +4639,6 @@
    ]
   },
   {
-   "tema": "Ondas",
-   "texto": "La ecuación de una onda transversal sinusoidal que se propaga por una cuerda en el sentido positivo del eje X viene dada por y(x,t) = 0,5·sen (5 t – 10 x + φo), donde x e y se miden en metros y t en segundos",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 20,
-   "pct": 30,
-   "anios": [
-    "2019 Julio",
-    "2021 Julio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio"
-   ]
-  },
-  {
    "tema": "Movimiento armonico simple",
    "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
    "opciones": {},
@@ -4670,6 +4653,23 @@
     "2021 Junio",
     "2022 Julio",
     "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Por una cuerda se propaga una onda armónica cuya ecuación es y(t,x) = 0,7 sen (πt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2019 Julio",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
    ]
   },
   {
@@ -5743,23 +5743,6 @@
    ]
   },
   {
-   "tema": "Ondas",
-   "texto": "La ecuación de una onda transversal sinusoidal que se propaga por una cuerda en el sentido positivo del eje X viene dada por y(x,t) = 0,5·sen (5 t – 10 x + φo), donde x e y se miden en metros y t en segundos",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 20,
-   "pct": 30,
-   "anios": [
-    "2019 Julio",
-    "2021 Julio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio"
-   ]
-  },
-  {
    "tema": "Movimiento armonico simple",
    "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
    "opciones": {},
@@ -5774,6 +5757,23 @@
     "2021 Junio",
     "2022 Julio",
     "2022 Junio"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "Por una cuerda se propaga una onda armónica cuya ecuación es y(t,x) = 0,7 sen (πt",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2019 Julio",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
    ]
   },
   {
@@ -6971,7 +6971,7 @@
   },
   {
    "dias": "Días 6-10",
-   "tarea": "Interaccion gravitatoria: conceptos que más salen (satelite, orbita, campo gravitatorio) y sus preguntas repetidas."
+   "tarea": "Interaccion gravitatoria: conceptos que más salen (satelite, orbita, gravitatorio) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-15",
@@ -6991,7 +6991,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Fisica cuantica: conceptos que más salen (trabajo de extraccion, foton, frecuencia umbral) y sus preguntas repetidas."
+   "tarea": "Fisica cuantica: conceptos que más salen (trabajo de extraccion, foton, de broglie) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

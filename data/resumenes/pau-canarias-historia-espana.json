@@ -86,8 +86,8 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "cuba",
     "nacionalismo",
+    "cuba",
     "alfonso xii",
     "restauracion"
    ]
@@ -122,8 +122,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "union dinastica",
-    "reyes catolicos"
+    "reyes catolicos",
+    "union dinastica"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "desamortizacion",
-    "mendizabal",
     "isabel ii",
+    "mendizabal",
     "sexenio democratico"
    ]
   },
@@ -172,9 +172,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "fernando vii",
-    "absolutismo",
     "guerra de la independencia",
-    "constitucion de 1812"
+    "absolutismo",
+    "trienio liberal"
    ]
   },
   {
@@ -221,10 +221,10 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "segunda republica",
     "estatuto de autonomia",
-    "constitucion de 1931",
-    "frente popular"
+    "segunda republica",
+    "frente popular",
+    "bienio reformista"
    ]
   },
   {
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "decretos de nueva planta",
     "guerra de sucesion",
+    "decretos de nueva planta",
     "despotismo ilustrado",
-    "borbones"
+    "ilustracion"
    ]
   },
   {
@@ -2396,7 +2396,7 @@
    ]
   },
   {
-   "concepto": "textil catalan",
+   "concepto": "siderurgia",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2410,7 +2410,7 @@
    ]
   },
   {
-   "concepto": "siderurgia",
+   "concepto": "textil catalan",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2560,19 +2560,6 @@
    ]
   },
   {
-   "concepto": "pactos de la moncloa",
-   "tema": "Transicion y democracia",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2025 Junio (Ciencias)",
-    "2026 Junio (Ciencias)"
-   ]
-  },
-  {
    "concepto": "constitucion de 1978",
    "tema": "Transicion y democracia",
    "salio": 3,
@@ -2583,6 +2570,19 @@
     "2017 Julio",
     "2025 Junio (HCCSS y Arte)",
     "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "pactos de la moncloa",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2025 Junio (Ciencias)",
+    "2026 Junio (Ciencias)"
    ]
   },
   {
@@ -2612,6 +2612,19 @@
    ]
   },
   {
+   "concepto": "bienio progresista",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
    "concepto": "espartero",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
@@ -2626,19 +2639,6 @@
   },
   {
    "concepto": "maria cristina",
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "concepto": "bienio progresista",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -2772,18 +2772,6 @@
    ]
   },
   {
-   "concepto": "bienio reformista",
-   "tema": "Segunda Republica",
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "preguntas": 2,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio"
-   ]
-  },
-  {
    "concepto": "frente popular",
    "tema": "Segunda Republica",
    "salio": 2,
@@ -2793,6 +2781,18 @@
    "anios": [
     "2017 Julio",
     "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "bienio reformista",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
@@ -4517,7 +4517,7 @@
   },
   {
    "dias": "Días 9-11",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (cuba, nacionalismo, alfonso xii) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (nacionalismo, cuba, alfonso xii) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-14",
@@ -4525,11 +4525,11 @@
   },
   {
    "dias": "Días 15-16",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, mendizabal, isabel ii) y sus preguntas repetidas."
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, isabel ii, mendizabal) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
@@ -4537,7 +4537,7 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, absolutismo, guerra de la independencia) y sus preguntas repetidas."
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, guerra de la independencia, absolutismo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -4549,7 +4549,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, constitucion de 1931) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, segunda republica, frente popular) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

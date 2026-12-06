@@ -13,54 +13,4777 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
-  "2023 Convocatoria 2023/2024 (examen enero 2024)"
+  "2019 Convocatoria 2019/2020 (examen enero 2020)",
+  "2020 Convocatoria 2020/2021",
+  "2021 Convocatoria 2021/2022",
+  "2022 Convocatoria 2022/2023",
+  "2023 Convocatoria 2023/2024 (examen enero 2024)",
+  "2025 Convocatoria 2025/2026"
  ],
- "estructura_es": "Unas 23 preguntas tipo test por examen (media de 1 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 166 preguntas tipo test por examen (media de 6 convocatorias oficiales analizadas).",
  "temas": [
-  {
-   "tema_es": "Física general y matemáticas",
-   "tema_en": "Física general y matemáticas",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 100,
-   "peso": 13.0,
-   "preguntas": 3,
-   "media_por_examen": 3.0,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "relatividad",
-    "vector",
-    "mecanica"
-   ]
-  },
   {
    "tema_es": "Física de radiaciones e interacción con la materia",
    "tema_en": "Física de radiaciones e interacción con la materia",
-   "convocatorias_con_tema": 1,
+   "convocatorias_con_tema": 6,
    "porcentaje": 100,
-   "peso": 4.3,
-   "preguntas": 1,
-   "media_por_examen": 1.0,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "peso": 16.7,
+   "preguntas": 166,
+   "media_por_examen": 27.7,
+   "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
+    "electron",
+    "foton",
+    "neutron",
     "seccion eficaz"
+   ]
+  },
+  {
+   "tema_es": "Física general y matemáticas",
+   "tema_en": "Física general y matemáticas",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 14.4,
+   "preguntas": 143,
+   "media_por_examen": 23.8,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "campo magnetico",
+    "campo electrico",
+    "longitud de onda",
+    "probabilidad"
+   ]
+  },
+  {
+   "tema_es": "Electrónica e instrumentación",
+   "tema_en": "Electrónica e instrumentación",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 9.4,
+   "preguntas": 93,
+   "media_por_examen": 15.5,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "frecuencia",
+    "señal",
+    "resistencia",
+    "circuito"
+   ]
+  },
+  {
+   "tema_es": "Medicina nuclear y radiactividad",
+   "tema_en": "Medicina nuclear y radiactividad",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 3.2,
+   "preguntas": 32,
+   "media_por_examen": 5.3,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "desintegracion",
+    "actividad",
+    "periodo de semidesintegracion",
+    "radionucleido"
+   ]
+  },
+  {
+   "tema_es": "Radiodiagnóstico e imagen",
+   "tema_en": "Radiodiagnóstico e imagen",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 2.4,
+   "preguntas": 24,
+   "media_por_examen": 4.0,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "detector",
+    "rayos x",
+    "resonancia magnetica",
+    "resolucion espacial"
+   ]
+  },
+  {
+   "tema_es": "Dosimetría",
+   "tema_en": "Dosimetría",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 0.7,
+   "preguntas": 7,
+   "media_por_examen": 1.2,
+   "ultima": "2025 Convocatoria 2025/2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "camara de ionizacion",
+    "dosis absorbida",
+    "exposicion",
+    "dosimetro"
+   ]
+  },
+  {
+   "tema_es": "Radiobiología",
+   "tema_en": "Radiobiología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 17,
+   "peso": 0.1,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2022 Convocatoria 2022/2023",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "reparacion"
    ]
   },
   {
    "tema_es": "Otros",
    "tema_en": "Otros",
-   "convocatorias_con_tema": 1,
+   "convocatorias_con_tema": 6,
    "porcentaje": 100,
-   "peso": 82.6,
-   "preguntas": 19,
-   "media_por_examen": 19.0,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "peso": 53.1,
+   "preguntas": 527,
+   "media_por_examen": 87.8,
+   "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": []
   }
  ],
  "preguntas": [
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 7,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 12,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 19,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 24,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 29,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 30,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 34,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 35,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 39,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 41,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 42,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 44,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 45,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 47,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 50,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 51,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 52,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 53,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 54,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 55,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 56,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 57,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 58,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 59,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 60,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 61,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 62,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 63,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 64,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 65,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 66,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 67,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 68,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 70,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 71,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 72,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 73,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 74,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 75,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 76,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 78,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 79,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 81,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 82,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 83,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 84,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 85,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 86,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 87,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 88,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 89,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 90,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 91,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 92,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 93,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 94,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 95,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 96,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 97,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 98,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 99,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 100,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 101,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 102,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 103,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 104,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 105,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 106,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 107,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 108,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 109,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 110,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 111,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 112,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 113,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 114,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 115,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 116,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 117,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 118,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 120,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 121,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 122,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 123,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 124,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 125,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 126,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 127,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 128,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 129,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 130,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 131,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 132,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 133,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 134,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 135,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 136,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 137,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 138,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 139,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 140,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 141,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 142,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 143,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 144,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 145,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 146,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 147,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 148,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 149,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 150,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 151,
+   "tema": "Dosimetría"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 152,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 153,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 154,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 155,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 156,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 157,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 158,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 159,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 160,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 161,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 162,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 163,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 164,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 165,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 166,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 167,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 168,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 169,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 170,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 171,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 172,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 173,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 174,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 175,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 176,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 177,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 178,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 179,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 180,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 181,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 182,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 183,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 184,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 185,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 18,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 20,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 23,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 24,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 30,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 34,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 38,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 39,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 40,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 41,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 42,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 44,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 45,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 47,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 48,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 50,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 51,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 52,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 53,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 54,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 55,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 56,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 58,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 59,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 60,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 61,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 62,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 63,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 65,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 66,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 67,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 68,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 70,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 71,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 72,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 73,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 74,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 75,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 76,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 77,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 78,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 79,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 81,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 82,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 83,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 85,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 86,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 87,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 88,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 89,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 90,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 91,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 92,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 93,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 94,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 95,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 96,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 97,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 99,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 100,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 101,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 102,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 103,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 104,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 105,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 106,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 107,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 108,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 109,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 110,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 111,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 112,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 113,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 114,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 115,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 116,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 117,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 118,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 120,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 121,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 122,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 123,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 124,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 125,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 126,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 127,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 128,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 129,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 130,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 131,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 132,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 133,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 134,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 135,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 136,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 138,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 139,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 140,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 141,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 142,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 143,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 144,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 145,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 146,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 147,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 148,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 149,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 150,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 151,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 152,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 153,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 154,
+   "tema": "Dosimetría"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 155,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 156,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 157,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 158,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 159,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 160,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 161,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 162,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 163,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 164,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 165,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 166,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 167,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 168,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 169,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 170,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 171,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 172,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 173,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 174,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 175,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 176,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 177,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 178,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 179,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 180,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 181,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 182,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 183,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 184,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021",
+   "n": 185,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 16,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 24,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 26,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 27,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 28,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 30,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 31,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 34,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 35,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 36,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 39,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 41,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 42,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 44,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 46,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 47,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 48,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 50,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 51,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 52,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 53,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 54,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 55,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 56,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 57,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 58,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 59,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 60,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 61,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 62,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 63,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 65,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 66,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 67,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 68,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 70,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 71,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 72,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 73,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 74,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 75,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 77,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 78,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 79,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 80,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 81,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 82,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 83,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 84,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 85,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 86,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 87,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 88,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 89,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 90,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 91,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 92,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 93,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 94,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 95,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 96,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 97,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 99,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 100,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 101,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 102,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 103,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 104,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 105,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 106,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 107,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 108,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 109,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 110,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 111,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 112,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 113,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 114,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 115,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 116,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 117,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 118,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 120,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 121,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 122,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 123,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 124,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 125,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 126,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 127,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 128,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 129,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 130,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 131,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 132,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 133,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 135,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 136,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 137,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 138,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 139,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 140,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 141,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 142,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 143,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 144,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 145,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 146,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 147,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 148,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 149,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 150,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 151,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 152,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 153,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 154,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 155,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 156,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 157,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 158,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 159,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 160,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 161,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 162,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 163,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 164,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 165,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 166,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 167,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 168,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 169,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 170,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 171,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 172,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 173,
+   "tema": "Dosimetría"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 174,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 175,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 176,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 177,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 178,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 179,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 180,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 181,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 182,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 183,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 184,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 185,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 186,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 187,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 188,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 189,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 190,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 191,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 192,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 193,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 194,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 195,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 196,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 197,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 198,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 199,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 200,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 201,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 202,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 203,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 204,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 205,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 206,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 207,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 208,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 209,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Convocatoria 2021/2022",
+   "n": 210,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 5,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 9,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 17,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 24,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 27,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 30,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 32,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 34,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 39,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 41,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 42,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 44,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 47,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 48,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 49,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 50,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 51,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 52,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 53,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 54,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 55,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 56,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 57,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 58,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 59,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 60,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 61,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 62,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 63,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 64,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 65,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 66,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 67,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 68,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 70,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 71,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 72,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 73,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 74,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 75,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 77,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 78,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 79,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 81,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 82,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 83,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 85,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 86,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 87,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 88,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 89,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 90,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 91,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 92,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 93,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 94,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 95,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 96,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 97,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 99,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 100,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 101,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 102,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 103,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 104,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 105,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 106,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 107,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 108,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 109,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 110,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 111,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 112,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 113,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 114,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 115,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 116,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 117,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 118,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 119,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 120,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 121,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 122,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 123,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 124,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 125,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 126,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 127,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 128,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 129,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 130,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 131,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 132,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 133,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 134,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 135,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 136,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 137,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 138,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 139,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 140,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 141,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 142,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 143,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 144,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 145,
+   "tema": "Radiobiología"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 146,
+   "tema": "Dosimetría"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 147,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 148,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 149,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 150,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 151,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 152,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 153,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 154,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 155,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 156,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 157,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 158,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 159,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 160,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 161,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 162,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 163,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 164,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 165,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 166,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 167,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 168,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 169,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 170,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 171,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 172,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 173,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 174,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 175,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 176,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 177,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 178,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 179,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 180,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 181,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 182,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 183,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 184,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 185,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 186,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 187,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 188,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 189,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 190,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 191,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 192,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 193,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 194,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 195,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 196,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 197,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 198,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 199,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 200,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 201,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 202,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 203,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 204,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 205,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 206,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 207,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 208,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 209,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Convocatoria 2022/2023",
+   "n": 210,
+   "tema": "Otros"
+  },
   {
    "anio": 2023,
    "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
@@ -198,16 +4921,1953 @@
    "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "n": 27,
    "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 11,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 13,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 16,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 22,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 24,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 26,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 29,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 30,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 33,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 34,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 39,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 40,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 41,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 42,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 44,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 47,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 50,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 52,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 53,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 54,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 55,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 56,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 58,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 59,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 60,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 61,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 62,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 63,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 64,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 65,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 66,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 67,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 68,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 70,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 71,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 73,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 74,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 75,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 77,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 78,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 79,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 81,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 82,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 83,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 85,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 86,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 87,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 88,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 89,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 90,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 91,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 92,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 93,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 94,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 95,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 96,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 97,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 99,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 100,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 101,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 102,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 103,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 104,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 105,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 106,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 107,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 108,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 109,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 110,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 111,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 112,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 113,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 114,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 115,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 116,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 117,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 118,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 119,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 121,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 122,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 123,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 124,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 125,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 126,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 127,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 128,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 131,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 132,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 133,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 134,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 135,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 136,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 137,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 138,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 139,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 140,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 141,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 144,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 145,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 146,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 147,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 148,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 149,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 150,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 151,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 152,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 153,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 154,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 155,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 156,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 157,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 158,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 159,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 160,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 161,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 162,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 163,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 164,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 165,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 166,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 167,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 168,
+   "tema": "Dosimetría"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 169,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 170,
+   "tema": "Dosimetría"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 171,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 172,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 173,
+   "tema": "Medicina nuclear y radiactividad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 174,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 175,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 176,
+   "tema": "Dosimetría"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 177,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 178,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 179,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 180,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 181,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 182,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 183,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 184,
+   "tema": "Radiodiagnóstico e imagen"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 185,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 186,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 187,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 188,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 189,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 190,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 191,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 192,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 193,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 194,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 195,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 196,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 197,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 198,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 199,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 200,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 201,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 202,
+   "tema": "Electrónica e instrumentación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 203,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 204,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 205,
+   "tema": "Física de radiaciones e interacción con la materia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 206,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 207,
+   "tema": "Física general y matemáticas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 208,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 209,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2025/2026",
+   "n": 210,
+   "tema": "Otros"
   }
  ],
- "subtemas": [],
- "repetidas": [],
- "simulacro": [],
+ "subtemas": [
+  {
+   "concepto": "electron",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 92,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "campo magnetico",
+   "tema": "Física general y matemáticas",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 44,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "foton",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 44,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "frecuencia",
+   "tema": "Electrónica e instrumentación",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 36,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "neutron",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 36,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "campo electrico",
+   "tema": "Física general y matemáticas",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 27,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "señal",
+   "tema": "Electrónica e instrumentación",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 22,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "desintegracion",
+   "tema": "Medicina nuclear y radiactividad",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 20,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "longitud de onda",
+   "tema": "Física general y matemáticas",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 19,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "resistencia",
+   "tema": "Electrónica e instrumentación",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 18,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "probabilidad",
+   "tema": "Física general y matemáticas",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 17,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "mecanica",
+   "tema": "Física general y matemáticas",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 16,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "detector",
+   "tema": "Radiodiagnóstico e imagen",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 16,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "actividad",
+   "tema": "Medicina nuclear y radiactividad",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 16,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "condensador",
+   "tema": "Electrónica e instrumentación",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 14,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "seccion eficaz",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 12,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "efecto fotoelectrico",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 11,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "periodo de semidesintegracion",
+   "tema": "Medicina nuclear y radiactividad",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "estadistica",
+   "tema": "Física general y matemáticas",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "circuito",
+   "tema": "Electrónica e instrumentación",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 15,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "vector",
+   "tema": "Física general y matemáticas",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 11,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "rayos x",
+   "tema": "Radiodiagnóstico e imagen",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "mecanica cuantica",
+   "tema": "Física general y matemáticas",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "integral",
+   "tema": "Física general y matemáticas",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "termodinamica",
+   "tema": "Física general y matemáticas",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "camara de ionizacion",
+   "tema": "Dosimetría",
+   "salio": 4,
+   "de": 6,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "particula alfa",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "rango",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 6,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "derivada",
+   "tema": "Física general y matemáticas",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "concepto": "diodo",
+   "tema": "Electrónica e instrumentación",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "produccion de pares",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "optica",
+   "tema": "Física general y matemáticas",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "transistor",
+   "tema": "Electrónica e instrumentación",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "amplificador",
+   "tema": "Electrónica e instrumentación",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "relatividad",
+   "tema": "Física general y matemáticas",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "poder de frenado",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 4,
+   "anios": [
+    "2022 Convocatoria 2022/2023",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "radionucleido",
+   "tema": "Medicina nuclear y radiactividad",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "efecto compton",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022"
+   ]
+  },
+  {
+   "concepto": "coeficiente de atenuacion",
+   "tema": "Física de radiaciones e interacción con la materia",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2021 Convocatoria 2021/2022",
+    "2022 Convocatoria 2022/2023"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "La2 sección eficaz total de absorción de neutrones térmicos por núcleos de Cd es de 2700 barn. ¿Cuál es el espesor necesario que debe tener una lámina de Cd para reducir en un factor 1000 el flujo de neutrones térmicos que inciden perpen- dicularmente a ella?: (Datos: densidad del Cd = 8.6g/cm3; masa ató- mica relativa del Cd = 112.4)",
+   "opciones": {
+    "1": "0.024 cm.",
+    "2": "0.055 cm.",
+    "3": "0.24 cm.",
+    "4": "0.55 cm."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Física general y matemáticas",
+   "texto": "El efecto Stark lineal debido a la interacción de un campo eléctrico con un átomo de hidrógeno no rompe la degeneración en:",
+   "opciones": {
+    "1": "El momento angular orbital l.",
+    "2": "El valor absoluto del número cuántico magné- tico |m|.",
+    "3": "El número cuántico principal n.",
+    "4": "El número cuántico magnético m."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022"
+   ]
+  },
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "Respecto a la interacción radiación materia, ¿cuál de las siguientes afirmaciones es FALSA?:",
+   "opciones": {
+    "1": "La emisión de radiación de frenado es varios órdenes de magnitud más baja para partículas cargadas pesadas que para electrones y posi- trones.",
+    "2": "Cuando una partícula cargada penetra en un medio son posibles las colisiones elásticas, las inelásticas y la emisión de radiación de fre- nado.",
+    "3": "Las partículas cargadas tienden mayoritaria- mente a perder energía en grandes cantidades en cada colisión.",
+    "4": "La fórmula de Rutherford no es correcta para describir las colisiones inelásticas de los elec- trones."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "La configuración electrónica del estado funda- mental del Rb (Z = 37) es:",
+   "opciones": {
+    "1": "[Ar]4s.",
+    "2": "[Ar]5s.",
+    "3": "[Kr]4s.",
+    "4": "[Kr]5s."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "Con respecto al efecto fotoeléctrico:",
+   "opciones": {
+    "1": "Fue descubierto en 1905 por E. Fermi.",
+    "2": "El número de electrones emitidos por segun- do es una función lineal de la intensidad de la radiación que provoca la emisión.",
+    "3": "La energía de los electrones emitidos es una función del cuadrado de la frecuencia de la radiación incidente y dependiente de su inten- sidad.",
+    "4": "Un fotón es emitido al incidir sobre un metal una radiación compuesta por un flujo de elec- trones."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "La2 sección eficaz total de absorción de neutrones térmicos por núcleos de Cd es de 2700 barn. ¿Cuál es el espesor necesario que debe tener una lámina de Cd para reducir en un factor 1000 el flujo de neutrones térmicos que inciden perpen- dicularmente a ella?: (Datos: densidad del Cd = 8.6g/cm3; masa ató- mica relativa del Cd = 112.4)",
+   "opciones": {
+    "1": "0.024 cm.",
+    "2": "0.055 cm.",
+    "3": "0.24 cm.",
+    "4": "0.55 cm."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "tema": "Física general y matemáticas",
+   "texto": "El efecto Stark lineal debido a la interacción de un campo eléctrico con un átomo de hidrógeno no rompe la degeneración en:",
+   "opciones": {
+    "1": "El momento angular orbital l.",
+    "2": "El valor absoluto del número cuántico magné- tico |m|.",
+    "3": "El número cuántico principal n.",
+    "4": "El número cuántico magnético m."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2021 Convocatoria 2021/2022"
+   ]
+  },
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "Respecto a la interacción radiación materia, ¿cuál de las siguientes afirmaciones es FALSA?:",
+   "opciones": {
+    "1": "La emisión de radiación de frenado es varios órdenes de magnitud más baja para partículas cargadas pesadas que para electrones y posi- trones.",
+    "2": "Cuando una partícula cargada penetra en un medio son posibles las colisiones elásticas, las inelásticas y la emisión de radiación de fre- nado.",
+    "3": "Las partículas cargadas tienden mayoritaria- mente a perder energía en grandes cantidades en cada colisión.",
+    "4": "La fórmula de Rutherford no es correcta para describir las colisiones inelásticas de los elec- trones."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2020 Convocatoria 2020/2021",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "La configuración electrónica del estado funda- mental del Rb (Z = 37) es:",
+   "opciones": {
+    "1": "[Ar]4s.",
+    "2": "[Ar]5s.",
+    "3": "[Kr]4s.",
+    "4": "[Kr]5s."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023"
+   ]
+  },
+  {
+   "tema": "Física de radiaciones e interacción con la materia",
+   "texto": "Con respecto al efecto fotoeléctrico:",
+   "opciones": {
+    "1": "Fue descubierto en 1905 por E. Fermi.",
+    "2": "El número de electrones emitidos por segun- do es una función lineal de la intensidad de la radiación que provoca la emisión.",
+    "3": "La energía de los electrones emitidos es una función del cuadrado de la frecuencia de la radiación incidente y dependiente de su inten- sidad.",
+    "4": "Un fotón es emitido al incidir sobre un metal una radiación compuesta por un flujo de elec- trones."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2021 Convocatoria 2021/2022"
+   ]
+  }
+ ],
  "oficiales": [
   {
    "anio": 2019,
    "conv": "Convocatoria 2019/2020 (examen enero 2020)",
-   "examen": "https://www.redaccionmedica.com/contenido/images/RFIR%283%29.pdf",
+   "examen": "https://www.consalud.es/uploads/s1/12/19/72/9/rfir-2020-preguntas.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Convocatoria 2020/2021",
+   "examen": "https://www.consalud.es/uploads/s1/15/58/94/3/cuaderno-2020-fisica-0-c-1.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Convocatoria 2021/2022",
+   "examen": "https://www.consalud.es/uploads/s1/18/11/14/3/cuaderno-2021-fisica-0-c.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Convocatoria 2022/2023",
+   "examen": "https://www.consalud.es/uploads/s1/21/84/92/5/examen-rfir-2023.pdf",
    "respuestas": null
   },
   {
@@ -215,21 +6875,28 @@
    "conv": "Convocatoria 2023/2024 (examen enero 2024)",
    "examen": "https://www.consalud.es/uploads/s1/27/49/80/8/examen-rfir-2024-consalud-es.pdf",
    "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Convocatoria 2025/2026",
+   "examen": "https://doihojqqs770p.cloudfront.net/articulos_archivos/articulos-54.pdf",
+   "respuestas": null
   }
  ],
- "n_preguntas": 23,
+ "n_preguntas": 993,
  "datos": {
-  "negativas_pct": 4,
+  "negativas_pct": 2,
   "reparto_correctas": {},
-  "media_preguntas": 23,
-  "cobertura_conceptos_60": 0
+  "media_preguntas": 166,
+  "cobertura_conceptos_60": 42
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Física general y matemáticas, Física de radiaciones e interacción con la materia) suman el 17 % de todas las preguntas: empieza por ellos."
+  "Los 5 temas que más pesan (Física de radiaciones e interacción con la materia, Física general y matemáticas, Electrónica e instrumentación, Medicina nuclear y radiactividad, Radiodiagnóstico e imagen) suman el 46 % de todas las preguntas: empieza por ellos.",
+  "26 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 42 % de las preguntas.",
+  "Hemos encontrado 5 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Radiobiología está subiendo en los últimos años (0.2 preguntas de media por examen)."
  ],
- "trampas_es": [
-  "El 4 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
- ],
+ "trampas_es": [],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
   "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
@@ -237,15 +6904,35 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-3",
-   "tarea": "Física general y matemáticas: conceptos que más salen (relatividad, vector, mecanica) y sus preguntas repetidas."
+   "dias": "Días 1-4",
+   "tarea": "Física de radiaciones e interacción con la materia: conceptos que más salen (electron, foton, neutron) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 4",
-   "tarea": "Física de radiaciones e interacción con la materia: conceptos que más salen (seccion eficaz) y sus preguntas repetidas."
+   "dias": "Días 5-7",
+   "tarea": "Física general y matemáticas: conceptos que más salen (campo magnetico, campo electrico, longitud de onda) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 5-24",
+   "dias": "Días 8-9",
+   "tarea": "Electrónica e instrumentación: conceptos que más salen (frecuencia, señal, resistencia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 10",
+   "tarea": "Medicina nuclear y radiactividad: conceptos que más salen (desintegracion, actividad, periodo de semidesintegracion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 11",
+   "tarea": "Radiodiagnóstico e imagen: conceptos que más salen (detector, rayos x, resonancia magnetica) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 12",
+   "tarea": "Dosimetría: conceptos que más salen (camara de ionizacion, dosis absorbida, exposicion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 13",
+   "tarea": "Radiobiología: conceptos que más salen (reparacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-24",
    "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
   },
   {
@@ -257,7 +6944,7 @@
    "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
   }
  ],
- "dificultad": 3,
- "previsibilidad": 2,
+ "dificultad": 4,
+ "previsibilidad": 3,
  "nota_es": "Cuadernos oficiales del Ministerio de Sanidad copiados sin cambios por prensa sanitaria (redaccionmedica.com, consalud.es), sindicato (satse.es) o, si no habia otra copia, academias que alojan el PDF oficial intacto (grupocto.es). El año del campo 'anio' es el de la cabecera del cuaderno (convocatoria); el examen se celebra en enero del año siguiente (2020: marzo de 2021). Preguntas numeradas, 4 opciones numeradas 1-4; las 10 ultimas son de reserva. Las versiones (0-4) tienen las mismas preguntas en distinto orden, por eso la plantilla solo vale para su misma version. Las imagenes van en un cuadernillo aparte (o al final). Las plantillas oficiales (provisional y definitiva, con anuladas) se publican por version en fse.sanidad.gob.es, que no permite descarga directa sin navegador. RFIR: el cuaderno se titula 'FÍSICA'. 200+10 preguntas (antes 225+10). Faltan 2012-2018, 2020-2022, 2024 y 2025."
 }

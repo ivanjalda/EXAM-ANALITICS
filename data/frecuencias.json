@@ -3128,20 +3128,31 @@
    "convocatorias": [
     2019,
     2020,
-    2023
+    2021,
+    2022,
+    2023,
+    2025
    ],
-   "preguntas": 215,
+   "preguntas": 720,
    "temas": 12,
    "pareto_temas": 6,
    "ranking": [
     {
      "tema": "Otros",
-     "preguntas": 67,
-     "porcentaje": 31.16,
-     "porcentaje_recientes": 31.16,
-     "aparece_en": 3,
+     "preguntas": 181,
+     "porcentaje": 25.14,
+     "porcentaje_recientes": 23.32,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 53
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 43
+      },
       {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
        "n": 39
@@ -3151,41 +3162,33 @@
        "n": 27
       },
       {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 1
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 18
       }
      ],
-     "acumulado": 31.16,
+     "acumulado": 25.14,
      "rango": 1
     },
     {
-     "tema": "Biología molecular y genética",
-     "preguntas": 34,
-     "porcentaje": 15.81,
-     "porcentaje_recientes": 15.81,
-     "aparece_en": 2,
+     "tema": "Biología celular e histología",
+     "preguntas": 124,
+     "porcentaje": 17.22,
+     "porcentaje_recientes": 17.55,
+     "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 20
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 37
       },
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 14
-      }
-     ],
-     "acumulado": 46.97,
-     "rango": 2
-    },
-    {
-     "tema": "Biología celular e histología",
-     "preguntas": 29,
-     "porcentaje": 13.49,
-     "porcentaje_recientes": 13.49,
-     "aparece_en": 2,
-     "tendencia": "estable",
-     "subtemas": [
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 36
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 22
+      },
       {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
        "n": 15
@@ -3195,17 +3198,29 @@
        "n": 14
       }
      ],
-     "acumulado": 60.46,
-     "rango": 3
+     "acumulado": 42.36,
+     "rango": 2
     },
     {
      "tema": "Bioquímica",
-     "preguntas": 25,
-     "porcentaje": 11.63,
-     "porcentaje_recientes": 11.63,
-     "aparece_en": 3,
+     "preguntas": 102,
+     "porcentaje": 14.17,
+     "porcentaje_recientes": 13.94,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 30
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 26
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 21
+      },
       {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
        "n": 13
@@ -3213,63 +3228,127 @@
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 10
-      },
-      {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 2
       }
      ],
-     "acumulado": 72.09,
-     "rango": 4
+     "acumulado": 56.53,
+     "rango": 3
     },
     {
-     "tema": "Inmunología",
-     "preguntas": 16,
-     "porcentaje": 7.44,
-     "porcentaje_recientes": 7.44,
-     "aparece_en": 2,
+     "tema": "Biología molecular y genética",
+     "preguntas": 93,
+     "porcentaje": 12.92,
+     "porcentaje_recientes": 13.22,
+     "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
       {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 29
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 26
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 20
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 14
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 4
+      }
+     ],
+     "acumulado": 69.45,
+     "rango": 4
+    },
+    {
+     "tema": "Microbiología",
+     "preguntas": 60,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 10.34,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 23
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 20
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 13
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 2
+      }
+     ],
+     "acumulado": 77.78,
+     "rango": 5
+    },
+    {
+     "tema": "Inmunología",
+     "preguntas": 54,
+     "porcentaje": 7.5,
+     "porcentaje_recientes": 6.97,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 16
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 13
+      },
+      {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
        "n": 10
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 9
       },
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 6
       }
      ],
-     "acumulado": 79.53,
-     "rango": 5
-    },
-    {
-     "tema": "Microbiología",
-     "preguntas": 15,
-     "porcentaje": 6.98,
-     "porcentaje_recientes": 6.98,
-     "aparece_en": 2,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 13
-      },
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 2
-      }
-     ],
-     "acumulado": 86.51,
+     "acumulado": 85.28,
      "rango": 6
     },
     {
      "tema": "Fisiología",
-     "preguntas": 13,
-     "porcentaje": 6.05,
-     "porcentaje_recientes": 6.05,
-     "aparece_en": 2,
-     "tendencia": "estable",
+     "preguntas": 43,
+     "porcentaje": 5.97,
+     "porcentaje_recientes": 4.81,
+     "aparece_en": 5,
+     "tendencia": "baja",
      "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 10
+      },
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 9
@@ -3279,17 +3358,25 @@
        "n": 4
       }
      ],
-     "acumulado": 92.56,
+     "acumulado": 91.25,
      "rango": 7
     },
     {
      "tema": "Análisis clínicos y bioquímica clínica",
-     "preguntas": 4,
-     "porcentaje": 1.86,
-     "porcentaje_recientes": 1.86,
-     "aparece_en": 2,
-     "tendencia": "estable",
+     "preguntas": 23,
+     "porcentaje": 3.19,
+     "porcentaje_recientes": 4.33,
+     "aparece_en": 5,
+     "tendencia": "sube",
      "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 9
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 9
+      },
       {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
        "n": 2
@@ -3297,17 +3384,81 @@
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 2
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 1
       }
      ],
-     "acumulado": 94.42,
+     "acumulado": 94.44,
      "rango": 8
     },
     {
+     "tema": "Hematología",
+     "preguntas": 18,
+     "porcentaje": 2.5,
+     "porcentaje_recientes": 2.16,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 6
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 6
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 3
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.94,
+     "rango": 9
+    },
+    {
+     "tema": "Ecología, botánica y zoología",
+     "preguntas": 10,
+     "porcentaje": 1.39,
+     "porcentaje_recientes": 1.68,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 4
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 3
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.33,
+     "rango": 10
+    },
+    {
      "tema": "Bioestadística, epidemiología y legislación",
-     "preguntas": 4,
-     "porcentaje": 1.86,
-     "porcentaje_recientes": 1.86,
-     "aparece_en": 2,
+     "preguntas": 8,
+     "porcentaje": 1.11,
+     "porcentaje_recientes": 0.96,
+     "aparece_en": 4,
      "tendencia": "estable",
      "subtemas": [
       {
@@ -3315,71 +3466,47 @@
        "n": 3
       },
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 1
-      }
-     ],
-     "acumulado": 96.28,
-     "rango": 9
-    },
-    {
-     "tema": "Ecología, botánica y zoología",
-     "preguntas": 3,
-     "porcentaje": 1.4,
-     "porcentaje_recientes": 1.4,
-     "aparece_en": 2,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 2
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 3
       },
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 1
-      }
-     ],
-     "acumulado": 97.68,
-     "rango": 10
-    },
-    {
-     "tema": "Hematología",
-     "preguntas": 3,
-     "porcentaje": 1.4,
-     "porcentaje_recientes": 1.4,
-     "aparece_en": 2,
-     "tendencia": "estable",
-     "subtemas": [
-      {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 2
+       "n": 1
       },
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "s": "2025 Convocatoria 2025/2026",
        "n": 1
       }
      ],
-     "acumulado": 99.08,
+     "acumulado": 99.44,
      "rango": 11
     },
     {
      "tema": "Genética médica y reproducción",
-     "preguntas": 2,
-     "porcentaje": 0.93,
-     "porcentaje_recientes": 0.93,
-     "aparece_en": 2,
-     "tendencia": "estable",
+     "preguntas": 4,
+     "porcentaje": 0.56,
+     "porcentaje_recientes": 0.72,
+     "aparece_en": 4,
+     "tendencia": "sube",
      "subtemas": [
       {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 1
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
        "n": 1
       },
       {
        "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
        "n": 1
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 1
       }
      ],
-     "acumulado": 100.01,
+     "acumulado": 100.0,
      "rango": 12
     }
    ]
@@ -3389,297 +3516,522 @@
    "examen": "eir",
    "fuente": "https://fse.sanidad.gob.es/fseweb/",
    "convocatorias": [
+    2018,
+    2019,
     2020,
+    2021,
+    2022,
     2023,
-    2024
+    2024,
+    2025
    ],
-   "preguntas": 118,
-   "temas": 15,
-   "pareto_temas": 8,
+   "preguntas": 946,
+   "temas": 16,
+   "pareto_temas": 9,
    "ranking": [
     {
      "tema": "Otros",
-     "preguntas": 44,
-     "porcentaje": 37.29,
-     "porcentaje_recientes": 37.29,
-     "aparece_en": 3,
+     "preguntas": 316,
+     "porcentaje": 33.4,
+     "porcentaje_recientes": 32.47,
+     "aparece_en": 8,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 78
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 72
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 60
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 48
+      },
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 29
-      },
-      {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 8
-      },
-      {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 7
       }
      ],
-     "acumulado": 37.29,
+     "acumulado": 33.4,
      "rango": 1
     },
     {
-     "tema": "Enfermería médico-quirúrgica",
-     "preguntas": 12,
-     "porcentaje": 10.17,
-     "porcentaje_recientes": 10.17,
-     "aparece_en": 2,
+     "tema": "Enfermería comunitaria y salud pública",
+     "preguntas": 76,
+     "porcentaje": 8.03,
+     "porcentaje_recientes": 8.66,
+     "aparece_en": 8,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 20
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 18
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 17
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 16
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      }
+     ],
+     "acumulado": 41.43,
+     "rango": 2
+    },
+    {
+     "tema": "Farmacología y administración de medicamentos",
+     "preguntas": 67,
+     "porcentaje": 7.08,
+     "porcentaje_recientes": 8.23,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 19
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 13
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 11
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 10
+      },
+      {
+       "s": "2018 Convocatoria 2018/2019 (examen enero 2019)",
+       "n": 8
+      }
+     ],
+     "acumulado": 48.51,
+     "rango": 3
+    },
+    {
+     "tema": "Metodología enfermera (NANDA-NIC-NOC)",
+     "preguntas": 66,
+     "porcentaje": 6.98,
+     "porcentaje_recientes": 6.93,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 17
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 15
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 13
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 11
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 7
+      }
+     ],
+     "acumulado": 55.49,
+     "rango": 4
+    },
+    {
+     "tema": "Enfermería médico-quirúrgica",
+     "preguntas": 86,
+     "porcentaje": 9.09,
+     "porcentaje_recientes": 5.19,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 28
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 20
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 15
+      },
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 11
       },
       {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 1
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 11
       }
      ],
-     "acumulado": 47.46,
-     "rango": 2
-    },
-    {
-     "tema": "Investigación y estadística",
-     "preguntas": 8,
-     "porcentaje": 6.78,
-     "porcentaje_recientes": 6.78,
-     "aparece_en": 3,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 6
-      },
-      {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 1
-      },
-      {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 1
-      }
-     ],
-     "acumulado": 54.24,
-     "rango": 3
-    },
-    {
-     "tema": "Metodología enfermera (NANDA-NIC-NOC)",
-     "preguntas": 8,
-     "porcentaje": 6.78,
-     "porcentaje_recientes": 6.78,
-     "aparece_en": 2,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 7
-      },
-      {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 1
-      }
-     ],
-     "acumulado": 61.02,
-     "rango": 4
-    },
-    {
-     "tema": "Gestión, legislación y bioética",
-     "preguntas": 8,
-     "porcentaje": 6.78,
-     "porcentaje_recientes": 6.78,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 8
-      }
-     ],
-     "acumulado": 67.8,
+     "acumulado": 64.58,
      "rango": 5
     },
     {
-     "tema": "Enfermería maternal y obstétrica",
-     "preguntas": 6,
-     "porcentaje": 5.08,
-     "porcentaje_recientes": 5.08,
-     "aparece_en": 2,
-     "tendencia": "estable",
+     "tema": "Gestión, legislación y bioética",
+     "preguntas": 41,
+     "porcentaje": 4.33,
+     "porcentaje_recientes": 6.06,
+     "aparece_en": 6,
+     "tendencia": "sube",
      "subtemas": [
       {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 14
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 8
+      },
+      {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 8
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
        "n": 5
       },
       {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 1
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 5
       }
      ],
-     "acumulado": 72.88,
+     "acumulado": 68.91,
      "rango": 6
     },
     {
-     "tema": "Farmacología y administración de medicamentos",
-     "preguntas": 6,
-     "porcentaje": 5.08,
-     "porcentaje_recientes": 5.08,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Investigación y estadística",
+     "preguntas": 37,
+     "porcentaje": 3.91,
+     "porcentaje_recientes": 5.63,
+     "aparece_en": 7,
+     "tendencia": "sube",
      "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 11
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 8
+      },
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 6
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
       }
      ],
-     "acumulado": 77.96,
+     "acumulado": 72.82,
      "rango": 7
     },
     {
      "tema": "Enfermería pediátrica",
-     "preguntas": 5,
-     "porcentaje": 4.24,
-     "porcentaje_recientes": 4.24,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "preguntas": 49,
+     "porcentaje": 5.18,
+     "porcentaje_recientes": 4.33,
+     "aparece_en": 6,
+     "tendencia": "baja",
      "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 12
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 11
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 10
+      },
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 5
       }
      ],
-     "acumulado": 82.2,
+     "acumulado": 78.0,
      "rango": 8
     },
     {
-     "tema": "Enfermería comunitaria y salud pública",
-     "preguntas": 4,
-     "porcentaje": 3.39,
-     "porcentaje_recientes": 3.39,
-     "aparece_en": 3,
+     "tema": "Enfermería maternal y obstétrica",
+     "preguntas": 46,
+     "porcentaje": 4.86,
+     "porcentaje_recientes": 4.33,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 13
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 9
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 8
+      },
+      {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 2
-      },
-      {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 1
-      },
-      {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 1
+       "n": 5
       }
      ],
-     "acumulado": 85.59,
+     "acumulado": 82.86,
      "rango": 9
     },
     {
-     "tema": "Fundamentos y modelos de enfermería",
-     "preguntas": 4,
-     "porcentaje": 3.39,
-     "porcentaje_recientes": 3.39,
-     "aparece_en": 3,
+     "tema": "Enfermería de salud mental",
+     "preguntas": 32,
+     "porcentaje": 3.38,
+     "porcentaje_recientes": 4.33,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 10
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 9
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 7
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 4
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      }
+     ],
+     "acumulado": 86.24,
+     "rango": 10
+    },
+    {
+     "tema": "Urgencias y cuidados críticos",
+     "preguntas": 38,
+     "porcentaje": 4.02,
+     "porcentaje_recientes": 3.46,
+     "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 12
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 8
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 6
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      }
+     ],
+     "acumulado": 90.26,
+     "rango": 11
+    },
+    {
+     "tema": "Nutrición y dietética",
+     "preguntas": 36,
+     "porcentaje": 3.81,
+     "porcentaje_recientes": 2.6,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 12
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 11
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 6
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 4
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 3
+      }
+     ],
+     "acumulado": 94.07,
+     "rango": 12
+    },
+    {
+     "tema": "Fundamentos y modelos de enfermería",
+     "preguntas": 14,
+     "porcentaje": 1.48,
+     "porcentaje_recientes": 3.46,
+     "aparece_en": 8,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 2
+      },
       {
        "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
        "n": 2
       },
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "s": "2018 Convocatoria 2018/2019 (examen enero 2019)",
        "n": 1
       },
       {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
        "n": 1
       }
      ],
-     "acumulado": 88.98,
-     "rango": 10
-    },
-    {
-     "tema": "Nutrición y dietética",
-     "preguntas": 4,
-     "porcentaje": 3.39,
-     "porcentaje_recientes": 3.39,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 4
-      }
-     ],
-     "acumulado": 92.37,
-     "rango": 11
-    },
-    {
-     "tema": "Enfermería geriátrica",
-     "preguntas": 3,
-     "porcentaje": 2.54,
-     "porcentaje_recientes": 2.54,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 3
-      }
-     ],
-     "acumulado": 94.91,
-     "rango": 12
-    },
-    {
-     "tema": "Enfermería familiar y cuidados paliativos",
-     "preguntas": 2,
-     "porcentaje": 1.69,
-     "porcentaje_recientes": 1.69,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 2
-      }
-     ],
-     "acumulado": 96.6,
+     "acumulado": 95.55,
      "rango": 13
     },
     {
-     "tema": "Enfermería de salud mental",
-     "preguntas": 2,
-     "porcentaje": 1.69,
-     "porcentaje_recientes": 1.69,
-     "aparece_en": 1,
+     "tema": "Enfermería familiar y cuidados paliativos",
+     "preguntas": 19,
+     "porcentaje": 2.01,
+     "porcentaje_recientes": 2.16,
+     "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
       {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 6
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 4
+      },
+      {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
        "n": 2
       }
      ],
-     "acumulado": 98.29,
+     "acumulado": 97.56,
      "rango": 14
     },
     {
-     "tema": "Urgencias y cuidados críticos",
-     "preguntas": 2,
-     "porcentaje": 1.69,
-     "porcentaje_recientes": 1.69,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Enfermería geriátrica",
+     "preguntas": 20,
+     "porcentaje": 2.11,
+     "porcentaje_recientes": 1.73,
+     "aparece_en": 6,
+     "tendencia": "baja",
      "subtemas": [
       {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 5
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 4
+      },
+      {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 2
+       "n": 3
+      },
+      {
+       "s": "2018 Convocatoria 2018/2019 (examen enero 2019)",
+       "n": 1
       }
      ],
-     "acumulado": 99.98,
+     "acumulado": 99.67,
      "rango": 15
+    },
+    {
+     "tema": "Enfermería del trabajo y otros",
+     "preguntas": 3,
+     "porcentaje": 0.32,
+     "porcentaje_recientes": 0.43,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 1
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 1
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 16
     }
    ]
   },
@@ -3837,171 +4189,517 @@
    "examen": "fir",
    "fuente": "https://fse.sanidad.gob.es/fseweb/",
    "convocatorias": [
-    2019
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
    ],
-   "preguntas": 84,
-   "temas": 10,
-   "pareto_temas": 6,
+   "preguntas": 1176,
+   "temas": 16,
+   "pareto_temas": 7,
    "ranking": [
     {
      "tema": "Otros",
-     "preguntas": 26,
-     "porcentaje": 30.95,
-     "porcentaje_recientes": 30.95,
-     "aparece_en": 1,
+     "preguntas": 331,
+     "porcentaje": 28.15,
+     "porcentaje_recientes": 28.41,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 26
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 66
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 59
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 58
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 50
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 47
       }
      ],
-     "acumulado": 30.95,
+     "acumulado": 28.15,
      "rango": 1
     },
     {
      "tema": "Farmacología",
-     "preguntas": 16,
-     "porcentaje": 19.05,
-     "porcentaje_recientes": 19.05,
-     "aparece_en": 1,
+     "preguntas": 175,
+     "porcentaje": 14.88,
+     "porcentaje_recientes": 13.47,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 16
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 33
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 31
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 28
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 26
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 24
       }
      ],
-     "acumulado": 50.0,
+     "acumulado": 43.03,
      "rango": 2
     },
     {
-     "tema": "Microbiología y parasitología",
-     "preguntas": 9,
-     "porcentaje": 10.71,
-     "porcentaje_recientes": 10.71,
-     "aparece_en": 1,
+     "tema": "Bioquímica y biología molecular",
+     "preguntas": 137,
+     "porcentaje": 11.65,
+     "porcentaje_recientes": 12.99,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 9
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 31
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 26
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 25
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 24
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 17
       }
      ],
-     "acumulado": 60.71,
+     "acumulado": 54.68,
      "rango": 3
     },
     {
-     "tema": "Bioquímica y biología molecular",
-     "preguntas": 7,
-     "porcentaje": 8.33,
-     "porcentaje_recientes": 8.33,
-     "aparece_en": 1,
+     "tema": "Farmacocinética y biofarmacia",
+     "preguntas": 102,
+     "porcentaje": 8.67,
+     "porcentaje_recientes": 8.6,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 7
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 22
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 21
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 19
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 16
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 13
       }
      ],
-     "acumulado": 69.04,
+     "acumulado": 63.35,
      "rango": 4
     },
     {
-     "tema": "Farmacocinética y biofarmacia",
-     "preguntas": 6,
-     "porcentaje": 7.14,
-     "porcentaje_recientes": 7.14,
-     "aparece_en": 1,
+     "tema": "Microbiología y parasitología",
+     "preguntas": 93,
+     "porcentaje": 7.91,
+     "porcentaje_recientes": 7.63,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 6
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 19
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 16
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 15
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 13
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 11
       }
      ],
-     "acumulado": 76.18,
+     "acumulado": 71.26,
      "rango": 5
     },
     {
-     "tema": "Tecnología farmacéutica",
-     "preguntas": 6,
-     "porcentaje": 7.14,
-     "porcentaje_recientes": 7.14,
-     "aparece_en": 1,
+     "tema": "Química farmacéutica y orgánica",
+     "preguntas": 65,
+     "porcentaje": 5.53,
+     "porcentaje_recientes": 5.03,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 6
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 12
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 12
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 11
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 8
       }
      ],
-     "acumulado": 83.32,
+     "acumulado": 76.79,
      "rango": 6
     },
     {
-     "tema": "Química farmacéutica y orgánica",
-     "preguntas": 5,
-     "porcentaje": 5.95,
-     "porcentaje_recientes": 5.95,
-     "aparece_en": 1,
+     "tema": "Inmunología",
+     "preguntas": 61,
+     "porcentaje": 5.19,
+     "porcentaje_recientes": 5.03,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 5
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 13
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 12
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 11
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 8
       }
      ],
-     "acumulado": 89.27,
+     "acumulado": 81.98,
      "rango": 7
     },
     {
-     "tema": "Inmunología",
-     "preguntas": 5,
-     "porcentaje": 5.95,
-     "porcentaje_recientes": 5.95,
-     "aparece_en": 1,
+     "tema": "Tecnología farmacéutica",
+     "preguntas": 60,
+     "porcentaje": 5.1,
+     "porcentaje_recientes": 4.71,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 5
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 13
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 12
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 9
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 9
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 7
       }
      ],
-     "acumulado": 95.22,
+     "acumulado": 87.08,
      "rango": 8
     },
     {
-     "tema": "Fisiología y fisiopatología",
-     "preguntas": 2,
-     "porcentaje": 2.38,
-     "porcentaje_recientes": 2.38,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Química analítica y fisicoquímica",
+     "preguntas": 39,
+     "porcentaje": 3.32,
+     "porcentaje_recientes": 3.9,
+     "aparece_en": 6,
+     "tendencia": "sube",
      "subtemas": [
       {
-       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-       "n": 2
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 10
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 8
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 8
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 6
       }
      ],
-     "acumulado": 97.6,
+     "acumulado": 90.4,
      "rango": 9
     },
     {
      "tema": "Análisis clínicos y hematología",
-     "preguntas": 2,
-     "porcentaje": 2.38,
-     "porcentaje_recientes": 2.38,
-     "aparece_en": 1,
+     "preguntas": 41,
+     "porcentaje": 3.49,
+     "porcentaje_recientes": 3.08,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 11
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 9
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 5
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 5
+      }
+     ],
+     "acumulado": 93.89,
+     "rango": 10
+    },
+    {
+     "tema": "Fisiología y fisiopatología",
+     "preguntas": 19,
+     "porcentaje": 1.62,
+     "porcentaje_recientes": 1.95,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 8
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 3
+      },
+      {
        "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 2
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
        "n": 2
       }
      ],
-     "acumulado": 99.98,
-     "rango": 10
+     "acumulado": 95.51,
+     "rango": 11
+    },
+    {
+     "tema": "Botánica, farmacognosia y nutrición",
+     "preguntas": 18,
+     "porcentaje": 1.53,
+     "porcentaje_recientes": 1.46,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 4
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 4
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 3
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 2
+      }
+     ],
+     "acumulado": 97.04,
+     "rango": 12
+    },
+    {
+     "tema": "Bioestadística, salud pública y legislación",
+     "preguntas": 15,
+     "porcentaje": 1.28,
+     "porcentaje_recientes": 1.62,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 4
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 2
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.32,
+     "rango": 13
+    },
+    {
+     "tema": "Toxicología",
+     "preguntas": 9,
+     "porcentaje": 0.77,
+     "porcentaje_recientes": 0.97,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 2
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 2
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.09,
+     "rango": 14
+    },
+    {
+     "tema": "Genética y biotecnología",
+     "preguntas": 7,
+     "porcentaje": 0.6,
+     "porcentaje_recientes": 0.81,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 2
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.69,
+     "rango": 15
+    },
+    {
+     "tema": "Farmacia clínica y hospitalaria",
+     "preguntas": 4,
+     "porcentaje": 0.34,
+     "porcentaje_recientes": 0.32,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.03,
+     "rango": 16
     }
    ]
   },
@@ -9156,219 +9854,1129 @@
    "examen": "mir",
    "fuente": "https://fse.sanidad.gob.es/fseweb/",
    "convocatorias": [
-    2024
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
    ],
-   "preguntas": 22,
-   "temas": 13,
-   "pareto_temas": 9,
+   "preguntas": 1208,
+   "temas": 35,
+   "pareto_temas": 20,
    "ranking": [
     {
-     "tema": "Traumatología",
-     "preguntas": 3,
-     "porcentaje": 13.64,
-     "porcentaje_recientes": 13.64,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Otros",
+     "preguntas": 117,
+     "porcentaje": 9.69,
+     "porcentaje_recientes": 7.6,
+     "aparece_en": 6,
+     "tendencia": "baja",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 3
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 26
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 23
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 20
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 19
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 16
       }
      ],
-     "acumulado": 13.64,
+     "acumulado": 9.69,
      "rango": 1
     },
     {
-     "tema": "Ginecología y Obstetricia",
-     "preguntas": 2,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
-     "aparece_en": 1,
+     "tema": "Cardiología",
+     "preguntas": 96,
+     "porcentaje": 7.95,
+     "porcentaje_recientes": 8.06,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 2
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 21
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 18
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 15
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 14
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 14
       }
      ],
-     "acumulado": 22.73,
+     "acumulado": 17.64,
      "rango": 2
     },
     {
-     "tema": "Neurología",
-     "preguntas": 2,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Ginecología y Obstetricia",
+     "preguntas": 58,
+     "porcentaje": 4.8,
+     "porcentaje_recientes": 5.99,
+     "aparece_en": 7,
+     "tendencia": "sube",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 2
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 13
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 11
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 10
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 8
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
       }
      ],
-     "acumulado": 31.82,
+     "acumulado": 22.44,
      "rango": 3
     },
     {
-     "tema": "Radiología y Medicina Nuclear",
-     "preguntas": 2,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Nefrología",
+     "preguntas": 58,
+     "porcentaje": 4.8,
+     "porcentaje_recientes": 5.53,
+     "aparece_en": 7,
+     "tendencia": "sube",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 2
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 12
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 11
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 9
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
       }
      ],
-     "acumulado": 40.91,
+     "acumulado": 27.24,
      "rango": 4
     },
     {
-     "tema": "Cardiología",
-     "preguntas": 2,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Digestivo",
+     "preguntas": 53,
+     "porcentaje": 4.39,
+     "porcentaje_recientes": 5.76,
+     "aparece_en": 7,
+     "tendencia": "sube",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 2
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 16
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 9
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 7
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 7
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 6
       }
      ],
-     "acumulado": 50.0,
+     "acumulado": 31.63,
      "rango": 5
     },
     {
-     "tema": "Neumología",
-     "preguntas": 2,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Radiología y Medicina Nuclear",
+     "preguntas": 68,
+     "porcentaje": 5.63,
+     "porcentaje_recientes": 4.38,
+     "aparece_en": 7,
+     "tendencia": "baja",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 2
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 18
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 14
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 11
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 7
       }
      ],
-     "acumulado": 59.09,
+     "acumulado": 37.26,
      "rango": 6
     },
     {
-     "tema": "Nefrología",
-     "preguntas": 2,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Neumología",
+     "preguntas": 52,
+     "porcentaje": 4.3,
+     "porcentaje_recientes": 5.07,
+     "aparece_en": 7,
+     "tendencia": "sube",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 2
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 13
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 10
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 7
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 7
       }
      ],
-     "acumulado": 68.18,
+     "acumulado": 41.56,
      "rango": 7
     },
     {
-     "tema": "Digestivo",
-     "preguntas": 2,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
-     "aparece_en": 1,
+     "tema": "Enfermedades infecciosas",
+     "preguntas": 46,
+     "porcentaje": 3.81,
+     "porcentaje_recientes": 4.15,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 2
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 12
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 8
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 7
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
       }
      ],
-     "acumulado": 77.27,
+     "acumulado": 45.37,
      "rango": 8
     },
     {
-     "tema": "Urología",
-     "preguntas": 1,
-     "porcentaje": 4.55,
-     "porcentaje_recientes": 4.55,
-     "aparece_en": 1,
+     "tema": "Traumatología",
+     "preguntas": 48,
+     "porcentaje": 3.97,
+     "porcentaje_recientes": 3.69,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 1
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 10
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 9
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 9
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
       }
      ],
-     "acumulado": 81.82,
+     "acumulado": 49.34,
      "rango": 9
     },
     {
-     "tema": "Cirugía general",
-     "preguntas": 1,
-     "porcentaje": 4.55,
-     "porcentaje_recientes": 4.55,
-     "aparece_en": 1,
+     "tema": "Farmacología",
+     "preguntas": 41,
+     "porcentaje": 3.39,
+     "porcentaje_recientes": 3.46,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 1
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 7
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 7
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 7
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 7
       }
      ],
-     "acumulado": 86.37,
+     "acumulado": 52.73,
      "rango": 10
     },
     {
-     "tema": "Anatomía patológica",
-     "preguntas": 1,
-     "porcentaje": 4.55,
-     "porcentaje_recientes": 4.55,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Neurología",
+     "preguntas": 44,
+     "porcentaje": 3.64,
+     "porcentaje_recientes": 2.53,
+     "aparece_en": 7,
+     "tendencia": "baja",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 1
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 12
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 8
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 6
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
       }
      ],
-     "acumulado": 90.92,
+     "acumulado": 56.37,
      "rango": 11
     },
     {
-     "tema": "Enfermedades infecciosas",
-     "preguntas": 1,
-     "porcentaje": 4.55,
-     "porcentaje_recientes": 4.55,
-     "aparece_en": 1,
+     "tema": "Psiquiatría",
+     "preguntas": 40,
+     "porcentaje": 3.31,
+     "porcentaje_recientes": 3.0,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-       "n": 1
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 11
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 8
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 6
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 5
       }
      ],
-     "acumulado": 95.47,
+     "acumulado": 59.68,
      "rango": 12
     },
     {
-     "tema": "Farmacología",
-     "preguntas": 1,
-     "porcentaje": 4.55,
-     "porcentaje_recientes": 4.55,
-     "aparece_en": 1,
+     "tema": "Hematología",
+     "preguntas": 35,
+     "porcentaje": 2.9,
+     "porcentaje_recientes": 3.0,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 8
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 8
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 6
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 5
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      }
+     ],
+     "acumulado": 62.58,
+     "rango": 13
+    },
+    {
+     "tema": "Oncología",
+     "preguntas": 28,
+     "porcentaje": 2.32,
+     "porcentaje_recientes": 3.46,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 5
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      }
+     ],
+     "acumulado": 64.9,
+     "rango": 14
+    },
+    {
+     "tema": "Endocrinología",
+     "preguntas": 36,
+     "porcentaje": 2.98,
+     "porcentaje_recientes": 2.3,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 9
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 7
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 6
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 6
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
+      }
+     ],
+     "acumulado": 67.88,
+     "rango": 15
+    },
+    {
+     "tema": "Anatomía",
+     "preguntas": 35,
+     "porcentaje": 2.9,
+     "porcentaje_recientes": 2.3,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 9
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 6
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 6
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      }
+     ],
+     "acumulado": 70.78,
+     "rango": 16
+    },
+    {
+     "tema": "Epidemiología y Medicina Preventiva",
+     "preguntas": 32,
+     "porcentaje": 2.65,
+     "porcentaje_recientes": 2.53,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 11
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 6
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 4
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 4
+      }
+     ],
+     "acumulado": 73.43,
+     "rango": 17
+    },
+    {
+     "tema": "Pediatría",
+     "preguntas": 33,
+     "porcentaje": 2.73,
+     "porcentaje_recientes": 2.3,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 9
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 8
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 7
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 4
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 3
+      }
+     ],
+     "acumulado": 76.16,
+     "rango": 18
+    },
+    {
+     "tema": "Reumatología",
+     "preguntas": 30,
+     "porcentaje": 2.48,
+     "porcentaje_recientes": 2.3,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 6
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 5
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 5
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      }
+     ],
+     "acumulado": 78.64,
+     "rango": 19
+    },
+    {
+     "tema": "Geriatría",
+     "preguntas": 27,
+     "porcentaje": 2.24,
+     "porcentaje_recientes": 2.3,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 5
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 3
+      }
+     ],
+     "acumulado": 80.88,
+     "rango": 20
+    },
+    {
+     "tema": "Inmunología",
+     "preguntas": 20,
+     "porcentaje": 1.66,
+     "porcentaje_recientes": 2.07,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 5
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 4
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      }
+     ],
+     "acumulado": 82.54,
+     "rango": 21
+    },
+    {
+     "tema": "Otorrinolaringología",
+     "preguntas": 20,
+     "porcentaje": 1.66,
+     "porcentaje_recientes": 2.07,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 4
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 4
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      }
+     ],
+     "acumulado": 84.2,
+     "rango": 22
+    },
+    {
+     "tema": "Medicina familiar y paliativos",
+     "preguntas": 17,
+     "porcentaje": 1.41,
+     "porcentaje_recientes": 2.3,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 6
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 4
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 2
+      }
+     ],
+     "acumulado": 85.61,
+     "rango": 23
+    },
+    {
+     "tema": "Cirugía general",
+     "preguntas": 17,
+     "porcentaje": 1.41,
+     "porcentaje_recientes": 1.84,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 4
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 3
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 3
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      }
+     ],
+     "acumulado": 87.02,
+     "rango": 24
+    },
+    {
+     "tema": "Bioestadística",
+     "preguntas": 18,
+     "porcentaje": 1.49,
+     "porcentaje_recientes": 1.84,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 6
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 3
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 2
+      }
+     ],
+     "acumulado": 88.51,
+     "rango": 25
+    },
+    {
+     "tema": "Anatomía patológica",
+     "preguntas": 21,
+     "porcentaje": 1.74,
+     "porcentaje_recientes": 1.38,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 4
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 2
+      }
+     ],
+     "acumulado": 90.25,
+     "rango": 26
+    },
+    {
+     "tema": "Urgencias y Cuidados intensivos",
+     "preguntas": 19,
+     "porcentaje": 1.57,
+     "porcentaje_recientes": 1.15,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 3
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 2
+      }
+     ],
+     "acumulado": 91.82,
+     "rango": 27
+    },
+    {
+     "tema": "Urología",
+     "preguntas": 13,
+     "porcentaje": 1.08,
+     "porcentaje_recientes": 1.38,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 3
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 2
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 1
       }
      ],
-     "acumulado": 100.02,
-     "rango": 13
+     "acumulado": 92.9,
+     "rango": 28
+    },
+    {
+     "tema": "Genética",
+     "preguntas": 19,
+     "porcentaje": 1.57,
+     "porcentaje_recientes": 0.92,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 5
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 2
+      }
+     ],
+     "acumulado": 94.47,
+     "rango": 29
+    },
+    {
+     "tema": "Fisiología y Bioquímica",
+     "preguntas": 16,
+     "porcentaje": 1.32,
+     "porcentaje_recientes": 1.15,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 4
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 4
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 1
+      }
+     ],
+     "acumulado": 95.79,
+     "rango": 30
+    },
+    {
+     "tema": "Oftalmología",
+     "preguntas": 15,
+     "porcentaje": 1.24,
+     "porcentaje_recientes": 1.15,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 3
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 3
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 3
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 2
+      }
+     ],
+     "acumulado": 97.03,
+     "rango": 31
+    },
+    {
+     "tema": "Dermatología",
+     "preguntas": 12,
+     "porcentaje": 0.99,
+     "porcentaje_recientes": 0.92,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 4
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 3
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 1
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.02,
+     "rango": 32
+    },
+    {
+     "tema": "Gestión clínica y Bioética",
+     "preguntas": 7,
+     "porcentaje": 0.58,
+     "porcentaje_recientes": 0.92,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 2
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.6,
+     "rango": 33
+    },
+    {
+     "tema": "Cirugía torácica y neurocirugía",
+     "preguntas": 11,
+     "porcentaje": 0.91,
+     "porcentaje_recientes": 0.46,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 4
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.51,
+     "rango": 34
+    },
+    {
+     "tema": "Cirugía cardiovascular y vascular",
+     "preguntas": 6,
+     "porcentaje": 0.5,
+     "porcentaje_recientes": 0.69,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 2
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 35
     }
    ]
   },
@@ -19903,195 +21511,779 @@
    "examen": "pir",
    "fuente": "https://fse.sanidad.gob.es/fseweb/",
    "convocatorias": [
-    2020
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
    ],
-   "preguntas": 106,
-   "temas": 12,
-   "pareto_temas": 6,
+   "preguntas": 1316,
+   "temas": 15,
+   "pareto_temas": 7,
    "ranking": [
     {
      "tema": "Otros",
-     "preguntas": 28,
-     "porcentaje": 26.42,
-     "porcentaje_recientes": 26.42,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "preguntas": 321,
+     "porcentaje": 24.39,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 7,
+     "tendencia": "baja",
      "subtemas": [
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 28
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 106
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 45
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 43
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 41
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 31
       }
      ],
-     "acumulado": 26.42,
+     "acumulado": 24.39,
      "rango": 1
     },
     {
      "tema": "Psicopatología",
-     "preguntas": 22,
-     "porcentaje": 20.75,
-     "porcentaje_recientes": 20.75,
-     "aparece_en": 1,
+     "preguntas": 232,
+     "porcentaje": 17.63,
+     "porcentaje_recientes": 19.9,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 22
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 49
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 45
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 40
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 37
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 37
       }
      ],
-     "acumulado": 47.17,
+     "acumulado": 42.02,
      "rango": 2
     },
     {
+     "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción",
+     "preguntas": 140,
+     "porcentaje": 10.64,
+     "porcentaje_recientes": 12.94,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 32
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 28
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 22
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 20
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 16
+      }
+     ],
+     "acumulado": 52.66,
+     "rango": 3
+    },
+    {
+     "tema": "Evaluación psicológica y psicometría",
+     "preguntas": 141,
+     "porcentaje": 10.71,
+     "porcentaje_recientes": 9.87,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 32
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 27
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 26
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 22
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 14
+      }
+     ],
+     "acumulado": 63.37,
+     "rango": 4
+    },
+    {
+     "tema": "Psicología clínica y tratamientos psicológicos",
+     "preguntas": 96,
+     "porcentaje": 7.29,
+     "porcentaje_recientes": 9.06,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 21
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 20
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 18
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 18
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 18
+      }
+     ],
+     "acumulado": 70.66,
+     "rango": 5
+    },
+    {
+     "tema": "Psicología infantojuvenil",
+     "preguntas": 68,
+     "porcentaje": 5.17,
+     "porcentaje_recientes": 6.96,
+     "aparece_en": 7,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 15
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 15
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 13
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 8
+      }
+     ],
+     "acumulado": 75.83,
+     "rango": 6
+    },
+    {
+     "tema": "Psicología evolutiva",
+     "preguntas": 59,
+     "porcentaje": 4.48,
+     "porcentaje_recientes": 4.53,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 11
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 9
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 9
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 8
+      }
+     ],
+     "acumulado": 80.31,
+     "rango": 7
+    },
+    {
      "tema": "Psicobiología y neuropsicología",
-     "preguntas": 13,
-     "porcentaje": 12.26,
-     "porcentaje_recientes": 12.26,
-     "aparece_en": 1,
+     "preguntas": 54,
+     "porcentaje": 4.1,
+     "porcentaje_recientes": 4.21,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 13
-      }
-     ],
-     "acumulado": 59.43,
-     "rango": 3
-    },
-    {
-     "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción",
-     "preguntas": 11,
-     "porcentaje": 10.38,
-     "porcentaje_recientes": 10.38,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
+      },
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 11
-      }
-     ],
-     "acumulado": 69.81,
-     "rango": 4
-    },
-    {
-     "tema": "Evaluación psicológica y psicometría",
-     "preguntas": 7,
-     "porcentaje": 6.6,
-     "porcentaje_recientes": 6.6,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 9
+      },
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 7
-      }
-     ],
-     "acumulado": 76.41,
-     "rango": 5
-    },
-    {
-     "tema": "Psicología evolutiva",
-     "preguntas": 6,
-     "porcentaje": 5.66,
-     "porcentaje_recientes": 5.66,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 9
+      },
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 6
-      }
-     ],
-     "acumulado": 82.07,
-     "rango": 6
-    },
-    {
-     "tema": "Metodología y estadística",
-     "preguntas": 5,
-     "porcentaje": 4.72,
-     "porcentaje_recientes": 4.72,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 8
+      },
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 5
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 8
       }
      ],
-     "acumulado": 86.79,
-     "rango": 7
-    },
-    {
-     "tema": "Psicología de la personalidad",
-     "preguntas": 5,
-     "porcentaje": 4.72,
-     "porcentaje_recientes": 4.72,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 5
-      }
-     ],
-     "acumulado": 91.51,
+     "acumulado": 84.41,
      "rango": 8
     },
     {
-     "tema": "Psicología infantojuvenil",
-     "preguntas": 3,
-     "porcentaje": 2.83,
-     "porcentaje_recientes": 2.83,
-     "aparece_en": 1,
-     "tendencia": "estable",
+     "tema": "Psicología de la personalidad",
+     "preguntas": 46,
+     "porcentaje": 3.5,
+     "porcentaje_recientes": 4.37,
+     "aparece_en": 6,
+     "tendencia": "sube",
      "subtemas": [
       {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 10
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 9
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 7
+      },
+      {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 3
+       "n": 5
       }
      ],
-     "acumulado": 94.34,
+     "acumulado": 87.91,
      "rango": 9
     },
     {
-     "tema": "Sexualidad y adicciones",
-     "preguntas": 3,
-     "porcentaje": 2.83,
-     "porcentaje_recientes": 2.83,
-     "aparece_en": 1,
+     "tema": "Psicología social",
+     "preguntas": 42,
+     "porcentaje": 3.19,
+     "porcentaje_recientes": 3.4,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 3
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 9
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 8
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 8
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 7
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
       }
      ],
-     "acumulado": 97.17,
+     "acumulado": 91.1,
      "rango": 10
     },
     {
-     "tema": "Psicología social",
-     "preguntas": 2,
-     "porcentaje": 1.89,
-     "porcentaje_recientes": 1.89,
-     "aparece_en": 1,
+     "tema": "Metodología y estadística",
+     "preguntas": 39,
+     "porcentaje": 2.96,
+     "porcentaje_recientes": 3.4,
+     "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
       {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 8
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 8
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 6
+      },
+      {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-       "n": 2
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 5
       }
      ],
-     "acumulado": 99.06,
+     "acumulado": 94.06,
      "rango": 11
     },
     {
      "tema": "Psicología de la salud",
-     "preguntas": 1,
-     "porcentaje": 0.94,
-     "porcentaje_recientes": 0.94,
-     "aparece_en": 1,
+     "preguntas": 29,
+     "porcentaje": 2.2,
+     "porcentaje_recientes": 1.78,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 10
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 4
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 4
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 4
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 3
+      }
+     ],
+     "acumulado": 96.26,
+     "rango": 12
+    },
+    {
+     "tema": "Sexualidad y adicciones",
+     "preguntas": 29,
+     "porcentaje": 2.2,
+     "porcentaje_recientes": 1.46,
+     "aparece_en": 7,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 7
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 5
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 3
+      }
+     ],
+     "acumulado": 98.46,
+     "rango": 13
+    },
+    {
+     "tema": "Psicología jurídica, ética y sistema sanitario",
+     "preguntas": 10,
+     "porcentaje": 0.76,
+     "porcentaje_recientes": 1.13,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 3
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 3
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 2
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 2
+      }
+     ],
+     "acumulado": 99.22,
+     "rango": 14
+    },
+    {
+     "tema": "Psicofarmacología",
+     "preguntas": 10,
+     "porcentaje": 0.76,
+     "porcentaje_recientes": 0.32,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023 (examen enero 2023)",
+       "n": 3
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022 (examen enero 2022)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      },
+      {
+       "s": "2024 Convocatoria 2024/2025",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.98,
+     "rango": 15
+    }
+   ]
+  },
+  "qir": {
+   "nombre": "QIR – Química",
+   "examen": "bir-qir",
+   "fuente": "https://fse.sanidad.gob.es/fseweb/",
+   "convocatorias": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "preguntas": 739,
+   "temas": 10,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 282,
+     "porcentaje": 38.16,
+     "porcentaje_recientes": 34.23,
+     "aparece_en": 5,
      "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 75
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 67
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 53
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 47
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 40
+      }
+     ],
+     "acumulado": 38.16,
+     "rango": 1
+    },
+    {
+     "tema": "Química general e inorgánica",
+     "preguntas": 220,
+     "porcentaje": 29.77,
+     "porcentaje_recientes": 31.55,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 69
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 58
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 36
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 33
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 23
+      }
+     ],
+     "acumulado": 67.93,
+     "rango": 2
+    },
+    {
+     "tema": "Química analítica e instrumental",
+     "preguntas": 64,
+     "porcentaje": 8.66,
+     "porcentaje_recientes": 10.12,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 18
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 16
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 15
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 13
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 2
+      }
+     ],
+     "acumulado": 76.59,
+     "rango": 3
+    },
+    {
+     "tema": "Química física",
+     "preguntas": 55,
+     "porcentaje": 7.44,
+     "porcentaje_recientes": 8.93,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 21
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 11
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 9
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 7
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 7
+      }
+     ],
+     "acumulado": 84.03,
+     "rango": 4
+    },
+    {
+     "tema": "Química orgánica",
+     "preguntas": 45,
+     "porcentaje": 6.09,
+     "porcentaje_recientes": 6.55,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 16
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 11
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 11
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 1
+      }
+     ],
+     "acumulado": 90.12,
+     "rango": 5
+    },
+    {
+     "tema": "Bioquímica",
+     "preguntas": 50,
+     "porcentaje": 6.77,
+     "porcentaje_recientes": 4.76,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 18
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 16
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 14
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 2
+      }
+     ],
+     "acumulado": 96.89,
+     "rango": 6
+    },
+    {
+     "tema": "Estadística y legislación",
+     "preguntas": 8,
+     "porcentaje": 1.08,
+     "porcentaje_recientes": 2.08,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 6
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.97,
+     "rango": 7
+    },
+    {
+     "tema": "Microbiología y genética",
+     "preguntas": 8,
+     "porcentaje": 1.08,
+     "porcentaje_recientes": 0.89,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.05,
+     "rango": 8
+    },
+    {
+     "tema": "Análisis clínicos y bioquímica clínica",
+     "preguntas": 6,
+     "porcentaje": 0.81,
+     "porcentaje_recientes": 0.89,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 3
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 3
+      }
+     ],
+     "acumulado": 99.86,
+     "rango": 9
+    },
+    {
+     "tema": "Hematología e inmunología",
+     "preguntas": 1,
+     "porcentaje": 0.14,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
      "subtemas": [
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -20099,7 +22291,7 @@
       }
      ],
      "acumulado": 100.0,
-     "rango": 12
+     "rango": 10
     }
    ]
   },
@@ -20108,59 +22300,256 @@
    "examen": "bir-qir",
    "fuente": "https://fse.sanidad.gob.es/fseweb/",
    "convocatorias": [
-    2023
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
    ],
-   "preguntas": 23,
-   "temas": 3,
-   "pareto_temas": 1,
+   "preguntas": 993,
+   "temas": 8,
+   "pareto_temas": 3,
    "ranking": [
     {
      "tema": "Otros",
-     "preguntas": 19,
-     "porcentaje": 82.61,
-     "porcentaje_recientes": 82.61,
-     "aparece_en": 1,
+     "preguntas": 527,
+     "porcentaje": 53.07,
+     "porcentaje_recientes": 53.16,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 19
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 113
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 111
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021",
+       "n": 97
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 95
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 92
       }
      ],
-     "acumulado": 82.61,
+     "acumulado": 53.07,
      "rango": 1
     },
     {
-     "tema": "Física general y matemáticas",
-     "preguntas": 3,
-     "porcentaje": 13.04,
-     "porcentaje_recientes": 13.04,
-     "aparece_en": 1,
+     "tema": "Física de radiaciones e interacción con la materia",
+     "preguntas": 166,
+     "porcentaje": 16.72,
+     "porcentaje_recientes": 17.56,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 3
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 39
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 35
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021",
+       "n": 31
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 31
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 29
       }
      ],
-     "acumulado": 95.65,
+     "acumulado": 69.79,
      "rango": 2
     },
     {
-     "tema": "Física de radiaciones e interacción con la materia",
-     "preguntas": 1,
-     "porcentaje": 4.35,
-     "porcentaje_recientes": 4.35,
-     "aparece_en": 1,
+     "tema": "Física general y matemáticas",
+     "preguntas": 143,
+     "porcentaje": 14.4,
+     "porcentaje_recientes": 14.99,
+     "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 35
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 31
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 30
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 26
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021",
+       "n": 18
+      }
+     ],
+     "acumulado": 84.19,
+     "rango": 3
+    },
+    {
+     "tema": "Electrónica e instrumentación",
+     "preguntas": 93,
+     "porcentaje": 9.37,
+     "porcentaje_recientes": 7.03,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 23
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021",
+       "n": 20
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 20
+      },
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 20
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 10
+      }
+     ],
+     "acumulado": 93.56,
+     "rango": 4
+    },
+    {
+     "tema": "Medicina nuclear y radiactividad",
+     "preguntas": 32,
+     "porcentaje": 3.22,
+     "porcentaje_recientes": 3.04,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 10
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021",
+       "n": 8
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 7
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 4
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 3
+      }
+     ],
+     "acumulado": 96.78,
+     "rango": 5
+    },
+    {
+     "tema": "Radiodiagnóstico e imagen",
+     "preguntas": 24,
+     "porcentaje": 2.42,
+     "porcentaje_recientes": 3.04,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 9
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021",
+       "n": 5
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 5
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 4
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.2,
+     "rango": 6
+    },
+    {
+     "tema": "Dosimetría",
+     "preguntas": 7,
+     "porcentaje": 0.7,
+     "porcentaje_recientes": 0.94,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025/2026",
+       "n": 3
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 1
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021",
+       "n": 1
+      },
+      {
+       "s": "2021 Convocatoria 2021/2022",
+       "n": 1
+      },
+      {
+       "s": "2022 Convocatoria 2022/2023",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.9,
+     "rango": 7
+    },
+    {
+     "tema": "Radiobiología",
+     "preguntas": 1,
+     "porcentaje": 0.1,
+     "porcentaje_recientes": 0.23,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2022 Convocatoria 2022/2023",
        "n": 1
       }
      ],
      "acumulado": 100.0,
-     "rango": 3
+     "rango": 8
     }
    ]
   },
