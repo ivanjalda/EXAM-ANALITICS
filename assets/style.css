@@ -134,3 +134,4 @@ body.menu-abierto #bot-btn{display:none!important}
 .ops{margin:6px 0 6px 0;padding-left:0;list-style:none}.ops li{padding:4px 8px;border-radius:8px}.ops li.ok{background:rgba(74,222,128,.12);color:var(--green)}
 .stat{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px}.stat b{display:block;font:700 26px var(--mono);color:var(--teal)}.stat span{color:var(--mut);font-size:13px}
 @media print{header.top,.ticker,footer,#bot,#bot-btn,.no-print{display:none!important}body{background:#fff!important;color:#000}.panel,.preg{border-color:#ccc!important;background:#fff!important;color:#000}.preg{break-inside:avoid}a{color:#000}.tag{border:1px solid #999;color:#000;background:#fff}}
+html{padding-top:env(safe-area-inset-top)}header.top{top:env(safe-area-inset-top)}body{overflow-x:hidden;-webkit-text-size-adjust:100%}
