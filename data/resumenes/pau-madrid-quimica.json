@@ -125,10 +125,10 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "ester",
     "eliminacion",
+    "ester",
     "alcohol",
-    "alqueno"
+    "aldehido"
    ]
   },
   {
@@ -176,9 +176,9 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "velocidad de reaccion",
     "arrhenius",
     "catalizador",
+    "velocidad de reaccion",
     "cinetica"
    ]
   },
@@ -213,7 +213,7 @@
     "entalpia",
     "exotermica",
     "espontaneidad",
-    "entropia"
+    "gibbs"
    ]
   }
  ],
@@ -4286,6 +4286,19 @@
    ]
   },
   {
+   "tema": "Enlace quimico",
+   "texto": "PF3 es una molécula polar, porque sus enlaces son polares y por la geometría de la molécula no se cancelan, además de poseer un par de electrones no enlazante; tiene fuerzas dipolo-dipolo y fuerzas de dispersión (fuerzas de London)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
    "tema": "Equilibrio quimico",
    "texto": "Un aumento de la presión del sistema implica, por el Principio de Le Châtelier, que el equilibrio se desplaza hacia donde menor número de moles gaseosos hay, en este caso hacia los reactivos (izquierda)",
    "opciones": {},
@@ -4335,19 +4348,6 @@
    "anios": [
     "2021 Julio",
     "2022 Junio"
-   ]
-  },
-  {
-   "tema": "Enlace quimico",
-   "texto": "BCl3 es una molécula apolar porque los momentos dipolares de sus enlaces se cancelan por geometría; tiene fuerzas de dispersión (fuerzas de London)",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 14,
-   "pct": 14,
-   "anios": [
-    "2021 Julio",
-    "2024 Julio"
    ]
   },
   {
@@ -4862,6 +4862,19 @@
    ]
   },
   {
+   "tema": "Enlace quimico",
+   "texto": "PF3 es una molécula polar, porque sus enlaces son polares y por la geometría de la molécula no se cancelan, además de poseer un par de electrones no enlazante; tiene fuerzas dipolo-dipolo y fuerzas de dispersión (fuerzas de London)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2021 Julio",
+    "2024 Julio"
+   ]
+  },
+  {
    "tema": "Equilibrio quimico",
    "texto": "Un aumento de la presión del sistema implica, por el Principio de Le Châtelier, que el equilibrio se desplaza hacia donde menor número de moles gaseosos hay, en este caso hacia los reactivos (izquierda)",
    "opciones": {},
@@ -4911,19 +4924,6 @@
    "anios": [
     "2021 Julio",
     "2022 Junio"
-   ]
-  },
-  {
-   "tema": "Enlace quimico",
-   "texto": "BCl3 es una molécula apolar porque los momentos dipolares de sus enlaces se cancelan por geometría; tiene fuerzas de dispersión (fuerzas de London)",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 14,
-   "pct": 14,
-   "anios": [
-    "2021 Julio",
-    "2024 Julio"
    ]
   },
   {
@@ -5351,7 +5351,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Quimica organica: conceptos que más salen (ester, eliminacion, alcohol) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (eliminacion, ester, alcohol) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -5363,7 +5363,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Cinetica quimica: conceptos que más salen (velocidad de reaccion, arrhenius, catalizador) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (arrhenius, catalizador, velocidad de reaccion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
@@ -5380,5 +5380,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 5,
- "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+ "nota_es": ""
 }

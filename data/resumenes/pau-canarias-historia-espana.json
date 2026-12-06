@@ -86,8 +86,8 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "nacionalismo",
     "cuba",
+    "nacionalismo",
     "alfonso xii",
     "restauracion"
    ]
@@ -155,9 +155,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "castilla",
-    "cortes",
     "repoblacion",
-    "fueros"
+    "cortes",
+    "aragon"
    ]
   },
   {
@@ -174,7 +174,7 @@
     "fernando vii",
     "guerra de la independencia",
     "absolutismo",
-    "trienio liberal"
+    "constitucion de 1812"
    ]
   },
   {
@@ -205,8 +205,8 @@
    "ultima": "2022 Junio (HCCSS y Arte)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "paleolitico",
     "neolitico",
+    "paleolitico",
     "romanizacion"
    ]
   },
@@ -221,10 +221,10 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "estatuto de autonomia",
     "segunda republica",
-    "frente popular",
-    "bienio reformista"
+    "estatuto de autonomia",
+    "bienio reformista",
+    "frente popular"
    ]
   },
   {
@@ -241,7 +241,7 @@
     "siderurgia",
     "textil catalan",
     "psoe",
-    "movimiento obrero"
+    "agricultura"
    ]
   },
   {
@@ -258,7 +258,7 @@
     "guerra de sucesion",
     "decretos de nueva planta",
     "despotismo ilustrado",
-    "ilustracion"
+    "borbones"
    ]
   },
   {
@@ -2152,7 +2152,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2169,7 +2169,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2278,7 +2278,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2293,7 +2293,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2560,19 +2560,6 @@
    ]
   },
   {
-   "concepto": "constitucion de 1978",
-   "tema": "Transicion y democracia",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2025 Junio (HCCSS y Arte)",
-    "2026 Junio (HCCSS y Arte)"
-   ]
-  },
-  {
    "concepto": "pactos de la moncloa",
    "tema": "Transicion y democracia",
    "salio": 3,
@@ -2583,6 +2570,19 @@
     "2017 Julio",
     "2025 Junio (Ciencias)",
     "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1978",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
@@ -2772,18 +2772,6 @@
    ]
   },
   {
-   "concepto": "frente popular",
-   "tema": "Segunda Republica",
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "preguntas": 2,
-   "anios": [
-    "2017 Julio",
-    "2025 Julio"
-   ]
-  },
-  {
    "concepto": "bienio reformista",
    "tema": "Segunda Republica",
    "salio": 2,
@@ -2793,6 +2781,18 @@
    "anios": [
     "2017 Julio",
     "2017 Junio"
+   ]
+  },
+  {
+   "concepto": "frente popular",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2025 Julio"
    ]
   },
   {
@@ -4517,7 +4517,7 @@
   },
   {
    "dias": "Días 9-11",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (nacionalismo, cuba, alfonso xii) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (cuba, nacionalismo, alfonso xii) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-14",
@@ -4533,7 +4533,7 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, cortes, repoblacion) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, repoblacion, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
@@ -4545,11 +4545,11 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (paleolitico, neolitico, romanizacion) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (neolitico, paleolitico, romanizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, segunda republica, frente popular) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, bienio reformista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
@@ -4566,5 +4566,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 2,
- "nota_es": "Enlaces sacados de la página oficial de cada materia (sección Exámenes). El verificador automático no pudo abrir los PDF (robots.txt), por eso figuran como no verificados; el motor debe probarlos. En junio puede haber dos exámenes (modalidad Ciencias y modalidad HCCSS/Artes/General). 2017-2019 EBAU (LOMCE), 2020 julio+septiembre por la pandemia."
+ "nota_es": ""
 }

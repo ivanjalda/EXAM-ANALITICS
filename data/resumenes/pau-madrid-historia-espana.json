@@ -113,8 +113,8 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "castilla",
     "navarra",
+    "castilla",
     "cortes",
     "repoblacion"
    ]
@@ -166,8 +166,8 @@
    "ejemplos_es": [
     "restauracion",
     "alfonso xii",
-    "constitucion de 1876",
-    "cuba"
+    "cuba",
+    "constitucion de 1876"
    ]
   },
   {
@@ -218,7 +218,7 @@
     "isabel ii",
     "constitucion de 1869",
     "desamortizacion",
-    "regencia"
+    "guerras carlistas"
    ]
   },
   {
@@ -267,9 +267,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "primo de rivera",
-    "marruecos",
     "alfonso xiii",
-    "directorio"
+    "marruecos",
+    "crisis de 1917"
    ]
   },
   {
@@ -3344,7 +3344,7 @@
    ]
   },
   {
-   "concepto": "castilla",
+   "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3367,7 +3367,7 @@
    ]
   },
   {
-   "concepto": "aragon",
+   "concepto": "castilla",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3492,26 +3492,6 @@
    ]
   },
   {
-   "concepto": "paleolitico",
-   "tema": "Prehistoria y Hispania romana",
-   "salio": 10,
-   "de": 18,
-   "pct": 56,
-   "preguntas": 11,
-   "anios": [
-    "2020 Julio (ordinaria, día 6)",
-    "2021 Julio",
-    "2022 Junio (día 6)",
-    "2023 Julio",
-    "2023 Junio (día 5)",
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2025 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
    "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
@@ -3532,7 +3512,27 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "paleolitico",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 10,
+   "de": 18,
+   "pct": 56,
+   "preguntas": 11,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Julio",
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3551,7 +3551,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3820,23 +3820,6 @@
    ]
   },
   {
-   "concepto": "cordoba",
-   "tema": "Al-Andalus",
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "preguntas": 7,
-   "anios": [
-    "2020 Julio (ordinaria, día 6)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)",
-    "2022 Julio",
-    "2022 Junio (día 6)",
-    "2023 Junio (día 5)"
-   ]
-  },
-  {
    "concepto": "califato",
    "tema": "Al-Andalus",
    "salio": 7,
@@ -3855,6 +3838,23 @@
   },
   {
    "concepto": "emirato",
+   "tema": "Al-Andalus",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3905,7 +3905,7 @@
    ]
   },
   {
-   "concepto": "fenicios",
+   "concepto": "griegos",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -3922,7 +3922,7 @@
    ]
   },
   {
-   "concepto": "griegos",
+   "concepto": "fenicios",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -6067,7 +6067,7 @@
   },
   {
    "dias": "Días 11-12",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, navarra, cortes) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (navarra, castilla, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -6079,7 +6079,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, constitucion de 1876) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, cuba) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
@@ -6108,5 +6108,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 2,
- "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+ "nota_es": ""
 }

@@ -135,8 +135,8 @@
    "ejemplos_es": [
     "sistema",
     "ecuaciones",
-    "incompatible",
-    "compatible"
+    "compatible",
+    "incompatible"
    ]
   },
   {
@@ -5863,7 +5863,7 @@
    ]
   },
   {
-   "concepto": "crecimiento",
+   "concepto": "decrecimiento",
    "tema": "Derivadas y optimizacion",
    "salio": 6,
    "de": 7,
@@ -5879,7 +5879,7 @@
    ]
   },
   {
-   "concepto": "decrecimiento",
+   "concepto": "crecimiento",
    "tema": "Derivadas y optimizacion",
    "salio": 6,
    "de": 7,
@@ -6150,7 +6150,7 @@
   },
   {
    "tema": "Matrices",
-   "texto": "Despexe e calcule o valor de 𝑋𝑋 na seguinte ecuación matricial AX − 𝐴𝐴𝑡𝑡 = X",
+   "texto": "Despexe 𝑋 na ecuación matricial 𝑋𝐴 + 𝐵 = 𝐵𝐴𝑡 e calcúlea",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -6681,7 +6681,7 @@
   },
   {
    "tema": "Matrices",
-   "texto": "Despexe e calcule o valor de 𝑋𝑋 na seguinte ecuación matricial AX − 𝐴𝐴𝑡𝑡 = X",
+   "texto": "Despexe 𝑋 na ecuación matricial 𝑋𝐴 + 𝐵 = 𝐵𝐴𝑡 e calcúlea",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -7505,7 +7505,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Sistemas de ecuaciones: conceptos que más salen (sistema, ecuaciones, incompatible) y sus preguntas repetidas."
+   "tarea": "Sistemas de ecuaciones: conceptos que más salen (sistema, ecuaciones, compatible) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
@@ -7526,5 +7526,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 5,
- "nota_es": "2020-2024: un único PDF por año con convocatoria ordinaria y extraordinaria en gallego y castellano más criterios. 2025: examen y criterios por separado. Enlaces cortos ciug.gal/link/ que redirigen al PDF."
+ "nota_es": ""
 }

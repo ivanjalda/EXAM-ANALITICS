@@ -30,8 +30,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "group",
-    "prime",
     "modulo",
+    "prime",
     "ring"
    ]
   },
@@ -47,8 +47,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "integral",
-    "differential equation",
     "derivative",
+    "differential equation",
     "series"
    ]
   },
@@ -80,8 +80,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "matrix",
-    "eigenvalue",
-    "linear transformation"
+    "linear transformation",
+    "eigenvalue"
    ]
   },
   {
@@ -97,8 +97,8 @@
    "ejemplos_es": [
     "heat",
     "temperature",
-    "ideal gas",
-    "entropy"
+    "entropy",
+    "ideal gas"
    ]
   },
   {
@@ -128,9 +128,9 @@
    "ultima": "None Física – Practice Book (Form GR1775, 70 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "electromagnetic wave",
+    "electric field",
     "circuit",
-    "electric field"
+    "electromagnetic wave"
    ]
   },
   {
@@ -144,8 +144,8 @@
    "ultima": "None Física – Practice Book (Form GR1775, 70 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "refraction",
-    "wave"
+    "wave",
+    "refraction"
    ]
   },
   {
@@ -742,11 +742,11 @@
  "plan_es": [
   {
    "dias": "Días 1-2",
-   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, prime, modulo) y sus preguntas repetidas."
+   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, modulo, prime) y sus preguntas repetidas."
   },
   {
    "dias": "Días 3-4",
-   "tarea": "Matemáticas: cálculo: conceptos que más salen (integral, differential equation, derivative) y sus preguntas repetidas."
+   "tarea": "Matemáticas: cálculo: conceptos que más salen (integral, derivative, differential equation) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-6",
@@ -754,11 +754,11 @@
   },
   {
    "dias": "Día 7",
-   "tarea": "Matemáticas: álgebra lineal: conceptos que más salen (matrix, eigenvalue, linear transformation) y sus preguntas repetidas."
+   "tarea": "Matemáticas: álgebra lineal: conceptos que más salen (matrix, linear transformation, eigenvalue) y sus preguntas repetidas."
   },
   {
    "dias": "Día 8",
-   "tarea": "Física: termodinámica y mecánica estadística: conceptos que más salen (heat, temperature, ideal gas) y sus preguntas repetidas."
+   "tarea": "Física: termodinámica y mecánica estadística: conceptos que más salen (heat, temperature, entropy) y sus preguntas repetidas."
   },
   {
    "dias": "Día 9",
@@ -766,11 +766,11 @@
   },
   {
    "dias": "Día 10",
-   "tarea": "Física: electromagnetismo: conceptos que más salen (electromagnetic wave, circuit, electric field) y sus preguntas repetidas."
+   "tarea": "Física: electromagnetismo: conceptos que más salen (electric field, circuit, electromagnetic wave) y sus preguntas repetidas."
   },
   {
    "dias": "Día 11",
-   "tarea": "Física: óptica y ondas: conceptos que más salen (refraction, wave) y sus preguntas repetidas."
+   "tarea": "Física: óptica y ondas: conceptos que más salen (wave, refraction) y sus preguntas repetidas."
   },
   {
    "dias": "Día 12",
@@ -799,5 +799,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 2,
- "nota_es": "muestra oficial: un libro de práctica (prueba completa) por materia; ETS solo mantiene Matemáticas, Física y Psicología."
+ "nota_es": ""
 }

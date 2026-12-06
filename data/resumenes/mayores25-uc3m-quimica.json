@@ -68,9 +68,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "acido",
-    "base",
     "neutralizacion",
-    "hidrolisis"
+    "base",
+    "poh"
    ]
   },
   {
@@ -87,7 +87,7 @@
     "energia de ionizacion",
     "afinidad electronica",
     "sistema periodico",
-    "tabla periodica"
+    "radio atomico"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ejemplos_es": [
     "cinetica",
     "catalizador",
-    "velocidad de reaccion",
-    "ecuacion de velocidad"
+    "ecuacion de velocidad",
+    "velocidad de reaccion"
    ]
   },
   {
@@ -170,9 +170,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "grupo funcional",
+    "aldehido",
     "cetona",
-    "ester"
+    "grupo funcional"
    ]
   },
   {
@@ -186,10 +186,10 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "endotermica",
     "exotermica",
-    "energia libre",
-    "entalpia"
+    "endotermica",
+    "entalpia",
+    "energia libre"
    ]
   },
   {
@@ -1832,18 +1832,6 @@
    ]
   },
   {
-   "concepto": "formulacion",
-   "tema": "Formulacion y estequiometria",
-   "salio": 2,
-   "de": 6,
-   "pct": 33,
-   "preguntas": 2,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
    "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
@@ -1856,8 +1844,8 @@
    ]
   },
   {
-   "concepto": "aldehido",
-   "tema": "Quimica organica",
+   "concepto": "formulacion",
+   "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
    "pct": 33,
@@ -1869,6 +1857,18 @@
   },
   {
    "concepto": "grupo funcional",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "aldehido",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2555,7 +2555,7 @@
   },
   {
    "dias": "Días 10-12",
-   "tarea": "Acidos y bases: conceptos que más salen (acido, base, neutralizacion) y sus preguntas repetidas."
+   "tarea": "Acidos y bases: conceptos que más salen (acido, neutralizacion, base) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -2575,15 +2575,15 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, velocidad de reaccion) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, ecuacion de velocidad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, cetona) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, aldehido, cetona) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (endotermica, exotermica, energia libre) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, entalpia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
@@ -2600,5 +2600,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 5,
- "nota_es": "Exámenes de la prueba de acceso para mayores de 25 de la UC3M (válida en Madrid). Faltan algunos años (2024 no publicado en la web). Enlace de descarga directa de Google Drive: uc?export=download&id=..."
+ "nota_es": ""
 }

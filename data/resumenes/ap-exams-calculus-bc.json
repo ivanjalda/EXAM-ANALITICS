@@ -49,8 +49,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "differential equation",
-    "separation of variables",
-    "slope field"
+    "slope field",
+    "separation of variables"
    ]
   },
   {
@@ -81,8 +81,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "polar",
-    "y(t)",
     "x(t)",
+    "y(t)",
     "speed"
    ]
   },
@@ -786,7 +786,7 @@
    ]
   },
   {
-   "concepto": "y(t)",
+   "concepto": "x(t)",
    "tema": "Paramétricas, polares y vectoriales",
    "salio": 2,
    "de": 4,
@@ -798,7 +798,7 @@
    ]
   },
   {
-   "concepto": "x(t)",
+   "concepto": "y(t)",
    "tema": "Paramétricas, polares y vectoriales",
    "salio": 2,
    "de": 4,
@@ -1468,7 +1468,7 @@
   },
   {
    "dias": "Días 10-12",
-   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, slope field, separation of variables) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-15",
@@ -1476,7 +1476,7 @@
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Paramétricas, polares y vectoriales: conceptos que más salen (polar, y(t), x(t)) y sus preguntas repetidas."
+   "tarea": "Paramétricas, polares y vectoriales: conceptos que más salen (polar, x(t), y(t)) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -1505,5 +1505,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 5,
- "nota_es": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ "nota_es": ""
 }

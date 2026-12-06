@@ -35,8 +35,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "infarto",
-    "hipertension arterial",
     "electrocardiograma",
+    "hipertension arterial",
     "fibrilacion auricular"
    ]
   },
@@ -105,7 +105,7 @@
     "endoscopia",
     "cirrosis",
     "colonoscopia",
-    "colangitis"
+    "colitis ulcerosa"
    ]
   },
   {
@@ -122,7 +122,7 @@
     "neumonia",
     "epoc",
     "asma",
-    "cancer de pulmon"
+    "gasometria"
    ]
   },
   {
@@ -156,7 +156,7 @@
     "antibiotico",
     "vih",
     "herpes",
-    "vancomicina"
+    "tuberculosis"
    ]
   },
   {
@@ -207,7 +207,7 @@
     "antipsicotico",
     "litio",
     "esquizofrenia",
-    "depresion"
+    "trastorno bipolar"
    ]
   },
   {
@@ -256,8 +256,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "linfoma",
-    "anemia hemolitica",
     "leucemia",
+    "anemia hemolitica",
     "transfusion"
    ]
   },
@@ -326,7 +326,7 @@
     "metastasis",
     "radioterapia",
     "quimioterapia",
-    "her2"
+    "terapia dirigida"
    ]
   },
   {
@@ -376,8 +376,8 @@
    "ejemplos_es": [
     "linfocitos t",
     "linfocitos b",
-    "inmunoglobulina",
-    "interleucina"
+    "hla",
+    "inmunoglobulina"
    ]
   },
   {
@@ -411,7 +411,7 @@
     "mutacion",
     "cromosoma",
     "mitocondrial",
-    "expansion de tripletes"
+    "herencia autosomica dominante"
    ]
   },
   {
@@ -445,7 +445,7 @@
     "sensibilidad",
     "especificidad",
     "valor predictivo",
-    "metaanalisis"
+    "variable"
    ]
   },
   {
@@ -459,9 +459,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "colecistitis",
     "apendicitis",
-    "diverticulitis",
+    "colecistitis",
+    "obstruccion intestinal",
     "peritonitis"
    ]
   },
@@ -479,7 +479,7 @@
     "opioides",
     "atencion primaria",
     "riesgo cardiovascular",
-    "tabaquismo"
+    "morfina"
    ]
   },
   {
@@ -494,8 +494,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "hormona",
-    "potencial de accion",
     "filtracion glomerular",
+    "potencial de accion",
     "vitamina"
    ]
   },
@@ -529,8 +529,8 @@
    "ejemplos_es": [
     "cancer de prostata",
     "psa",
-    "hiperplasia benigna de prostata",
-    "reflujo vesicoureteral"
+    "reflujo vesicoureteral",
+    "hiperplasia benigna de prostata"
    ]
   },
   {
@@ -545,9 +545,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "carcinoma basocelular",
-    "dermatitis atopica",
-    "stevens-johnson",
-    "psoriasis"
+    "psoriasis",
+    "liquen plano",
+    "stevens-johnson"
    ]
   },
   {
@@ -562,9 +562,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "traumatismo craneoencefalico",
-    "glasgow",
     "traumatismo toracico",
-    "hematoma subdural"
+    "hematoma subdural",
+    "glasgow"
    ]
   },
   {
@@ -579,8 +579,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "eutanasia",
-    "instrucciones previas",
-    "confidencialidad",
+    "beneficencia",
+    "no maleficencia",
     "seguridad del paciente"
    ]
   },
@@ -596,9 +596,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "trombosis venosa profunda",
+    "embolia arterial",
     "aneurisma de aorta abdominal",
-    "sindrome de leriche",
-    "embolia arterial"
+    "sindrome de leriche"
    ]
   },
   {
@@ -10094,7 +10094,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cardiología: conceptos que más salen (infarto, hipertension arterial, electrocardiograma) y sus preguntas repetidas."
+   "tarea": "Cardiología: conceptos que más salen (infarto, electrocardiograma, hipertension arterial) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -10147,5 +10147,5 @@
  ],
  "dificultad": 4,
  "previsibilidad": 4,
- "nota_es": "Cuadernos oficiales del Ministerio de Sanidad copiados sin cambios por prensa sanitaria (redaccionmedica.com, consalud.es), sindicato (satse.es) o, si no habia otra copia, academias que alojan el PDF oficial intacto (grupocto.es). El año del campo 'anio' es el de la cabecera del cuaderno (convocatoria); el examen se celebra en enero del año siguiente (2020: marzo de 2021). Preguntas numeradas, 4 opciones numeradas 1-4; las 10 ultimas son de reserva. Las versiones (0-4) tienen las mismas preguntas en distinto orden, por eso la plantilla solo vale para su misma version. Las imagenes van en un cuadernillo aparte (o al final). Las plantillas oficiales (provisional y definitiva, con anuladas) se publican por version en fse.sanidad.gob.es, que no permite descarga directa sin navegador. MIR: 210 preguntas + 10 de reserva (200+10 desde 2024/25, con bloques medicos y quirurgicos separados desde 2025/26). Faltan en descarga directa los cuadernos de 2012-2018 y de las convocatorias 2025 (examen enero 2026); redaccionmedica los publica solo como texto en articulos HTML. Plantilla provisional suelta encontrada pero no usada por no coincidir version/año: https://www.redaccionmedica.com/contenido/images/respuestasCorrectas%281%29.pdf (Medicina, version 0, provisional, año sin indicar, epoca 2018-2019)."
+ "nota_es": ""
 }

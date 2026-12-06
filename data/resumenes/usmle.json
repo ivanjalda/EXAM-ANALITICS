@@ -48,8 +48,8 @@
    "ejemplos_es": [
     "abdominal pain",
     "liver",
-    "colon",
-    "diarrhea"
+    "diarrhea",
+    "colon"
    ]
   },
   {
@@ -98,9 +98,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "gestation",
-    "labor",
     "pregnancy",
-    "prenatal"
+    "prenatal",
+    "labor"
    ]
   },
   {
@@ -149,8 +149,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "kidney",
-    "creatinine",
     "urinary tract infection",
+    "creatinine",
     "dialysis"
    ]
   },
@@ -167,8 +167,8 @@
    "ejemplos_es": [
     "fracture",
     "rash",
-    "melanoma",
-    "gout"
+    "gout",
+    "melanoma"
    ]
   },
   {
@@ -201,8 +201,8 @@
    "ejemplos_es": [
     "headache",
     "seizure",
-    "parkinson",
-    "meningitis"
+    "vision",
+    "parkinson"
    ]
   },
   {
@@ -280,8 +280,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "enzyme",
-    "deficiency",
     "amino acid",
+    "deficiency",
     "lipid"
    ]
   },
@@ -312,8 +312,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "antibody",
-    "complement",
-    "hypersensitivity"
+    "hypersensitivity",
+    "complement"
    ]
   },
   {
@@ -327,8 +327,8 @@
    "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "bacteria",
-    "antibiotic"
+    "antibiotic",
+    "bacteria"
    ]
   },
   {
@@ -385,8 +385,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "mutation",
-    "genetic"
+    "genetic",
+    "mutation"
    ]
   },
   {
@@ -2008,7 +2008,7 @@
    ]
   },
   {
-   "concepto": "colon",
+   "concepto": "liver",
    "tema": "Sistema gastrointestinal",
    "salio": 2,
    "de": 2,
@@ -2020,7 +2020,7 @@
    ]
   },
   {
-   "concepto": "liver",
+   "concepto": "colon",
    "tema": "Sistema gastrointestinal",
    "salio": 2,
    "de": 2,
@@ -2164,7 +2164,7 @@
    ]
   },
   {
-   "concepto": "headache",
+   "concepto": "seizure",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2176,7 +2176,7 @@
    ]
   },
   {
-   "concepto": "seizure",
+   "concepto": "headache",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2354,7 +2354,7 @@
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, liver, colon) y sus preguntas repetidas."
+   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, liver, diarrhea) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-10",
@@ -2366,7 +2366,7 @@
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, labor, pregnancy) y sus preguntas repetidas."
+   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, pregnancy, prenatal) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
@@ -2378,11 +2378,11 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, creatinine, urinary tract infection) y sus preguntas repetidas."
+   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, urinary tract infection, creatinine) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (fracture, rash, melanoma) y sus preguntas repetidas."
+   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (fracture, rash, gout) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -2390,7 +2390,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, parkinson) y sus preguntas repetidas."
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, vision) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
@@ -2407,5 +2407,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 5,
- "nota_es": "muestra oficial: el USMLE no publica exámenes reales. Las preguntas tienen 4 a 9 opciones (A-I). El año es el de la última actualización del folleto (la URL no cambia aunque se actualice: conviene volver a descargar). Hay imágenes y tablas de valores de laboratorio."
+ "nota_es": ""
 }

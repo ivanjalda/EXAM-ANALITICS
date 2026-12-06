@@ -30,8 +30,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "porcentaje",
-    "sinonimo",
     "antonimo",
+    "sinonimo",
     "secuencia"
    ]
   },
@@ -64,8 +64,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "decreto legislativo",
-    "diputados",
-    "cortes generales"
+    "cortes generales",
+    "diputados"
    ]
   },
   {
@@ -111,10 +111,10 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "buen gobierno",
     "transparencia",
-    "ley organica 3/2007",
-    "igualdad"
+    "buen gobierno",
+    "igualdad",
+    "ley organica 3/2007"
    ]
   },
   {
@@ -1082,7 +1082,7 @@
    ]
   },
   {
-   "concepto": "buen gobierno",
+   "concepto": "transparencia",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1094,7 +1094,7 @@
    ]
   },
   {
-   "concepto": "transparencia",
+   "concepto": "buen gobierno",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1166,6 +1166,18 @@
    ]
   },
   {
+   "concepto": "cortes generales",
+   "tema": "Cortes Generales",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
    "concepto": "congreso",
    "tema": "Cortes Generales",
    "salio": 2,
@@ -1179,18 +1191,6 @@
   },
   {
    "concepto": "diputados",
-   "tema": "Cortes Generales",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
-   "concepto": "cortes generales",
    "tema": "Cortes Generales",
    "salio": 2,
    "de": 2,
@@ -1310,7 +1310,7 @@
    ]
   },
   {
-   "concepto": "ley organica 3/2007",
+   "concepto": "igualdad",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1322,7 +1322,7 @@
    ]
   },
   {
-   "concepto": "igualdad",
+   "concepto": "ley organica 3/2007",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -2207,7 +2207,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (porcentaje, sinonimo, antonimo) y sus preguntas repetidas."
+   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (porcentaje, antonimo, sinonimo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -2215,7 +2215,7 @@
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Cortes Generales: conceptos que más salen (decreto legislativo, diputados, cortes generales) y sus preguntas repetidas."
+   "tarea": "Cortes Generales: conceptos que más salen (decreto legislativo, cortes generales, diputados) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
@@ -2227,7 +2227,7 @@
   },
   {
    "dias": "Día 14",
-   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (buen gobierno, transparencia, ley organica 3/2007) y sus preguntas repetidas."
+   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (transparencia, buen gobierno, igualdad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 15",
@@ -2260,5 +2260,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 5,
- "nota_es": "Ejercicio único: parte 1 (60 preguntas de temario + psicotécnicos) y parte 2 (50 preguntas prácticas de ofimática). Penaliza 1/3. Las páginas de convocatorias anteriores (OEP 2018-2024) tienen direcciones demasiado largas para el verificador: el motor puede rastrearlas desde la fuente oficial. El temario_oficial apunta a una convocatoria en BOE (comprobar la vigente)."
+ "nota_es": ""
 }

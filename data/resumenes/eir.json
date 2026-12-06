@@ -38,7 +38,7 @@
     "dolor",
     "diabetes",
     "cateter",
-    "sonda"
+    "insulina"
    ]
   },
   {
@@ -71,8 +71,8 @@
    "ejemplos_es": [
     "farmaco",
     "dosis",
-    "perfusion",
-    "via intravenosa"
+    "via intravenosa",
+    "perfusion"
    ]
   },
   {
@@ -106,7 +106,7 @@
     "niño",
     "fiebre",
     "recien nacido",
-    "deshidratacion"
+    "lactante"
    ]
   },
   {
@@ -154,10 +154,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "via aerea",
     "soporte vital",
-    "hemorragia",
-    "parada cardiorrespiratoria"
+    "via aerea",
+    "parada cardiorrespiratoria",
+    "hemorragia"
    ]
   },
   {
@@ -205,9 +205,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "ansiedad",
     "depresion",
-    "esquizofrenia",
+    "ansiedad",
+    "trastorno bipolar",
     "alucinacion"
    ]
   },
@@ -222,10 +222,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "caidas",
     "fragilidad",
-    "anciano",
-    "deterioro cognitivo"
+    "caidas",
+    "demencia",
+    "anciano"
    ]
   },
   {
@@ -242,7 +242,7 @@
     "familia",
     "cuidados paliativos",
     "apgar familiar",
-    "sedacion paliativa"
+    "final de la vida"
    ]
   },
   {
@@ -258,8 +258,8 @@
    "ejemplos_es": [
     "callista roy",
     "peplau",
-    "marjory gordon",
-    "virginia henderson"
+    "virginia henderson",
+    "marjory gordon"
    ]
   },
   {
@@ -273,9 +273,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "salud laboral",
     "prevencion de riesgos",
-    "vigilancia de la salud"
+    "vigilancia de la salud",
+    "salud laboral"
    ]
   },
   {
@@ -8144,7 +8144,7 @@
   },
   {
    "dias": "Días 7-9",
-   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, perfusion) y sus preguntas repetidas."
+   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, via intravenosa) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -8164,7 +8164,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (via aerea, soporte vital, hemorragia) y sus preguntas repetidas."
+   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, parada cardiorrespiratoria) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -8176,11 +8176,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Enfermería de salud mental: conceptos que más salen (ansiedad, depresion, esquizofrenia) y sus preguntas repetidas."
+   "tarea": "Enfermería de salud mental: conceptos que más salen (depresion, ansiedad, trastorno bipolar) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Enfermería geriátrica: conceptos que más salen (caidas, fragilidad, anciano) y sus preguntas repetidas."
+   "tarea": "Enfermería geriátrica: conceptos que más salen (fragilidad, caidas, demencia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -8193,5 +8193,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 3,
- "nota_es": "Cuadernos oficiales del Ministerio de Sanidad copiados sin cambios por prensa sanitaria (redaccionmedica.com, consalud.es), sindicato (satse.es) o, si no habia otra copia, academias que alojan el PDF oficial intacto (grupocto.es). El año del campo 'anio' es el de la cabecera del cuaderno (convocatoria); el examen se celebra en enero del año siguiente (2020: marzo de 2021). Preguntas numeradas, 4 opciones numeradas 1-4; las 10 ultimas son de reserva. Las versiones (0-4) tienen las mismas preguntas en distinto orden, por eso la plantilla solo vale para su misma version. Las imagenes van en un cuadernillo aparte (o al final). Las plantillas oficiales (provisional y definitiva, con anuladas) se publican por version en fse.sanidad.gob.es, que no permite descarga directa sin navegador. EIR: 200 preguntas + 10 de reserva (antes de 2019 eran 225+10). Faltan 2012-2017 y la convocatoria 2025 (examen enero 2026)."
+ "nota_es": ""
 }

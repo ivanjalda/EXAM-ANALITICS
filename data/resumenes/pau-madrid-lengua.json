@@ -167,8 +167,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "subordinada sustantiva",
-    "final",
     "subordinada adjetiva",
+    "final",
     "condicional"
    ]
   },
@@ -229,8 +229,8 @@
    "ultima": "2026 Junio (9:30)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "literatura hispanoamericana",
-    "boom"
+    "boom",
+    "literatura hispanoamericana"
    ]
   },
   {
@@ -2380,6 +2380,36 @@
    ]
   },
   {
+   "concepto": "antonimia",
+   "tema": "Lexico y semantica",
+   "salio": 20,
+   "de": 22,
+   "pct": 91,
+   "preguntas": 20,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
    "concepto": "sinonimia",
    "tema": "Lexico y semantica",
    "salio": 20,
@@ -2411,36 +2441,6 @@
   },
   {
    "concepto": "homonimia",
-   "tema": "Lexico y semantica",
-   "salio": 20,
-   "de": 22,
-   "pct": 91,
-   "preguntas": 20,
-   "anios": [
-    "2020 Julio (ordinaria, día 6)",
-    "2020 Julio (ordinaria, día 7)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Julio",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)",
-    "2022 Julio",
-    "2022 Junio (día 6)",
-    "2022 Junio (día 7)",
-    "2023 Julio",
-    "2023 Junio (día 5)",
-    "2023 Junio (día 6)",
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2025 Julio",
-    "2025 Julio (coincidentes)",
-    "2025 Junio (12:00)",
-    "2025 Junio (9:30)",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
-   "concepto": "antonimia",
    "tema": "Lexico y semantica",
    "salio": 20,
    "de": 22,
@@ -2888,7 +2888,7 @@
    ]
   },
   {
-   "concepto": "literatura hispanoamericana",
+   "concepto": "boom",
    "tema": "Literatura hispanoamericana y actual",
    "salio": 2,
    "de": 22,
@@ -2900,7 +2900,7 @@
    ]
   },
   {
-   "concepto": "boom",
+   "concepto": "literatura hispanoamericana",
    "tema": "Literatura hispanoamericana y actual",
    "salio": 2,
    "de": 22,
@@ -3253,7 +3253,7 @@
   },
   {
    "tema": "Sintaxis de la oracion simple",
-   "texto": "Tu cuerpo te Det1 Núcleo Nuc obligará Núcleo a Ø parar Enl2 Núcleo Suj Sujeto para Enl2 recuperar Núcleo salud a Det1 Núcleo C directo a Suj Predicado Término3 Complemento circunstancial4 a Predicado Término3 Complemento de régimen Predicado Se admitirá también modificador",
+   "texto": "2.1. (1,4 puntos) Análisis sintáctico. pedagogía Det1 Núcleo actual Núcleo se centra Núcleo Enl2 Sujeto educar Núcleo las Det1 emociones Núcleo a C directo Suj Predicado Término3 Complemento de régimen4 Predicado Se admitirá también modificador",
    "opciones": {},
    "correcta": null,
    "salio": 3,
@@ -3729,7 +3729,7 @@
   },
   {
    "tema": "Sintaxis de la oracion simple",
-   "texto": "Tu cuerpo te Det1 Núcleo Nuc obligará Núcleo a Ø parar Enl2 Núcleo Suj Sujeto para Enl2 recuperar Núcleo salud a Det1 Núcleo C directo a Suj Predicado Término3 Complemento circunstancial4 a Predicado Término3 Complemento de régimen Predicado Se admitirá también modificador",
+   "texto": "2.1. (1,4 puntos) Análisis sintáctico. pedagogía Det1 Núcleo actual Núcleo se centra Núcleo Enl2 Sujeto educar Núcleo las Det1 emociones Núcleo a C directo Suj Predicado Término3 Complemento de régimen4 Predicado Se admitirá también modificador",
    "opciones": {},
    "correcta": null,
    "salio": 3,
@@ -4095,7 +4095,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (subordinada sustantiva, final, subordinada adjetiva) y sus preguntas repetidas."
+   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (subordinada sustantiva, subordinada adjetiva, final) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
@@ -4112,5 +4112,5 @@
  ],
  "dificultad": 3,
  "previsibilidad": 4,
- "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+ "nota_es": ""
 }
