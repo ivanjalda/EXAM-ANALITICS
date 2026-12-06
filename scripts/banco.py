@@ -175,8 +175,21 @@ def limpiar_lineas(texto):
 
 
 def separar(texto, formato):
-    """Devuelve [{n, enunciado, opciones:{clave:texto}}] siguiendo el orden 1,2,3... de las preguntas."""
+    """Prueba a empezar en cada una de las primeras líneas «1.» (la portada suele tener instrucciones
+    numeradas) y se queda con la lectura que saca más preguntas."""
     lineas = limpiar_lineas(texto)
+    inicios = [i for i, l in enumerate(lineas) if re.match(r"^(?:pregunta|question)?\s*1\s*[\.\)-]", l, re.I)][:12] or [0]
+    mejor, nota = [], (-1, -1)
+    for i in inicios:
+        r = _separar(lineas[i:], formato)
+        sc = (sum(1 for p in r if len(p["opciones"]) >= 2), len(r))
+        if sc > nota:
+            mejor, nota = r, sc
+    return mejor
+
+
+def _separar(lineas, formato):
+    """Devuelve [{n, enunciado, opciones:{clave:texto}}] siguiendo el orden 1,2,3... de las preguntas."""
     m = re.match(r"^([1a-hA-H])-([1-9a-hA-H])$", formato or "")
     if formato == "1-4" or (m and m.group(1) == "1"):
         claves = ["1", "2", "3", "4", "5"]
