@@ -1,38 +1,38 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-06",
  "examen": {
-  "id": "navle",
+  "id": "npte",
   "pais": "US",
   "cat": "sanidad",
-  "nombre": "NAVLE (licencia de Veterinaria)",
-  "en": "North American Veterinary Licensing Examination (NAVLE)",
-  "org": "International Council for Veterinary Assessment (ICVA)",
-  "url": "https://www.icva.net/navle",
-  "inscripcion": "https://www.icva.net/navle",
-  "nivel": "Estudiantes de último año o graduados de Veterinaria",
-  "periodo_es": "Ventanas de otoño (noviembre-diciembre) y primavera (abril), según años anteriores",
-  "periodo_en": "Fall (November-December) and spring (April) windows, based on past years",
-  "formato_es": "Examen por ordenador de opción múltiple sobre práctica clínica veterinaria",
-  "formato_en": "Computer-based multiple-choice exam on clinical veterinary practice",
+  "nombre": "NPTE (licencia de Fisioterapia)",
+  "en": "National Physical Therapy Examination (NPTE)",
+  "org": "Federation of State Boards of Physical Therapy (FSBPT)",
+  "url": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Physical-Therapy-Examination",
+  "inscripcion": "https://www.fsbpt.org/Secondary-Pages/Exam-Candidates/National-Exam-NPTE/Registration-Process",
+  "nivel": "Graduados de programas de Fisioterapia acreditados y aprobación del estado",
+  "periodo_es": "Varias fechas fijas al año (fisioterapeutas y asistentes)",
+  "periodo_en": "Several fixed dates per year (PT and PTA exams)",
+  "formato_es": "Examen por ordenador de opción múltiple en centros Prometric",
+  "formato_en": "Computer-based multiple-choice exam at Prometric centers",
   "carreras": [],
   "enlace_revisar": false
  },
  "curso": {
-  "n": "Mental Health First Aid (EE. UU.)",
-  "url": "https://www.mentalhealthfirstaid.org/",
-  "gratis": "pago",
-  "area": "psicologia",
-  "idioma": "EN",
+  "n": "UPC – Cursos MOOC",
+  "url": "https://www.upc.edu/es/otra-oferta-formativa/mooc",
+  "gratis": "si",
+  "area": "informatica",
+  "idioma": "ES/EN",
   "cert": true,
-  "es": "Curso certificado de primeros auxilios en salud mental.",
-  "en": "Certified mental health first aid course."
+  "es": "MOOC gratis de la Universitat Politècnica de Catalunya.",
+  "en": "Free MOOCs from the Polytechnic University of Catalonia."
  },
  "carrera": {
-  "id": "psiquiatria",
-  "es": "Psiquiatría",
-  "en": "Psychiatry",
-  "area": "psicologia",
-  "ruta_es": "España: Grado en Medicina (6 años) → MIR → residencia de Psiquiatría (4 años). EE. UU.: Bachelor → MCAT → MD/DO (4 años) → USMLE/COMLEX → residencia (4 años) → certificación ABPN.",
-  "ruta_en": "Spain: Medicine (6 years) → MIR → Psychiatry residency (4 years). USA: Bachelor → MCAT → MD/DO (4 years) → USMLE/COMLEX → residency (4 years) → ABPN."
+  "id": "terapia-ocupacional",
+  "es": "Terapia Ocupacional",
+  "en": "Occupational Therapy",
+  "area": "sanidad",
+  "ruta_es": "España: Grado en Terapia Ocupacional (4 años) y colegiación. EE. UU.: grado universitario + máster (MOT/MSOT) o doctorado (OTD) acreditado por ACOTE, examen NBCOT y licencia del estado.",
+  "ruta_en": "Spain: Bachelor's in Occupational Therapy (4 years) and professional registration. US: bachelor's + ACOTE-accredited master's (MOT/MSOT) or doctorate (OTD), NBCOT exam and state licence."
  }
 }

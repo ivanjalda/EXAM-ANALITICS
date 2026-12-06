@@ -1,0 +1,1220 @@
+{
+ "id": "pau-galicia-biologia",
+ "examen": "pau-galicia",
+ "institucion": "CiUG – Comisión Interuniversitaria de Galicia",
+ "pais": "ES",
+ "prueba_es": "PAU Galicia – Biología",
+ "prueba_en": "University Entrance Exam Galicia – Biology",
+ "asignatura_es": "PAU Galicia – Biología",
+ "asignatura_en": "University Entrance Exam Galicia – Biology",
+ "fase": "unica",
+ "fuente": "https://www.ciug.gal/pau/exames",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2020 Ordinaria y extraordinaria (mismo PDF)",
+  "2021 Ordinaria y extraordinaria (mismo PDF)",
+  "2022 Ordinaria y extraordinaria (mismo PDF)",
+  "2023 Ordinaria y extraordinaria (mismo PDF)",
+  "2024 Ordinaria y extraordinaria (mismo PDF)",
+  "2025 Julio (extraordinaria)",
+  "2025 Junio (ordinaria)"
+ ],
+ "estructura_es": "Unas 7 preguntas por examen (media de 7 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Celula y membrana",
+   "tema_en": "Celula y membrana",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 33.3,
+   "preguntas": 16,
+   "media_por_examen": 2.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "celula",
+    "eucariota",
+    "procariota"
+   ]
+  },
+  {
+   "tema_es": "Inmunologia",
+   "tema_en": "Inmunologia",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 10.4,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "sistema inmunitario",
+    "linfocitos",
+    "autoinmune"
+   ]
+  },
+  {
+   "tema_es": "Proteinas y enzimas",
+   "tema_en": "Proteinas y enzimas",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 8.3,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "centro activo",
+    "aminoacidos",
+    "vitaminas"
+   ]
+  },
+  {
+   "tema_es": "Genetica mendeliana",
+   "tema_en": "Genetica mendeliana",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 8.3,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "dominante",
+    "alelos",
+    "recesivo",
+    "fenotipo"
+   ]
+  },
+  {
+   "tema_es": "Microbiologia",
+   "tema_en": "Microbiologia",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 8.3,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "microorganismos",
+    "virus",
+    "bacterias",
+    "ciclo litico"
+   ]
+  },
+  {
+   "tema_es": "Acidos nucleicos",
+   "tema_en": "Acidos nucleicos",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 8.3,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "arn",
+    "adn",
+    "nucleotido",
+    "acidos nucleicos"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 6.2,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  },
+  {
+   "tema_es": "Organulos celulares",
+   "tema_en": "Organulos celulares",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 4.2,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "cloroplasto",
+    "nucleo",
+    "aparato de golgi",
+    "reticulo endoplasmatico"
+   ]
+  },
+  {
+   "tema_es": "Ciclo celular, mitosis y meiosis",
+   "tema_en": "Ciclo celular, mitosis y meiosis",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.1,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "ciclo celular"
+   ]
+  },
+  {
+   "tema_es": "Bioelementos, agua y sales",
+   "tema_en": "Bioelementos, agua y sales",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.1,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "tampon"
+   ]
+  },
+  {
+   "tema_es": "Metabolismo: catabolismo",
+   "tema_en": "Metabolismo: catabolismo",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.1,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "ciclo de krebs",
+    "fosforilacion oxidativa"
+   ]
+  },
+  {
+   "tema_es": "Mutaciones y evolucion",
+   "tema_en": "Mutaciones y evolucion",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.1,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "evolucion"
+   ]
+  },
+  {
+   "tema_es": "Lipidos",
+   "tema_en": "Lipidos",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.1,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "anfipatico",
+    "esteroides"
+   ]
+  },
+  {
+   "tema_es": "Biotecnologia e ingenieria genetica",
+   "tema_en": "Biotecnologia e ingenieria genetica",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.1,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "crispr"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Mutaciones y evolucion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Biotecnologia e ingenieria genetica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 1,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 4,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 1,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 2,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 3,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 4,
+   "tema": "Organulos celulares"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "celula",
+   "tema": "Celula y membrana",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "preguntas": 16,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "eucariota",
+   "tema": "Celula y membrana",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 7,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "procariota",
+   "tema": "Celula y membrana",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 5,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "sistema inmunitario",
+   "tema": "Inmunologia",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 4,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "dominante",
+   "tema": "Genetica mendeliana",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "arn",
+   "tema": "Acidos nucleicos",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "adn",
+   "tema": "Acidos nucleicos",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "microorganismos",
+   "tema": "Microbiologia",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "alelos",
+   "tema": "Genetica mendeliana",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "virus",
+   "tema": "Microbiologia",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "centro activo",
+   "tema": "Proteinas y enzimas",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "cloroplasto",
+   "tema": "Organulos celulares",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "nucleo",
+   "tema": "Organulos celulares",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "recesivo",
+   "tema": "Genetica mendeliana",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "bacterias",
+   "tema": "Microbiologia",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "autoinmune",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "linfocitos",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Inmunologia",
+   "texto": "O MUNDO DOS MICROORGANISMOS E AS SÚAS APLICACIÓNS. BIOTECNOLOXÍA. O SISTEMA INMUNITARIO. INMUNOLOXÍA E AS SÚAS APLICACIÓNS 8.1. A) Indique a que grupo de microorganismos pertencen Lactobacillus e Saccharomyces e explique brevemente a reacción, de interese biotecnolóxico, na que participan. B) Cite unha aplicación de cada un destes microorganismos en procesos biotecnolóxicos. C) Cite dous exemplos de utilización dos microorganismos en biomedicina. 8.2. Explique brevemente a función que realizan os linfocitos B, os linfocitos T e os macrófagos na resposta inmunitaria. Proba de Avaliación do Bacharelato para o Acceso á Universidade Convocatoria ordinaria 2023 Código: 21 BIOLOXÍA El examen consta de 8 preguntas de 2 puntos, de las que podrá responder un MÁXIMO DE 5, combinadas como quiera. Si responde más preguntas de las permitidas, solo se corregirán las 5 primeras respondidas. Tiempo: 1 h",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Inmunologia",
+   "texto": "O MUNDO DOS MICROORGANISMOS E AS SÚAS APLICACIÓNS. BIOTECNOLOXÍA. O SISTEMA INMUNITARIO. INMUNOLOXÍA E AS SÚAS APLICACIÓNS 8.1. A) Indique a que grupo de microorganismos pertencen Lactobacillus e Saccharomyces e explique brevemente a reacción, de interese biotecnolóxico, na que participan. B) Cite unha aplicación de cada un destes microorganismos en procesos biotecnolóxicos. C) Cite dous exemplos de utilización dos microorganismos en biomedicina. 8.2. Explique brevemente a función que realizan os linfocitos B, os linfocitos T e os macrófagos na resposta inmunitaria. Proba de Avaliación do Bacharelato para o Acceso á Universidade Convocatoria ordinaria 2023 Código: 21 BIOLOXÍA El examen consta de 8 preguntas de 2 puntos, de las que podrá responder un MÁXIMO DE 5, combinadas como quiera. Si responde más preguntas de las permitidas, solo se corregirán las 5 primeras respondidas. Tiempo: 1 h",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A BASE MOLECULAR DA MATERIA VIVA A) Indique que tipo de biomolécula está representada nas imaxes, marcadas como 1 e 2, na figura 2. B) Indique o nome dos compoñentes sinalados coas letras A, B, C e D. C) Cite os catro compostos posibles que se poden atopar na posición E. D) Que tipo de enlace se establece entre os compoñentes B e C?, e entre A e C ? E) Se a molécula sinalada co nº 1 perdese o compoñente Figura 2 B, como se denominaría a molécula resultante? F) Se se polimerizan un gran número de moléculas como as sinaladas co nº 2, que macromolécula se formará? G) Cite tres estruturas celulares onde apareza este tipo de macromolécula nunha célula vexetal.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "METABOLISMO CELULAR A) Indique cal é o nome dos procesos metabólicos sinalados cos números 1- 6 na figura 7. B) Cales deses procesos son anabólicos e cales catabólicos? C) En que orgánulo celular se producen? D) Cales requiren osíxeno e cales non? E) De que procesos pode proceder o piruvato? Figura 7",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "INMUNOLOXÍA 8.1. A) Explique que tipo de molécula está representada na figura 9 e indique as súas partes. B) Que están sinalando as frechas A e B? C) A que moléculas se une a molécula da figura e por que parte? D) Explique, brevemente, como o complemento facilita a destrución dos patóxenos. 8.2. A) Cal é a diferenza entre os mecanismos específicos e inespecíficos de defensa? B) Indique as diferenzas entre a resposta inmunitaria celular e humoral. Figura 9 ABAU Convocatoria ordinaria 2024 BIOLOXÍA CÓDIGO 21 El examen consta de 8 preguntas de 2 puntos, de las que podrá responder un MÁXIMO DE 5, combinadas como quiera. Si responde más preguntas de las permitidas, solo se corregirán las 5 primeras respondidas. PREGUNTA 1. LA BASE MOLECULAR DE LA MATERIA VIVA 1.1. A) ¿Qué molécula está representada en la figura 1? Explique su estructura molecular. B) Cite dos propiedades fisicoquímicas de est",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA VIVA. MORFOLOXÍA, ESTRUTURA E FISIOLOXÍA CELULAR A microfotografía da figura 3 mostra un orgánulo celular: A) Cal é? B) En que células está presente e como se explica a súa aparición nestas células. C) Describa o orgánulo cos seus compoñentes. D) Cal é a súa función? Figura 3",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A base molecular e fisicoquímica da vida. a) Identifique as moléculas representadas na figura 1. b) As moléculas A, B e C son as unidades básicas duns polímeros, de cales? Mediante que enlaces se unen cada unha delas para formar eses polímeros? Indique unha función desenvolvida por cada un deses polímeros nas células. c) De que biomoléculas pode formar parte a molécula D? Onde poden atoparse esas biomoléculas e que función realizan?",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A célula viva. Morfoloxía, estrutura e fisioloxía celular. Na figura 2 represéntase un proceso de división celular, en relación a ela, conteste as seguintes cuestións: a) Que división celular está representada na figura? Indique unha Figura 1 razón para a súa resposta. b) Que sucede no paso número 1? c) Que sucede no paso número 2? d) Que sucede no paso número 3? Explique brevemente a importancia do que sucede no paso número 3. e) As dúas células sinaladas co número 4, son haploides ou diploides? Razóeo. f) E as catro células do número 5, son haploides o diploides? Figura 2",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA VIVA. MORFOLOXÍA, ESTRUTURA E FISIOLOXÍA CELULAR. a) Cite tres orgánulos celulares delimitados por unha dobre membrana e tres orgánulos rodeados por unha membrana simple, sinalando ademais para cada orgánulo unha función. b) A teoría endosimbionte explica a orixe de dous destes orgánulos celulares, cite cales son e que organismos serían os seus precursores.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA VIVA. MORFOLOXÍA, ESTRUTURA E FISIOLOXÍA CELULAR. A figura 3 é un esquema dun orgánulo celular: a) De que orgánulo se trata? Que proceso estaría representado polo número 1? A que proceso fan referencia os números 2, 3, 4, 5 e 6? Con que composto, representado pola letra Y, comezaría o devandito proceso? E que composto representa a letra W? Que pasaría se non houbese suficiente composto W? b) Que representa o número 7? En que proceso intervén? Que representa a letra X? Que composto se consegue ao final representado pola letra B? (2 puntos) Figura 3",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 7,
+   "de": 7,
+   "pct": 100,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "celula"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA. XENÉTICA MOLECULAR. (2,5 puntos). 2.1. A) Indique o nome e a función das estruturas marcadas con números (17) na figura. B) É posible determinar se os elementos amosados corresponden a unha célula procariota ou eucariota? E animal ou vexetal? Razoe as respostas. (1 punto). 2.2. Responda un dos dous apartados seguintes. (1,5 puntos). 2.2.1. A) Na gráfica indícase a cantidade de ADN en distintas fases do proceso de ovoxénese. A) Indique, tendo en conta a información da táboa, en cal ou cales das catro fases (A, B, C e D) as células son diploides. Algunha das fases prodúcese como consecuencia dunha meiose? Razoe a resposta. B) Ao longo da súa vida fértil, os ovarios dunha muller liberarán uns 400 oocitos, todos eles con información xenética diferente. Explique o papel da meiose neste feito. 2.2.2. A figura representa o ciclo celular nunha célula eucariota. A) Indique que represent",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2025 Julio (extraordinaria)"
+   ],
+   "concepto": "procariota"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA. METABOLISMO CELULAR. (2,5 puntos). 3.1. A) Indique o nome do orgánulo da figura e a súa principal función. B) Que proceso ten lugar nese orgánulo? En que fases se divide e onde se localizan cada unha delas? C) Escriba a reacción global do principal proceso que ten lugar nese orgánulo. (1 punto). 3.2. Responda un dos dous apartados seguintes. (1,5 puntos). 3.2.1. A figura mostra unha serie de rutas que interveñen na respiración aerobia da glicosa nunha célula eucariota. A) Indique o nome das rutas sinaladas coas letras A e B, e o dos compostos sinalados cos números 1, 2 e 3. B) Indique o compartimento intracelular onde teñen lugar as rutas A e B. C) Que sucedería co piruvato en condicións anaerobias? 3.2.2. O encima da figura actúa sobre o substrato, un disacárido, rompendo o enlace O-glicosídico. Se se engade ao medio a substancia A, a actividade do encima varía, segundo se ind",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2025 Julio (extraordinaria)"
+   ],
+   "concepto": "eucariota"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA. XENÉTICA MOLECULAR. (2,5 puntos). 3.1. Temos dúas moléculas de ADN (I e II) de dobre cadea e da mesma lonxitude. Sometemos ambas a altas temperaturas e observamos que o ADN I se desnaturaliza antes ca o ADN II. Cal das dúas moléculas de ADN terá maior cantidade de guanina? Razoe a resposta. (1 punto). 3.2. Responda un dos dous apartados seguintes. (1,5 puntos). Xene Promotor Exón Intrón Exón Intrón Exón Exón Intrón Exón Intrón Exón Exón Exón Cap 5’ Cap 5’ Exón Cola poli (A) Cola poli (A) 3.2.1. A) Que proceso está representado na figura? Explique as diferenzas máis salientables deste proceso entre as células procariotas e as eucariotas. B) Identifique as moléculas 1, 2 e 3. Que partes do proceso están indicadas coas letras A, B e C? 3.2.2. A) Identifique as estruturas marcadas con números na figura. B) Se destruímos mediante un composto tóxico a estrutura nº 3, a célula sobrevi",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2025 Junio (ordinaria)"
+   ],
+   "concepto": "procariota"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "XENÉTICA MOLECULAR 3.1. A) Identifique o proceso representado na figura 3 e indique en que lugar da célula eucariota se leva a cabo. B) Indique o nome das moléculas 1 e 2, e do monómero 3. C) Cal é o encima responsable de colocar a molécula 3 na súa posición correcta? D) Como se denominan os extremos da molécula 2 sinalados como a e b na figura? 3.2. Indique cales son as principais diferenzas que existen, neste proceso, entre as células eucariotas e as células procariotas.",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "procariota"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA 5.1. A figura 6 representa un sistema de endomembranas dunha célula eucariota. A) Identifique os orgánulos sinalados coas letras A, B, C e D. B) Explique brevemente as funcións de cada un deles. 5.2. Explique a relación entre o valor da RNP (relación nucleoplasmática) e o estado de madurez dunha célula. 5.3. Cite 6 hábitos de vida saudables que axudan á prevención do cancro. Figura 6",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "eucariota"
+  },
+  {
+   "tema": "Celula y membrana",
+   "texto": "A CÉLULA VIVA. MORFOLOXÍA, ESTRUTURA E FISIOLOXÍA CELULAR A) Formule os postulados da teoría celular. B) Copie e complete a seguinte táboa na folla de exame, indicando Si ou Non: Parede celular Cloroplastos Centríolos Lisosomas Célula Vexetal Célula Animal C) Sinale catro características específicas dunha célula procariota que a diferencien dunha célula eucariota.",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "procariota"
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "A BASE MOLECULAR DA MATERIA VIVA. BIOTECNOLOXÍA. (2,5 puntos). TEXTO: Victor Ambros e Gary Ruvkun gañaron este luns, 7 de outubro de 2024, o Premio Nobel de Medicina. Os dous científicos estadounidenses descubriron os microARN, unha nova clase de diminutas moléculas de ARN que desempeñan un papel crucial na regulación dos xenes. O seu revolucionario descubrimento, no pequeno verme C. Elegans revelou un principio completamente novo de regulación xenética, que resultou ser esencial para os organismos pluricelulares, incluído o ser humano. Todas as células do corpo humano conteñen a mesma información xenética en bruto, encerrada no noso ADN. Pero, a pesar de partir da mesma información xenética, as células do corpo humano son moi diferentes en forma e función. Toda esta variedade pode xurdir do mesmo material de partida grazas á expresión xenética. Os científicos estadounidenses foron os pr",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Julio (extraordinaria)"
+   ],
+   "concepto": "adn"
+  },
+  {
+   "tema": "Acidos nucleicos",
+   "texto": "Cal é a función principal desta estrutura e que tipo de material celular a compón? Figura 2 Pregunta 5. XENÉTICA E EVOLUCIÓN. 5.1. A partir da seguinte secuencia de nucleótidos: CGA CCC CTC ATA GGC AAA CAC CGC TAT ATC conteste as seguintes preguntas: a) A que molécula pertencerá, ADN ou ARN? Xustifique a súa resposta. Cal será a secuencia de aminoácidos que se pode obter a partir desta secuencia de nucleótidos? Utilice o código xenético (figura 3) para obter a secuencia de aminoácidos. b) Sinale dúas características do código xenético e explíqueas brevemente. 5.2 Sobre a herdanza de grupos sanguíneos. Indique os cruzamentos de todos os posibles xenotipos dos proxenitores dun individuo con grupo sanguíneo AB. Figura 3",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "adn"
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "XENÉTICA E EVOLUCIÓN. A retinose pigmentaria é unha enfermidade dexenerativa que pode acabar producindo cegueira. Están implicados varios xenes e, segundo cales sexan estes xenes, a herdanza pode ser: autosómica dominante, autosómica recesiva ou recesiva ligada ao sexo. Unha parella, na que ambos están afectados de retinose pigmentaria, ten dous fillos homes, dos cales un manifesta a enfermidade e o outro non. a) Cal dos tres tipos de herdanza da retinose pigmentaria é posible neste caso? Razoe porque non pode ser ningún dos outros dous tipos de herdanza. Indique os xenotipos de todos os casos. b) Indique as probabilidades de que os dous fillos da parella teñan, á súa vez, descendentes non afectados se as súas parellas respectivas non o son. IMPORTANTE: sinale que símbolo emprega para cada un dos alelos en cada caso.",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "dominante"
+  },
+  {
+   "tema": "Inmunologia",
+   "texto": "O MUNDO DOS MICROORGANISMOS E AS SÚAS APLICACIÓNS. BIOTECNOLOXÍA. O SISTEMA INMUNITARIO. INMUNOLOXÍA E AS SÚAS APLICACIÓNS. De acordo coa figura 4, conteste as seguintes preguntas: a) Identifique os microorganismos representados coas letras A e B. Identifique as estruturas numeradas do 1 ao 5. Indique o tipo de ácido nucleico que adoita ter o xenoma de cada un destes microorganismos. b) Indique os tipos celulares que poden parasitar cada un. Explique a función da estrutura sinalada co número 2. Cal dos dous tipos de microorganismos pode ter a encima transcriptasa inversa e cal é a función desta encima? Figura 4 b) Defina enfermidade autoinmune e inmunodeficiencia.",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "sistema inmunitario"
+  },
+  {
+   "tema": "Genetica mendeliana",
+   "texto": "XENÉTICA E EVOLUCIÓN. A cor vermella da polpa do tomate depende da presenza dun factor dominante (R) sobre o seu alelo recesivo (r) para o amarelo. O tamaño normal da planta débese a un xene dominante (N) sobre o tamaño pequeno (n). Crúzase unha planta de polpa vermella e tamaño normal, con outra amarela e normal e obtéñense: 30 plantas vermellas normais, 31 amarelas normais, 9 vermellas pequenas e 10 amarelas pequenas. a) Cales son os xenotipos das plantas que se cruzan? Comprobe o resultado realizando o cruzamento. b) Cales son os xenotipos da descendencia? c) Cales serían as proporcións fenotípicas que esperaría se cruzase o heterocigoto para ambos os caracteres cunha planta amarela pequena? Que nome recibe este tipo de cruzamento? d) Indique as proporcións fenotípicas que esperaría do cruzamento de dúas plantas heterocigotas para ambos os caracteres. (2 puntos)",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "dominante"
+  },
+  {
+   "tema": "Microbiologia",
+   "texto": "INMUNOLOXÍA. BIOTECNOLOXÍA. (2,5 puntos). TEXTO: A ciencia do ARNm, vacinas COVID-19 e Premio Nobel de Medicina 2023 O Premio Nobel de Medicina 2023 recaeu en Katalin Karikó e Drew Weissman polos seus descubrimentos sobre o ARN, clave do éxito sen precedentes das vacinas ARNm contra a COVID-19. Nas vacinas “tradicionais”, as proteínas (ou fragmentos delas) dos virus ou bacterias infecciosas actúan como antíxenos, provocando a resposta do sistema inmunitario. O organismo recorda esta resposta e é capaz de combater eficazmente o patóxeno en futuras infeccións. A xenial e sinxela idea de Katalin Karikó e Drew Weissmann foi utilizar ARNm, no canto de proteínas recombinantes, patóxenos atenuados (non infecciosos), ou fragmentos de patóxenos, para producir a resposta inmunitaria. Non obstante, o ARNm é moi inestable, polo que é necesario protexelo, dotándoo dun vehículo que o encapsula e trans",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Junio (ordinaria)"
+   ],
+   "concepto": "bacterias"
+  },
+  {
+   "tema": "Organulos celulares",
+   "texto": "A CÉLULA. METABOLISMO CELULAR. (2,5 puntos). 4.1. Indique unha función de cada un dos seguintes orgánulos ou estruturas: aparato de Golgi, centrosoma, cloroplasto, lisosoma, mitocondria, nucléolo, peroxisoma, retículo endoplasmático liso, ribosoma e vacúolo. (1 punto). 4.2. Responda un dos dous apartados seguintes. (1,5 puntos). 4.2.1. A) Identifique o orgánulo representado na figura e indique o nome das estruturas sinaladas cos números 1-9. B) Que proceso, de gran importancia biolóxica, ten lugar nese orgánulo? C) Identifique a molécula marcada como B na figura e indique en que parte do orgánulo se localiza. Cal é a súa función? 4.2.2. A) Identifique o composto representado na figura e indique a que tipo de biomoléculas pertence. Cal é o seu papel no metabolismo celular? B) Indique o nome de dúas rutas do catabolismo da glicosa nas que se xere ese composto. C) Cal é o nome da ruta da fo",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Junio (ordinaria)"
+   ],
+   "concepto": "cloroplasto"
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "A BASE MOLECULAR E FISÍCOQUÍMICA DA VIDA. Como se ve afectada a velocidade dunha reacción catalizada por un encima: a) se aumenta a concentración do substrato; b) se se engade un inhibidor do encima; e c) se aumenta a temperatura. Xustifica as respostas. d) Define centro activo e apoenzima.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "centro activo"
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "A BASE MOLECULAR E FISÍCOQUÍMICA DA VIDA. En relación coas encimas: a) Indique tres características fundamentais b) Defina encima e centro activo. c) A figura 2 mostra a variación da velocidade dunha reacción en presenza de dúas encimas distintas (E1 e E2) que actúan sobre o mesmo substrato (S). Cal das dúas encimas presenta maior afinidade polo substrato? Razoe a resposta. (2 puntos) Figura 2",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "centro activo"
+  },
+  {
+   "tema": "Organulos celulares",
+   "texto": "A CÉLULA VIVA. MORFOLOXÍA, ESTRUTURA E FISIOLOXÍA CELULAR. a) Defina os seguintes procesos: pinocitose, fagocitose e exocitose. b) Defina nucleoplasma e nucléolo c) Defina e indique unha función do cloroplasto. (2 puntos)",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "cloroplasto"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/fw8quAVqEZg4wGfU",
+   "respuestas": "https://www.ciug.gal/link/fw8quAVqEZg4wGfU"
+  },
+  {
+   "anio": 2021,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/zXFXbb9wja24985L",
+   "respuestas": "https://www.ciug.gal/link/zXFXbb9wja24985L"
+  },
+  {
+   "anio": 2022,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/fCMh6DtJhjXg6yUq",
+   "respuestas": "https://www.ciug.gal/link/fCMh6DtJhjXg6yUq"
+  },
+  {
+   "anio": 2023,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/wVsrRhtTNdhc9HLu",
+   "respuestas": "https://www.ciug.gal/link/wVsrRhtTNdhc9HLu"
+  },
+  {
+   "anio": 2024,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/R9ZXhpYReFUKjZ3Z",
+   "respuestas": "https://www.ciug.gal/link/R9ZXhpYReFUKjZ3Z"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio (extraordinaria)",
+   "examen": "https://www.ciug.gal/link/BTP4HzHuYdx4CLGB",
+   "respuestas": "https://www.ciug.gal/link/KrCSQktEkbhb4Ua3"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (ordinaria)",
+   "examen": "https://www.ciug.gal/link/xY4qWtUL5vdrcvcU",
+   "respuestas": "https://www.ciug.gal/link/MCj5JVRcKRE3RdaD"
+  }
+ ],
+ "n_preguntas": 48,
+ "datos": {
+  "negativas_pct": 0,
+  "reparto_correctas": {
+   "A": 66,
+   "B": 9,
+   "C": 3,
+   "E": 23
+  },
+  "media_preguntas": 7,
+  "cobertura_conceptos_60": 33
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Celula y membrana, Inmunologia, Proteinas y enzimas, Genetica mendeliana, Microbiologia) suman el 69 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 33 % de las preguntas.",
+  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Celula y membrana está subiendo en los últimos años (2.3 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 66 %, B → 9 %, C → 3 %, E → 23 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-8",
+   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, procariota) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-11",
+   "tarea": "Inmunologia: conceptos que más salen (sistema inmunitario, linfocitos, autoinmune) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Proteinas y enzimas: conceptos que más salen (centro activo, aminoacidos, vitaminas) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Genetica mendeliana: conceptos que más salen (dominante, alelos, recesivo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Microbiologia: conceptos que más salen (microorganismos, virus, bacterias) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Acidos nucleicos: conceptos que más salen (arn, adn, nucleotido) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Organulos celulares: conceptos que más salen (cloroplasto, nucleo, aparato de golgi) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Ciclo celular, mitosis y meiosis: conceptos que más salen (ciclo celular) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Bioelementos, agua y sales: conceptos que más salen (tampon) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 3,
+ "nota_es": "2020-2024: un único PDF por año con convocatoria ordinaria y extraordinaria en gallego y castellano más criterios. 2025: examen y criterios por separado. Enlaces cortos ciug.gal/link/ que redirigen al PDF."
+}

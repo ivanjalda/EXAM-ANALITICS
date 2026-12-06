@@ -1,0 +1,2824 @@
+{
+ "id": "pau-madrid-historia-espana",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Historia de España",
+ "prueba_en": "University Entrance Exam Madrid – History of Spain",
+ "asignatura_es": "PAU Comunidad de Madrid – Historia de España",
+ "asignatura_en": "University Entrance Exam Madrid – History of Spain",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2020 Julio (ordinaria, día 6)",
+  "2020 Julio (ordinaria, día 7)",
+  "2020 Septiembre (extraordinaria)",
+  "2021 Julio",
+  "2021 Junio (día 7)",
+  "2021 Junio (día 8)",
+  "2022 Julio",
+  "2022 Junio (día 6)",
+  "2022 Junio (día 7)",
+  "2023 Julio",
+  "2023 Junio (día 5)",
+  "2023 Junio (día 6)",
+  "2024 Julio",
+  "2024 Junio (día 3)",
+  "2024 Junio (día 4)",
+  "2025 Julio",
+  "2025 Junio",
+  "2026 Junio"
+ ],
+ "estructura_es": "Unas 7 preguntas por examen (media de 18 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 18,
+   "porcentaje": 100,
+   "peso": 32.6,
+   "preguntas": 42,
+   "media_por_examen": 2.3,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  },
+  {
+   "tema_es": "Monarquia hispanica (Austrias)",
+   "tema_en": "Monarquia hispanica (Austrias)",
+   "convocatorias_con_tema": 12,
+   "porcentaje": 67,
+   "peso": 13.2,
+   "preguntas": 17,
+   "media_por_examen": 0.9,
+   "ultima": "2023 Junio (día 6)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "austrias",
+    "guerra de los treinta anos",
+    "carlos i",
+    "validos"
+   ]
+  },
+  {
+   "tema_es": "Prehistoria y Hispania romana",
+   "tema_en": "Prehistoria y Hispania romana",
+   "convocatorias_con_tema": 11,
+   "porcentaje": 61,
+   "peso": 8.5,
+   "preguntas": 11,
+   "media_por_examen": 0.6,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "paleolitico",
+    "neolitico",
+    "fenicios",
+    "colonizaciones"
+   ]
+  },
+  {
+   "tema_es": "Reyes Catolicos y descubrimiento",
+   "tema_en": "Reyes Catolicos y descubrimiento",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 39,
+   "peso": 6.2,
+   "preguntas": 8,
+   "media_por_examen": 0.4,
+   "ultima": "2024 Junio (día 4)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "colon",
+    "reyes catolicos",
+    "union dinastica",
+    "america"
+   ]
+  },
+  {
+   "tema_es": "Restauracion (1874-1902)",
+   "tema_en": "Restauracion (1874-1902)",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 28,
+   "peso": 6.2,
+   "preguntas": 8,
+   "media_por_examen": 0.4,
+   "ultima": "2024 Junio (día 4)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "constitucion de 1876",
+    "alfonso xii",
+    "cuba",
+    "restauracion"
+   ]
+  },
+  {
+   "tema_es": "Franquismo",
+   "tema_en": "Franquismo",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 22,
+   "peso": 5.4,
+   "preguntas": 7,
+   "media_por_examen": 0.4,
+   "ultima": "2024 Junio (día 4)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "eta",
+    "franquismo",
+    "dictadura",
+    "desarrollismo"
+   ]
+  },
+  {
+   "tema_es": "Al-Andalus",
+   "tema_en": "Al-Andalus",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 28,
+   "peso": 4.7,
+   "preguntas": 6,
+   "media_por_examen": 0.3,
+   "ultima": "2023 Junio (día 5)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "granada",
+    "califato",
+    "musulman",
+    "nazari"
+   ]
+  },
+  {
+   "tema_es": "Transicion y democracia",
+   "tema_en": "Transicion y democracia",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 17,
+   "peso": 4.7,
+   "preguntas": 6,
+   "media_por_examen": 0.3,
+   "ultima": "2024 Junio (día 4)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "constitucion de 1978",
+    "estado de las autonomias",
+    "union europea"
+   ]
+  },
+  {
+   "tema_es": "Siglo XVIII: Borbones e Ilustracion",
+   "tema_en": "Siglo XVIII: Borbones e Ilustracion",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 28,
+   "peso": 3.9,
+   "preguntas": 5,
+   "media_por_examen": 0.3,
+   "ultima": "2023 Junio (día 6)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "utrecht",
+    "guerra de sucesion",
+    "ilustracion",
+    "despotismo ilustrado"
+   ]
+  },
+  {
+   "tema_es": "Reinos cristianos y Reconquista",
+   "tema_en": "Reinos cristianos y Reconquista",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 28,
+   "peso": 3.9,
+   "preguntas": 5,
+   "media_por_examen": 0.3,
+   "ultima": "2023 Junio (día 6)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "corona de aragon",
+    "castilla",
+    "reconquista"
+   ]
+  },
+  {
+   "tema_es": "Alfonso XIII y dictadura de Primo de Rivera",
+   "tema_en": "Alfonso XIII y dictadura de Primo de Rivera",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 22,
+   "peso": 3.1,
+   "preguntas": 4,
+   "media_por_examen": 0.2,
+   "ultima": "2024 Junio (día 4)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "primo de rivera",
+    "alfonso xiii"
+   ]
+  },
+  {
+   "tema_es": "Segunda Republica",
+   "tema_en": "Segunda Republica",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 17,
+   "peso": 2.3,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
+   "ultima": "2024 Junio (día 4)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "constitucion de 1931",
+    "segunda republica"
+   ]
+  },
+  {
+   "tema_es": "Guerra Civil",
+   "tema_en": "Guerra Civil",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 17,
+   "peso": 2.3,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
+   "ultima": "2024 Junio (día 4)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "guerra civil"
+   ]
+  },
+  {
+   "tema_es": "Crisis del Antiguo Regimen (1808-1833)",
+   "tema_en": "Crisis del Antiguo Regimen (1808-1833)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 11,
+   "peso": 1.6,
+   "preguntas": 2,
+   "media_por_examen": 0.1,
+   "ultima": "2024 Junio (día 3)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "constitucion de 1812",
+    "guerra de la independencia"
+   ]
+  },
+  {
+   "tema_es": "Construccion del Estado liberal (1833-1874)",
+   "tema_en": "Construccion del Estado liberal (1833-1874)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 11,
+   "peso": 1.6,
+   "preguntas": 2,
+   "media_por_examen": 0.1,
+   "ultima": "2024 Junio (día 3)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "constitucion de 1869",
+    "guerras carlistas"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 4,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 6)",
+   "n": 6,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 3,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 4,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria, día 7)",
+   "n": 6,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 4,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 6,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 4,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 5,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 6,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 6,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 7,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 4,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 6)",
+   "n": 6,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 4,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 6,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio (día 7)",
+   "n": 8,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 6,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 5)",
+   "n": 6,
+   "tema": "Al-Andalus"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 4,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio (día 6)",
+   "n": 6,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 6,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 7,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 8,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 9,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 10,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 11,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 12,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 13,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 14,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 3,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 4,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 5,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 6,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 7,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 8,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 9,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 10,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 11,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 12,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 13,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 14,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 3)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 3,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 5,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 6,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 7,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 8,
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 9,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 10,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 11,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 12,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 13,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 14,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio (día 4)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Prehistoria y Hispania romana"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "austrias",
+   "tema": "Monarquia hispanica (Austrias)",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 6,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "neolitico",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Julio",
+    "2022 Junio (día 6)",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "paleolitico",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Julio",
+    "2022 Junio (día 6)",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "carlos i",
+   "tema": "Monarquia hispanica (Austrias)",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "guerra de los treinta anos",
+   "tema": "Monarquia hispanica (Austrias)",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Junio (día 7)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "corona de aragon",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "navarra",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "castilla",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "aragon",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "colon",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "preguntas": 5,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "validos",
+   "tema": "Monarquia hispanica (Austrias)",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "fenicios",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "griegos",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "colonizaciones",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "alfonso xii",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "franquismo",
+   "tema": "Franquismo",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1876",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2021 Junio (día 7)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "america",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "primo de rivera",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "alfonso xiii",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "union dinastica",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "reyes catolicos",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "eta",
+   "tema": "Franquismo",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 6,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "granada",
+   "tema": "Al-Andalus",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "concepto": "guerra de sucesion",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "utrecht",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "cuba",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "marruecos",
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "frente popular",
+   "tema": "Segunda Republica",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "segunda republica",
+   "tema": "Segunda Republica",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "ceda",
+   "tema": "Segunda Republica",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "bienio reformista",
+   "tema": "Segunda Republica",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1931",
+   "tema": "Segunda Republica",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "guerra civil",
+   "tema": "Guerra Civil",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "dictadura",
+   "tema": "Franquismo",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "exilio",
+   "tema": "Franquismo",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "represion",
+   "tema": "Franquismo",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1978",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "estado de las autonomias",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "union europea",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "concepto": "carlos iii",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2022 Junio (día 7)"
+   ]
+  },
+  {
+   "concepto": "ilustracion",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2022 Junio (día 7)"
+   ]
+  },
+  {
+   "concepto": "despotismo ilustrado",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2022 Junio (día 7)"
+   ]
+  },
+  {
+   "concepto": "felipe ii",
+   "tema": "Monarquia hispanica (Austrias)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "concepto": "restauracion",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)"
+   ]
+  },
+  {
+   "concepto": "imperio",
+   "tema": "Monarquia hispanica (Austrias)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "concepto": "emirato",
+   "tema": "Al-Andalus",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "cordoba",
+   "tema": "Al-Andalus",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "califato",
+   "tema": "Al-Andalus",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "musulman",
+   "tema": "Al-Andalus",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1812",
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "cortes de cadiz",
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "guerra de la independencia",
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "fernando vii",
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "primera republica",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "amadeo de saboya",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1869",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "guerras carlistas",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "isabel ii",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "regencia",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Prehistoria y Hispania romana",
+   "texto": "ANÁLISIS DE TEXTO O TEMA. Elija entre el análisis de texto o el tema, y responda a las preguntas. Se recomienda una extensión de unas 50 líneas. En el caso del análisis de texto, siempre a título orientativo, se sugiere distribuirlas de la siguiente manera: 20 líneas para contestar a las dos primeras preguntas (5 para la primera y 15 para la segunda) y unas 30 para responder a la cuestión específica sobre el contexto histórico del documento. TIEMPO Y CALIFICACIÓN: 90 minutos. Las Cuestiones se calificarán sobre 3 puntos (1 punto cada cuestión), la Fuente sobre 3 puntos, y el Análisis de texto o Tema sobre 4 puntos. Todas las preguntas serán calificadas con múltiplos de 0,10 puntos. A (3 puntos) CUESTIONES: Responda a tres cuestiones, una por cada bloque de preguntas. 1.-Responda a una de estas dos preguntas: -. El Paleolítico y el Neolítico. -. La Hispania romana. 2.-Responda a una de es",
+   "opciones": {},
+   "correcta": null,
+   "salio": 18,
+   "de": 18,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "FUENTES HISTÓRICAS. Elija una de las fuentes y responda a las preguntas que se le plantean. Se sugiere una extensión de unas 25 líneas, repartidas entre las dos: unas 5 líneas la primera y unas 20 líneas la segunda.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 18,
+   "de": 18,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "CUESTIONES. Responda a tres cuestiones, una por cada bloque de preguntas. De manera orientativa se recomienda una extensión aproximada de 10-15 líneas por cuestión.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 18,
+   "de": 18,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "La guerra de los Treinta Años y la pérdida de la hegemonía española en Europa.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Junio (día 7)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "Los Austrias del siglo XVII: el gobierno de validos. La crisis de 1640.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "Ideas fundamentales de la Ilustración. El despotismo ilustrado: Carlos III. A.2 (1,5 puntos) FUENTE: 1. Explique brevemente el tipo de fuente, la localización cronológica y el contenido atendiendo a la siguiente imagen. (Puntuación máxima: 0,5 puntos). 2. Relacione esta imagen con el contexto internacional del franquismo: el reconocimiento exterior (Puntuación máxima: 1 punto). Franco y el presidente de Estados Unidos, Eisenhower, durante su visita a España en 1959. A.3 (4,5 puntos) TEMA: El reinado de Isabel II (1833-1868): la primera guerra carlista. Evolución política, partidos y conflictos. El Estatuto Real de 1834 y las Constituciones de 1837 y 1845. B.1 (4 puntos) CUESTIONES: 1. El reino visigodo: origen y organización política. Los concilios. 2. Al Ándalus: la conquista musulmana de la Península Ibérica. Emirato y califato de Córdoba. 3. Al Ándalus: economía, sociedad y cultura. 4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Junio (día 8)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "1. El franquismo. Fundamentos ideológicos del régimen franquista en el contexto histórico europeo. 11.2. Institucionalización del régimen. Relaciones internacionales y etapas políticas. 11.3. Transformaciones sociales y económicas. 11.4. La represión, el exilio y los movimientos de protesta contra la dictadura. La cultura durante el Franquismo en España y en el exilio. D. Transición y democracia en España. Los retos del Mundo Actual. Tema 12. La Transición (1975-1982):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Segunda Republica",
+   "texto": "1. La proclamación de la Segunda República, el Gobierno provisional y la Constitución de 1931. El sufragio femenino. 9.2. El bienio reformista: Reformas estructurales y realizaciones sociales, culturales y territoriales. Reacciones desde los diversos posicionamientos. 9.3. El bienio de la CEDA y del Partido Radical. El Frente Popular. Desórdenes públicos. Violencia y conflictos sociales. Tema 10. La Guerra Civil (1936-1939):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Transicion y democracia",
+   "texto": "1. Derivaciones económicas, sociales y políticas del proceso de integración en la Unión Europea. Participación en las instituciones europeas. 14.2. Situación actual de la Unión Europea y expectativas de futuro. Los valores del europeísmo: principios que guían la idea de la Unión Europea y actitud participativa ante los programas y proyectos comunitarios. Tema 15. España y el mundo:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "1. La crisis de la Restauración: intentos regeneradores y oposición al régimen. 8.2. El impacto de los acontecimientos internacionales: Marruecos, la Primera Guerra Mundial y la Revolución rusa. 8.3. La Dictadura de Primo de Rivera y el final del reinado de Alfonso XIII. Tema 9. La Segunda República (1931-1936):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "1. La evolución de la población y de las ciudades. De la sociedad estamental a la sociedad de clases. 7.2. Las desamortizaciones. La España rural del siglo XIX. Industrialización, comercio y comunicaciones. C. De la crisis del 98 al fin de la dictadura franquista. Tema 8. El reinado de Alfonso XIII (1902-1931):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "1. Seguridad, cooperación mundial y participación en organismos internacionales. El compromiso ante los Objetivos de Desarrollo Sostenible. La cultura de la seguridad nacional e internacional. Instrumentos estatales e internacionales para preservar los derechos, las libertades y el bienestar de la ciudadanía.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "1. La normalización democrática y la alternancia política hasta 2018. La amenaza del terrorismo de ETA y el terrorismo yihadista. 13.2. Evolución económica, social y demográfica. Feminismo e igualdad. Compromiso social, asociacionismo y voluntariado. Tema 14. España en Europa:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "1. La Guerra Civil: aproximación a la historiografía sobre el conflicto. Desarrollo de la guerra y consecuencias. 10.2. Evolución política y económica en las dos zonas. La dimensión internacional del conflicto. Tema 11. La dictadura franquista: (1939-1975):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "1. El sistema canovista: la Constitución de 1876 y el turno de partidos. La oposición al sistema. 6.2. Las guerras de Cuba, el conflicto bélico contra Estados Unidos y la crisis de 1898. Tema 7. Transformaciones económicas y sociales del siglo XIX:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Transicion y democracia",
+   "texto": "1. La evolución política tras la muerte de Franco. Retos, logros, dificultades y resistencias al establecimiento de la democracia. 12.2. La Constitución de 1978. El Estado de las Autonomías. Tema 13. La democracia (1982-2018):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "Crisis y decadencia de la Monarquía Hispánica: el reinado de Carlos II y el problema sucesorio.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "El significado de 1492. La guerra de Granada y el descubrimiento de América.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "La Guerra de Sucesión Española y el sistema de Utrecht. Los Pactos de Familia. A.2 (1,5 puntos) FUENTE: 1. Explique brevemente el tipo de fuente, la localización cronológica y el contenido atendiendo a la siguiente imagen. (Puntuación máxima: 0,5 puntos). 2. Explique el contexto histórico de la creación del Estado franquista. (Puntuación máxima: 1 punto). Franco llega a las Cortes, para presidir la sesión de apertura, 1943. A.3 (4,5 puntos) TEMA: La Restauración Borbónica (1874-1902): Cánovas del Castillo y el turno de partidos. La Constitución de 1876. B.1 (4 puntos) CUESTIONES: 1. Los pueblos prerromanos. Las colonizaciones históricas: fenicios y griegos. Tartesos. 2. Al Ándalus: economía, sociedad y cultura. 3. Los primeros núcleos de resistencia cristiana. Principales etapas de la Reconquista. Modelos de repoblación. 4. El Imperio de los Austrias: España bajo Carlos I. Política inter",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Junio (día 7)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "La España del siglo XVIII. Expansión y transformaciones económicas: agricultura, industria y comercio con América. Causas del despegue económico de Cataluña. A.2 (1,5 puntos) FUENTE: 1. Explique brevemente el tipo de fuente, la localización cronológica y el contenido atendiendo a la siguiente imagen. (Puntuación máxima: 0,5 puntos). 2. Explique el contexto histórico del inicio de la Guerra de la Independencia. (Puntuación máxima: 1 punto). Francisco de Goya, Los fusilamientos del 3 de mayo (Museo del Prado) A.3 (4,5 puntos) TEMA: Política económica del franquismo: de la autarquía al desarrollismo. Transformaciones sociales: causas y evolución. B.1 (4 puntos) CUESTIONES: 1. Conquista y romanización de la Península Ibérica. Principales aportaciones romanas en los ámbitos social, económico y cultural. 2. Al Ándalus: economía, sociedad y cultura. 3. Organización política de la Corona de Cast",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "1. Isabel II: las Regencias. Las guerras carlistas. Los grupos políticos, el Estatuto Real de 1834 y la Constitución de 1837. 5.2. Isabel II: el reinado efectivo. Los grupos políticos y las constituciones. 5.3. El Sexenio Revolucionario: la Constitución de 1869. Gobierno provisional, reinado de Amadeo de Saboya y Primera República. Tema 6: El régimen de la Restauración (1874-1902):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "1. El reinado de Carlos IV. La Guerra de la Independencia. 4.2. Las Cortes de Cádiz y la Constitución de 1812. 4.3. El reinado de Fernando VII. La cuestión sucesoria. 4.4. El proceso de independencia de las colonias americanas. El legado español en América. Tema 5. La construcción del Estado Liberal (1833-1874):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "La Monarquía Hispánica de Felipe II. Gobierno y administración. Los problemas internos. Guerras y sublevación en Europa.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "Exploración y colonización de América. Consecuencias de los descubrimientos en España, Europa y América.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "El Imperio de los Austrias: España bajo Carlos I. Política interior y conflictos europeos.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2023 Junio (día 6)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Prehistoria y Hispania romana",
+   "texto": "ANÁLISIS DE TEXTO O TEMA. Elija entre el análisis de texto o el tema, y responda a las preguntas. Se recomienda una extensión de unas 50 líneas. En el caso del análisis de texto, siempre a título orientativo, se sugiere distribuirlas de la siguiente manera: 20 líneas para contestar a las dos primeras preguntas (5 para la primera y 15 para la segunda) y unas 30 para responder a la cuestión específica sobre el contexto histórico del documento. TIEMPO Y CALIFICACIÓN: 90 minutos. Las Cuestiones se calificarán sobre 3 puntos (1 punto cada cuestión), la Fuente sobre 3 puntos, y el Análisis de texto o Tema sobre 4 puntos. Todas las preguntas serán calificadas con múltiplos de 0,10 puntos. A (3 puntos) CUESTIONES: Responda a tres cuestiones, una por cada bloque de preguntas. 1.-Responda a una de estas dos preguntas: -. El Paleolítico y el Neolítico. -. La Hispania romana. 2.-Responda a una de es",
+   "opciones": {},
+   "correcta": null,
+   "salio": 18,
+   "de": 18,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "FUENTES HISTÓRICAS. Elija una de las fuentes y responda a las preguntas que se le plantean. Se sugiere una extensión de unas 25 líneas, repartidas entre las dos: unas 5 líneas la primera y unas 20 líneas la segunda.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 18,
+   "de": 18,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "CUESTIONES. Responda a tres cuestiones, una por cada bloque de preguntas. De manera orientativa se recomienda una extensión aproximada de 10-15 líneas por cuestión.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 18,
+   "de": 18,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Julio (ordinaria, día 7)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "La guerra de los Treinta Años y la pérdida de la hegemonía española en Europa.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 18,
+   "pct": 28,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2022 Junio (día 7)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "Los Austrias del siglo XVII: el gobierno de validos. La crisis de 1640.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)",
+    "2023 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "Ideas fundamentales de la Ilustración. El despotismo ilustrado: Carlos III. A.2 (1,5 puntos) FUENTE: 1. Explique brevemente el tipo de fuente, la localización cronológica y el contenido atendiendo a la siguiente imagen. (Puntuación máxima: 0,5 puntos). 2. Relacione esta imagen con el contexto internacional del franquismo: el reconocimiento exterior (Puntuación máxima: 1 punto). Franco y el presidente de Estados Unidos, Eisenhower, durante su visita a España en 1959. A.3 (4,5 puntos) TEMA: El reinado de Isabel II (1833-1868): la primera guerra carlista. Evolución política, partidos y conflictos. El Estatuto Real de 1834 y las Constituciones de 1837 y 1845. B.1 (4 puntos) CUESTIONES: 1. El reino visigodo: origen y organización política. Los concilios. 2. Al Ándalus: la conquista musulmana de la Península Ibérica. Emirato y califato de Córdoba. 3. Al Ándalus: economía, sociedad y cultura. 4",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Junio (día 8)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "1. El franquismo. Fundamentos ideológicos del régimen franquista en el contexto histórico europeo. 11.2. Institucionalización del régimen. Relaciones internacionales y etapas políticas. 11.3. Transformaciones sociales y económicas. 11.4. La represión, el exilio y los movimientos de protesta contra la dictadura. La cultura durante el Franquismo en España y en el exilio. D. Transición y democracia en España. Los retos del Mundo Actual. Tema 12. La Transición (1975-1982):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Segunda Republica",
+   "texto": "1. La proclamación de la Segunda República, el Gobierno provisional y la Constitución de 1931. El sufragio femenino. 9.2. El bienio reformista: Reformas estructurales y realizaciones sociales, culturales y territoriales. Reacciones desde los diversos posicionamientos. 9.3. El bienio de la CEDA y del Partido Radical. El Frente Popular. Desórdenes públicos. Violencia y conflictos sociales. Tema 10. La Guerra Civil (1936-1939):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Transicion y democracia",
+   "texto": "1. Derivaciones económicas, sociales y políticas del proceso de integración en la Unión Europea. Participación en las instituciones europeas. 14.2. Situación actual de la Unión Europea y expectativas de futuro. Los valores del europeísmo: principios que guían la idea de la Unión Europea y actitud participativa ante los programas y proyectos comunitarios. Tema 15. España y el mundo:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+   "texto": "1. La crisis de la Restauración: intentos regeneradores y oposición al régimen. 8.2. El impacto de los acontecimientos internacionales: Marruecos, la Primera Guerra Mundial y la Revolución rusa. 8.3. La Dictadura de Primo de Rivera y el final del reinado de Alfonso XIII. Tema 9. La Segunda República (1931-1936):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "1. La evolución de la población y de las ciudades. De la sociedad estamental a la sociedad de clases. 7.2. Las desamortizaciones. La España rural del siglo XIX. Industrialización, comercio y comunicaciones. C. De la crisis del 98 al fin de la dictadura franquista. Tema 8. El reinado de Alfonso XIII (1902-1931):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "1. Seguridad, cooperación mundial y participación en organismos internacionales. El compromiso ante los Objetivos de Desarrollo Sostenible. La cultura de la seguridad nacional e internacional. Instrumentos estatales e internacionales para preservar los derechos, las libertades y el bienestar de la ciudadanía.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "1. La normalización democrática y la alternancia política hasta 2018. La amenaza del terrorismo de ETA y el terrorismo yihadista. 13.2. Evolución económica, social y demográfica. Feminismo e igualdad. Compromiso social, asociacionismo y voluntariado. Tema 14. España en Europa:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Guerra Civil",
+   "texto": "1. La Guerra Civil: aproximación a la historiografía sobre el conflicto. Desarrollo de la guerra y consecuencias. 10.2. Evolución política y económica en las dos zonas. La dimensión internacional del conflicto. Tema 11. La dictadura franquista: (1939-1975):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "1. El sistema canovista: la Constitución de 1876 y el turno de partidos. La oposición al sistema. 6.2. Las guerras de Cuba, el conflicto bélico contra Estados Unidos y la crisis de 1898. Tema 7. Transformaciones económicas y sociales del siglo XIX:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Transicion y democracia",
+   "texto": "1. La evolución política tras la muerte de Franco. Retos, logros, dificultades y resistencias al establecimiento de la democracia. 12.2. La Constitución de 1978. El Estado de las Autonomías. Tema 13. La democracia (1982-2018):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "Crisis y decadencia de la Monarquía Hispánica: el reinado de Carlos II y el problema sucesorio.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "El significado de 1492. La guerra de Granada y el descubrimiento de América.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "La Guerra de Sucesión Española y el sistema de Utrecht. Los Pactos de Familia. A.2 (1,5 puntos) FUENTE: 1. Explique brevemente el tipo de fuente, la localización cronológica y el contenido atendiendo a la siguiente imagen. (Puntuación máxima: 0,5 puntos). 2. Explique el contexto histórico de la creación del Estado franquista. (Puntuación máxima: 1 punto). Franco llega a las Cortes, para presidir la sesión de apertura, 1943. A.3 (4,5 puntos) TEMA: La Restauración Borbónica (1874-1902): Cánovas del Castillo y el turno de partidos. La Constitución de 1876. B.1 (4 puntos) CUESTIONES: 1. Los pueblos prerromanos. Las colonizaciones históricas: fenicios y griegos. Tartesos. 2. Al Ándalus: economía, sociedad y cultura. 3. Los primeros núcleos de resistencia cristiana. Principales etapas de la Reconquista. Modelos de repoblación. 4. El Imperio de los Austrias: España bajo Carlos I. Política inter",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Junio (día 7)"
+   ]
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "La España del siglo XVIII. Expansión y transformaciones económicas: agricultura, industria y comercio con América. Causas del despegue económico de Cataluña. A.2 (1,5 puntos) FUENTE: 1. Explique brevemente el tipo de fuente, la localización cronológica y el contenido atendiendo a la siguiente imagen. (Puntuación máxima: 0,5 puntos). 2. Explique el contexto histórico del inicio de la Guerra de la Independencia. (Puntuación máxima: 1 punto). Francisco de Goya, Los fusilamientos del 3 de mayo (Museo del Prado) A.3 (4,5 puntos) TEMA: Política económica del franquismo: de la autarquía al desarrollismo. Transformaciones sociales: causas y evolución. B.1 (4 puntos) CUESTIONES: 1. Conquista y romanización de la Península Ibérica. Principales aportaciones romanas en los ámbitos social, económico y cultural. 2. Al Ándalus: economía, sociedad y cultura. 3. Organización política de la Corona de Cast",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "1. Isabel II: las Regencias. Las guerras carlistas. Los grupos políticos, el Estatuto Real de 1834 y la Constitución de 1837. 5.2. Isabel II: el reinado efectivo. Los grupos políticos y las constituciones. 5.3. El Sexenio Revolucionario: la Constitución de 1869. Gobierno provisional, reinado de Amadeo de Saboya y Primera República. Tema 6: El régimen de la Restauración (1874-1902):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "1. El reinado de Carlos IV. La Guerra de la Independencia. 4.2. Las Cortes de Cádiz y la Constitución de 1812. 4.3. El reinado de Fernando VII. La cuestión sucesoria. 4.4. El proceso de independencia de las colonias americanas. El legado español en América. Tema 5. La construcción del Estado Liberal (1833-1874):",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "La Monarquía Hispánica de Felipe II. Gobierno y administración. Los problemas internos. Guerras y sublevación en Europa.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Reyes Catolicos y descubrimiento",
+   "texto": "Exploración y colonización de América. Consecuencias de los descubrimientos en España, Europa y América.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)"
+   ]
+  },
+  {
+   "tema": "Monarquia hispanica (Austrias)",
+   "texto": "El Imperio de los Austrias: España bajo Carlos I. Política interior y conflictos europeos.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "anios": [
+    "2021 Junio (día 8)",
+    "2023 Junio (día 6)"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria, día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-espana6-de-julio.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-espana6-de-julio.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria, día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-espana7-de-julio.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-espana7-de-julio.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-espana-sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-espana-sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-espana-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-espana-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio (día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-espana-7_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-espana-7_junio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio (día 8)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-espana-8_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-espana-8_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/h-espana_julio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/h-espana_julio_22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio (día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-espana-6-de-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-espana-6-de-junio_22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio (día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-espana-7-de-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-espana-7-de-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/historia-de-espana-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/historia-de-espana-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio (día 5)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/historia-de-espana-5-de-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/historia-de-espana-5-de-junio23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio (día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/historia-de-espana-6-de-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/historia-de-espana-6-de-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/historia-de-espana-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/historia-de-espana-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 3)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-espana-3_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-espana-3_junio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 4)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-espana-4_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-espana-4_junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/historia-de-espa%C3%91a-22",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/historia-de-espa%C3%91a-20",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/historia-de-espa%C3%91a-27",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 129,
+ "datos": {
+  "negativas_pct": 1,
+  "reparto_correctas": {},
+  "media_preguntas": 7,
+  "cobertura_conceptos_60": 0
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Otros, Monarquia hispanica (Austrias), Prehistoria y Hispania romana, Reyes Catolicos y descubrimiento, Restauracion (1874-1902)) suman el 67 % de todas las preguntas: empieza por ellos.",
+  "Hemos encontrado 25 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Restauracion (1874-1902) está subiendo en los últimos años (0.4 preguntas de media por examen).",
+  "Franquismo está subiendo en los últimos años (0.4 preguntas de media por examen).",
+  "Transicion y democracia está subiendo en los últimos años (0.3 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 1 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-8",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-11",
+   "tarea": "Monarquia hispanica (Austrias): conceptos que más salen (austrias, guerra de los treinta anos, carlos i) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (paleolitico, neolitico, fenicios) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (colon, reyes catolicos, union dinastica) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (constitucion de 1876, alfonso xii, cuba) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 18",
+   "tarea": "Franquismo: conceptos que más salen (eta, franquismo, dictadura) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Al-Andalus: conceptos que más salen (granada, califato, musulman) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Transicion y democracia: conceptos que más salen (constitucion de 1978, estado de las autonomias, union europea) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (utrecht, guerra de sucesion, ilustracion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (corona de aragon, castilla, reconquista) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Alfonso XIII y dictadura de Primo de Rivera: conceptos que más salen (primo de rivera, alfonso xiii) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Segunda Republica: conceptos que más salen (constitucion de 1931, segunda republica) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}

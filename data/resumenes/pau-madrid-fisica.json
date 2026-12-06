@@ -1,0 +1,568 @@
+{
+ "id": "pau-madrid-fisica",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Física",
+ "prueba_en": "University Entrance Exam Madrid – Physics",
+ "asignatura_es": "PAU Comunidad de Madrid – Física",
+ "asignatura_en": "University Entrance Exam Madrid – Physics",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2025 Julio",
+  "2025 Junio",
+  "2025 Junio (coincidentes)",
+  "2026 Junio"
+ ],
+ "estructura_es": "Unas 4 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Interaccion gravitatoria",
+   "tema_en": "Interaccion gravitatoria",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 25.0,
+   "preguntas": 4,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "orbita",
+    "gravitacion",
+    "satelite",
+    "velocidad de escape"
+   ]
+  },
+  {
+   "tema_es": "Campo electrico",
+   "tema_en": "Campo electrico",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 25.0,
+   "preguntas": 4,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "campo electrico",
+    "carga",
+    "coulomb"
+   ]
+  },
+  {
+   "tema_es": "Ondas",
+   "tema_en": "Ondas",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 12.5,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "intensidad sonora",
+    "onda",
+    "longitud de onda"
+   ]
+  },
+  {
+   "tema_es": "Movimiento armonico simple",
+   "tema_en": "Movimiento armonico simple",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 12.5,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Julio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "mas",
+    "muelle",
+    "periodo"
+   ]
+  },
+  {
+   "tema_es": "Fisica relativista",
+   "tema_en": "Fisica relativista",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 6.2,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "velocidad de la luz"
+   ]
+  },
+  {
+   "tema_es": "Fisica nuclear",
+   "tema_en": "Fisica nuclear",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 6.2,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "desintegracion",
+    "periodo de semidesintegracion"
+   ]
+  },
+  {
+   "tema_es": "Optica geometrica",
+   "tema_en": "Optica geometrica",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 6.2,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "indice de refraccion",
+    "refraccion"
+   ]
+  },
+  {
+   "tema_es": "Fisica cuantica",
+   "tema_en": "Fisica cuantica",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 6.2,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "trabajo de extraccion",
+    "planck"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Movimiento armonico simple"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Fisica relativista"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 1,
+   "tema": "Fisica nuclear"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Campo electrico"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Interaccion gravitatoria"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Optica geometrica"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 4,
+   "tema": "Fisica cuantica"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "orbita",
+   "tema": "Interaccion gravitatoria",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "campo electrico",
+   "tema": "Campo electrico",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "gravitacion",
+   "tema": "Interaccion gravitatoria",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "carga",
+   "tema": "Campo electrico",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "velocidad de escape",
+   "tema": "Interaccion gravitatoria",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "gravitatorio",
+   "tema": "Interaccion gravitatoria",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "campo gravitatorio",
+   "tema": "Interaccion gravitatoria",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "coulomb",
+   "tema": "Campo electrico",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "intensidad sonora",
+   "tema": "Ondas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "onda",
+   "tema": "Ondas",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "satelite",
+   "tema": "Interaccion gravitatoria",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "A.- Se ha situado un satélite de comunicaciones de masa 1500 kg en una órbita circular alrededor de la Tierra. La energía mecánica del satélite en su órbita es −4,51 · 1010 J. a) (1 punto) Calcule el radio de la órbita y la velocidad del satélite en ella. b) (0,8 puntos) ¿Cuántas vueltas alrededor de la Tierra da el satélite en un día? c) (0,7 puntos) Determine la velocidad de escape del satélite desde su órbita. Datos: Constante de la Gravitación Universal, G = 6,67 · 10−11 N m2 kg−2 ; Masa de la Tierra, MT = 5,97 · 1024 kg. Pregunta 2.B.- Dos masas puntuales, m1 = 2 kg y m2 = 4 kg están situadas en el origen de coordenadas y en el punto (4, 0) m del plano xy, respectivamente. Calcule: a) (1,5 puntos) El punto del eje x entre ambas masas en el que el campo gravitatorio creado por las dos masas es nulo. b) (1 punto) El campo gravitatorio total debido a ambas masas en el punto (0, 2) m. D",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Interaccion gravitatoria",
+   "texto": "A.- Se ha situado un satélite de comunicaciones de masa 1500 kg en una órbita circular alrededor de la Tierra. La energía mecánica del satélite en su órbita es −4,51 · 1010 J. a) (1 punto) Calcule el radio de la órbita y la velocidad del satélite en ella. b) (0,8 puntos) ¿Cuántas vueltas alrededor de la Tierra da el satélite en un día? c) (0,7 puntos) Determine la velocidad de escape del satélite desde su órbita. Datos: Constante de la Gravitación Universal, G = 6,67 · 10−11 N m2 kg−2 ; Masa de la Tierra, MT = 5,97 · 1024 kg. Pregunta 2.B.- Dos masas puntuales, m1 = 2 kg y m2 = 4 kg están situadas en el origen de coordenadas y en el punto (4, 0) m del plano xy, respectivamente. Calcule: a) (1,5 puntos) El punto del eje x entre ambas masas en el que el campo gravitatorio creado por las dos masas es nulo. b) (1 punto) El campo gravitatorio total debido a ambas masas en el punto (0, 2) m. D",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/fisica-julio_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/fisica-julio_2020.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/fisica-sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/fisica-sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/fisica-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/fisica-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/fisica_-_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/fisica_-_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/fisica_extra-julio-22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/fisica_extra-julio-22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/fisica-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/fisica-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/fisica-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/fisica-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/fisica-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/fisica-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/fisica-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/fisica-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/fisica-junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/fisica-junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/f%C3%8Dsica-20",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/f%C3%8Dsica-18",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (coincidentes)",
+   "examen": "https://www.ucm.es/file/repertorio-fisica-7-de-junio-rectificado-1",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/fisica-25",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 16,
+ "datos": {
+  "negativas_pct": 0,
+  "reparto_correctas": {},
+  "media_preguntas": 4,
+  "cobertura_conceptos_60": 50
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Interaccion gravitatoria, Campo electrico, Ondas, Movimiento armonico simple, Fisica relativista) suman el 81 % de todas las preguntas: empieza por ellos.",
+  "4 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 50 % de las preguntas.",
+  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Fisica nuclear está subiendo en los últimos años (0.2 preguntas de media por examen).",
+  "Optica geometrica está subiendo en los últimos años (0.2 preguntas de media por examen).",
+  "Fisica cuantica está subiendo en los últimos años (0.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-6",
+   "tarea": "Interaccion gravitatoria: conceptos que más salen (orbita, gravitacion, satelite) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-12",
+   "tarea": "Campo electrico: conceptos que más salen (campo electrico, carga, coulomb) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Ondas: conceptos que más salen (intensidad sonora, onda, longitud de onda) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-18",
+   "tarea": "Movimiento armonico simple: conceptos que más salen (mas, muelle, periodo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Fisica relativista: conceptos que más salen (velocidad de la luz) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Fisica nuclear: conceptos que más salen (desintegracion, periodo de semidesintegracion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Optica geometrica: conceptos que más salen (indice de refraccion, refraccion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Fisica cuantica: conceptos que más salen (trabajo de extraccion, planck) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}

@@ -1,0 +1,586 @@
+{
+ "id": "pau-madrid-matematicas-ii",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Matemáticas II",
+ "prueba_en": "University Entrance Exam Madrid – Mathematics II",
+ "asignatura_es": "PAU Comunidad de Madrid – Matemáticas II",
+ "asignatura_en": "University Entrance Exam Madrid – Mathematics II",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2025 Julio",
+  "2025 Junio",
+  "2025 Junio (coincidentes)",
+  "2026 Junio"
+ ],
+ "estructura_es": "Unas 4 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Geometria: vectores, rectas y planos",
+   "tema_en": "Geometria: vectores, rectas y planos",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 29.4,
+   "preguntas": 5,
+   "media_por_examen": 1.2,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "recta",
+    "plano",
+    "perpendicular",
+    "paralelo"
+   ]
+  },
+  {
+   "tema_es": "Sistemas de ecuaciones lineales",
+   "tema_en": "Sistemas de ecuaciones lineales",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 11.8,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "parametro",
+    "ecuaciones lineales",
+    "indeterminado",
+    "incompatible"
+   ]
+  },
+  {
+   "tema_es": "Geometria metrica",
+   "tema_en": "Geometria metrica",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 11.8,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "modulo",
+    "area",
+    "distancia"
+   ]
+  },
+  {
+   "tema_es": "Distribuciones de probabilidad",
+   "tema_en": "Distribuciones de probabilidad",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 11.8,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "media",
+    "normal",
+    "distribucion"
+   ]
+  },
+  {
+   "tema_es": "Matrices y determinantes",
+   "tema_en": "Matrices y determinantes",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 11.8,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "identidad",
+    "matriz",
+    "ecuacion matricial"
+   ]
+  },
+  {
+   "tema_es": "Probabilidad",
+   "tema_en": "Probabilidad",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 11.8,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "probabilidad",
+    "suceso"
+   ]
+  },
+  {
+   "tema_es": "Representacion de funciones",
+   "tema_en": "Representacion de funciones",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 5.9,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "grafica",
+    "dominio"
+   ]
+  },
+  {
+   "tema_es": "Derivadas y aplicaciones",
+   "tema_en": "Derivadas y aplicaciones",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 5.9,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "derivable",
+    "recta tangente"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 1,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 2,
+   "tema": "Representacion de funciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 4,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 5,
+   "tema": "Derivadas y aplicaciones"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "recta",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 5,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "plano",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "parametro",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "sistema",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "perpendicular",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "paralelo",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "media",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "normal",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "identidad",
+   "tema": "Matrices y determinantes",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "matriz",
+   "tema": "Matrices y determinantes",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "probabilidad",
+   "tema": "Probabilidad",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "suceso",
+   "tema": "Probabilidad",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "1. Sean los puntos A(1, 1, 2), B(2, −1, 0), C(−2, 0, 3) y D(2, −3, −1) y la recta: x−1 =y+1= a) (0.5 puntos) Compruebe que los puntos no son coplanarios y calcule el volumen del tetraedro determinado por ellos. b) (1 punto) Calcule el área de la cara del tetraedro ABCD determinada por los puntos A, B y C y la longitud de la altura del tetraedro que parte del vértice D. c) (1 punto) Calcule la distancia entre la recta r y la recta determinada por los puntos B y D. Pregunta 3.2. Dados los puntos A(0, 0, 1) y B(1, 0, 1), se pide: a) (1 punto) Hallar una ecuación del plano paralelo al eje OZ y que pasa por los puntos A y B. b) (1.5 puntos) Hallar una ecuación de una recta perpendicular al plano z = 1 que diste una unidad tanto del punto A como del punto B. Bloque 4. (Calificación máxima: 2.5 puntos) Responda a una de las dos preguntas siguientes:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "1. Sean los puntos A(1, 1, 2), B(2, −1, 0), C(−2, 0, 3) y D(2, −3, −1) y la recta: x−1 =y+1= a) (0.5 puntos) Compruebe que los puntos no son coplanarios y calcule el volumen del tetraedro determinado por ellos. b) (1 punto) Calcule el área de la cara del tetraedro ABCD determinada por los puntos A, B y C y la longitud de la altura del tetraedro que parte del vértice D. c) (1 punto) Calcule la distancia entre la recta r y la recta determinada por los puntos B y D. Pregunta 3.2. Dados los puntos A(0, 0, 1) y B(1, 0, 1), se pide: a) (1 punto) Hallar una ecuación del plano paralelo al eje OZ y que pasa por los puntos A y B. b) (1.5 puntos) Hallar una ecuación de una recta perpendicular al plano z = 1 que diste una unidad tanto del punto A como del punto B. Bloque 4. (Calificación máxima: 2.5 puntos) Responda a una de las dos preguntas siguientes:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-ii-julio2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-ii-julio2020.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-ii_sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-ii_sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-ii-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-ii-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-ii_-_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-ii_-_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-ii_extra-julio-22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-ii_extra-julio-22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-ii-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-ii-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/matematicas-ii-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/matematicas-ii-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/matematicas-ii-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/matematicas-ii-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/matematicas-ii-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/matematicas-ii-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/matematicas-ii-junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/matematicas-ii-junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/matem%C3%81ticas-ii-20",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/matem%C3%81ticas-ii-17",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (coincidentes)",
+   "examen": "https://www.ucm.es/file/matem%C3%81ticas-ii-18",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/matem%C3%81ticas-ii-26",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 17,
+ "datos": {
+  "negativas_pct": 6,
+  "reparto_correctas": {},
+  "media_preguntas": 4,
+  "cobertura_conceptos_60": 29
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Geometria: vectores, rectas y planos, Sistemas de ecuaciones lineales, Geometria metrica, Distribuciones de probabilidad, Matrices y determinantes) suman el 77 % de todas las preguntas: empieza por ellos.",
+  "2 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 29 % de las preguntas.",
+  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Representacion de funciones está subiendo en los últimos años (0.2 preguntas de media por examen).",
+  "Derivadas y aplicaciones está subiendo en los últimos años (0.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 6 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-7",
+   "tarea": "Geometria: vectores, rectas y planos: conceptos que más salen (recta, plano, perpendicular) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 8-10",
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (parametro, ecuaciones lineales, indeterminado) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-13",
+   "tarea": "Geometria metrica: conceptos que más salen (modulo, area, distancia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Distribuciones de probabilidad: conceptos que más salen (media, normal, distribucion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-19",
+   "tarea": "Matrices y determinantes: conceptos que más salen (identidad, matriz, ecuacion matricial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-22",
+   "tarea": "Probabilidad: conceptos que más salen (probabilidad, suceso) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Representacion de funciones: conceptos que más salen (grafica, dominio) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivable, recta tangente) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}

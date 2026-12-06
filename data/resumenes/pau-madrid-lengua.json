@@ -1,0 +1,822 @@
+{
+ "id": "pau-madrid-lengua",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Lengua Castellana y Literatura II",
+ "prueba_en": "University Entrance Exam Madrid – Spanish Language and Literature II",
+ "asignatura_es": "PAU Comunidad de Madrid – Lengua Castellana y Literatura II",
+ "asignatura_en": "University Entrance Exam Madrid – Spanish Language and Literature II",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2021 Julio",
+  "2021 Junio (día 7)",
+  "2021 Junio (día 8)",
+  "2025 Julio",
+  "2025 Julio (coincidentes)",
+  "2025 Junio (12:00)",
+  "2025 Junio (9:30)",
+  "2025 Junio (coincidentes)",
+  "2026 Junio (12:00)",
+  "2026 Junio (9:30)"
+ ],
+ "estructura_es": "Unas 3 preguntas por examen (media de 10 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Comprension y comentario de texto",
+   "tema_en": "Comprension y comentario de texto",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 100,
+   "peso": 43.3,
+   "preguntas": 13,
+   "media_por_examen": 1.3,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "resumen",
+    "tema del texto"
+   ]
+  },
+  {
+   "tema_es": "Morfologia y formacion de palabras",
+   "tema_en": "Morfologia y formacion de palabras",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 60,
+   "peso": 20.0,
+   "preguntas": 6,
+   "media_por_examen": 0.6,
+   "ultima": "2026 Junio (12:00)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "categoria gramatical"
+   ]
+  },
+  {
+   "tema_es": "Literatura: poesia del siglo XX",
+   "tema_en": "Literatura: poesia del siglo XX",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 40,
+   "peso": 13.3,
+   "preguntas": 4,
+   "media_por_examen": 0.4,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "poesia",
+    "vanguardias",
+    "generacion del 27",
+    "juan ramon jimenez"
+   ]
+  },
+  {
+   "tema_es": "Tipologia textual y generos",
+   "tema_en": "Tipologia textual y generos",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 30,
+   "peso": 10.0,
+   "preguntas": 3,
+   "media_por_examen": 0.3,
+   "ultima": "2021 Junio (día 8)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "texto argumentativo"
+   ]
+  },
+  {
+   "tema_es": "Literatura: novela del siglo XX",
+   "tema_en": "Literatura: novela del siglo XX",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 30,
+   "peso": 10.0,
+   "preguntas": 3,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "novela",
+    "generacion del 98"
+   ]
+  },
+  {
+   "tema_es": "Sintaxis de la oracion simple",
+   "tema_en": "Sintaxis de la oracion simple",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 10,
+   "peso": 3.3,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "complemento de regimen"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 7)",
+   "n": 3,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 2,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio (día 8)",
+   "n": 3,
+   "tema": "Tipologia textual y generos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 2,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (coincidentes)",
+   "n": 3,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 2,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 3,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 2,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 2,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Literatura: novela del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 2,
+   "tema": "Morfologia y formacion de palabras"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 1,
+   "tema": "Comprension y comentario de texto"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 2,
+   "tema": "Sintaxis de la oracion simple"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 3,
+   "tema": "Literatura: poesia del siglo XX"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "tema del texto",
+   "tema": "Comprension y comentario de texto",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "resumen",
+   "tema": "Comprension y comentario de texto",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "categoria gramatical",
+   "tema": "Morfologia y formacion de palabras",
+   "salio": 6,
+   "de": 10,
+   "pct": 60,
+   "preguntas": 6,
+   "anios": [
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "texto argumentativo",
+   "tema": "Tipologia textual y generos",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)"
+   ]
+  },
+  {
+   "concepto": "novela",
+   "tema": "Literatura: novela del siglo XX",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "generacion del 27",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "juan ramon jimenez",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "generacion del 98",
+   "tema": "Literatura: novela del siglo XX",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "vanguardias",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "poesia",
+   "tema": "Literatura: poesia del siglo XX",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (9:30)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "1. (2 puntos) Haga un comentario de texto del fragmento que se propone contestando a las preguntas siguientes: a) enuncie el tema del texto (0,5 puntos); b) detalle sus características lingüísticas y estilísticas más sobresalientes (1,3 puntos); c) indique qué tipo de texto es (0,2 puntos). 1.2. (0,6 puntos) Redacte un resumen de entre 40 y 50 palabras del contenido del texto. 1.3. (1,4 puntos) Elabore un texto argumentativo de entre 100 y 150 palabras sobre el contenido del texto, manifestando acuerdo o desacuerdo con alguna de las ideas que refleja. BLOQUE 2. REFLEXIÓN SOBRE LA LENGUA. LA LENGUA Y SUS HABLANTES (3 puntos) Responda una de estas dos preguntas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 10,
+   "pct": 70,
+   "anios": [
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "1. (1,5 puntos) El novecentismo y la generación del 14: el ensayo, la novela novecentista. Juan Ramón Jiménez. 3.2. (1,5 puntos) La generación del 27: características y trayectoria poética de los poetas del 27. El teatro lorquiano. Responda una de estas dos preguntas: 3.3. (1 punto) Comente los aspectos más relevantes de la obra española que haya leído escrita entre 1875 y 1936, en relación con su contexto sociohistórico y la tradición literaria. 3.4. (1 punto) Comente los aspectos más relevantes de la obra española o hispanoamericana que haya leído escrita en el período posterior a 1975 hasta la actualidad, en relación con su contexto sociohistórico y la tradición literaria. LENGUA CASTELLANA Y LITERATURA II CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN I. INFORMACIÓN GENERAL Estructura de la prueba La prueba consta de un texto de carácter no especializado y una serie de preguntas.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 10,
+   "pct": 50,
+   "anios": [
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "1. (1,5 puntos) Analice sintácticamente: Me explicó que, a cierta edad, los cuerpos se convierten en un desparrame. 2.2. (1,5 puntos) Analice sintácticamente: Tú, que practicas mindfulness, eres catalogada de madre que pierde los nervios. Responda una de estas dos preguntas: 2.3. (1 punto) Indique a qué categoría gramatical, o clase de palabras, pertenece inescrutable, analice su estructura morfológica y señale a qué proceso de formación de palabras responde. 2.4. (1 punto) Defina el concepto de polisemia y ejemplifíquelo con la palabra cámara. BLOQUE 3. EDUCACIÓN LITERARIA (2,5 puntos) Responda una de estas dos preguntas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 10,
+   "pct": 50,
+   "anios": [
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "Elaboración de un texto argumentativo sobre el tema que se propone. (1,5 puntos) Bloque 2 Cuestiones sobre contenidos de Lengua castellana del currículo de 2º de Bachillerato: A.4 y B.4 Análisis sintáctico de una oración compleja o compuesta. (1,5 puntos) A.5 y B.5 Cuestiones de carácter morfológico o léxico-semántico. (1 punto) Bloque 3 Cuestiones sobre contenidos de Literatura en castellano del currículo de 2º de Bachillerato: A.6 y B.6 Tema de literatura española. (2 puntos) A.7 y B.7 Análisis de la obra leída en relación con su contexto histórico y literario. (1 punto) Tiempo. La duración del examen es de hora y media. Puntuación. La prueba se califica sobre 10. En cada pregunta, figura entre paréntesis la puntuación máxima asignada. II. CRITERIOS DE CALIFICACIÓN DE LA PRUEBA Las preguntas del bloque 1 se corresponden con cuestiones relativas a la comprensión y análisis de los textos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Comentario de texto: a) tema del texto (0,5 puntos); b) características lingüísticas y estilísticas más sobresalientes (1,25 puntos); c) tipo de texto (0,25 puntos). (Calificación total: 2 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "1. (1,4 puntos) Analice sintácticamente: La pedagogía actual se centra en educar las emociones. 2.2. (1,4 puntos) Realice los siguientes ejercicios de reflexión lingüística: a) (0,6 puntos) Considere el siguiente par de secuencias y explique las diferencias sintácticas y/o de significado que observe: a. Debo dinero b. Debo estudiar b) (0,8 puntos) Escriba una secuencia gramatical de no más de quince palabras que contenga los siguientes elementos en el orden que considere oportuno: conjunción coordinante, verbo en voz pasiva y complemento agente. A continuación, complete una tabla como la siguiente con los elementos que haya usado en la secuencia. Conjunción coordinante Verbo en voz pasiva Complemento agente Responda dos de las siguientes tres preguntas: 2.3. (0,8 puntos) Indique a qué categoría gramatical, o clase de palabras, pertenece universales, analice su estructura morfológica y se",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "1. (2 puntos) Haga un comentario de texto del fragmento que se propone contestando a las preguntas siguientes: a) enuncie el tema del texto (0,5 puntos); b) detalle sus características lingüísticas y estilísticas más sobresalientes (1,3 puntos); c) indique qué tipo de texto es (0,2 puntos). 1.2. (0,6 puntos) Redacte un resumen de entre 40 y 50 palabras del contenido del texto. 1.3. (1,4 puntos) Elabore un texto argumentativo de entre 100 y 150 palabras sobre el contenido del texto, manifestando acuerdo o desacuerdo con alguna de las ideas que refleja. BLOQUE 2. REFLEXIÓN SOBRE LA LENGUA. LA LENGUA Y SUS HABLANTES (3 puntos) Responda una de estas dos preguntas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 7,
+   "de": 10,
+   "pct": 70,
+   "anios": [
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Literatura: poesia del siglo XX",
+   "texto": "1. (1,5 puntos) El novecentismo y la generación del 14: el ensayo, la novela novecentista. Juan Ramón Jiménez. 3.2. (1,5 puntos) La generación del 27: características y trayectoria poética de los poetas del 27. El teatro lorquiano. Responda una de estas dos preguntas: 3.3. (1 punto) Comente los aspectos más relevantes de la obra española que haya leído escrita entre 1875 y 1936, en relación con su contexto sociohistórico y la tradición literaria. 3.4. (1 punto) Comente los aspectos más relevantes de la obra española o hispanoamericana que haya leído escrita en el período posterior a 1975 hasta la actualidad, en relación con su contexto sociohistórico y la tradición literaria. LENGUA CASTELLANA Y LITERATURA II CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN I. INFORMACIÓN GENERAL Estructura de la prueba La prueba consta de un texto de carácter no especializado y una serie de preguntas.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 10,
+   "pct": 50,
+   "anios": [
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "1. (1,5 puntos) Analice sintácticamente: Me explicó que, a cierta edad, los cuerpos se convierten en un desparrame. 2.2. (1,5 puntos) Analice sintácticamente: Tú, que practicas mindfulness, eres catalogada de madre que pierde los nervios. Responda una de estas dos preguntas: 2.3. (1 punto) Indique a qué categoría gramatical, o clase de palabras, pertenece inescrutable, analice su estructura morfológica y señale a qué proceso de formación de palabras responde. 2.4. (1 punto) Defina el concepto de polisemia y ejemplifíquelo con la palabra cámara. BLOQUE 3. EDUCACIÓN LITERARIA (2,5 puntos) Responda una de estas dos preguntas:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 10,
+   "pct": 50,
+   "anios": [
+    "2025 Julio",
+    "2025 Julio (coincidentes)",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Tipologia textual y generos",
+   "texto": "Elaboración de un texto argumentativo sobre el tema que se propone. (1,5 puntos) Bloque 2 Cuestiones sobre contenidos de Lengua castellana del currículo de 2º de Bachillerato: A.4 y B.4 Análisis sintáctico de una oración compleja o compuesta. (1,5 puntos) A.5 y B.5 Cuestiones de carácter morfológico o léxico-semántico. (1 punto) Bloque 3 Cuestiones sobre contenidos de Literatura en castellano del currículo de 2º de Bachillerato: A.6 y B.6 Tema de literatura española. (2 puntos) A.7 y B.7 Análisis de la obra leída en relación con su contexto histórico y literario. (1 punto) Tiempo. La duración del examen es de hora y media. Puntuación. La prueba se califica sobre 10. En cada pregunta, figura entre paréntesis la puntuación máxima asignada. II. CRITERIOS DE CALIFICACIÓN DE LA PRUEBA Las preguntas del bloque 1 se corresponden con cuestiones relativas a la comprensión y análisis de los textos",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)"
+   ]
+  },
+  {
+   "tema": "Comprension y comentario de texto",
+   "texto": "Comentario de texto: a) tema del texto (0,5 puntos); b) características lingüísticas y estilísticas más sobresalientes (1,25 puntos); c) tipo de texto (0,25 puntos). (Calificación total: 2 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)"
+   ]
+  },
+  {
+   "tema": "Morfologia y formacion de palabras",
+   "texto": "1. (1,4 puntos) Analice sintácticamente: La pedagogía actual se centra en educar las emociones. 2.2. (1,4 puntos) Realice los siguientes ejercicios de reflexión lingüística: a) (0,6 puntos) Considere el siguiente par de secuencias y explique las diferencias sintácticas y/o de significado que observe: a. Debo dinero b. Debo estudiar b) (0,8 puntos) Escriba una secuencia gramatical de no más de quince palabras que contenga los siguientes elementos en el orden que considere oportuno: conjunción coordinante, verbo en voz pasiva y complemento agente. A continuación, complete una tabla como la siguiente con los elementos que haya usado en la secuencia. Conjunción coordinante Verbo en voz pasiva Complemento agente Responda dos de las siguientes tres preguntas: 2.3. (0,8 puntos) Indique a qué categoría gramatical, o clase de palabras, pertenece universales, analice su estructura morfológica y se",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria, día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/lengua-castellana-y-literatura-ii-6-de-julio.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/lengua-castellana-y-literatura-ii-6-de-julio.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria, día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/lengua-castellana-y-literatura-ii7-de-julio.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/lengua-castellana-y-literatura-ii7-de-julio.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/lengua-cast-y-literat-ii-sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/lengua-cast-y-literat-ii-sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/lengua-castell.-y-literatura-ii_prensa-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/lengua-castell.-y-literatura-ii_prensa-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio (día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/lengua-castellana-y-literatura-7_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/lengua-castellana-y-literatura-7_junio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio (día 8)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/lengua-castellana-y-literatura-8_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/lengua-castellana-y-literatura-8_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/lengua_julio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/lengua_julio_22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio (día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/lengua-castellana-y-liter.ii-6-de-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/lengua-castellana-y-liter.ii-6-de-junio_22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio (día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/lengua-castellana-y-liter.ii-7-de-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/lengua-castellana-y-liter.ii-7-de-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/lengua-castellana-y-literatura-ii-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/lengua-castellana-y-literatura-ii-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio (día 5)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/lengua-castellana-y-literatura-ii-5-de-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/lengua-castellana-y-literatura-ii-5-de-junio23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio (día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/lengua-castellana-y-literatura-ii-6-de-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/lengua-castellana-y-literatura-ii-6-de-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/lengua-castellana-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/lengua-castellana-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 3)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/lengua-castellana-y-literatura-ii-3_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/lengua-castellana-y-literatura-ii-3_junio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 4)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/lengua-castellana-y-literatura-ii-4_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/lengua-castellana-y-literatura-ii-4_junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/lengua-castellana-y-literatura-ii-17",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio (coincidentes)",
+   "examen": "https://www.ucm.es/file/lengua-castellana-y-literatura-ii-18",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (12:00)",
+   "examen": "https://www.ucm.es/file/lengua-castellana-y-literatura-ii-14",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (9:30)",
+   "examen": "https://www.ucm.es/file/lengua-castellana-y-literatura-ii-13",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (coincidentes)",
+   "examen": "https://www.ucm.es/file/lengua-castellana-y-literatura-ii-15",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio (12:00)",
+   "examen": "https://www.ucm.es/file/lengua-castellana-y-literatura-ii-23",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio (9:30)",
+   "examen": "https://www.ucm.es/file/lengua-castellana-y-literatura-ii-22",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 30,
+ "datos": {
+  "negativas_pct": 0,
+  "reparto_correctas": {},
+  "media_preguntas": 3,
+  "cobertura_conceptos_60": 63
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Comprension y comentario de texto, Morfologia y formacion de palabras, Literatura: poesia del siglo XX, Tipologia textual y generos, Literatura: novela del siglo XX) suman el 97 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 63 % de las preguntas.",
+  "Hemos encontrado 6 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Morfologia y formacion de palabras está subiendo en los últimos años (0.6 preguntas de media por examen).",
+  "Literatura: poesia del siglo XX está subiendo en los últimos años (0.4 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-10",
+   "tarea": "Comprension y comentario de texto: conceptos que más salen (resumen, tema del texto) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-15",
+   "tarea": "Morfologia y formacion de palabras: conceptos que más salen (categoria gramatical) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-18",
+   "tarea": "Literatura: poesia del siglo XX: conceptos que más salen (poesia, vanguardias, generacion del 27) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Tipologia textual y generos: conceptos que más salen (texto argumentativo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Literatura: novela del siglo XX: conceptos que más salen (novela, generacion del 98) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Sintaxis de la oracion simple: conceptos que más salen (complemento de regimen) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}

@@ -1,0 +1,601 @@
+{
+ "id": "pau-galicia-ingles",
+ "examen": "pau-galicia",
+ "institucion": "CiUG – Comisión Interuniversitaria de Galicia",
+ "pais": "ES",
+ "prueba_es": "PAU Galicia – Inglés (Lengua Extranjera II)",
+ "prueba_en": "University Entrance Exam Galicia – English (Foreign Language II)",
+ "asignatura_es": "PAU Galicia – Inglés (Lengua Extranjera II)",
+ "asignatura_en": "University Entrance Exam Galicia – English (Foreign Language II)",
+ "fase": "unica",
+ "fuente": "https://www.ciug.gal/pau/exames",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2021 Ordinaria y extraordinaria (mismo PDF)",
+  "2024 Ordinaria y extraordinaria (mismo PDF)",
+  "2025 Julio (extraordinaria)",
+  "2025 Junio (ordinaria)"
+ ],
+ "estructura_es": "Unas 7 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 31.0,
+   "preguntas": 9,
+   "media_por_examen": 2.2,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": []
+  },
+  {
+   "tema_es": "Modal verbs",
+   "tema_en": "Modal verbs",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 13.8,
+   "preguntas": 4,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "could",
+    "need",
+    "might"
+   ]
+  },
+  {
+   "tema_es": "Writing: opinion essay",
+   "tema_en": "Writing: opinion essay",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 10.3,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "words",
+    "composition",
+    "opinion"
+   ]
+  },
+  {
+   "tema_es": "Pronunciation and phonetics",
+   "tema_en": "Pronunciation and phonetics",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 10.3,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "pronunciation",
+    "sound"
+   ]
+  },
+  {
+   "tema_es": "Reading comprehension",
+   "tema_en": "Reading comprehension",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 10.3,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "according to the text",
+    "true or false"
+   ]
+  },
+  {
+   "tema_es": "Verb tenses",
+   "tema_en": "Verb tenses",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 6.9,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "would",
+    "used to",
+    "future"
+   ]
+  },
+  {
+   "tema_es": "Relative clauses",
+   "tema_en": "Relative clauses",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 6.9,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "which"
+   ]
+  },
+  {
+   "tema_es": "Vocabulary and word formation",
+   "tema_en": "Vocabulary and word formation",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 3.4,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "meaning"
+   ]
+  },
+  {
+   "tema_es": "Rewriting and transformation",
+   "tema_en": "Rewriting and transformation",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 3.4,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "too"
+   ]
+  },
+  {
+   "tema_es": "Gerunds, infinitives and linking words",
+   "tema_en": "Gerunds, infinitives and linking words",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 3.4,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "in spite of"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 3,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 6,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 9,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 10,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 1,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 2,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 4,
+   "tema": "Verb tenses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 6,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 7,
+   "tema": "Modal verbs"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 10,
+   "tema": "Gerunds, infinitives and linking words"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "words",
+   "tema": "Writing: opinion essay",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "pronunciation",
+   "tema": "Pronunciation and phonetics",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "sound",
+   "tema": "Pronunciation and phonetics",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "vowel",
+   "tema": "Pronunciation and phonetics",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "could",
+   "tema": "Modal verbs",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "composition",
+   "tema": "Writing: opinion essay",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "which",
+   "tema": "Relative clauses",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Relative clauses",
+   "texto": "Answer both subsections in this question. (2.5 points) 1.1. Indicate whether the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the part of the text which justifies your answer. (1.5 points) 1. Soaring summer temperatures across southern Europe could prompt a lasting shift in tourist habits.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Relative clauses",
+   "texto": "Answer both subsections in this question. (2.5 points) 1.1. Indicate whether the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the part of the text which justifies your answer. (1.5 points) 1. Soaring summer temperatures across southern Europe could prompt a lasting shift in tourist habits.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Pronunciation and phonetics",
+   "texto": "ANSWER THE TWO BLOCKS OF QUESTIONS: 2.1. Block 1. Pronunciation: (0.90 points) a. Which word has the same vowel sound as the letter underlined in the word “rude”? put, lose, bull, look b. In which word is the underlined vowel pronounced differently from the others? black, standing , separate, African. c. In which two words is the underlined letter pronounced /z/ as in “trees? respect, fees, abolished, consider seamstress, pose, sort, keeps d. In which two words are the underlined letters pronounced “i” / ɪ / as in “pick”? pink, women, file, meet, fibre, feel, cider, peer 2.2. Block 2. Complete the second sentence of each pair so that it has the same meaning as the first one. You must use the word or expression in italics. (1.60 points) a. She began talking on the phone an hour ago. … for … b. Were it not for that quiet moment of courage by Mrs. Parks I would not be president”, said Obama",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "pronunciation"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/zcJXcKBTbVBUbjj9",
+   "respuestas": "https://www.ciug.gal/link/zcJXcKBTbVBUbjj9"
+  },
+  {
+   "anio": 2021,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/vY4pVG23W6BZw4Tp",
+   "respuestas": "https://www.ciug.gal/link/vY4pVG23W6BZw4Tp"
+  },
+  {
+   "anio": 2022,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/Txz9SCjLYhcYe7v7",
+   "respuestas": "https://www.ciug.gal/link/Txz9SCjLYhcYe7v7"
+  },
+  {
+   "anio": 2023,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/T74LGRqYbC3a4R9W",
+   "respuestas": "https://www.ciug.gal/link/T74LGRqYbC3a4R9W"
+  },
+  {
+   "anio": 2024,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/9zdE66Rz9dQWhu47",
+   "respuestas": "https://www.ciug.gal/link/9zdE66Rz9dQWhu47"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio (extraordinaria)",
+   "examen": "https://www.ciug.gal/link/DMSyZtAS9ZPdsa5r",
+   "respuestas": "https://www.ciug.gal/link/H6Z5uxZ7pDWzvCtj"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (ordinaria)",
+   "examen": "https://www.ciug.gal/link/zjYQ9y6QygQu3xAn",
+   "respuestas": "https://www.ciug.gal/link/TqcfUMUTkX44mGKm"
+  }
+ ],
+ "n_preguntas": 29,
+ "datos": {
+  "negativas_pct": 28,
+  "reparto_correctas": {
+   "A": 100
+  },
+  "media_preguntas": 7,
+  "cobertura_conceptos_60": 10
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Otros, Modal verbs, Writing: opinion essay, Pronunciation and phonetics, Reading comprehension) suman el 76 % de todas las preguntas: empieza por ellos.",
+  "1 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 10 % de las preguntas.",
+  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Otros está subiendo en los últimos años (2.2 preguntas de media por examen).",
+  "Modal verbs está subiendo en los últimos años (1.0 preguntas de media por examen).",
+  "Writing: opinion essay está subiendo en los últimos años (0.8 preguntas de media por examen).",
+  "Relative clauses está subiendo en los últimos años (0.5 preguntas de media por examen).",
+  "Vocabulary and word formation está subiendo en los últimos años (0.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 28 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: A → 100 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-7",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 8-10",
+   "tarea": "Modal verbs: conceptos que más salen (could, need, might) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-12",
+   "tarea": "Writing: opinion essay: conceptos que más salen (words, composition, opinion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-14",
+   "tarea": "Pronunciation and phonetics: conceptos que más salen (pronunciation, sound) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 15-16",
+   "tarea": "Reading comprehension: conceptos que más salen (according to the text, true or false) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Verb tenses: conceptos que más salen (would, used to, future) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Relative clauses: conceptos que más salen (which) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Vocabulary and word formation: conceptos que más salen (meaning) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Rewriting and transformation: conceptos que más salen (too) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Gerunds, infinitives and linking words: conceptos que más salen (in spite of) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "2020-2024: un único PDF por año con convocatoria ordinaria y extraordinaria en gallego y castellano más criterios. 2025: examen y criterios por separado. Enlaces cortos ciug.gal/link/ que redirigen al PDF."
+}

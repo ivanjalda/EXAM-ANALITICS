@@ -1,6 +1,3846 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "examenes": {
+  "ope-sanidad-sacyl-enfermeria": {
+   "nombre": "OPE Sacyl (Castilla y León) – Enfermero/a",
+   "examen": "ope-sanidad",
+   "fuente": "https://www.saludcastillayleon.es/profesionales/es/procesos_selectivos",
+   "convocatorias": [
+    2025
+   ],
+   "preguntas": 89,
+   "temas": 7,
+   "pareto_temas": 3,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 53,
+     "porcentaje": 59.55,
+     "porcentaje_recientes": 59.55,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025 (examen 17 octubre)",
+       "n": 53
+      }
+     ],
+     "acumulado": 59.55,
+     "rango": 1
+    },
+    {
+     "tema": "Atención de enfermería especializada",
+     "preguntas": 12,
+     "porcentaje": 13.48,
+     "porcentaje_recientes": 13.48,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025 (examen 17 octubre)",
+       "n": 12
+      }
+     ],
+     "acumulado": 73.03,
+     "rango": 2
+    },
+    {
+     "tema": "Legislación sanitaria y estatutaria",
+     "preguntas": 7,
+     "porcentaje": 7.87,
+     "porcentaje_recientes": 7.87,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025 (examen 17 octubre)",
+       "n": 7
+      }
+     ],
+     "acumulado": 80.9,
+     "rango": 3
+    },
+    {
+     "tema": "Cuidados de enfermería y TCAE",
+     "preguntas": 7,
+     "porcentaje": 7.87,
+     "porcentaje_recientes": 7.87,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025 (examen 17 octubre)",
+       "n": 7
+      }
+     ],
+     "acumulado": 88.77,
+     "rango": 4
+    },
+    {
+     "tema": "Calidad, gestión y documentación",
+     "preguntas": 6,
+     "porcentaje": 6.74,
+     "porcentaje_recientes": 6.74,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025 (examen 17 octubre)",
+       "n": 6
+      }
+     ],
+     "acumulado": 95.51,
+     "rango": 5
+    },
+    {
+     "tema": "Higiene, esterilización y prevención de infecciones",
+     "preguntas": 3,
+     "porcentaje": 3.37,
+     "porcentaje_recientes": 3.37,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025 (examen 17 octubre)",
+       "n": 3
+      }
+     ],
+     "acumulado": 98.88,
+     "rango": 6
+    },
+    {
+     "tema": "Celador: funciones y traslados",
+     "preguntas": 1,
+     "porcentaje": 1.12,
+     "porcentaje_recientes": 1.12,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2025 (examen 17 octubre)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 7
+    }
+   ]
+  },
+  "pau-galicia-biologia": {
+   "nombre": "PAU Galicia – Biología",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 48,
+   "temas": 14,
+   "pareto_temas": 7,
+   "ranking": [
+    {
+     "tema": "Celula y membrana",
+     "preguntas": 16,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 45.83,
+     "aparece_en": 6,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 5
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 33.33,
+     "rango": 1
+    },
+    {
+     "tema": "Inmunologia",
+     "preguntas": 5,
+     "porcentaje": 10.42,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 43.75,
+     "rango": 2
+    },
+    {
+     "tema": "Proteinas y enzimas",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 52.08,
+     "rango": 3
+    },
+    {
+     "tema": "Microbiologia",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 60.41,
+     "rango": 4
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 3,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.66,
+     "rango": 5
+    },
+    {
+     "tema": "Genetica mendeliana",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 74.99,
+     "rango": 6
+    },
+    {
+     "tema": "Acidos nucleicos",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 83.32,
+     "rango": 7
+    },
+    {
+     "tema": "Organulos celulares",
+     "preguntas": 2,
+     "porcentaje": 4.17,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 87.49,
+     "rango": 8
+    },
+    {
+     "tema": "Lipidos",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 89.57,
+     "rango": 9
+    },
+    {
+     "tema": "Biotecnologia e ingenieria genetica",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 91.65,
+     "rango": 10
+    },
+    {
+     "tema": "Ciclo celular, mitosis y meiosis",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.73,
+     "rango": 11
+    },
+    {
+     "tema": "Bioelementos, agua y sales",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 95.81,
+     "rango": 12
+    },
+    {
+     "tema": "Metabolismo: catabolismo",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.89,
+     "rango": 13
+    },
+    {
+     "tema": "Mutaciones y evolucion",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.97,
+     "rango": 14
+    }
+   ]
+  },
+  "pau-galicia-filosofia": {
+   "nombre": "PAU Galicia – Historia de la Filosofía",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 28,
+   "temas": 8,
+   "pareto_temas": 5,
+   "ranking": [
+    {
+     "tema": "Platon",
+     "preguntas": 6,
+     "porcentaje": 21.43,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 21.43,
+     "rango": 1
+    },
+    {
+     "tema": "Empirismo: Hume y Locke",
+     "preguntas": 7,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 18.75,
+     "aparece_en": 6,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 46.43,
+     "rango": 2
+    },
+    {
+     "tema": "Aristoteles",
+     "preguntas": 4,
+     "porcentaje": 14.29,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 60.72,
+     "rango": 3
+    },
+    {
+     "tema": "Racionalismo: Descartes",
+     "preguntas": 4,
+     "porcentaje": 14.29,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 75.01,
+     "rango": 4
+    },
+    {
+     "tema": "Ilustracion y Kant",
+     "preguntas": 3,
+     "porcentaje": 10.71,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 85.72,
+     "rango": 5
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 2,
+     "porcentaje": 7.14,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 92.86,
+     "rango": 6
+    },
+    {
+     "tema": "Filosofia contemporanea",
+     "preguntas": 1,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.43,
+     "rango": 7
+    },
+    {
+     "tema": "Nietzsche",
+     "preguntas": 1,
+     "porcentaje": 3.57,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 8
+    }
+   ]
+  },
+  "pau-galicia-fisica": {
+   "nombre": "PAU Galicia – Física",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 48,
+   "temas": 9,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Interaccion gravitatoria",
+     "preguntas": 11,
+     "porcentaje": 22.92,
+     "porcentaje_recientes": 37.5,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 3
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 22.92,
+     "rango": 1
+    },
+    {
+     "tema": "Campo electrico",
+     "preguntas": 8,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 39.59,
+     "rango": 2
+    },
+    {
+     "tema": "Optica geometrica",
+     "preguntas": 7,
+     "porcentaje": 14.58,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 54.17,
+     "rango": 3
+    },
+    {
+     "tema": "Fisica nuclear",
+     "preguntas": 6,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.67,
+     "rango": 4
+    },
+    {
+     "tema": "Campo magnetico",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 75.0,
+     "rango": 5
+    },
+    {
+     "tema": "Movimiento armonico simple",
+     "preguntas": 6,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 6
+    },
+    {
+     "tema": "Ondas",
+     "preguntas": 3,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.75,
+     "rango": 7
+    },
+    {
+     "tema": "Fisica cuantica",
+     "preguntas": 2,
+     "porcentaje": 4.17,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.92,
+     "rango": 8
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 9
+    }
+   ]
+  },
+  "pau-galicia-historia-espana": {
+   "nombre": "PAU Galicia – Historia de España",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 34,
+   "temas": 14,
+   "pareto_temas": 9,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 4,
+     "porcentaje": 11.76,
+     "porcentaje_recientes": 21.05,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 11.76,
+     "rango": 1
+    },
+    {
+     "tema": "Siglo XVIII: Borbones e Ilustracion",
+     "preguntas": 5,
+     "porcentaje": 14.71,
+     "porcentaje_recientes": 15.79,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 26.47,
+     "rango": 2
+    },
+    {
+     "tema": "Monarquia hispanica (Austrias)",
+     "preguntas": 3,
+     "porcentaje": 8.82,
+     "porcentaje_recientes": 15.79,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 35.29,
+     "rango": 3
+    },
+    {
+     "tema": "Construccion del Estado liberal (1833-1874)",
+     "preguntas": 5,
+     "porcentaje": 14.71,
+     "porcentaje_recientes": 10.53,
+     "aparece_en": 2,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 4
+    },
+    {
+     "tema": "Franquismo",
+     "preguntas": 3,
+     "porcentaje": 8.82,
+     "porcentaje_recientes": 10.53,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 58.82,
+     "rango": 5
+    },
+    {
+     "tema": "Restauracion (1874-1902)",
+     "preguntas": 3,
+     "porcentaje": 8.82,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 67.64,
+     "rango": 6
+    },
+    {
+     "tema": "Crisis del Antiguo Regimen (1808-1833)",
+     "preguntas": 2,
+     "porcentaje": 5.88,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 73.52,
+     "rango": 7
+    },
+    {
+     "tema": "Reinos cristianos y Reconquista",
+     "preguntas": 2,
+     "porcentaje": 5.88,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 79.4,
+     "rango": 8
+    },
+    {
+     "tema": "Transicion y democracia",
+     "preguntas": 2,
+     "porcentaje": 5.88,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 85.28,
+     "rango": 9
+    },
+    {
+     "tema": "Segunda Republica",
+     "preguntas": 1,
+     "porcentaje": 2.94,
+     "porcentaje_recientes": 5.26,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 88.22,
+     "rango": 10
+    },
+    {
+     "tema": "Prehistoria y Hispania romana",
+     "preguntas": 1,
+     "porcentaje": 2.94,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 91.16,
+     "rango": 11
+    },
+    {
+     "tema": "Reyes Catolicos y descubrimiento",
+     "preguntas": 1,
+     "porcentaje": 2.94,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 94.1,
+     "rango": 12
+    },
+    {
+     "tema": "Guerra Civil",
+     "preguntas": 1,
+     "porcentaje": 2.94,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.04,
+     "rango": 13
+    },
+    {
+     "tema": "Economia y sociedad del siglo XIX",
+     "preguntas": 1,
+     "porcentaje": 2.94,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.98,
+     "rango": 14
+    }
+   ]
+  },
+  "pau-galicia-ingles": {
+   "nombre": "PAU Galicia – Inglés (Lengua Extranjera II)",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2021,
+    2024,
+    2025
+   ],
+   "preguntas": 29,
+   "temas": 10,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 9,
+     "porcentaje": 31.03,
+     "porcentaje_recientes": 31.03,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 5
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 4
+      }
+     ],
+     "acumulado": 31.03,
+     "rango": 1
+    },
+    {
+     "tema": "Modal verbs",
+     "preguntas": 4,
+     "porcentaje": 13.79,
+     "porcentaje_recientes": 13.79,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 44.82,
+     "rango": 2
+    },
+    {
+     "tema": "Pronunciation and phonetics",
+     "preguntas": 3,
+     "porcentaje": 10.34,
+     "porcentaje_recientes": 10.34,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 55.16,
+     "rango": 3
+    },
+    {
+     "tema": "Writing: opinion essay",
+     "preguntas": 3,
+     "porcentaje": 10.34,
+     "porcentaje_recientes": 10.34,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 65.5,
+     "rango": 4
+    },
+    {
+     "tema": "Reading comprehension",
+     "preguntas": 3,
+     "porcentaje": 10.34,
+     "porcentaje_recientes": 10.34,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      }
+     ],
+     "acumulado": 75.84,
+     "rango": 5
+    },
+    {
+     "tema": "Verb tenses",
+     "preguntas": 2,
+     "porcentaje": 6.9,
+     "porcentaje_recientes": 6.9,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 82.74,
+     "rango": 6
+    },
+    {
+     "tema": "Relative clauses",
+     "preguntas": 2,
+     "porcentaje": 6.9,
+     "porcentaje_recientes": 6.9,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 89.64,
+     "rango": 7
+    },
+    {
+     "tema": "Vocabulary and word formation",
+     "preguntas": 1,
+     "porcentaje": 3.45,
+     "porcentaje_recientes": 3.45,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.09,
+     "rango": 8
+    },
+    {
+     "tema": "Rewriting and transformation",
+     "preguntas": 1,
+     "porcentaje": 3.45,
+     "porcentaje_recientes": 3.45,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.54,
+     "rango": 9
+    },
+    {
+     "tema": "Gerunds, infinitives and linking words",
+     "preguntas": 1,
+     "porcentaje": 3.45,
+     "porcentaje_recientes": 3.45,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 10
+    }
+   ]
+  },
+  "pau-galicia-lengua": {
+   "nombre": "PAU Galicia – Lengua Castellana y Literatura II",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021
+   ],
+   "preguntas": 16,
+   "temas": 6,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Comprension y comentario de texto",
+     "preguntas": 5,
+     "porcentaje": 31.25,
+     "porcentaje_recientes": 31.25,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      }
+     ],
+     "acumulado": 31.25,
+     "rango": 1
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 5,
+     "porcentaje": 31.25,
+     "porcentaje_recientes": 31.25,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      }
+     ],
+     "acumulado": 62.5,
+     "rango": 2
+    },
+    {
+     "tema": "Literatura: poesia del siglo XX",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 75.0,
+     "rango": 3
+    },
+    {
+     "tema": "Literatura: novela del siglo XX",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 4
+    },
+    {
+     "tema": "Literatura hispanoamericana y actual",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.75,
+     "rango": 5
+    },
+    {
+     "tema": "Oracion compuesta y subordinacion",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 6
+    }
+   ]
+  },
+  "pau-galicia-matematicas-ccss": {
+   "nombre": "PAU Galicia – Matemáticas Aplicadas a las CCSS II",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 38,
+   "temas": 8,
+   "pareto_temas": 5,
+   "ranking": [
+    {
+     "tema": "Probabilidad",
+     "preguntas": 7,
+     "porcentaje": 18.42,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 18.42,
+     "rango": 1
+    },
+    {
+     "tema": "Derivadas y optimizacion",
+     "preguntas": 7,
+     "porcentaje": 18.42,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 36.84,
+     "rango": 2
+    },
+    {
+     "tema": "Matrices",
+     "preguntas": 7,
+     "porcentaje": 18.42,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 55.26,
+     "rango": 3
+    },
+    {
+     "tema": "Programacion lineal",
+     "preguntas": 5,
+     "porcentaje": 13.16,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 68.42,
+     "rango": 4
+    },
+    {
+     "tema": "Funciones y limites",
+     "preguntas": 5,
+     "porcentaje": 13.16,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 81.58,
+     "rango": 5
+    },
+    {
+     "tema": "Distribuciones binomial y normal",
+     "preguntas": 3,
+     "porcentaje": 7.89,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 89.47,
+     "rango": 6
+    },
+    {
+     "tema": "Inferencia: muestreo e intervalos",
+     "preguntas": 3,
+     "porcentaje": 7.89,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.36,
+     "rango": 7
+    },
+    {
+     "tema": "Sistemas de ecuaciones",
+     "preguntas": 1,
+     "porcentaje": 2.63,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 8
+    }
+   ]
+  },
+  "pau-galicia-matematicas-ii": {
+   "nombre": "PAU Galicia – Matemáticas II",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 48,
+   "temas": 8,
+   "pareto_temas": 5,
+   "ranking": [
+    {
+     "tema": "Geometria: vectores, rectas y planos",
+     "preguntas": 16,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 29.17,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 4
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 3
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      }
+     ],
+     "acumulado": 33.33,
+     "rango": 1
+    },
+    {
+     "tema": "Matrices y determinantes",
+     "preguntas": 9,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 52.08,
+     "rango": 2
+    },
+    {
+     "tema": "Sistemas de ecuaciones lineales",
+     "preguntas": 7,
+     "porcentaje": 14.58,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.66,
+     "rango": 3
+    },
+    {
+     "tema": "Distribuciones de probabilidad",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 74.99,
+     "rango": 4
+    },
+    {
+     "tema": "Probabilidad",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 83.32,
+     "rango": 5
+    },
+    {
+     "tema": "Limites y continuidad",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 91.65,
+     "rango": 6
+    },
+    {
+     "tema": "Derivadas y aplicaciones",
+     "preguntas": 3,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.9,
+     "rango": 7
+    },
+    {
+     "tema": "Geometria metrica",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.98,
+     "rango": 8
+    }
+   ]
+  },
+  "pau-galicia-quimica": {
+   "nombre": "PAU Galicia – Química",
+   "examen": "pau-galicia",
+   "fuente": "https://www.ciug.gal/pau/exames",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 48,
+   "temas": 10,
+   "pareto_temas": 7,
+   "ranking": [
+    {
+     "tema": "Acidos y bases",
+     "preguntas": 9,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 18.75,
+     "rango": 1
+    },
+    {
+     "tema": "Equilibrio quimico",
+     "preguntas": 8,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 35.42,
+     "rango": 2
+    },
+    {
+     "tema": "Estructura atomica",
+     "preguntas": 5,
+     "porcentaje": 10.42,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 45.84,
+     "rango": 3
+    },
+    {
+     "tema": "Enlace quimico",
+     "preguntas": 5,
+     "porcentaje": 10.42,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 2
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 56.26,
+     "rango": 4
+    },
+    {
+     "tema": "Reacciones redox",
+     "preguntas": 5,
+     "porcentaje": 10.42,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.68,
+     "rango": 5
+    },
+    {
+     "tema": "Quimica organica",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (ordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 75.01,
+     "rango": 6
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 4,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 83.34,
+     "rango": 7
+    },
+    {
+     "tema": "Solubilidad y precipitacion",
+     "preguntas": 5,
+     "porcentaje": 10.42,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 2
+      },
+      {
+       "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.76,
+     "rango": 8
+    },
+    {
+     "tema": "Termoquimica y espontaneidad",
+     "preguntas": 2,
+     "porcentaje": 4.17,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (extraordinaria)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.93,
+     "rango": 9
+    },
+    {
+     "tema": "Formulacion y estequiometria",
+     "preguntas": 1,
+     "porcentaje": 2.08,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 10
+    }
+   ]
+  },
+  "pau-madrid-biologia": {
+   "nombre": "PAU Comunidad de Madrid – Biología",
+   "examen": "pau-madrid",
+   "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+   "convocatorias": [
+    2025,
+    2026
+   ],
+   "preguntas": 26,
+   "temas": 13,
+   "pareto_temas": 8,
+   "ranking": [
+    {
+     "tema": "Genetica molecular",
+     "preguntas": 4,
+     "porcentaje": 15.38,
+     "porcentaje_recientes": 15.38,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 15.38,
+     "rango": 1
+    },
+    {
+     "tema": "Metabolismo: catabolismo",
+     "preguntas": 4,
+     "porcentaje": 15.38,
+     "porcentaje_recientes": 15.38,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 30.76,
+     "rango": 2
+    },
+    {
+     "tema": "Inmunologia",
+     "preguntas": 3,
+     "porcentaje": 11.54,
+     "porcentaje_recientes": 11.54,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 42.3,
+     "rango": 3
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 3,
+     "porcentaje": 11.54,
+     "porcentaje_recientes": 11.54,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio",
+       "n": 2
+      },
+      {
+       "s": "2025 Julio",
+       "n": 1
+      }
+     ],
+     "acumulado": 53.84,
+     "rango": 4
+    },
+    {
+     "tema": "Biotecnologia e ingenieria genetica",
+     "preguntas": 2,
+     "porcentaje": 7.69,
+     "porcentaje_recientes": 7.69,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 61.53,
+     "rango": 5
+    },
+    {
+     "tema": "Glucidos",
+     "preguntas": 2,
+     "porcentaje": 7.69,
+     "porcentaje_recientes": 7.69,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 69.22,
+     "rango": 6
+    },
+    {
+     "tema": "Lipidos",
+     "preguntas": 2,
+     "porcentaje": 7.69,
+     "porcentaje_recientes": 7.69,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 76.91,
+     "rango": 7
+    },
+    {
+     "tema": "Acidos nucleicos",
+     "preguntas": 1,
+     "porcentaje": 3.85,
+     "porcentaje_recientes": 3.85,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      }
+     ],
+     "acumulado": 80.76,
+     "rango": 8
+    },
+    {
+     "tema": "Ciclo celular, mitosis y meiosis",
+     "preguntas": 1,
+     "porcentaje": 3.85,
+     "porcentaje_recientes": 3.85,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      }
+     ],
+     "acumulado": 84.61,
+     "rango": 9
+    },
+    {
+     "tema": "Celula y membrana",
+     "preguntas": 1,
+     "porcentaje": 3.85,
+     "porcentaje_recientes": 3.85,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 88.46,
+     "rango": 10
+    },
+    {
+     "tema": "Microbiologia",
+     "preguntas": 1,
+     "porcentaje": 3.85,
+     "porcentaje_recientes": 3.85,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 92.31,
+     "rango": 11
+    },
+    {
+     "tema": "Bioelementos, agua y sales",
+     "preguntas": 1,
+     "porcentaje": 3.85,
+     "porcentaje_recientes": 3.85,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.16,
+     "rango": 12
+    },
+    {
+     "tema": "Organulos celulares",
+     "preguntas": 1,
+     "porcentaje": 3.85,
+     "porcentaje_recientes": 3.85,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 13
+    }
+   ]
+  },
+  "pau-madrid-fisica": {
+   "nombre": "PAU Comunidad de Madrid – Física",
+   "examen": "pau-madrid",
+   "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+   "convocatorias": [
+    2025,
+    2026
+   ],
+   "preguntas": 16,
+   "temas": 8,
+   "pareto_temas": 5,
+   "ranking": [
+    {
+     "tema": "Interaccion gravitatoria",
+     "preguntas": 4,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 25.0,
+     "rango": 1
+    },
+    {
+     "tema": "Campo electrico",
+     "preguntas": 4,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 2
+    },
+    {
+     "tema": "Movimiento armonico simple",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 2
+      }
+     ],
+     "acumulado": 62.5,
+     "rango": 3
+    },
+    {
+     "tema": "Ondas",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 75.0,
+     "rango": 4
+    },
+    {
+     "tema": "Fisica relativista",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 81.25,
+     "rango": 5
+    },
+    {
+     "tema": "Fisica nuclear",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 6
+    },
+    {
+     "tema": "Optica geometrica",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.75,
+     "rango": 7
+    },
+    {
+     "tema": "Fisica cuantica",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 8
+    }
+   ]
+  },
+  "pau-madrid-historia-espana": {
+   "nombre": "PAU Comunidad de Madrid – Historia de España",
+   "examen": "pau-madrid",
+   "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+   "convocatorias": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "preguntas": 129,
+   "temas": 15,
+   "pareto_temas": 9,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 42,
+     "porcentaje": 32.56,
+     "porcentaje_recientes": 29.63,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Junio (día 4)",
+       "n": 4
+      },
+      {
+       "s": "2022 Junio (día 7)",
+       "n": 3
+      },
+      {
+       "s": "2023 Junio (día 5)",
+       "n": 3
+      },
+      {
+       "s": "2024 Julio",
+       "n": 3
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 3
+      }
+     ],
+     "acumulado": 32.56,
+     "rango": 1
+    },
+    {
+     "tema": "Prehistoria y Hispania romana",
+     "preguntas": 11,
+     "porcentaje": 8.53,
+     "porcentaje_recientes": 7.41,
+     "aparece_en": 7,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Julio (ordinaria, día 6)",
+       "n": 1
+      },
+      {
+       "s": "2020 Julio (ordinaria, día 7)",
+       "n": 1
+      },
+      {
+       "s": "2021 Julio",
+       "n": 1
+      },
+      {
+       "s": "2022 Julio",
+       "n": 1
+      },
+      {
+       "s": "2022 Junio (día 6)",
+       "n": 1
+      }
+     ],
+     "acumulado": 41.09,
+     "rango": 2
+    },
+    {
+     "tema": "Restauracion (1874-1902)",
+     "preguntas": 8,
+     "porcentaje": 6.2,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Julio",
+       "n": 2
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 2
+      },
+      {
+       "s": "2024 Junio (día 4)",
+       "n": 2
+      },
+      {
+       "s": "2020 Septiembre (extraordinaria)",
+       "n": 1
+      },
+      {
+       "s": "2021 Junio (día 7)",
+       "n": 1
+      }
+     ],
+     "acumulado": 47.29,
+     "rango": 3
+    },
+    {
+     "tema": "Franquismo",
+     "preguntas": 7,
+     "porcentaje": 5.43,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Julio",
+       "n": 2
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 2
+      },
+      {
+       "s": "2024 Junio (día 4)",
+       "n": 2
+      },
+      {
+       "s": "2021 Julio",
+       "n": 1
+      }
+     ],
+     "acumulado": 52.72,
+     "rango": 4
+    },
+    {
+     "tema": "Transicion y democracia",
+     "preguntas": 6,
+     "porcentaje": 4.65,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Julio",
+       "n": 2
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 2
+      },
+      {
+       "s": "2024 Junio (día 4)",
+       "n": 2
+      }
+     ],
+     "acumulado": 57.37,
+     "rango": 5
+    },
+    {
+     "tema": "Monarquia hispanica (Austrias)",
+     "preguntas": 17,
+     "porcentaje": 13.18,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Julio (ordinaria, día 6)",
+       "n": 2
+      },
+      {
+       "s": "2020 Julio (ordinaria, día 7)",
+       "n": 2
+      },
+      {
+       "s": "2021 Julio",
+       "n": 2
+      },
+      {
+       "s": "2022 Julio",
+       "n": 2
+      },
+      {
+       "s": "2023 Junio (día 6)",
+       "n": 2
+      }
+     ],
+     "acumulado": 70.55,
+     "rango": 6
+    },
+    {
+     "tema": "Reyes Catolicos y descubrimiento",
+     "preguntas": 8,
+     "porcentaje": 6.2,
+     "porcentaje_recientes": 5.56,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Julio",
+       "n": 2
+      },
+      {
+       "s": "2021 Junio (día 8)",
+       "n": 1
+      },
+      {
+       "s": "2022 Junio (día 6)",
+       "n": 1
+      },
+      {
+       "s": "2022 Junio (día 7)",
+       "n": 1
+      },
+      {
+       "s": "2024 Julio",
+       "n": 1
+      }
+     ],
+     "acumulado": 76.75,
+     "rango": 7
+    },
+    {
+     "tema": "Alfonso XIII y dictadura de Primo de Rivera",
+     "preguntas": 4,
+     "porcentaje": 3.1,
+     "porcentaje_recientes": 5.56,
+     "aparece_en": 2,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2021 Junio (día 8)",
+       "n": 1
+      },
+      {
+       "s": "2024 Julio",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 4)",
+       "n": 1
+      }
+     ],
+     "acumulado": 79.85,
+     "rango": 8
+    },
+    {
+     "tema": "Segunda Republica",
+     "preguntas": 3,
+     "porcentaje": 2.33,
+     "porcentaje_recientes": 5.56,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Julio",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 4)",
+       "n": 1
+      }
+     ],
+     "acumulado": 82.18,
+     "rango": 9
+    },
+    {
+     "tema": "Guerra Civil",
+     "preguntas": 3,
+     "porcentaje": 2.33,
+     "porcentaje_recientes": 5.56,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Julio",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 4)",
+       "n": 1
+      }
+     ],
+     "acumulado": 84.51,
+     "rango": 10
+    },
+    {
+     "tema": "Crisis del Antiguo Regimen (1808-1833)",
+     "preguntas": 2,
+     "porcentaje": 1.55,
+     "porcentaje_recientes": 3.7,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Julio",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 1
+      }
+     ],
+     "acumulado": 86.06,
+     "rango": 11
+    },
+    {
+     "tema": "Construccion del Estado liberal (1833-1874)",
+     "preguntas": 2,
+     "porcentaje": 1.55,
+     "porcentaje_recientes": 3.7,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 Julio",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (día 3)",
+       "n": 1
+      }
+     ],
+     "acumulado": 87.61,
+     "rango": 12
+    },
+    {
+     "tema": "Al-Andalus",
+     "preguntas": 6,
+     "porcentaje": 4.65,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 Julio",
+       "n": 2
+      },
+      {
+       "s": "2020 Julio (ordinaria, día 7)",
+       "n": 1
+      },
+      {
+       "s": "2020 Septiembre (extraordinaria)",
+       "n": 1
+      },
+      {
+       "s": "2021 Junio (día 7)",
+       "n": 1
+      },
+      {
+       "s": "2023 Junio (día 5)",
+       "n": 1
+      }
+     ],
+     "acumulado": 92.26,
+     "rango": 13
+    },
+    {
+     "tema": "Reinos cristianos y Reconquista",
+     "preguntas": 5,
+     "porcentaje": 3.88,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Septiembre (extraordinaria)",
+       "n": 1
+      },
+      {
+       "s": "2021 Junio (día 7)",
+       "n": 1
+      },
+      {
+       "s": "2021 Junio (día 8)",
+       "n": 1
+      },
+      {
+       "s": "2022 Junio (día 7)",
+       "n": 1
+      },
+      {
+       "s": "2023 Junio (día 6)",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.14,
+     "rango": 14
+    },
+    {
+     "tema": "Siglo XVIII: Borbones e Ilustracion",
+     "preguntas": 5,
+     "porcentaje": 3.88,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 3,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Julio (ordinaria, día 6)",
+       "n": 1
+      },
+      {
+       "s": "2022 Junio (día 6)",
+       "n": 1
+      },
+      {
+       "s": "2022 Junio (día 7)",
+       "n": 1
+      },
+      {
+       "s": "2023 Julio",
+       "n": 1
+      },
+      {
+       "s": "2023 Junio (día 6)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.02,
+     "rango": 15
+    }
+   ]
+  },
+  "pau-madrid-ingles": {
+   "nombre": "PAU Comunidad de Madrid – Inglés (Lengua Extranjera II)",
+   "examen": "pau-madrid",
+   "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+   "convocatorias": [
+    2025,
+    2026
+   ],
+   "preguntas": 30,
+   "temas": 7,
+   "pareto_temas": 3,
+   "ranking": [
+    {
+     "tema": "Writing: opinion essay",
+     "preguntas": 13,
+     "porcentaje": 43.33,
+     "porcentaje_recientes": 43.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio (9:30)",
+       "n": 3
+      },
+      {
+       "s": "2025 Julio",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (12:00)",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (9:30)",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 2
+      }
+     ],
+     "acumulado": 43.33,
+     "rango": 1
+    },
+    {
+     "tema": "Reading comprehension",
+     "preguntas": 7,
+     "porcentaje": 23.33,
+     "porcentaje_recientes": 23.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (12:00)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (9:30)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio (12:00)",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.66,
+     "rango": 2
+    },
+    {
+     "tema": "Vocabulary and word formation",
+     "preguntas": 5,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (9:30)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio (12:00)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio (9:30)",
+       "n": 1
+      }
+     ],
+     "acumulado": 83.33,
+     "rango": 3
+    },
+    {
+     "tema": "Writing: email, letter and narrative",
+     "preguntas": 2,
+     "porcentaje": 6.67,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (9:30)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 90.0,
+     "rango": 4
+    },
+    {
+     "tema": "Relative clauses",
+     "preguntas": 1,
+     "porcentaje": 3.33,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (12:00)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.33,
+     "rango": 5
+    },
+    {
+     "tema": "Gerunds, infinitives and linking words",
+     "preguntas": 1,
+     "porcentaje": 3.33,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (12:00)",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.66,
+     "rango": 6
+    },
+    {
+     "tema": "Rewriting and transformation",
+     "preguntas": 1,
+     "porcentaje": 3.33,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio (12:00)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 7
+    }
+   ]
+  },
+  "pau-madrid-lengua": {
+   "nombre": "PAU Comunidad de Madrid – Lengua Castellana y Literatura II",
+   "examen": "pau-madrid",
+   "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+   "convocatorias": [
+    2021,
+    2025,
+    2026
+   ],
+   "preguntas": 30,
+   "temas": 6,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Comprension y comentario de texto",
+     "preguntas": 13,
+     "porcentaje": 43.33,
+     "porcentaje_recientes": 43.33,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Julio",
+       "n": 2
+      },
+      {
+       "s": "2021 Junio (día 7)",
+       "n": 2
+      },
+      {
+       "s": "2021 Junio (día 8)",
+       "n": 2
+      },
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 43.33,
+     "rango": 1
+    },
+    {
+     "tema": "Morfologia y formacion de palabras",
+     "preguntas": 6,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Julio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (12:00)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (9:30)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 63.33,
+     "rango": 2
+    },
+    {
+     "tema": "Literatura: poesia del siglo XX",
+     "preguntas": 4,
+     "porcentaje": 13.33,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (9:30)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio (12:00)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio (9:30)",
+       "n": 1
+      }
+     ],
+     "acumulado": 76.66,
+     "rango": 3
+    },
+    {
+     "tema": "Tipologia textual y generos",
+     "preguntas": 3,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2021 Julio",
+       "n": 1
+      },
+      {
+       "s": "2021 Junio (día 7)",
+       "n": 1
+      },
+      {
+       "s": "2021 Junio (día 8)",
+       "n": 1
+      }
+     ],
+     "acumulado": 86.66,
+     "rango": 4
+    },
+    {
+     "tema": "Literatura: novela del siglo XX",
+     "preguntas": 3,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (12:00)",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 96.66,
+     "rango": 5
+    },
+    {
+     "tema": "Sintaxis de la oracion simple",
+     "preguntas": 1,
+     "porcentaje": 3.33,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio (9:30)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 6
+    }
+   ]
+  },
+  "pau-madrid-matematicas-ccss": {
+   "nombre": "PAU Comunidad de Madrid – Matemáticas Aplicadas a las CCSS II",
+   "examen": "pau-madrid",
+   "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+   "convocatorias": [
+    2025,
+    2026
+   ],
+   "preguntas": 16,
+   "temas": 6,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Probabilidad",
+     "preguntas": 5,
+     "porcentaje": 31.25,
+     "porcentaje_recientes": 31.25,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 31.25,
+     "rango": 1
+    },
+    {
+     "tema": "Inferencia: muestreo e intervalos",
+     "preguntas": 3,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 18.75,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 2
+    },
+    {
+     "tema": "Programacion lineal",
+     "preguntas": 3,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 18.75,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 68.75,
+     "rango": 3
+    },
+    {
+     "tema": "Funciones y limites",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 81.25,
+     "rango": 4
+    },
+    {
+     "tema": "Derivadas y optimizacion",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.75,
+     "rango": 5
+    },
+    {
+     "tema": "Matrices",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 6
+    }
+   ]
+  },
+  "pau-madrid-matematicas-ii": {
+   "nombre": "PAU Comunidad de Madrid – Matemáticas II",
+   "examen": "pau-madrid",
+   "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+   "convocatorias": [
+    2025,
+    2026
+   ],
+   "preguntas": 17,
+   "temas": 8,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Geometria: vectores, rectas y planos",
+     "preguntas": 5,
+     "porcentaje": 29.41,
+     "porcentaje_recientes": 29.41,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 2
+      },
+      {
+       "s": "2026 Junio",
+       "n": 2
+      },
+      {
+       "s": "2025 Julio",
+       "n": 1
+      }
+     ],
+     "acumulado": 29.41,
+     "rango": 1
+    },
+    {
+     "tema": "Distribuciones de probabilidad",
+     "preguntas": 2,
+     "porcentaje": 11.76,
+     "porcentaje_recientes": 11.76,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 41.17,
+     "rango": 2
+    },
+    {
+     "tema": "Matrices y determinantes",
+     "preguntas": 2,
+     "porcentaje": 11.76,
+     "porcentaje_recientes": 11.76,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 52.93,
+     "rango": 3
+    },
+    {
+     "tema": "Sistemas de ecuaciones lineales",
+     "preguntas": 2,
+     "porcentaje": 11.76,
+     "porcentaje_recientes": 11.76,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 64.69,
+     "rango": 4
+    },
+    {
+     "tema": "Geometria metrica",
+     "preguntas": 2,
+     "porcentaje": 11.76,
+     "porcentaje_recientes": 11.76,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Julio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 76.45,
+     "rango": 5
+    },
+    {
+     "tema": "Probabilidad",
+     "preguntas": 2,
+     "porcentaje": 11.76,
+     "porcentaje_recientes": 11.76,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio",
+       "n": 1
+      },
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 88.21,
+     "rango": 6
+    },
+    {
+     "tema": "Representacion de funciones",
+     "preguntas": 1,
+     "porcentaje": 5.88,
+     "porcentaje_recientes": 5.88,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Junio (coincidentes)",
+       "n": 1
+      }
+     ],
+     "acumulado": 94.09,
+     "rango": 7
+    },
+    {
+     "tema": "Derivadas y aplicaciones",
+     "preguntas": 1,
+     "porcentaje": 5.88,
+     "porcentaje_recientes": 5.88,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.97,
+     "rango": 8
+    }
+   ]
+  },
   "uned-m25-biologia": {
    "nombre": "Biología",
    "examen": "mayores-uned",

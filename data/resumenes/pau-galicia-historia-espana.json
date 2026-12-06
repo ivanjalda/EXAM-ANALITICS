@@ -1,0 +1,928 @@
+{
+ "id": "pau-galicia-historia-espana",
+ "examen": "pau-galicia",
+ "institucion": "CiUG – Comisión Interuniversitaria de Galicia",
+ "pais": "ES",
+ "prueba_es": "PAU Galicia – Historia de España",
+ "prueba_en": "University Entrance Exam Galicia – History of Spain",
+ "asignatura_es": "PAU Galicia – Historia de España",
+ "asignatura_en": "University Entrance Exam Galicia – History of Spain",
+ "fase": "unica",
+ "fuente": "https://www.ciug.gal/pau/exames",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2020 Ordinaria y extraordinaria (mismo PDF)",
+  "2021 Ordinaria y extraordinaria (mismo PDF)",
+  "2022 Ordinaria y extraordinaria (mismo PDF)",
+  "2023 Ordinaria y extraordinaria (mismo PDF)",
+  "2024 Ordinaria y extraordinaria (mismo PDF)",
+  "2025 Julio (extraordinaria)",
+  "2025 Junio (ordinaria)"
+ ],
+ "estructura_es": "Unas 5 preguntas por examen (media de 7 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Siglo XVIII: Borbones e Ilustracion",
+   "tema_en": "Siglo XVIII: Borbones e Ilustracion",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 14.7,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "reformismo",
+    "guerra de sucesion",
+    "ilustracion",
+    "despotismo ilustrado"
+   ]
+  },
+  {
+   "tema_es": "Construccion del Estado liberal (1833-1874)",
+   "tema_en": "Construccion del Estado liberal (1833-1874)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 14.7,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "constitucion de 1869",
+    "gloriosa",
+    "mendizabal",
+    "desamortizacion"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 11.8,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": []
+  },
+  {
+   "tema_es": "Restauracion (1874-1902)",
+   "tema_en": "Restauracion (1874-1902)",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 8.8,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "restauracion",
+    "constitucion de 1876",
+    "caciquismo"
+   ]
+  },
+  {
+   "tema_es": "Franquismo",
+   "tema_en": "Franquismo",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 8.8,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "franquismo",
+    "desarrollismo"
+   ]
+  },
+  {
+   "tema_es": "Monarquia hispanica (Austrias)",
+   "tema_en": "Monarquia hispanica (Austrias)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 8.8,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "carlos i",
+    "portugal",
+    "crisis del siglo xvii",
+    "felipe ii"
+   ]
+  },
+  {
+   "tema_es": "Crisis del Antiguo Regimen (1808-1833)",
+   "tema_en": "Crisis del Antiguo Regimen (1808-1833)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 5.9,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "fernando vii",
+    "trienio liberal"
+   ]
+  },
+  {
+   "tema_es": "Reinos cristianos y Reconquista",
+   "tema_en": "Reinos cristianos y Reconquista",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 5.9,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "reconquista",
+    "mesta",
+    "cortes"
+   ]
+  },
+  {
+   "tema_es": "Transicion y democracia",
+   "tema_en": "Transicion y democracia",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 5.9,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "transicion",
+    "adolfo suarez"
+   ]
+  },
+  {
+   "tema_es": "Prehistoria y Hispania romana",
+   "tema_en": "Prehistoria y Hispania romana",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.9,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "romanizacion"
+   ]
+  },
+  {
+   "tema_es": "Reyes Catolicos y descubrimiento",
+   "tema_en": "Reyes Catolicos y descubrimiento",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.9,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "fernando",
+    "conquista"
+   ]
+  },
+  {
+   "tema_es": "Guerra Civil",
+   "tema_en": "Guerra Civil",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.9,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "franco"
+   ]
+  },
+  {
+   "tema_es": "Economia y sociedad del siglo XIX",
+   "tema_en": "Economia y sociedad del siglo XIX",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.9,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "industrializacion",
+    "ferrocarril"
+   ]
+  },
+  {
+   "tema_es": "Segunda Republica",
+   "tema_en": "Segunda Republica",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.9,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "reforma agraria"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Prehistoria y Hispania romana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Reyes Catolicos y descubrimiento"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Guerra Civil"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Economia y sociedad del siglo XIX"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Reinos cristianos y Reconquista"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Transicion y democracia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Construccion del Estado liberal (1833-1874)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Segunda Republica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 1,
+   "tema": "Siglo XVIII: Borbones e Ilustracion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 2,
+   "tema": "Restauracion (1874-1902)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 3,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 1,
+   "tema": "Monarquia hispanica (Austrias)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 2,
+   "tema": "Crisis del Antiguo Regimen (1808-1833)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 3,
+   "tema": "Franquismo"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 5,
+   "tema": "Otros"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "restauracion",
+   "tema": "Restauracion (1874-1902)",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "franquismo",
+   "tema": "Franquismo",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1869",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "gloriosa",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "reformismo",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "fernando vii",
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "transicion",
+   "tema": "Transicion y democracia",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "adolfo suarez",
+   "tema": "Transicion y democracia",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "despotismo ilustrado",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "ilustracion",
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Abdicaciones de Baiona, 6. Caciquismo, 7. Bienio Negro, 8. Sanjurjada. 1.2. Desarrolle uno de los cuatro temas: 1.2.1. Los pueblos prerromanos de la Península Ibérica. (3 puntos) 1.2.2. Reconquista y repoblación. (3 puntos) 1.2.3. Las crisis bajomedievales. (3 puntos) 1.2.4. La nueva monarquía de los Reyes Católicos. (3 puntos) PREGUNTA 2. ELABORE UNA COMPOSICIÓN HISTÓRICA A PARTIR DE LOS TEXTOS PROPUESTOS. Los siguientes textos deben permitirle hacer una redacción sobre la Revolución Gloriosa y la constitución de 1869. Teniendo en cuenta los documentos y su contexto, debe atender cuando menos al surgimiento de la Revolución, las fuerzas que la promovieron y las características de la constitución de 1869. (5 puntos) Doc. 1. Proclama de la Junta provisional de gobierno de Madrid, 29 de septiembre de 1868: MADRILEÑOS: Constituida en nombre del pueblo la Junta provisional de Gobierno, su pr",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "O MODELO DE DESENVOLVEMENTO ECONÓMICO ESPAÑOL. RETOS DO MUNDO ACTUAL. COMENTARIO DE TÁBOAS DE DATOS (2,5 puntos) Atendendo aos seguintes criterios: • Análise dos datos da táboa. (1 punto) • Explicación do contido. (1,5 puntos) Responda un destes dous apartados: 4.1. Valores das exportacións mineiras e metalúrxicas españolas (en miles de pesetas) (2,5 puntos) Período Total de exportacións Exportacións mineiras e metalúrxicas % do total 1849-1858 2.081.631 255.416 12,2 1859-1868 3.085.766 405.647 13,1 1869-1878 4.566.627 972.002 21,1 4.2. Distribución da poboación activa masculina por sectores (en porcentaxes) (2,5 puntos) Ano 1950 1960 1970 1980 Primario 47,6 36,6 22,8 13,9 Secundario 26,5 30,2 38,4 37,2 Terciario 25,9 33,2 38,8 48,9 PAU CONVOCATORIA EXTRAORDINARIA 2025 HISTORIA DE ESPAÑA CÓDIGO 03 El examen consta de 4 preguntas de respuesta obligatoria, de 2,5 puntos cada una. La primer",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "O CAMIÑO CARA Á CONTEMPORANEIDADE. DAS REVOLUCIÓNS LIBERAIS AO TARDOFRANQUISMO. ANÁLISE COMPARATIVA. (2,5 puntos) Vostede comeza a traballar nunha revista de divulgación que ten previsto publicar unha serie de artigos sobre a Historia de España. A directora da revista explícalle que a súa intención é ofrecer aos seus lectores contidos que vaian máis aló dos enfoques tradicionais para presentar os temas desde perspectivas máis razoadas e comparativas. A xefa de redacción encárgalle que presente unha análise comparativa a modo de exemplo para futuros textos. Responda un destes dous apartados: 2.1. Compare as características do Sexenio Absolutista e o Trienio Liberal do reinado de Fernando VII. (2,5 puntos) 2.2. Compare as características do Directorio Militar e o Directorio Civil da ditadura de Primo de Rivera. (2,5 puntos)",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "RESPONDA OS DOUS APARTADOS SEGUINTES: 1.1. Defina brevemente catro dos oito termos: 0,5 puntos por definición) 1. Bárbaros, 2. Manso, 3. Terzos, 4. Despotismo ilustrado, 5. Abdicacións de Baiona, 6. Caciquismo, 7. Bienio Negro, 8. Sanjurjada. 1.2. Desenvolva un dos catro temas: 1.2.1. Os pobos prerromanos da Península Ibérica. (3 puntos) 1.2.2. Reconquista e repoboación. (3 puntos) 1.2.3. As crises baixomedievais. (3 puntos) 1.2.4. A nova monarquía dos Reis Católicos. (3 puntos)",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Abdicaciones de Baiona, 6. Caciquismo, 7. Bienio Negro, 8. Sanjurjada. 1.2. Desarrolle uno de los cuatro temas: 1.2.1. Los pueblos prerromanos de la Península Ibérica. (3 puntos) 1.2.2. Reconquista y repoblación. (3 puntos) 1.2.3. Las crisis bajomedievales. (3 puntos) 1.2.4. La nueva monarquía de los Reyes Católicos. (3 puntos) PREGUNTA 2. ELABORE UNA COMPOSICIÓN HISTÓRICA A PARTIR DE LOS TEXTOS PROPUESTOS. Los siguientes textos deben permitirle hacer una redacción sobre la Revolución Gloriosa y la constitución de 1869. Teniendo en cuenta los documentos y su contexto, debe atender cuando menos al surgimiento de la Revolución, las fuerzas que la promovieron y las características de la constitución de 1869. (5 puntos) Doc. 1. Proclama de la Junta provisional de gobierno de Madrid, 29 de septiembre de 1868: MADRILEÑOS: Constituida en nombre del pueblo la Junta provisional de Gobierno, su pr",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "O MODELO DE DESENVOLVEMENTO ECONÓMICO ESPAÑOL. RETOS DO MUNDO ACTUAL. COMENTARIO DE TÁBOAS DE DATOS (2,5 puntos) Atendendo aos seguintes criterios: • Análise dos datos da táboa. (1 punto) • Explicación do contido. (1,5 puntos) Responda un destes dous apartados: 4.1. Valores das exportacións mineiras e metalúrxicas españolas (en miles de pesetas) (2,5 puntos) Período Total de exportacións Exportacións mineiras e metalúrxicas % do total 1849-1858 2.081.631 255.416 12,2 1859-1868 3.085.766 405.647 13,1 1869-1878 4.566.627 972.002 21,1 4.2. Distribución da poboación activa masculina por sectores (en porcentaxes) (2,5 puntos) Ano 1950 1960 1970 1980 Primario 47,6 36,6 22,8 13,9 Secundario 26,5 30,2 38,4 37,2 Terciario 25,9 33,2 38,8 48,9 PAU CONVOCATORIA EXTRAORDINARIA 2025 HISTORIA DE ESPAÑA CÓDIGO 03 El examen consta de 4 preguntas de respuesta obligatoria, de 2,5 puntos cada una. La primer",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "O CAMIÑO CARA Á CONTEMPORANEIDADE. DAS REVOLUCIÓNS LIBERAIS AO TARDOFRANQUISMO. ANÁLISE COMPARATIVA. (2,5 puntos) Vostede comeza a traballar nunha revista de divulgación que ten previsto publicar unha serie de artigos sobre a Historia de España. A directora da revista explícalle que a súa intención é ofrecer aos seus lectores contidos que vaian máis aló dos enfoques tradicionais para presentar os temas desde perspectivas máis razoadas e comparativas. A xefa de redacción encárgalle que presente unha análise comparativa a modo de exemplo para futuros textos. Responda un destes dous apartados: 2.1. Compare as características do Sexenio Absolutista e o Trienio Liberal do reinado de Fernando VII. (2,5 puntos) 2.2. Compare as características do Directorio Militar e o Directorio Civil da ditadura de Primo de Rivera. (2,5 puntos)",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "RESPONDA OS DOUS APARTADOS SEGUINTES: 1.1. Defina brevemente catro dos oito termos: 0,5 puntos por definición) 1. Bárbaros, 2. Manso, 3. Terzos, 4. Despotismo ilustrado, 5. Abdicacións de Baiona, 6. Caciquismo, 7. Bienio Negro, 8. Sanjurjada. 1.2. Desenvolva un dos catro temas: 1.2.1. Os pobos prerromanos da Península Ibérica. (3 puntos) 1.2.2. Reconquista e repoboación. (3 puntos) 1.2.3. As crises baixomedievais. (3 puntos) 1.2.4. A nova monarquía dos Reis Católicos. (3 puntos)",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "ELABORE UNHA COMPOSICIÓN HISTÓRICA A PARTIR DOS TEXTOS PROPOSTOS Os seguintes textos deben permitirlle facer unha redacción sobre a crise da Restauración. Tendo en conta os documentos e o seu contexto, debe atender cando menos ao cuestionamento do sistema canovista feito polo rexeneracionismo, aos efectos da política colonial en Marrocos e á trascendencia da Semana Tráxica. (5 puntos) Documento 1. Joaquín Costa critica o réxime canovista na súa obra Oligarquía y caciquismo (1901). En conclusión: non é a forma de goberno en España a mesma que impera en Europa, aínda que un día o pretendera a Gaceta; o noso atraso a este respecto non é menor ca en ciencia e cultura, ca en industria, ca en agricultura, ca en milicia, ca en administración pública. Non é a nosa forma de goberno un réxime oligárquico, servido, que non moderado, por institucións aparentemente parlamentarias. Ou, dito doutro xei",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "restauracion"
+  },
+  {
+   "tema": "Restauracion (1874-1902)",
+   "texto": "ELABORE UNHA COMPOSICIÓN HISTÓRICA A PARTIR DOS TEXTOS PROPOSTOS Os seguintes textos deben permitirlle facer unha redacción sobre a Restauración. Tendo en conta os documentos e o seu contexto, debe atender cando menos os factores que explican o retorno da monarquía borbónica, as características do sistema canovista e os trazos fundamentais da Constitución de 1876. (5 puntos). Doc. 1. Discurso pronunciado no Congreso por Antonio Cánovas del Castillo, 11 de marzo de 1876 “S.M. a Raíña nai, como dixen, interveu persoal e directamente no manifesto de Sandhurst, e aquel manifesto declarou expresamente que a augusta dinastía expatriada non recoñecía como vixente a Constitución do 45, abolida polos feitos, nin a Constitución do 69, fundada polos feitos, e que os feitos mesmos destruíran. Non hai, pois, niso máis nada ca un compromiso da dinastía; da augusta persoa que cedeu o Trono […], e do me",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "restauracion"
+  },
+  {
+   "tema": "Franquismo",
+   "texto": "ELABORE UNHA COMPOSICIÓN HISTÓRICA A PARTIR DOS TEXTOS PROPOSTOS Os seguintes textos deben permitirlle facer unha redacción sobre a política económica do franquismo. Tendo en conta os documentos e o seu contexto, debe atender cando menos as principais características da etapa autárquica e os seus resultados, así como a nova orientación económica que conduciu ao «desarrollismo». (5 puntos) Doc. 1. Preámbulo da Lei do 24 de outubro de 1939 de protección ás novas industrias de interese nacional “Con motivo da gloriosa Cruzada en que España tivo que superar a crise máis grave da súa historia, púxose de relevo a capital importancia que para a vida da Nación ten contar no territorio patrio coas industrias necesarias para a guerra e as primeiras materias indispensables para a súa vida. A situación da nosa economía esixe, por outra banda, esforzos considerables para redimir España da importación",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "franquismo"
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "SOCIEDADES NO TEMPO: REFLEXIÓN CRÍTICA DE FONTES DE INFORMACIÓN (2,5 puntos) Este curso vostede incorpórase á redacción da revista do seu instituto como encargado/a da sección de divulgación histórica e os/as seus compañeiros/as explícanlle que xa dispoñen dalgún texto elaborado a partir dunha páxina web. Como a páxina consultada carece de referencias bibliográficas, pídenlle que se encargue de revisar o seguinte texto sobre a Ilustración en España, para detectar, explicar e rectificar posibles erros. TEXTO PARA REVISAR: Carlos III foi o monarca que impulsou o despotismo ilustrado en España, promovendo numerosas reformas co obxectivo de mellorar a economía e racionalizar as estruturas políticas. Entre as principais medidas adoptadas no seu reinado destaca a liberalización do comercio con América, ao acabar co monopolio español e permitir as viaxes desde os principais portos europeos, o q",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)"
+   ],
+   "concepto": "despotismo ilustrado"
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "Responda os dous apartados seguintes: 1.1. Defina brevemente catro dos oito termos: (2 puntos) 1. Converso, 2. Decretos de Nova Planta, 3. Afrancesados, 4. Estatuto Real, 5. Unión Liberal, 6. Semana Tráxica , 7. Fronte Popular, 8. Contubernio de Múnic. 1.2. Desenvolva un dos catro temas: (3 puntos) 1.2.1. A nova monarquía dos Reis Católicos. 1.2.2. A crise do século XVII: aspectos socioeconómicos e políticos. 1.2.3. O reformismo borbónico en Galicia. 1.2.4. A Ilustración en España.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "ilustracion"
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "ELABORE UNHA COMPOSICIÓN HISTÓRICA A PARTIR DOS TEXTOS PROPOSTOS. Os seguintes textos deben permitirlle facer unha redacción sobre a Revolución Gloriosa e a constitución de 1869. Tendo en conta os documentos e o seu contexto, debe atender cando menos ao xurdimento da Revolución, ás forzas que a promoveron e ás características da constitución de 1869. (5 puntos) Doc. 1. Proclama da Xunta provisional de goberno de Madrid, 29 de setembro de 1868: MADRILEÑOS: Constituída en nome do pobo a Xunta provisional de Goberno, o seu primeiro deber é dirixirvos a palabra. A dinastía dos Borbóns concluíu. […] Non embacemos a alegría do triunfo con ningunha desorde que enchería de xúbilo aos inimigos da Liberdade: que todos os veciños se organicen por distritos e vixíen porque nada manche a nosa gloriosa Revolución. Viva a Soberanía Nacional! Viva a Mariña! Viva o Exército! Vivan os xenerais que a condu",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "constitucion de 1869"
+  },
+  {
+   "tema": "Transicion y democracia",
+   "texto": "ELABORE UNHA COMPOSICIÓN HISTÓRICA A PARTIR DOS TEXTOS PROPOSTOS. Os seguintes textos deben permitirlle facer unha redacción sobre a transición. Tendo en conta os documentos e o seu contexto, debe atender cando menos á política reformista de Adolfo Suárez, aos principais obstáculos aos que se enfrontou e aos resultados das eleccións de 1982. (5 puntos) Doc. 1. Lei de Amnistía de 15 de Outubro de 1977. BOE n.º 248, 17 Outubro 1977. Artigo I. Quedan amnistiados a) Todos os actos de intencionalidade política, calquera que fose o seu resultado, tipificados como delitos e faltas realizados con anterioridade ao día quince de decembro de 1976. Artigo II. En todo caso están comprendidos na amnistía: a) Os delitos de rebelión e sedición, así como os delitos e faltas con ocasión e motivo deles, tipificados no Código de xustiza Militar. d) Os actos de expresión de opinión, realizados a través da pr",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "adolfo suarez"
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "RESPONDA OS DOUS APARTADOS SEGUINTES: 1.1. Defina brevemente catro dos oito termos: (0,5 puntos por definición) 1. Economía predadora, 2. Carta de poboamento, 3. Converso, 4. Paz de Utrecht, 5. Abdicacións de Baiona, 6. Caciquismo, 7. Pacto de San Sebastián, 8. Sindicato Vertical 1.2. Desenvolva un dos catro temas: 1.2.1. Conquista e romanización. (3 puntos) 1.2.2. A configuración do imperio español no século XVI. (3 puntos) 1.2.3. O cambio dinástico e a guerra de Sucesión. (3 puntos) 1.2.4. O reformismo borbónico en Galicia. (3 puntos)",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "reformismo"
+  },
+  {
+   "tema": "Siglo XVIII: Borbones e Ilustracion",
+   "texto": "Abdicaciones de Bayona, 6. Caciquismo, 7. Pacto de San Sebastián, 8. Sindicato Vertical. 1.2. Desarrolle uno de los cuatro temas: 1.2.1. Conquista y romanización. (3 puntos) 1.2.2. La configuración del imperio español en el siglo XVI. (3 puntos) 1.2.3. El cambio dinástico y la guerra de Sucesión. (3 puntos) 1.2.4. El reformismo borbónico en Galicia. (3 puntos) PREGUNTA 2. ELABORE UNA COMPOSICIÓN HISTÓRICA A PARTIR DE LOS TEXTOS PROPUESTOS. Los siguientes textos deben permitirle hacer una redacción sobre los principais sectores industriales y el papel del ferrocarril. Teniendo en cuenta los documentos y su contexto, debe atender cuando menos a la identificación de los sectores pioneros de la industrialización española y sus limitaciones, así como a los condicionantes derivados de la Ley General de Ferrocarriles. (5 puntos) Documento 1. Máquinas en activo en la industria algodonera catalan",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "reformismo"
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "ELABORE UNHA COMPOSICIÓN HISTÓRICA A PARTIR DOS TEXTOS PROPOSTOS Os seguintes textos deben permitirlle facer unha redacción sobre o reinado de Fernando VII. Tendo en conta os documentos e o seu contexto, debe atender cando menos a explicar a política seguida polo monarca tras o seu retorno a España, a delimitación temporal e as características principais das etapas do seu reinado. (5 puntos) Doc. 1. Decreto de Valencia, 4 de maio de 1814 “As Cortes [...] no mesmo día da súa instalación [...] despoxáronme da soberanía, pouco antes recoñecida polos mesmos deputados, atribuíndoa nominalmente á nación para apropiala para si eles mesmos e dar a esta, despois, sobre tal usurpación as leis que quixeron, impoñéndolle o xugo de que forzosamente as recibise nunha nova Constitución [...]. Declaro que o meu real ánimo é non só non xurar nin acceder á dita Constitución nin a decreto ningún das Cortes",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "fernando vii"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/bK8aEdUbYXYzHAMQ",
+   "respuestas": "https://www.ciug.gal/link/bK8aEdUbYXYzHAMQ"
+  },
+  {
+   "anio": 2021,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/q2BpeQtqrBRmaExT",
+   "respuestas": "https://www.ciug.gal/link/q2BpeQtqrBRmaExT"
+  },
+  {
+   "anio": 2022,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/YbfMtyG6qDZB4W83",
+   "respuestas": "https://www.ciug.gal/link/YbfMtyG6qDZB4W83"
+  },
+  {
+   "anio": 2023,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/NcX9x7GPgWN4Vqef",
+   "respuestas": "https://www.ciug.gal/link/NcX9x7GPgWN4Vqef"
+  },
+  {
+   "anio": 2024,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/AVAjEMfVS5L85Jgh",
+   "respuestas": "https://www.ciug.gal/link/AVAjEMfVS5L85Jgh"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio (extraordinaria)",
+   "examen": "https://www.ciug.gal/link/MVhyL2hvQ4DVHCSJ",
+   "respuestas": "https://www.ciug.gal/link/M9unrdQm5cPr7pFA"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (ordinaria)",
+   "examen": "https://www.ciug.gal/link/QpCCNQdEsKdPtQ4t",
+   "respuestas": "https://www.ciug.gal/link/yXpTAxSMd2hgRVze"
+  }
+ ],
+ "n_preguntas": 34,
+ "datos": {
+  "negativas_pct": 0,
+  "reparto_correctas": {
+   "A": 76,
+   "E": 24
+  },
+  "media_preguntas": 5,
+  "cobertura_conceptos_60": 0
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Siglo XVIII: Borbones e Ilustracion, Construccion del Estado liberal (1833-1874), Otros, Restauracion (1874-1902), Franquismo) suman el 59 % de todas las preguntas: empieza por ellos.",
+  "Hemos encontrado 4 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Otros está subiendo en los últimos años (0.6 preguntas de media por examen).",
+  "Monarquia hispanica (Austrias) está subiendo en los últimos años (0.4 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 76 %, E → 24 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-4",
+   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (reformismo, guerra de sucesion, ilustracion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 5-8",
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (constitucion de 1869, gloriosa, mendizabal) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-11",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, constitucion de 1876, caciquismo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Franquismo: conceptos que más salen (franquismo, desarrollismo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Monarquia hispanica (Austrias): conceptos que más salen (carlos i, portugal, crisis del siglo xvii) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, trienio liberal) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (reconquista, mesta, cortes) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 22-23",
+   "tarea": "Transicion y democracia: conceptos que más salen (transicion, adolfo suarez) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (romanizacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "2020-2024: un único PDF por año con convocatoria ordinaria y extraordinaria en gallego y castellano más criterios. 2025: examen y criterios por separado. Enlaces cortos ciug.gal/link/ que redirigen al PDF."
+}

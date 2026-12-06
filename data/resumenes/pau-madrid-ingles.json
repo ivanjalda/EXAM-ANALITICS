@@ -1,0 +1,685 @@
+{
+ "id": "pau-madrid-ingles",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Inglés (Lengua Extranjera II)",
+ "prueba_en": "University Entrance Exam Madrid – English (Foreign Language II)",
+ "asignatura_es": "PAU Comunidad de Madrid – Inglés (Lengua Extranjera II)",
+ "asignatura_en": "University Entrance Exam Madrid – English (Foreign Language II)",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2025 Julio",
+  "2025 Junio (12:00)",
+  "2025 Junio (9:30)",
+  "2025 Junio (coincidentes)",
+  "2026 Junio (12:00)",
+  "2026 Junio (9:30)"
+ ],
+ "estructura_es": "Unas 5 preguntas por examen (media de 6 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Writing: opinion essay",
+   "tema_en": "Writing: opinion essay",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 43.3,
+   "preguntas": 13,
+   "media_por_examen": 2.2,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "words",
+    "advantages",
+    "disadvantages",
+    "opinion"
+   ]
+  },
+  {
+   "tema_es": "Reading comprehension",
+   "tema_en": "Reading comprehension",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 100,
+   "peso": 23.3,
+   "preguntas": 7,
+   "media_por_examen": 1.2,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "true or false",
+    "justify"
+   ]
+  },
+  {
+   "tema_es": "Vocabulary and word formation",
+   "tema_en": "Vocabulary and word formation",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 83,
+   "peso": 16.7,
+   "preguntas": 5,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Junio (9:30)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "meaning"
+   ]
+  },
+  {
+   "tema_es": "Writing: email, letter and narrative",
+   "tema_en": "Writing: email, letter and narrative",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 33,
+   "peso": 6.7,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "informal",
+    "narrative",
+    "email",
+    "describe"
+   ]
+  },
+  {
+   "tema_es": "Relative clauses",
+   "tema_en": "Relative clauses",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 17,
+   "peso": 3.3,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio (12:00)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "who"
+   ]
+  },
+  {
+   "tema_es": "Gerunds, infinitives and linking words",
+   "tema_en": "Gerunds, infinitives and linking words",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 17,
+   "peso": 3.3,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio (12:00)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "although",
+    "in spite of"
+   ]
+  },
+  {
+   "tema_es": "Rewriting and transformation",
+   "tema_en": "Rewriting and transformation",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 17,
+   "peso": 3.3,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Junio (12:00)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "too"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 5,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 2,
+   "tema": "Relative clauses"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 3,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 4,
+   "tema": "Gerunds, infinitives and linking words"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (12:00)",
+   "n": 5,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 2,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 3,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 4,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (9:30)",
+   "n": 5,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 2,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 5,
+   "tema": "Writing: email, letter and narrative"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 2,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 3,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 4,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (12:00)",
+   "n": 5,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 2,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 3,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 4,
+   "tema": "Vocabulary and word formation"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio (9:30)",
+   "n": 5,
+   "tema": "Writing: opinion essay"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "words",
+   "tema": "Writing: opinion essay",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 13,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "true or false",
+   "tema": "Reading comprehension",
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "meaning",
+   "tema": "Vocabulary and word formation",
+   "salio": 5,
+   "de": 6,
+   "pct": 83,
+   "preguntas": 5,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "concepto": "advantages",
+   "tema": "Writing: opinion essay",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "disadvantages",
+   "tema": "Writing: opinion essay",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)"
+   ]
+  },
+  {
+   "concepto": "opinion",
+   "tema": "Writing: opinion essay",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "- Write between 140 and 180 words on ONE of the following questions. a) Tell a story about a time when you achieved something important, like finishing a project, winning a competition, learning something new or helping someone. b) What are the advantages and disadvantages of practising the same activity for many years, such as playing an instrument or doing a sport? Justify your answer. (Puntuación máxima: 3 puntos) INGLÉS CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN El examen incluirá 5 preguntas, pudiendo obtenerse por la suma de todas ellas una puntuación máxima de 10 puntos. Junto a cada pregunta se especifica la puntuación máxima otorgada. La valoración y los objetivos de cada una de estas preguntas son los siguientes: Pregunta 1: Hasta 2 puntos. Se trata de medir exclusivamente la comprensión lectora. Se ofrecen tres enunciados y el estudiante responde sobre dos de ellos, a ",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "- Find the words in the text that mean: a) provides (paragraph1) b) noticed (paragraph 2) c) think (paragraph 2) d) just (paragraph 4) e) react (paragraph 5) (Puntuación máxima: 1 punto)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "- Indicate whether TWO of the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the complete sentence that contains the evidence which justifies your answer. No marks are given for only TRUE or FALSE. a) Pain affects both our movements and thoughts. b) The researchers used something dangerous to cause pain. c) It is believed that musicians live longer due to their skills and discipline. (Puntuación máxima: 2 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (12:00)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "- Write between 140 and 180 words on ONE of the following questions. a) Tell a story about a time when you achieved something important, like finishing a project, winning a competition, learning something new or helping someone. b) What are the advantages and disadvantages of practising the same activity for many years, such as playing an instrument or doing a sport? Justify your answer. (Puntuación máxima: 3 puntos) INGLÉS CRITERIOS ESPECÍFICOS DE CORRECCIÓN Y CALIFICACIÓN El examen incluirá 5 preguntas, pudiendo obtenerse por la suma de todas ellas una puntuación máxima de 10 puntos. Junto a cada pregunta se especifica la puntuación máxima otorgada. La valoración y los objetivos de cada una de estas preguntas son los siguientes: Pregunta 1: Hasta 2 puntos. Se trata de medir exclusivamente la comprensión lectora. Se ofrecen tres enunciados y el estudiante responde sobre dos de ellos, a ",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "- Find the words in the text that mean: a) provides (paragraph1) b) noticed (paragraph 2) c) think (paragraph 2) d) just (paragraph 4) e) react (paragraph 5) (Puntuación máxima: 1 punto)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 6,
+   "pct": 100,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (12:00)",
+    "2025 Junio (9:30)",
+    "2025 Junio (coincidentes)",
+    "2026 Junio (12:00)",
+    "2026 Junio (9:30)"
+   ]
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "- Indicate whether TWO of the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the complete sentence that contains the evidence which justifies your answer. No marks are given for only TRUE or FALSE. a) Pain affects both our movements and thoughts. b) The researchers used something dangerous to cause pain. c) It is believed that musicians live longer due to their skills and discipline. (Puntuación máxima: 2 puntos)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "anios": [
+    "2025 Junio (9:30)",
+    "2026 Junio (12:00)"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria, día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/inglesdia-6-de-julio.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/inglesdia-6-de-julio.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria, día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/inglesdia-7-de-julio.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/inglesdia-7-de-julio.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/ingles-sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/ingles-sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/ingles-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/ingles-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio (día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/ingles-7_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/ingles-7_junio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio (día 8)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/ingles-8_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/ingles-8_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/ingles_julio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/ingles_julio_22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio (día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/ingles-6-de-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/ingles-6-de-junio_22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio (día 7)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/ingles-7-de-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/ingles-7-de-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/ingles-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/ingles-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio (día 5)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/ingles-5-de-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/ingles-5-de-junio23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio (día 6)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/ingles-6-de-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/ingles-6-de-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/ingles-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/ingles-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 3)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/ingles-3_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/ingles-3_junio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 4)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/ingles-4_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/ingles-4_junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/ingl%C3%89s-21",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (12:00)",
+   "examen": "https://www.ucm.es/file/ingl%C3%89s-17",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (9:30)",
+   "examen": "https://www.ucm.es/file/ingl%C3%89s-18",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (coincidentes)",
+   "examen": "https://www.ucm.es/file/ingl%C3%89s-20",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio (12:00)",
+   "examen": "https://www.ucm.es/file/ingl%C3%89s-29",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio (9:30)",
+   "examen": "https://www.ucm.es/file/ingl%C3%89s-28",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 30,
+ "datos": {
+  "negativas_pct": 67,
+  "reparto_correctas": {},
+  "media_preguntas": 5,
+  "cobertura_conceptos_60": 80
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Writing: opinion essay, Reading comprehension, Vocabulary and word formation, Writing: email, letter and narrative, Relative clauses) suman el 93 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 80 % de las preguntas.",
+  "Hemos encontrado 3 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Rewriting and transformation está subiendo en los últimos años (0.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 67 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-10",
+   "tarea": "Writing: opinion essay: conceptos que más salen (words, advantages, disadvantages) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-16",
+   "tarea": "Reading comprehension: conceptos que más salen (true or false, justify) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-20",
+   "tarea": "Vocabulary and word formation: conceptos que más salen (meaning) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Writing: email, letter and narrative: conceptos que más salen (informal, narrative, email) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Relative clauses: conceptos que más salen (who) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Gerunds, infinitives and linking words: conceptos que más salen (although, in spite of) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 5,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}

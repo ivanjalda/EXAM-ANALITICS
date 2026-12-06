@@ -1,0 +1,1046 @@
+{
+ "id": "pau-galicia-quimica",
+ "examen": "pau-galicia",
+ "institucion": "CiUG – Comisión Interuniversitaria de Galicia",
+ "pais": "ES",
+ "prueba_es": "PAU Galicia – Química",
+ "prueba_en": "University Entrance Exam Galicia – Chemistry",
+ "asignatura_es": "PAU Galicia – Química",
+ "asignatura_en": "University Entrance Exam Galicia – Chemistry",
+ "fase": "unica",
+ "fuente": "https://www.ciug.gal/pau/exames",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2020 Ordinaria y extraordinaria (mismo PDF)",
+  "2021 Ordinaria y extraordinaria (mismo PDF)",
+  "2022 Ordinaria y extraordinaria (mismo PDF)",
+  "2023 Ordinaria y extraordinaria (mismo PDF)",
+  "2024 Ordinaria y extraordinaria (mismo PDF)",
+  "2025 Julio (extraordinaria)",
+  "2025 Junio (ordinaria)"
+ ],
+ "estructura_es": "Unas 7 preguntas por examen (media de 7 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Acidos y bases",
+   "tema_en": "Acidos y bases",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 18.8,
+   "preguntas": 9,
+   "media_por_examen": 1.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "acido",
+    "valoracion",
+    "base",
+    "neutralizacion"
+   ]
+  },
+  {
+   "tema_es": "Equilibrio quimico",
+   "tema_en": "Equilibrio quimico",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 16.7,
+   "preguntas": 8,
+   "media_por_examen": 1.1,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "equilibrio"
+   ]
+  },
+  {
+   "tema_es": "Solubilidad y precipitacion",
+   "tema_en": "Solubilidad y precipitacion",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 10.4,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "precipitado",
+    "solubilidad"
+   ]
+  },
+  {
+   "tema_es": "Estructura atomica",
+   "tema_en": "Estructura atomica",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 10.4,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "atomo",
+    "numeros cuanticos",
+    "orbital"
+   ]
+  },
+  {
+   "tema_es": "Enlace quimico",
+   "tema_en": "Enlace quimico",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 10.4,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "enlace",
+    "polaridad",
+    "lewis",
+    "metalico"
+   ]
+  },
+  {
+   "tema_es": "Reacciones redox",
+   "tema_en": "Reacciones redox",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 10.4,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "ion-electron",
+    "anodo",
+    "catodo"
+   ]
+  },
+  {
+   "tema_es": "Quimica organica",
+   "tema_en": "Quimica organica",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 8.3,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "isomeria",
+    "organica",
+    "grupo funcional"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 8.3,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  },
+  {
+   "tema_es": "Termoquimica y espontaneidad",
+   "tema_en": "Termoquimica y espontaneidad",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 4.2,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "entalpia",
+    "entalpia de formacion"
+   ]
+  },
+  {
+   "tema_es": "Formulacion y estequiometria",
+   "tema_en": "Formulacion y estequiometria",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.1,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "mol"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Reacciones redox"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Equilibrio quimico"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 7,
+   "tema": "Solubilidad y precipitacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 8,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 1,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 2,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 3,
+   "tema": "Termoquimica y espontaneidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 4,
+   "tema": "Estructura atomica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 1,
+   "tema": "Acidos y bases"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 2,
+   "tema": "Enlace quimico"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 3,
+   "tema": "Quimica organica"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 4,
+   "tema": "Enlace quimico"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "acido",
+   "tema": "Acidos y bases",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 8,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "equilibrio",
+   "tema": "Equilibrio quimico",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 8,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "valoracion",
+   "tema": "Acidos y bases",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 5,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "atomo",
+   "tema": "Estructura atomica",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "isomeria",
+   "tema": "Quimica organica",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "enlace",
+   "tema": "Enlace quimico",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "ion-electron",
+   "tema": "Reacciones redox",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "precipitado",
+   "tema": "Solubilidad y precipitacion",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "numeros cuanticos",
+   "tema": "Estructura atomica",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "base",
+   "tema": "Acidos y bases",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "pila",
+   "tema": "Reacciones redox",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "anodo",
+   "tema": "Reacciones redox",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "catodo",
+   "tema": "Reacciones redox",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "solubilidad",
+   "tema": "Solubilidad y precipitacion",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "neutralizacion",
+   "tema": "Acidos y bases",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "entalpia",
+   "tema": "Termoquimica y espontaneidad",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Acidos y bases",
+   "texto": "1. Escriba a reacción que ten lugar e calcule a molaridade da disolución do ácido. 8.2. Describa o procedemento que empregaría para levar a cabo a valoración indicando o material necesario. Datos: R= 8,31 J·K-1·mol-1 ou 0,082 atm·L·K-1·mol-1; 1 atm= 101,3 kPa ABAU Convocatoria ordinaria 2024 QUÍMICA CÓDIGO 24 El examen consta de 8 preguntas, de las que podrá responder un MÁXIMO DE 5, combinadas como quiera. Cada pregunta vale 2 puntos. Si responde más preguntas de las permitidas, solo se corregirán las 5 primeras respondidas. PREGUNTA 1 [2 puntos (1 punto por apartado)]. 1.1. Dada la siguiente afirmación, justifique razonadamente si es verdadera o falsa: “El radio atómico del bromo es mayor que el del potasio” 1.2. Discuta razonadamente quién tiene mayor punto de ebullición el etano o el etanol. PREGUNTA 2 [2 puntos (1 punto por apartado)]. 2.1. Teniendo en cuenta que la geometría electr",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "1. Tendo en conta que a xeometría electrónica do BeCl2 é lineal, explique razoadamente que orbitais híbridos empregará o átomo de berilio para formar os enlaces na molécula, indicando como se forman os ditos orbitais híbridos e a distribución de electróns nestes. 2.2. Discuta razoadamente se é certo que segundo a teoría de repulsión dos pares de electróns da capa de valencia a molécula de cloroformo, CHCl3, é tetraédrica e presenta un momento dipolar distinto de cero. PREGUNTA 3 [2 puntos (1 punto por apartado)].",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Acidos y bases",
+   "texto": "1. Escriba a reacción que ten lugar e calcule a molaridade da disolución do ácido. 8.2. Describa o procedemento que empregaría para levar a cabo a valoración indicando o material necesario. Datos: R= 8,31 J·K-1·mol-1 ou 0,082 atm·L·K-1·mol-1; 1 atm= 101,3 kPa ABAU Convocatoria ordinaria 2024 QUÍMICA CÓDIGO 24 El examen consta de 8 preguntas, de las que podrá responder un MÁXIMO DE 5, combinadas como quiera. Cada pregunta vale 2 puntos. Si responde más preguntas de las permitidas, solo se corregirán las 5 primeras respondidas. PREGUNTA 1 [2 puntos (1 punto por apartado)]. 1.1. Dada la siguiente afirmación, justifique razonadamente si es verdadera o falsa: “El radio atómico del bromo es mayor que el del potasio” 1.2. Discuta razonadamente quién tiene mayor punto de ebullición el etano o el etanol. PREGUNTA 2 [2 puntos (1 punto por apartado)]. 2.1. Teniendo en cuenta que la geometría electr",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "1. Tendo en conta que a xeometría electrónica do BeCl2 é lineal, explique razoadamente que orbitais híbridos empregará o átomo de berilio para formar os enlaces na molécula, indicando como se forman os ditos orbitais híbridos e a distribución de electróns nestes. 2.2. Discuta razoadamente se é certo que segundo a teoría de repulsión dos pares de electróns da capa de valencia a molécula de cloroformo, CHCl3, é tetraédrica e presenta un momento dipolar distinto de cero. PREGUNTA 3 [2 puntos (1 punto por apartado)].",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "Unha disolución 0,03 M de amoníaco está disociada nun 2,42 %. Calcule: 5.1. O valor da constante Kb do amoníaco. 5.2. O pH da disolución e o valor da constante Ka do ácido conxugado.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "acido"
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "DESTREZAS BÁSICAS DA QUÍMICA / REACCIÓNS QUÍMICAS (2,5 puntos) A presenza de certos gases nas capas baixas da atmosfera, entre os que destaca o SO2 procedente de fontes naturais (erupcións volcánicas) ou antropoxénicas (por exemplo, a industria siderúrxica) provoca unha diminución importante do pH da choiva. Este fenómeno coñécese como “choiva ácida” e débese evitar polos graves efectos sobre a vexetación ou as construcións realizadas con calcaria. Podemos resumir o proceso de acidificación da choiva polo SO2 nas seguintes ecuacións: SO2(g) + ½ O2(g) → SO3(g) SO3(g) + H2O(l) → H2SO4(aq) Táboa I. Valoración (3 repeticións) Volume Volume disolución disolución NaOH consumida Para cuantificar a presenza de ácido sulfúrico na auga de choiva valorouse problema 49,9 mL unha mostra empregando como valorante unha disolución de hidróxido de 50,2 mL sodio de concentración 5,0∙10 M. Repetiuse tres v",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2025 Julio (extraordinaria)"
+   ],
+   "concepto": "valoracion"
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "Nun reactor de 5 L introdúcense 15,3 g de CS2 e 0,82 g de H2. Ao elevar a temperatura ata 300 oC alcánzase o seguinte equilibrio: CS2(g) + 4H2(g)  2H2S(g) + CH4(g), onde a concentración de metano no equilibrio é de 0,01 mol/L. 6.1. Calcule as concentracións molares das especies CS2(g), H2(g) e H2S(g) no equilibrio. 6.2. Determine o valor de Kc e discuta razoadamente que lle sucederá ó sistema en equilibrio se engadimos máis cantidade de CS2(g) mantendo o volume e a temperatura constantes.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "equilibrio"
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "3.1. Das seguintes substancias: PO43-, HNO2 e HCO3-, unha é ácida, outra básica e outra anfótera segundo a teoría de Brönsted-Lowry. Razoe cal é cada unha escribindo os equilibrios que así o demostren. 3.2. Complete as seguintes reaccións indicando o tipo de reacción e nomeando os produtos que se forman: KMnO4, H+ Propan-2-ol + → ________________ CH3-CH= CH2 + Br2  ________",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "equilibrio"
+  },
+  {
+   "tema": "Equilibrio quimico",
+   "texto": "1. Os moles de cada sustancia no equilibrio e o volume do recipiente. 6.2. O valor de Kc e Kp. PREGUNTA 7 No laboratorio mestúranse 20,0 mL dunha disolución 0,03 M de cloruro de bario e 15 mL dunha disolución 0,1 M de sulfato de cinc.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "equilibrio"
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "1.1. Aplicando a teoría de repulsión dos pares de electróns da capa de valencia (TRPECV) deduza razoadamente a xeometría electrónica e molecular da molécula de tricloruro de fósforo, indicando cal sería o valor aproximado do ángulo de enlace. 1.2. Sabendo que a xeometría electrónica na molécula de SiF4 é tetraédrica, discuta razoadamente que tipo de orbitais híbridos empregaría o átomo de silicio para formar os enlaces correspondentes, como se forman os ditos orbitais híbridos e a distribución de electróns nestes.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "atomo"
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "REACCIÓNS QUÍMICAS / ENLACE QUÍMICO E ESTRUTURA DA MATERIA (2,5 puntos) Responda un destes dous apartados 4.1. ou 4.2: 4.1. Responda os tres subapartados seguintes: 4.1.1. Disponse dunha disolución de ácido hipocloroso (HClO) de concentración 0,01 M (Ka (HClO)= 3∙ 10-8). Calcule o grao de disociación do dito ácido. (1 punto) 4.1.2. Discuta razoadamente se unha disolución dun ácido HA da mesma concentración cá disolución do HClO do apartado 4.1.1 e que ten unha Ka (HA)= 10-14 terá un pH maior ou menor. (1 punto) 4.1.3. Discuta razoadamente cal será o pH dunha disolución de nitrato de potasio (KNO3). (0,5 puntos) 4.2. Responda os tres subapartados seguintes: 4.2.1. Escriba a estrutura de Lewis da molécula de SiF4 e, en base á teoría de repulsión dos pares de electróns da capa de valencia, xustifique a súa xeometría electrónica e molecular. (1 punto) 4.2.2. Discuta razoadamente se a molécul",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2025 Junio (ordinaria)"
+   ],
+   "concepto": "enlace"
+  },
+  {
+   "tema": "Quimica organica",
+   "texto": "3.1. Xustifique se a seguinte afirmación é verdadeira ou falsa: “o CH3-CH=CH-CH3 reacciona con HCl para dar un composto que non presenta isomería óptica” 3.2. Escriba as fórmulas semidesenvolvidas e nomee os isómeros xeométricos do 2,3-dibromobut-2-eno.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "isomeria"
+  },
+  {
+   "tema": "Quimica organica",
+   "texto": "2.1. Explique razoadamente por que a 1 atm de presión e 25 °C de temperatura, o H₂S é un gas e o H₂O un liquido. 2.2. Escriba a reacción que sucede cando o 2-metil-1-buteno reacciona con HCl, dando lugar a dous haloxenuros de alquilo. Nomee os compostos obtidos e indique razoadamente se algún deles presenta isomería óptica.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "isomeria"
+  },
+  {
+   "tema": "Quimica organica",
+   "texto": "1. Nomee os seguintes compostos e xustifique se presentan algún tipo de isomería e de que tipo: CH3-CHOH-COH CH3-CH2-CH=CH-CH2-CH3 1.2. Complete as seguintes reaccións, identificando o tipo de reacción e nomeando os compostos orgánicos que se forman: CH3-CH2-COOH + CH3-CH2OH  ________ + _______ CH4 + Cl2  ______ + _______ PREGUNTA 2",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "isomeria"
+  },
+  {
+   "tema": "Enlace quimico",
+   "texto": "1. Xustifique se a seguinte afirmación é verdadeira ou falsa: Unha disolución acuosa de NH4Cl ten carácter ácido. 2.2. Os elementos A, B, C e D teñen números atómicos 19, 16, 1 e 9, respectivamente. Razoe que compostos se formarán entre B e C e entre D e A indicando o tipo de enlace. PREGUNTA 3",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "enlace"
+  },
+  {
+   "tema": "Acidos y bases",
+   "texto": "DESTREZAS BÁSICAS DA QUÍMICA / REACCIÓNS QUÍMICAS (2,5 puntos) Supoña que vostede traballa no departamento de emerxencias dunha fábrica que emprega ácido clorhídrico (HCl) no proceso de produción e debe elaborar un procedemento para neutralizar o ácido en caso de derrame accidental, para o que dispón dunha gran cantidade de disolución de hidróxido sódico (NaOH) no almacén da fábrica. A reacción entre ambas sustancias xera un produto inocuo; HCl(aq) + NaOH(aq) → NaCl(aq) + H2O(l). Porén, vostede sabe que ao mesturar directamente un ácido e unha base fortes despréndese gran cantidade de calor que podería elevar a temperatura do derrame ata limites perigosos. Porén, é importante cuantificar a calor desprendida no proceso de neutralización tendo en conta as condicións de traballo na fábrica: todos os produtos se almacenan a 25°C en disolución; a concentración da disolución de NaOH é 1 M e a ",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Junio (ordinaria)"
+   ],
+   "concepto": "neutralizacion"
+  },
+  {
+   "tema": "Solubilidad y precipitacion",
+   "texto": "A solubilidade do difluoruro de bario (BaF2) en auga pura a 25°C é 1,30 g/L. Calcular á devandita temperatura: 5.1. O produto de solubilidade do difluoruro de bario. 5.2. A solubilidade do difluoruro de bario, en moles/L, nunha disolución acuosa 1,0 M de cloruro de bario totalmente disociado.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "solubilidad"
+  },
+  {
+   "tema": "Estructura atomica",
+   "texto": "1.1. Xustifique se é verdadeira ou falsa a seguinte afirmación: as combinacións de números cuánticos (2, 1, 0, -1) e (3, 0, 1, 1/2) son posibles para un electrón nun átomo. 1.2. Razoe que xeometría presenta a molécula de diclorometano (CH2Cl2) aplicando a teoría de repulsión dos pares de electróns da capa de valencia (TRPECV) e discuta a polaridade da molécula.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "numeros cuanticos"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/aKNd2rQPrQXN5xnT",
+   "respuestas": "https://www.ciug.gal/link/aKNd2rQPrQXN5xnT"
+  },
+  {
+   "anio": 2021,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/FnPmCMScmJ7aBwmh",
+   "respuestas": "https://www.ciug.gal/link/FnPmCMScmJ7aBwmh"
+  },
+  {
+   "anio": 2022,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/R4fZGJtKaBQW6nXW",
+   "respuestas": "https://www.ciug.gal/link/R4fZGJtKaBQW6nXW"
+  },
+  {
+   "anio": 2023,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/wWbgpcaQNMup7Mrz",
+   "respuestas": "https://www.ciug.gal/link/wWbgpcaQNMup7Mrz"
+  },
+  {
+   "anio": 2024,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/Z5xYUxnxmukgVa9g",
+   "respuestas": "https://www.ciug.gal/link/Z5xYUxnxmukgVa9g"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio (extraordinaria)",
+   "examen": "https://www.ciug.gal/link/gmXTJcNhgJ7xXj77",
+   "respuestas": "https://www.ciug.gal/link/Egwc58Vrk9DVB7NM"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (ordinaria)",
+   "examen": "https://www.ciug.gal/link/pZpC8AEgenQqTFb5",
+   "respuestas": "https://www.ciug.gal/link/AT457dfzUetVVr73"
+  }
+ ],
+ "n_preguntas": 48,
+ "datos": {
+  "negativas_pct": 15,
+  "reparto_correctas": {
+   "A": 73,
+   "C": 5,
+   "E": 23
+  },
+  "media_preguntas": 7,
+  "cobertura_conceptos_60": 35
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Acidos y bases, Equilibrio quimico, Solubilidad y precipitacion, Estructura atomica, Enlace quimico) suman el 67 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 35 % de las preguntas.",
+  "Hemos encontrado 2 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Acidos y bases está subiendo en los últimos años (1.3 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 15 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: A → 73 %, C → 5 %, E → 23 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-5",
+   "tarea": "Acidos y bases: conceptos que más salen (acido, valoracion, base) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 6-9",
+   "tarea": "Equilibrio quimico: conceptos que más salen (equilibrio) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-11",
+   "tarea": "Solubilidad y precipitacion: conceptos que más salen (precipitado, solubilidad) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Estructura atomica: conceptos que más salen (atomo, numeros cuanticos, orbital) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Enlace quimico: conceptos que más salen (enlace, polaridad, lewis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Reacciones redox: conceptos que más salen (ion-electron, anodo, catodo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Quimica organica: conceptos que más salen (isomeria, organica, grupo funcional) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (entalpia, entalpia de formacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 3,
+ "nota_es": "2020-2024: un único PDF por año con convocatoria ordinaria y extraordinaria en gallego y castellano más criterios. 2025: examen y criterios por separado. Enlaces cortos ciug.gal/link/ que redirigen al PDF."
+}

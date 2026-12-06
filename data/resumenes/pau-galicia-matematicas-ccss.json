@@ -1,0 +1,1203 @@
+{
+ "id": "pau-galicia-matematicas-ccss",
+ "examen": "pau-galicia",
+ "institucion": "CiUG – Comisión Interuniversitaria de Galicia",
+ "pais": "ES",
+ "prueba_es": "PAU Galicia – Matemáticas Aplicadas a las CCSS II",
+ "prueba_en": "University Entrance Exam Galicia – Mathematics Applied to Social Sciences II",
+ "asignatura_es": "PAU Galicia – Matemáticas Aplicadas a las CCSS II",
+ "asignatura_en": "University Entrance Exam Galicia – Mathematics Applied to Social Sciences II",
+ "fase": "unica",
+ "fuente": "https://www.ciug.gal/pau/exames",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2020 Ordinaria y extraordinaria (mismo PDF)",
+  "2021 Ordinaria y extraordinaria (mismo PDF)",
+  "2022 Ordinaria y extraordinaria (mismo PDF)",
+  "2023 Ordinaria y extraordinaria (mismo PDF)",
+  "2024 Ordinaria y extraordinaria (mismo PDF)",
+  "2025 Julio (extraordinaria)",
+  "2025 Junio (ordinaria)"
+ ],
+ "estructura_es": "Unas 5 preguntas por examen (media de 7 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Matrices",
+   "tema_en": "Matrices",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 100,
+   "peso": 18.4,
+   "preguntas": 7,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "matriz",
+    "matrices",
+    "inversa",
+    "ecuacion matricial"
+   ]
+  },
+  {
+   "tema_es": "Probabilidad",
+   "tema_en": "Probabilidad",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 18.4,
+   "preguntas": 7,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "probabilidad",
+    "suceso",
+    "independientes"
+   ]
+  },
+  {
+   "tema_es": "Derivadas y optimizacion",
+   "tema_en": "Derivadas y optimizacion",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 86,
+   "peso": 18.4,
+   "preguntas": 7,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "decrecimiento",
+    "crecimiento",
+    "minimo",
+    "maximo"
+   ]
+  },
+  {
+   "tema_es": "Programacion lineal",
+   "tema_en": "Programacion lineal",
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 13.2,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "region factible",
+    "beneficio",
+    "inecuaciones",
+    "maximizar"
+   ]
+  },
+  {
+   "tema_es": "Funciones y limites",
+   "tema_en": "Funciones y limites",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 13.2,
+   "preguntas": 5,
+   "media_por_examen": 0.7,
+   "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "funcion"
+   ]
+  },
+  {
+   "tema_es": "Distribuciones binomial y normal",
+   "tema_en": "Distribuciones binomial y normal",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 7.9,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Julio (extraordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "desviacion tipica",
+    "normal"
+   ]
+  },
+  {
+   "tema_es": "Inferencia: muestreo e intervalos",
+   "tema_en": "Inferencia: muestreo e intervalos",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 7.9,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "error maximo",
+    "intervalo de confianza",
+    "nivel de confianza"
+   ]
+  },
+  {
+   "tema_es": "Sistemas de ecuaciones",
+   "tema_en": "Sistemas de ecuaciones",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 14,
+   "peso": 2.6,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "incompatible",
+    "compatible"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 1,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 2,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio (extraordinaria)",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 1,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 2,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 3,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (ordinaria)",
+   "n": 4,
+   "tema": "Probabilidad"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "probabilidad",
+   "tema": "Probabilidad",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 7,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "matrices",
+   "tema": "Matrices",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "suceso",
+   "tema": "Probabilidad",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "matriz",
+   "tema": "Matrices",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "preguntas": 6,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "vertices",
+   "tema": "Programacion lineal",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 5,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "inversa",
+   "tema": "Matrices",
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 5,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "funcion",
+   "tema": "Funciones y limites",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 5,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "decrecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 5,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "crecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 5,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "region factible",
+   "tema": "Programacion lineal",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "minimo",
+   "tema": "Derivadas y optimizacion",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "maximo",
+   "tema": "Derivadas y optimizacion",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "ecuacion matricial",
+   "tema": "Matrices",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 4,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "beneficio",
+   "tema": "Programacion lineal",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "media",
+   "tema": "Distribuciones binomial y normal",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "desviacion tipica",
+   "tema": "Distribuciones binomial y normal",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "normal",
+   "tema": "Distribuciones binomial y normal",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "concepto": "inecuaciones",
+   "tema": "Programacion lineal",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "muestra",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "error maximo",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "intervalo de confianza",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "independientes",
+   "tema": "Probabilidad",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "maximizar",
+   "tema": "Programacion lineal",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "proporcion",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "nivel de confianza",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 2,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Estadística y Probabilidad. En una muestra aleatoria de 120 empresas inspeccionadas, de entre las visitadas un año por los inspectores de trabajo de una provincia, se ha sancionado a 30 de ellas. a) Calcule, con un nivel de confianza del 90%, un intervalo de confianza para la proporción de empresas sancionadas por la Inspección de Trabajo. b) Si ignoramos los datos iniciales y con un nivel de confianza del 95%, ¿cuál es el tamaño mínimo de la muestra necesaria para estimar la proporción de empresas sancionadas con un error máximo del 2%? Proba de Avaliación do Bacharelato para o Acceso á Universidade Código: 40 Convocatoria ordinaria 2023 MATEMÁTICAS APLICADAS ÁS CIENCIAS SOCIAIS II Criterios de Avaliación Só puntúan as tres primeiras preguntas respondidas 1. Álxebra. a) 1 punto b) 2,33 puntos 2. Álxebra. a) 1 punto b) 1,5 puntos c) 0,83 puntos 3. Análise. a) 2 puntos b) 0,33 puntos c) 1",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices",
+   "texto": "ÁLXEBRA. (2,5 puntos) Responda un destes dous apartados: 2.1. ou 2.2. 2.1. Consideramos as matrices 𝐴 = (0 0 2 1 1) 0 1 −1 −2 𝐵=( 4 −2 2.1.1. Calcule a inversa da matriz 𝐴. 2.1.2. Calcule a matriz 𝐵𝐴𝑡 e determine o seu rango (sendo 𝐴𝑡 a matriz trasposta de A). 2.1.3. Despexe 𝑋 na ecuación matricial 𝑋𝐴 + 𝐵 = 𝐵𝐴𝑡 e calcúlea. 2.2. Considere o sistema de inecuacións dado por: 𝑥+𝑦 ≤4 3𝑥 ≤ 4 + 5𝑦 𝑦 ≤ 7𝑥 + 12 2.2.1. Represente graficamente a rexión factible determinada polo sistema de inecuacións anterior e calcule os seus vértices. 2.2.2. Xustifique se os puntos 𝑃(2,1) e 𝑄(0, −1) están ou non na rexión factible. 2.2.3. Determine, se existen, os máximos e os mínimos da función 𝑓(𝑥, 𝑦) = 6𝑥 − 10𝑦 suxeita ás restriccións definidas polo sistema de inecuacións anterior.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Matrices",
+   "texto": "Álgebra. Considere la ecuación matricial 𝑋𝑋 ∙ 𝐴𝐴 + 𝐵𝐵 = 𝐴𝐴 ∙ 𝐵𝐵𝑡𝑡 , en donde 𝐵𝐵𝑡𝑡 denota la matriz traspuesta de 𝐵𝐵, siendo 𝐴𝐴 y 𝐵𝐵 las matrices siguientes: 0 1 1 1 1 −1 𝐴𝐴 = �−1 1 2 � 𝐵𝐵 = �1 −1 1 � 1 0 −2 0 −1 1 a) Calcule, si es posible, la inversa de la matriz 𝐴𝐴 y el rango de la matriz 𝐵𝐵. b) Despeje la matriz 𝑋𝑋 en la ecuación matricial y, a continuación, calcule su valor.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Álgebra. Considere el sistema de inecuaciones dado por: 𝑥𝑥 + 2𝑦𝑦 ≤ 40 𝑥𝑥 + 𝑦𝑦 ≥ 5 3𝑥𝑥 + 𝑦𝑦 ≤ 45 𝑥𝑥 ≥ 0 a) Represente gráficamente la región factible determinada por el sistema de inecuaciones anterior y calcule sus vértices. b) Calcule el punto o puntos de esa región donde la función 𝑓𝑓(𝑥𝑥, 𝑦𝑦) = 2𝑥𝑥 − 3𝑦𝑦 alcanza su valor máximo y su valor mínimo.",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "Análise. Dada a función f ( x ) = −4x2 + 12x − 5 a) Realice a súa representación gráfica estudando os seus puntos de corte cos eixes, monotonía e extremo relativo. b) Calcule a área do recinto limitado pola gráfica da función f(x), o eixe OX e as rectas x=1, x=2 .",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Estadística y Probabilidad. En una muestra aleatoria de 120 empresas inspeccionadas, de entre las visitadas un año por los inspectores de trabajo de una provincia, se ha sancionado a 30 de ellas. a) Calcule, con un nivel de confianza del 90%, un intervalo de confianza para la proporción de empresas sancionadas por la Inspección de Trabajo. b) Si ignoramos los datos iniciales y con un nivel de confianza del 95%, ¿cuál es el tamaño mínimo de la muestra necesaria para estimar la proporción de empresas sancionadas con un error máximo del 2%? Proba de Avaliación do Bacharelato para o Acceso á Universidade Código: 40 Convocatoria ordinaria 2023 MATEMÁTICAS APLICADAS ÁS CIENCIAS SOCIAIS II Criterios de Avaliación Só puntúan as tres primeiras preguntas respondidas 1. Álxebra. a) 1 punto b) 2,33 puntos 2. Álxebra. a) 1 punto b) 1,5 puntos c) 0,83 puntos 3. Análise. a) 2 puntos b) 0,33 puntos c) 1",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Matrices",
+   "texto": "ÁLXEBRA. (2,5 puntos) Responda un destes dous apartados: 2.1. ou 2.2. 2.1. Consideramos as matrices 𝐴 = (0 0 2 1 1) 0 1 −1 −2 𝐵=( 4 −2 2.1.1. Calcule a inversa da matriz 𝐴. 2.1.2. Calcule a matriz 𝐵𝐴𝑡 e determine o seu rango (sendo 𝐴𝑡 a matriz trasposta de A). 2.1.3. Despexe 𝑋 na ecuación matricial 𝑋𝐴 + 𝐵 = 𝐵𝐴𝑡 e calcúlea. 2.2. Considere o sistema de inecuacións dado por: 𝑥+𝑦 ≤4 3𝑥 ≤ 4 + 5𝑦 𝑦 ≤ 7𝑥 + 12 2.2.1. Represente graficamente a rexión factible determinada polo sistema de inecuacións anterior e calcule os seus vértices. 2.2.2. Xustifique se os puntos 𝑃(2,1) e 𝑄(0, −1) están ou non na rexión factible. 2.2.3. Determine, se existen, os máximos e os mínimos da función 𝑓(𝑥, 𝑦) = 6𝑥 − 10𝑦 suxeita ás restriccións definidas polo sistema de inecuacións anterior.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Matrices",
+   "texto": "Álgebra. Considere la ecuación matricial 𝑋𝑋 ∙ 𝐴𝐴 + 𝐵𝐵 = 𝐴𝐴 ∙ 𝐵𝐵𝑡𝑡 , en donde 𝐵𝐵𝑡𝑡 denota la matriz traspuesta de 𝐵𝐵, siendo 𝐴𝐴 y 𝐵𝐵 las matrices siguientes: 0 1 1 1 1 −1 𝐴𝐴 = �−1 1 2 � 𝐵𝐵 = �1 −1 1 � 1 0 −2 0 −1 1 a) Calcule, si es posible, la inversa de la matriz 𝐴𝐴 y el rango de la matriz 𝐵𝐵. b) Despeje la matriz 𝑋𝑋 en la ecuación matricial y, a continuación, calcule su valor.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Álgebra. Considere el sistema de inecuaciones dado por: 𝑥𝑥 + 2𝑦𝑦 ≤ 40 𝑥𝑥 + 𝑦𝑦 ≥ 5 3𝑥𝑥 + 𝑦𝑦 ≤ 45 𝑥𝑥 ≥ 0 a) Represente gráficamente la región factible determinada por el sistema de inecuaciones anterior y calcule sus vértices. b) Calcule el punto o puntos de esa región donde la función 𝑓𝑓(𝑥𝑥, 𝑦𝑦) = 2𝑥𝑥 − 3𝑦𝑦 alcanza su valor máximo y su valor mínimo.",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "Análise. Dada a función f ( x ) = −4x2 + 12x − 5 a) Realice a súa representación gráfica estudando os seus puntos de corte cos eixes, monotonía e extremo relativo. b) Calcule a área do recinto limitado pola gráfica da función f(x), o eixe OX e as rectas x=1, x=2 .",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)"
+   ]
+  },
+  {
+   "tema": "Matrices",
+   "texto": "Álgebra. Sean las matrices A= � � y B=� 1 0 2 −1 a) Calcule la matriz A t (siendo At la matriz transpuesta de A) y calcula la matriz A·B. 1 −2 𝑎𝑎 𝑏𝑏 b) Calcule la matriz X= � � que cumple A·B·X=C+I donde C=� � e I es la matriz identidad 2x2. 0 −1 𝑐𝑐 𝑑𝑑",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "matrices"
+  },
+  {
+   "tema": "Matrices",
+   "texto": "Álgebra. Dadas las matrices m 4 4 1 −1 2 0 1 A=� 0 2 4� B=� � C=� 0 1 1 2 −1 0 0 1 a) Determine para que valores de m existe la matriz inversa de A. b) Despeje la matriz X tal que X·A+B= C y calcúlela para m=1.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "matrices"
+  },
+  {
+   "tema": "Matrices",
+   "texto": "Álxebra. Consideramos as matrices a a 1  b −b 1   c −3 1  A= B= C =  a 0 0 3 0 0 c 0 0 a) Calcule as matrices A+B e 3C-B. b) Exprese en forma matricial o sistema de ecuacións que se obtén ao formular A+B = 3C-B e resólvao.",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "matrices"
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Estatística e Probabilidade. Sexan A e B dous sucesos dun experimento aleatorio tales que P(A)=0,4 e P (𝐵̅ )=0,7 e P(𝐵̅ │A) =0,75. Calcule as seguintes probabilidades: ̅ ); b) P (A∪ B); c) P (A∩ B); d) Son A e B sucesos independentes? Xustifique a resposta. a) P (A∩ B",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 6,
+   "de": 7,
+   "pct": 86,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "probabilidad"
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Análisis. El volumen de agua (en millones de litros) almacenado en un embalse a lo largo de un periodo de 11 años en función del tiempo t (en años) viene dado por la función V ( t ) t 3 - 24t 2 +180t + 8000, 0 ≤ t ≤ 11 a) Determine los períodos de crecimiento y decrecimiento del agua almacenada. b) Calcule la cantidad de agua almacenada en el último año (t =11). c) Calcule el año del periodo en el que el volumen almacenado fue máximo y el volumen máximo que tuvo el embalse a lo largo de ese periodo.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "decrecimiento"
+  },
+  {
+   "tema": "Matrices",
+   "texto": "Álgebra. Dadas las matrices 0 1 2 0 2 3 𝐴 = (1 1 1) 𝐵 = ( 1 2 3) 1 0 1 −3 3 6 a) Calcule las matrices 𝐴2 − 𝐵 y 𝐴 − 𝐼, en donde 𝐼 representa la matriz identidad de orden 3. b) Calcule, si es posible, la inversa de la matriz 𝐴 − 𝐼. c) Despeje 𝑋 en la ecuación matricial 𝑋 ∙ 𝐴 + 𝐵 = 𝐴2 + 𝑋 y calcule su valor.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "ecuacion matricial"
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Álgebra. Una empresa fabrica teléfonos móviles con la misma pantalla en dos calidades distintas: calidad A, carcasa de plástico y calidad A + carcasa de aluminio. El coste unitario de producción es de 70 € para los teléfonos de calidad A y de 90 € para los de calidad A +. Los precios de venta son de 100 € para los de clase A y de 150 € para los de clase A +. Si para fabricar la próxima remesa de móviles, la empresa dispone de un capital de 30.000 euros y su proveedor de componentes es capaz de suministrarle, como máximo, 350 pantallas (que se usan para ambas clases de móviles) y 310 carcasas de aluminio a) Plantee el problema que determina el número de teléfonos móviles de cada calidad que se deben fabricar para maximizar el beneficio. b) Represente gráficamente la región factible y calcule sus vértices. c) Determine una solución óptima y halle el valor óptimo de la función objetivo.",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "region factible"
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Análisis. En una zona protegida de un parque natural el número de aves N(t), en cientos, en función del tiempo t (años transcurridos desde que se contabilizan las aves) viene 𝑡 2 − 8𝑡 + 50 𝑠𝑖 0 ≤ 𝑡 ≤ 10 dado por la función 𝑁(𝑡) = { 250 95 − 𝑡 𝑠𝑖 𝑡 > 10 a) Calcule los intervalos de crecimiento y decrecimientos de la función N(t)¿Entre que años crece la función?¿Entre que años decrece? b) ¿Cuándo se alcanza el número mínimo de aves en el parque? ¿Cuántas aves hay en ese momento? c) Calcule el intervalo de tiempo en el que la población de aves se mantiene entre 5000 y 7500 aves. ¿A qué valor tiende la población de aves con el paso del tiempo?",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "decrecimiento"
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Álgebra. Consideramos el siguiente sistema de inecuaciones: y ≤x+2 x+y≤6 x≤5 y≥0 a) Represente gráficamente la región factible y calcule sus vértices. b) Determine el punto o puntos de esa región en donde la función f(x, y) = x − y alcanza sus valores máximo y mínimo. c) Determine esos valores máximo y mínimo.",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "region factible"
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "Análisis. La cantidad de CO2 (en millones de toneladas) emitida a la atmósfera por una determinada región a lo largo del año 2020, viene dada por la función C(t) = � 1 2 t − 4t + 18 0≤t<6 6 ≤ t ≤ 12 siendo t el tiempo transcurrido en meses desde comienzo del año. a) Estudie en qué períodos se ha producido un aumento/disminución de la cantidad de CO2 emitida a la atmósfera. b) ¿Cuáles son las cantidades máxima y mínima de CO2 emitidas a la atmósfera a lo largo del año 2020? ¿En qué momentos se produjeron? c) Represente la gráfica de la función C(t) teniendo en cuenta el estudio realizado en los apartados anteriores.",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "funcion"
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Análisis. Un fabricante de automóviles hace un estudio sobre los beneficios, en miles de euros, a lo largo de los diez últimos años, y comprueba que éstos se ajustan a la función B (t) =𝑡𝑡 3 − 18𝑡𝑡 2 + 81𝑡𝑡 − 3 si 0≤ 𝑡𝑡 ≤ 10, (t en años) a) ¿Qué beneficios obtuvo la empresa el último año del estudio? b) Determine los periodos de crecimiento y decrecimiento de los beneficios c) ¿En qué años se producen los beneficios máximos y mínimos y a cuánto ascienden? d) Calcule ∫1 𝐵𝐵(𝑡𝑡)𝑑𝑑𝑑𝑑.",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "decrecimiento"
+  },
+  {
+   "tema": "Funciones y limites",
+   "texto": "Análise. O número de persoas (en miles) que visitan cada ano un parque temático vén dado pola función 180t P(t ) = 2 , t  0 onde t é o tempo transcorrido en anos desde a súa apertura no ano 2010 ( t = 0 ) . t +9 a) Determine os períodos de crecemento e decrecemento do número de visitantes. b) En que ano recibiu o maior número de visitantes? A canto ascenden? Razo e as respostas. c) A partir de que ano o número de visitantes será inferior a 18000 persoas? Que ocorrerá co núme ro de visitantes co paso do tempo? Razoe as respostas.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "funcion"
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Estadística y Probabilidad. Se estima que en una población el 20% padece obesidad y que el 11% padece obesidad y son hipertensos. Además, el 27,5% de los hipertensos padecen obesidad. a) ¿Qué porcentaje de la población padece obesidad o es hipertenso? b) ¿Son independientes los sucesos “padecer obesidad” y “ser hipertensos”? c) Calcule la probabilidad de que un individuo que no padece obesidad sea hipertenso.",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "independientes"
+  },
+  {
+   "tema": "Distribuciones binomial y normal",
+   "texto": "Estadística y Probabilidad. Puede suponerse que el tiempo de formación, en horas, que necesita un empleado de una empresa para poder trabajar en una nueva planta sigue una distribución normal con desviación típica igual a 15. a) Si en una muestra de 25 empleados, el tiempo medio necesario fue de 97 horas, calcule un intervalo de confianza con un 95% de confianza para la media del tiempo de formación precisado. b) Si la media del tiempo de formación precisado es µ=97 horas, ¿cuál es la probabilidad de que el tiempo medio precisado de muestras de 36 trabajadores se encuentre entre 90 y 104 horas? ABAU 2024 CONVOCATORIA ORDINARIA CRITERIOS DE AVALIACIÓN MATEMÁTICAS APLICADAS ÁS CC SOCIAIS II (Cód. 40) Só puntúan tres das seis preguntas. 1. Álxebra a) 1.5 puntos b) 1.83 puntos 2. Álxebra a) 2.5 puntos b) 0.83 puntos 3. Análise a) 2 puntos b) 0.5 puntos c) 0.83 puntos 4. Análise a) 𝟏. 𝟖𝟑 punt",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "desviacion tipica"
+  },
+  {
+   "tema": "Probabilidad",
+   "texto": "Estadística y Probabilidad. En una ciudad, el 70% de la población recibe publicidad de un establecimiento, de los cuales un 90% realiza alguna compra en dicho establecimiento. También se sabe que de los que no reciben publicidad, un 60% realiza alguna compra en dicho establecimiento. a) ¿Qué porcentaje de la población de la ciudad realiza alguna compra en ese establecimiento? b) Si elegimos una persona al azar que ha realizado alguna compra en ese establecimiento, ¿cuál es la probabilidad de que haya recibido publicidad del mismo? c) ¿Son independientes los sucesos “realizar alguna compra en ese establecimiento” y “recibir publicidad del mismo”? Justifique la respuesta.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "independientes"
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Estadística y Probabilidad. Tomamos una muestra aleatoria de 36 facturas de consumo mensual de luz (en euros) y el intervalo de confianza obtenido al 95% para el consumo mensual medio es [60.1, 69.9]. Según esta información: a) ¿Cuál fue el consumo medio muestral de luz? b) ¿Cuál es el error máximo cometido? c) Determine un intervalo de confianza al 90% para el consumo medio de luz ABAU 2022 CONVOCATORIA ORDINARIA CRITERIOS DE AVALIACIÓN MATEMÁTICAS APLICADAS AS CC SOCIAIS II (Cód. 40) Só puntúan tres das seis preguntas. 1. Álxebra. a) 1 punto b) 1 punto c) 1,33 puntos 2. Álxebra. a) 1 punto b) 1,5 puntos c) 0,83 puntos 3. Análise. a) 1,75 puntos b) 0, 5 puntos c) 1,08 puntos 4. Análise. a) 1,33 puntos b) 2 puntos 5. Estatística e Probabilidade. a) 1,33 puntos b) 1 punto c) 1 punto Estatística e Probabilidade. a) 0,75 puntos b) 0,75 puntos 1,83 puntos Proba de Avaliación do Bacharelato p",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "intervalo de confianza"
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Álxebra. Un fabricante de sistemas de iluminación quere producir focos de tecnoloxía led en dous modelos distintos: A e B. Para deseñar a estratexia de produción diaria terá en conta que se producirán polo menos 50 focos do modelo A, que o número de focos do model o B non superará as 300 unidades e que se producirán polo menos tantos focos do modelo B como do modelo A. Ademais, a produción total non superará as 500 unidades diarias. a) Formule o sistema de inecuacións asociado ao problema. b) Represente graficamente a rexión factible e calcule os seus vértices. c) Se o beneficio obtido por cada foco do modelo A é de 60 euros e por cada foco do modelo B é de 40 euros, cantos focos de cada modelo debe producir diariamente para maximizar o beneficio? A canto ascende o beneficio máximo?",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "maximizar"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/KQz9HwYYgwN7bs4D",
+   "respuestas": "https://www.ciug.gal/link/KQz9HwYYgwN7bs4D"
+  },
+  {
+   "anio": 2021,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/vR6qcv7Smhvx396f",
+   "respuestas": "https://www.ciug.gal/link/vR6qcv7Smhvx396f"
+  },
+  {
+   "anio": 2022,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/QfmGJfF3mwe7L6uQ",
+   "respuestas": "https://www.ciug.gal/link/QfmGJfF3mwe7L6uQ"
+  },
+  {
+   "anio": 2023,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/gXXKvYypKhqe9XfM",
+   "respuestas": "https://www.ciug.gal/link/gXXKvYypKhqe9XfM"
+  },
+  {
+   "anio": 2024,
+   "conv": "Ordinaria y extraordinaria (mismo PDF)",
+   "examen": "https://www.ciug.gal/link/9NfSAaJCDAQ5b97Q",
+   "respuestas": "https://www.ciug.gal/link/9NfSAaJCDAQ5b97Q"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio (extraordinaria)",
+   "examen": "https://www.ciug.gal/link/5bmXCKXs6ZhuYrrY",
+   "respuestas": "https://www.ciug.gal/link/urXWfzXWq6bKBApV"
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (ordinaria)",
+   "examen": "https://www.ciug.gal/link/qJHN7JsjcGPxKKwA",
+   "respuestas": "https://www.ciug.gal/link/tJyJGB8mMXBFA9e4"
+  }
+ ],
+ "n_preguntas": 38,
+ "datos": {
+  "negativas_pct": 0,
+  "reparto_correctas": {
+   "A": 45,
+   "B": 18,
+   "C": 14,
+   "D": 14,
+   "E": 9
+  },
+  "media_preguntas": 5,
+  "cobertura_conceptos_60": 50
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Matrices, Probabilidad, Derivadas y optimizacion, Programacion lineal, Funciones y limites) suman el 82 % de todas las preguntas: empieza por ellos.",
+  "6 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 50 % de las preguntas.",
+  "Hemos encontrado 5 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Probabilidad está subiendo en los últimos años (1.0 preguntas de media por examen).",
+  "Derivadas y optimizacion está subiendo en los últimos años (1.0 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "Reparto real de respuestas correctas: A → 45 %, B → 18 %, C → 14 %, D → 14 %, E → 9 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-4",
+   "tarea": "Matrices: conceptos que más salen (matriz, matrices, inversa) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 5-8",
+   "tarea": "Probabilidad: conceptos que más salen (probabilidad, suceso, independientes) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-12",
+   "tarea": "Derivadas y optimizacion: conceptos que más salen (decrecimiento, crecimiento, minimo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-15",
+   "tarea": "Programacion lineal: conceptos que más salen (region factible, beneficio, inecuaciones) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-18",
+   "tarea": "Funciones y limites: conceptos que más salen (funcion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-20",
+   "tarea": "Distribuciones binomial y normal: conceptos que más salen (desviacion tipica, normal) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-22",
+   "tarea": "Inferencia: muestreo e intervalos: conceptos que más salen (error maximo, intervalo de confianza, nivel de confianza) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Sistemas de ecuaciones: conceptos que más salen (incompatible, compatible) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "2020-2024: un único PDF por año con convocatoria ordinaria y extraordinaria en gallego y castellano más criterios. 2025: examen y criterios por separado. Enlaces cortos ciug.gal/link/ que redirigen al PDF."
+}

@@ -1,0 +1,578 @@
+{
+ "id": "pau-madrid-matematicas-ccss",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Matemáticas Aplicadas a las CCSS II",
+ "prueba_en": "University Entrance Exam Madrid – Mathematics Applied to Social Sciences II",
+ "asignatura_es": "PAU Comunidad de Madrid – Matemáticas Aplicadas a las CCSS II",
+ "asignatura_en": "University Entrance Exam Madrid – Mathematics Applied to Social Sciences II",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2025 Julio",
+  "2025 Junio",
+  "2025 Junio (coincidentes)",
+  "2026 Junio"
+ ],
+ "estructura_es": "Unas 4 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Probabilidad",
+   "tema_en": "Probabilidad",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 100,
+   "peso": 31.2,
+   "preguntas": 5,
+   "media_por_examen": 1.2,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "probabilidad",
+    "independientes"
+   ]
+  },
+  {
+   "tema_es": "Programacion lineal",
+   "tema_en": "Programacion lineal",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 18.8,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "beneficio",
+    "maximizar",
+    "restricciones"
+   ]
+  },
+  {
+   "tema_es": "Inferencia: muestreo e intervalos",
+   "tema_en": "Inferencia: muestreo e intervalos",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 75,
+   "peso": 18.8,
+   "preguntas": 3,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "nivel de confianza",
+    "proporcion",
+    "intervalo de confianza"
+   ]
+  },
+  {
+   "tema_es": "Funciones y limites",
+   "tema_en": "Funciones y limites",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 12.5,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "asintota",
+    "continuidad"
+   ]
+  },
+  {
+   "tema_es": "Derivadas y optimizacion",
+   "tema_en": "Derivadas y optimizacion",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 50,
+   "peso": 12.5,
+   "preguntas": 2,
+   "media_por_examen": 0.5,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "decrecimiento",
+    "crecimiento",
+    "recta tangente"
+   ]
+  },
+  {
+   "tema_es": "Matrices",
+   "tema_en": "Matrices",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 25,
+   "peso": 6.2,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "ecuacion matricial",
+    "determinante"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 1,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 2,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Matrices"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 4,
+   "tema": "Probabilidad"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "probabilidad",
+   "tema": "Probabilidad",
+   "salio": 4,
+   "de": 4,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "suceso",
+   "tema": "Probabilidad",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "independientes",
+   "tema": "Probabilidad",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "muestra",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "nivel de confianza",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "funcion",
+   "tema": "Funciones y limites",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "asintota",
+   "tema": "Funciones y limites",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "continuidad",
+   "tema": "Funciones y limites",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "dominio",
+   "tema": "Funciones y limites",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "beneficio",
+   "tema": "Programacion lineal",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "decrecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "crecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "proporcion",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "estimacion",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "intervalo de confianza",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "preguntas": 2,
+   "anios": [
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Funciones y limites",
+   "texto": "1 Considere la función real de variable real f (x) = x(1 − x2 ) + e−λx , donde λ es un parámetro real sin especificar. 2.1.a) (1 punto) Calcule F (x), la primitiva de f (x), tal que F (0) = 1. 2.1.b) (1 punto) Obtenga el área entre la curva de f (x) y el eje horizontal en el intervalo [0, 1]. 2.1.c) (0,5 puntos) ¿Para qué valores de λ es f ′ (0) positiva? 2.2 Sea la función real de variable real definida por f (x) = x+2  (x − 2)2 si x < 0, x2 + x3  2 x +1 si x ≥ 0. 2.2.a) (0,5 puntos) Determine razonadamente el dominio de f (x). 2.2.b) (0,5 puntos) Estudie la continuidad de f (x) en x = 0. 2.2.c) (0,5 puntos) Calcule la asíntota de f (x) cuando x → −∞. 2.2.d) (1 punto) Calcule la asíntota de f (x) cuando x → +∞. P REGUNTA 3 (2,5 puntos) Responda únicamente a una de las dos opciones, o bien 3.1 o bien 3.2.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Funciones y limites",
+   "texto": "1 Considere la función real de variable real f (x) = x(1 − x2 ) + e−λx , donde λ es un parámetro real sin especificar. 2.1.a) (1 punto) Calcule F (x), la primitiva de f (x), tal que F (0) = 1. 2.1.b) (1 punto) Obtenga el área entre la curva de f (x) y el eje horizontal en el intervalo [0, 1]. 2.1.c) (0,5 puntos) ¿Para qué valores de λ es f ′ (0) positiva? 2.2 Sea la función real de variable real definida por f (x) = x+2  (x − 2)2 si x < 0, x2 + x3  2 x +1 si x ≥ 0. 2.2.a) (0,5 puntos) Determine razonadamente el dominio de f (x). 2.2.b) (0,5 puntos) Estudie la continuidad de f (x) en x = 0. 2.2.c) (0,5 puntos) Calcule la asíntota de f (x) cuando x → −∞. 2.2.d) (1 punto) Calcule la asíntota de f (x) cuando x → +∞. P REGUNTA 3 (2,5 puntos) Responda únicamente a una de las dos opciones, o bien 3.1 o bien 3.2.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio (coincidentes)",
+    "2026 Junio"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-aplicadas-ccss-ii-julio2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-aplicadas-ccss-ii-julio2020.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-acs-ii_sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/matematicas-acs-ii_sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-acs-ii-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-acs-ii-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-acs-ii_-_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/matematicas-acs-ii_-_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-acs-ii_extra-julio-22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-acs-ii_extra-julio-22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-acs-ii-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/matematicas-acs-ii-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/matematicas-acs-ii-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/matematicas-acs-ii-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/matematicas-acs-ii-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/matematicas-acs-ii-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/matematicas-acs-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/matematicas-acs-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/matematicas-acs-junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/matematicas-acs-junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/matem%C3%81ticas-accss-ii-5",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/matem%C3%81ticas-accss-ii-2",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (coincidentes)",
+   "examen": "https://www.ucm.es/file/matem%C3%81ticas-accss-ii-3",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/maccss-ii-3",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 16,
+ "datos": {
+  "negativas_pct": 0,
+  "reparto_correctas": {},
+  "media_preguntas": 4,
+  "cobertura_conceptos_60": 50
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Probabilidad, Programacion lineal, Inferencia: muestreo e intervalos, Funciones y limites, Derivadas y optimizacion) suman el 94 % de todas las preguntas: empieza por ellos.",
+  "5 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 50 % de las preguntas.",
+  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Inferencia: muestreo e intervalos está subiendo en los últimos años (0.8 preguntas de media por examen).",
+  "Matrices está subiendo en los últimos años (0.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-7",
+   "tarea": "Probabilidad: conceptos que más salen (probabilidad, independientes) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 8-12",
+   "tarea": "Programacion lineal: conceptos que más salen (beneficio, maximizar, restricciones) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-17",
+   "tarea": "Inferencia: muestreo e intervalos: conceptos que más salen (nivel de confianza, proporcion, intervalo de confianza) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-20",
+   "tarea": "Funciones y limites: conceptos que más salen (asintota, continuidad) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 21-23",
+   "tarea": "Derivadas y optimizacion: conceptos que más salen (decrecimiento, crecimiento, recta tangente) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Matrices: conceptos que más salen (ecuacion matricial, determinante) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}
