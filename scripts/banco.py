@@ -31,6 +31,7 @@ DATA = os.path.join(RAIZ, "data")
 CACHE = os.path.join(RAIZ, ".cache_examenes", "bancos")
 UA = "Mozilla/5.0 (compatible; StudyAnalyticBot/1.0; +https://studyanalytic.com/)"
 HOY = dt.date.today().isoformat()
+DIAG = {}
 INICIO = time.time()
 LIMITE_DESCARGA = 14 * 60     # segundos de descargas por pasada (lo que falte, mañana)
 MAX_REPETIDAS = 80
@@ -67,18 +68,21 @@ def bajar(url, destino):
     if os.path.exists(destino) and os.path.getsize(destino) > 1000:
         return True
     if time.time() - INICIO > LIMITE_DESCARGA:
+        DIAG[url] = "sin tiempo en esta pasada"
         return False
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=60) as r:
             datos = r.read()
         if not datos.startswith(b"%PDF"):
+            DIAG[url] = "no es PDF (%d bytes)" % len(datos)
             return False
         os.makedirs(os.path.dirname(destino), exist_ok=True)
         with open(destino, "wb") as f:
             f.write(datos)
         return True
-    except Exception:
+    except Exception as e:
+        DIAG[url] = "error " + str(e)[:80]
         return False
 
 
@@ -225,7 +229,9 @@ def analizar(b):
         pdf = os.path.join(carpeta, "%s_%s.pdf" % (re.sub(r"\W", "", etiqueta), h))
         if not bajar(c["examen"], pdf):
             continue
-        pregs = separar(texto_pdf(pdf), formato)
+        tx = texto_pdf(pdf)
+        pregs = separar(tx, formato)
+        DIAG[c["examen"]] = "texto %d letras, %d preguntas" % (len(tx), len(pregs))
         if len(pregs) < 3:
             continue
         resp = {}
@@ -431,7 +437,8 @@ def main():
             sin_datos.append({"id": b.get("id"), "error": str(e)[:150]})
             continue
         if len(convs) < 1 or len(todas) < 10:
-            sin_datos.append({"id": b.get("id"), "error": "sin exámenes descargados todavía"})
+            sin_datos.append({"id": b.get("id"), "error": "sin exámenes descargados todavía",
+                              "detalle": [DIAG.get(c.get("examen"), "pendiente") for c in b.get("convocatorias", [])][:6]})
             continue
         r = resumir(b, convs, todas, oficiales)
         guardar(os.path.join(DATA, "resumenes", b["id"] + ".json"), r)
