@@ -229,7 +229,12 @@ def analizar(b):
         if len(pregs) < 3:
             continue
         resp = {}
-        if c.get("respuestas"):
+        ro = c.get("respuestas_oficiales")
+        if isinstance(ro, str):
+            resp = {i + 1: ch for i, ch in enumerate(ro) if ch not in "-? "}
+        elif isinstance(ro, dict):
+            resp = {int(k): str(v) for k, v in ro.items()}
+        if not resp and c.get("respuestas"):
             pr = pdf[:-4] + "_r.pdf"
             if bajar(c["respuestas"], pr):
                 resp = plantilla(texto_pdf(pr), formato)
