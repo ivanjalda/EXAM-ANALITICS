@@ -113,6 +113,38 @@ def texto_pdf(pdf):
     return t
 
 
+def texto_columnas(pdf):
+    """pdftotext -layout y separa las dos columnas de cada página (izquierda primero, luego derecha)."""
+    txt = pdf[:-4] + "_col.txt"
+    if os.path.exists(txt):
+        return open(txt, encoding="utf-8", errors="ignore").read()
+    try:
+        lay = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True, timeout=180).stdout
+    except Exception:
+        lay = ""
+    paginas = []
+    for pag in lay.split("\x0c"):
+        lineas = pag.splitlines()
+        ancho = max((len(l) for l in lineas), default=0)
+        votos = Counter()
+        for l in lineas:
+            for m in re.finditer(r"\S( {3,})\S", l):
+                ini = m.end(1)
+                if ancho * 0.3 < ini < ancho * 0.75:
+                    votos[m.end(1) - 1] += 1
+        if votos and votos.most_common(1)[0][1] >= 5:
+            corte = votos.most_common(1)[0][0]
+            izq = [l[:corte].rstrip() for l in lineas]
+            der = [l[corte:].strip() for l in lineas]
+            paginas.append("\n".join(x.strip() for x in izq) + "\n" + "\n".join(der))
+        else:
+            paginas.append("\n".join(l.strip() for l in lineas))
+    t = "\n\x0c".join(paginas)
+    with open(txt, "w", encoding="utf-8") as f:
+        f.write(t)
+    return t
+
+
 # ------------------------------------------------------------------ separar preguntas
 RUIDO = re.compile(r"^(ver\.?:?\s*\d+|-\s*\d+\s*-|‐\s*\d+\s*‐|p[aá]gina:?\s*\d+.*|\(?-+.*-+\)?|fse .*|.*cuaderno de examen.*|"
                    r"pruebas selectivas.*|ministerio.*|.*versi[oó]n:?\s*\d*)$", re.I)
@@ -259,6 +291,10 @@ def analizar(b):
         tx = texto_pdf(pdf)
         desarrollo = b.get("tipo") == "desarrollo" or formato in ("ninguna", None, "")
         pregs = items_desarrollo(tx, clasif) if desarrollo else separar(tx, formato)
+        if not desarrollo and len(pregs) < 20:
+            p2 = separar(texto_columnas(pdf), formato)
+            if len(p2) > len(pregs):
+                pregs = p2
         DIAG[c["examen"]] = "texto %d letras, %d preguntas" % (len(tx), len(pregs))
         if len(pregs) < 3 and b["id"] not in MUESTRAS:
             lim = limpiar_lineas(tx)
