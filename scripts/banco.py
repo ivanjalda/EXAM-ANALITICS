@@ -139,7 +139,8 @@ def texto_columnas(pdf):
                 if not l[:max(0, corte - 10)].strip():
                     der.append(l.strip())
                     continue
-                cand = [m for m in re.finditer(r" {3,}", l) if l[:m.start()].strip() and corte - 10 <= m.end() and m.start() <= corte]
+                cand = [m for m in re.finditer(r" {3,}", l) if l[:m.start()].strip() and m.start() <= corte and
+                        (corte - 10 <= m.end() or (corte - 30 <= m.end() and re.match(r"\d{1,3}\.(\s|$)", l[m.end():])))]
                 if cand:
                     m = min(cand, key=lambda m: m.end())
                     izq.append(l[:m.start()].strip())
