@@ -1,0 +1,5002 @@
+[
+ {
+  "id": "sat",
+  "examen": "sat",
+  "nombre_es": "SAT (prueba de acceso a la universidad)",
+  "nombre_en": "SAT",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://satsuite.collegeboard.org/practice/practice-tests/paper",
+  "convocatorias": [
+   {
+    "anio": 2022,
+    "conv": "Practice Test 4 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-4-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-4-answers-digital.pdf",
+    "verificada": true,
+    "nota": "abierto y comprobado; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-4-digital.pdf"
+   },
+   {
+    "anio": null,
+    "conv": "Practice Test 5 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-5-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-5-answers-digital.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-5-digital.pdf"
+   },
+   {
+    "anio": null,
+    "conv": "Practice Test 6 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-6-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-6-answers-digital.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-6-digital.pdf"
+   },
+   {
+    "anio": null,
+    "conv": "Practice Test 7 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-7-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-7-answers-digital.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-7-digital.pdf"
+   },
+   {
+    "anio": null,
+    "conv": "Practice Test 8 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-8-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-8-answers-digital.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-8-digital.pdf"
+   },
+   {
+    "anio": null,
+    "conv": "Practice Test 9 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-9-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-9-answers-digital.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-9-digital.pdf"
+   },
+   {
+    "anio": 2025,
+    "conv": "Practice Test 10 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-10-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-10-answers-digital.pdf",
+    "verificada": true,
+    "nota": "abierto y comprobado; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-10-digital.pdf"
+   },
+   {
+    "anio": null,
+    "conv": "Practice Test 11 (versión papel del SAT digital)",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-11-digital.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/sat-practice-test-11-answers-digital.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; guía de puntuación: https://satsuite.collegeboard.org/media/pdf/scoring-sat-practice-test-11-digital.pdf"
+   }
+  ],
+  "clasificador": {
+   "Lectura: ideas centrales y detalles": [
+    "main idea",
+    "central idea",
+    "main purpose",
+    "best states",
+    "detail",
+    "according to the text",
+    "summarizes"
+   ],
+   "Lectura: evidencias textuales": [
+    "textual evidence",
+    "most directly support",
+    "quotation",
+    "illustrates the claim",
+    "support the claim",
+    "weaken"
+   ],
+   "Lectura: evidencias cuantitativas (tablas y gráficos)": [
+    "graph",
+    "table",
+    "data from the table",
+    "chart",
+    "survey",
+    "percent",
+    "values in the table"
+   ],
+   "Lectura: inferencias": [
+    "most logically completes",
+    "infer",
+    "inference",
+    "implies",
+    "suggests that",
+    "conclusion"
+   ],
+   "Lectura: palabras en contexto": [
+    "most logical and precise word",
+    "word or phrase",
+    "as used in the text",
+    "most nearly means",
+    "meaning"
+   ],
+   "Lectura: estructura y propósito del texto": [
+    "overall structure",
+    "function of the underlined",
+    "purpose of the text",
+    "rhetorical",
+    "structure",
+    "underlined sentence"
+   ],
+   "Lectura: conexiones entre textos": [
+    "text 1",
+    "text 2",
+    "both texts",
+    "author of text 2",
+    "respond to",
+    "would most likely"
+   ],
+   "Escritura: síntesis retórica (notas)": [
+    "student's notes",
+    "while researching",
+    "rhetorical goal",
+    "the student wants to",
+    "notes",
+    "emphasize"
+   ],
+   "Escritura: transiciones": [
+    "transition",
+    "most logical transition",
+    "however",
+    "therefore",
+    "for example",
+    "in addition",
+    "nevertheless"
+   ],
+   "Convenciones: límites de oración y puntuación": [
+    "punctuation",
+    "comma",
+    "semicolon",
+    "colon",
+    "dash",
+    "boundaries",
+    "run-on"
+   ],
+   "Convenciones: forma, estructura y sentido (gramática)": [
+    "conventions of standard english",
+    "verb tense",
+    "subject-verb agreement",
+    "pronoun",
+    "possessive",
+    "plural",
+    "modifier"
+   ],
+   "Álgebra: ecuaciones y funciones lineales": [
+    "linear equation",
+    "slope",
+    "y-intercept",
+    "linear function",
+    "line in the xy-plane",
+    "f(x) = mx + b",
+    "rate of change"
+   ],
+   "Álgebra: sistemas e inecuaciones lineales": [
+    "system of equations",
+    "system of linear",
+    "inequality",
+    "inequalities",
+    "solution to the system",
+    "no solution",
+    "infinitely many"
+   ],
+   "Matemáticas avanzadas: funciones no lineales y cuadráticas": [
+    "quadratic",
+    "parabola",
+    "vertex",
+    "exponential",
+    "polynomial",
+    "zeros",
+    "factor",
+    "discriminant"
+   ],
+   "Matemáticas avanzadas: expresiones equivalentes": [
+    "equivalent expression",
+    "equivalent form",
+    "rational expression",
+    "radical",
+    "exponent",
+    "simplify"
+   ],
+   "Problemas y análisis de datos: razones, tasas y porcentajes": [
+    "ratio",
+    "rate",
+    "proportion",
+    "percent",
+    "unit",
+    "conversion",
+    "percent increase"
+   ],
+   "Problemas y análisis de datos: estadística y probabilidad": [
+    "mean",
+    "median",
+    "standard deviation",
+    "probability",
+    "sample",
+    "margin of error",
+    "scatterplot",
+    "line of best fit"
+   ],
+   "Geometría: área, volumen, líneas y ángulos": [
+    "area",
+    "volume",
+    "angle",
+    "triangle",
+    "parallel lines",
+    "perimeter",
+    "similar triangles"
+   ],
+   "Geometría: trigonometría y círculos": [
+    "sine",
+    "cosine",
+    "tangent",
+    "right triangle",
+    "circle",
+    "radius",
+    "radians",
+    "arc",
+    "pythagorean"
+   ]
+  },
+  "temario_oficial": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "notas": "muestra oficial: College Board no publica exámenes reales; publica pruebas de práctica completas (120 preguntas: 2 módulos de Lectura y Escritura de 27/33 y 2 de Matemáticas). Algunas preguntas de Matemáticas son de respuesta escrita (sin opciones). Las respuestas vienen en el PDF de 'answer explanations'. 'anio' vacío cuando el PDF no indica año."
+ },
+ {
+  "id": "psat-nmsqt",
+  "examen": "psat-nmsqt",
+  "nombre_es": "PSAT/NMSQT, PSAT 10 y PSAT 8/9",
+  "nombre_en": "PSAT/NMSQT, PSAT 10 and PSAT 8/9",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://satsuite.collegeboard.org/practice/practice-tests/paper",
+  "convocatorias": [
+   {
+    "anio": null,
+    "conv": "PSAT/NMSQT Practice Test 1",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-nmsqt-practice-test-1.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-nmsqt-practice-test-1-answers.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "PSAT/NMSQT Practice Test 2",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-nmsqt-practice-test-2.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-nmsqt-practice-test-2-answer-explanations.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "PSAT/NMSQT y PSAT 10 Practice Test 3",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-nmsqt-psat-10-practice-test-3.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-nmsqt-psat-10-practice-test-3-answers.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "PSAT 10 Practice Test 1",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-10-practice-test-1.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-10-practice-test-1-answer-explanations.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "PSAT 10 Practice Test 2",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-10-practice-test-2.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-10-practice-test-2-answer-explanations.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "PSAT 8/9 Practice Test 1",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-8-9-practice-test-1.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-8-9-practice-test-1-answers.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "PSAT 8/9 Practice Test 2",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-8-9-practice-test-2.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-8-9-practice-test-2-answers.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "PSAT 8/9 Practice Test 3",
+    "examen": "https://satsuite.collegeboard.org/media/pdf/psat-8-9-practice-test-3.pdf",
+    "respuestas": "https://satsuite.collegeboard.org/media/pdf/psat-8-9-practice-test-3-answers.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Lectura: ideas centrales y detalles": [
+    "main idea",
+    "central idea",
+    "main purpose",
+    "best states",
+    "detail",
+    "according to the text",
+    "summarizes"
+   ],
+   "Lectura: evidencias textuales": [
+    "textual evidence",
+    "most directly support",
+    "quotation",
+    "illustrates the claim",
+    "support the claim",
+    "weaken"
+   ],
+   "Lectura: evidencias cuantitativas (tablas y gráficos)": [
+    "graph",
+    "table",
+    "data from the table",
+    "chart",
+    "survey",
+    "percent",
+    "values in the table"
+   ],
+   "Lectura: inferencias": [
+    "most logically completes",
+    "infer",
+    "inference",
+    "implies",
+    "suggests that",
+    "conclusion"
+   ],
+   "Lectura: palabras en contexto": [
+    "most logical and precise word",
+    "word or phrase",
+    "as used in the text",
+    "most nearly means",
+    "meaning"
+   ],
+   "Lectura: estructura y propósito del texto": [
+    "overall structure",
+    "function of the underlined",
+    "purpose of the text",
+    "rhetorical",
+    "structure",
+    "underlined sentence"
+   ],
+   "Lectura: conexiones entre textos": [
+    "text 1",
+    "text 2",
+    "both texts",
+    "author of text 2",
+    "respond to",
+    "would most likely"
+   ],
+   "Escritura: síntesis retórica (notas)": [
+    "student's notes",
+    "while researching",
+    "rhetorical goal",
+    "the student wants to",
+    "notes",
+    "emphasize"
+   ],
+   "Escritura: transiciones": [
+    "transition",
+    "most logical transition",
+    "however",
+    "therefore",
+    "for example",
+    "in addition",
+    "nevertheless"
+   ],
+   "Convenciones: límites de oración y puntuación": [
+    "punctuation",
+    "comma",
+    "semicolon",
+    "colon",
+    "dash",
+    "boundaries",
+    "run-on"
+   ],
+   "Convenciones: forma, estructura y sentido (gramática)": [
+    "conventions of standard english",
+    "verb tense",
+    "subject-verb agreement",
+    "pronoun",
+    "possessive",
+    "plural",
+    "modifier"
+   ],
+   "Álgebra: ecuaciones y funciones lineales": [
+    "linear equation",
+    "slope",
+    "y-intercept",
+    "linear function",
+    "line in the xy-plane",
+    "f(x) = mx + b",
+    "rate of change"
+   ],
+   "Álgebra: sistemas e inecuaciones lineales": [
+    "system of equations",
+    "system of linear",
+    "inequality",
+    "inequalities",
+    "solution to the system",
+    "no solution",
+    "infinitely many"
+   ],
+   "Matemáticas avanzadas: funciones no lineales y cuadráticas": [
+    "quadratic",
+    "parabola",
+    "vertex",
+    "exponential",
+    "polynomial",
+    "zeros",
+    "factor",
+    "discriminant"
+   ],
+   "Matemáticas avanzadas: expresiones equivalentes": [
+    "equivalent expression",
+    "equivalent form",
+    "rational expression",
+    "radical",
+    "exponent",
+    "simplify"
+   ],
+   "Problemas y análisis de datos: razones, tasas y porcentajes": [
+    "ratio",
+    "rate",
+    "proportion",
+    "percent",
+    "unit",
+    "conversion",
+    "percent increase"
+   ],
+   "Problemas y análisis de datos: estadística y probabilidad": [
+    "mean",
+    "median",
+    "standard deviation",
+    "probability",
+    "sample",
+    "margin of error",
+    "scatterplot",
+    "line of best fit"
+   ],
+   "Geometría: área, volumen, líneas y ángulos": [
+    "area",
+    "volume",
+    "angle",
+    "triangle",
+    "parallel lines",
+    "perimeter",
+    "similar triangles"
+   ],
+   "Geometría: trigonometría y círculos": [
+    "sine",
+    "cosine",
+    "tangent",
+    "right triangle",
+    "circle",
+    "radius",
+    "radians",
+    "arc",
+    "pythagorean"
+   ]
+  },
+  "temario_oficial": "https://satsuite.collegeboard.org/psat-nmsqt/whats-on-the-test",
+  "notas": "muestra oficial (pruebas de práctica). Mismo temario y dominios que el SAT, con menor dificultad. Separar por 'conv' si se quiere distinguir PSAT/NMSQT, PSAT 10 y PSAT 8/9."
+ },
+ {
+  "id": "act",
+  "examen": "act",
+  "nombre_es": "ACT (prueba de acceso a la universidad)",
+  "nombre_en": "ACT",
+  "institucion": "ACT, Inc.",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation.html",
+  "convocatorias": [
+   {
+    "anio": 2025,
+    "conv": "Preparing for the ACT Test 2025-2026 (Practice Test 1)",
+    "examen": "https://www.act.org/content/dam/act/unsecured/documents/Preparing-for-the-ACT.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; las claves de respuesta van al final del mismo PDF"
+   },
+   {
+    "anio": 2025,
+    "conv": "ACT Practice Test 2, 2025-2026 (Form 25MC5)",
+    "examen": "https://www.act.org/content/dam/act/unsecured/documents/ACT-Test-Prep-ACT-Practice-Test-2-Form.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; claves y puntuación desde la página 62 del mismo PDF"
+   }
+  ],
+  "clasificador": {
+   "English: producción de la escritura (tema y organización)": [
+    "purpose",
+    "main idea",
+    "topic development",
+    "organization",
+    "cohesion",
+    "transition",
+    "logical order",
+    "relevance"
+   ],
+   "English: conocimiento del lenguaje (estilo y concisión)": [
+    "concise",
+    "wordy",
+    "redundant",
+    "tone",
+    "style",
+    "precision",
+    "word choice"
+   ],
+   "English: convenciones (gramática, uso, puntuación)": [
+    "punctuation",
+    "comma",
+    "apostrophe",
+    "verb",
+    "agreement",
+    "pronoun",
+    "sentence structure",
+    "fragment"
+   ],
+   "Math: números y cantidades": [
+    "real number",
+    "complex number",
+    "integer",
+    "rational",
+    "vector",
+    "matrix",
+    "exponent",
+    "scientific notation"
+   ],
+   "Math: álgebra": [
+    "equation",
+    "linear",
+    "inequality",
+    "system",
+    "quadratic",
+    "polynomial",
+    "expression",
+    "solve for"
+   ],
+   "Math: funciones": [
+    "function",
+    "f(x)",
+    "domain",
+    "range",
+    "graph",
+    "exponential",
+    "logarithm",
+    "composition"
+   ],
+   "Math: geometría": [
+    "triangle",
+    "circle",
+    "area",
+    "volume",
+    "angle",
+    "polygon",
+    "coordinate",
+    "congruent",
+    "similar"
+   ],
+   "Math: trigonometría": [
+    "sine",
+    "cosine",
+    "tangent",
+    "trigonometric",
+    "radian",
+    "unit circle"
+   ],
+   "Math: estadística y probabilidad": [
+    "mean",
+    "median",
+    "probability",
+    "data",
+    "distribution",
+    "sample",
+    "standard deviation",
+    "outcome"
+   ],
+   "Math: modelización y habilidades integradas": [
+    "model",
+    "rate",
+    "percent",
+    "ratio",
+    "proportion",
+    "word problem",
+    "estimate",
+    "cost"
+   ],
+   "Reading: ideas clave y detalles": [
+    "main idea",
+    "central idea",
+    "detail",
+    "according to the passage",
+    "summarize",
+    "sequence of events",
+    "cause"
+   ],
+   "Reading: técnica y estructura": [
+    "author's purpose",
+    "point of view",
+    "word meaning",
+    "as it is used",
+    "structure",
+    "narrator",
+    "tone"
+   ],
+   "Reading: integración de conocimientos e ideas (textos emparejados)": [
+    "passage a",
+    "passage b",
+    "both passages",
+    "argument",
+    "claim",
+    "evidence",
+    "compare"
+   ],
+   "Science: interpretación de datos": [
+    "figure",
+    "table",
+    "graph",
+    "trend",
+    "according to figure",
+    "data",
+    "increase",
+    "decrease"
+   ],
+   "Science: investigación científica": [
+    "experiment",
+    "variable",
+    "control",
+    "hypothesis",
+    "procedure",
+    "study",
+    "trial",
+    "method"
+   ],
+   "Science: evaluación de modelos, inferencias y resultados": [
+    "scientist",
+    "student",
+    "viewpoint",
+    "model",
+    "prediction",
+    "conclusion",
+    "consistent with",
+    "hypothesis"
+   ],
+   "Science: biología": [
+    "cell",
+    "enzyme",
+    "species",
+    "dna",
+    "organism",
+    "population",
+    "plant",
+    "protein"
+   ],
+   "Science: química y física": [
+    "reaction",
+    "solution",
+    "temperature",
+    "pressure",
+    "concentration",
+    "velocity",
+    "force",
+    "energy"
+   ],
+   "Writing (redacción opcional)": [
+    "essay",
+    "perspective",
+    "argument",
+    "prompt",
+    "writing test",
+    "position"
+   ]
+  },
+  "temario_oficial": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-the-act.html",
+  "notas": "muestra oficial: ACT publica pruebas de práctica completas, no los exámenes reales. English y Reading con opciones A-D (en el ACT alternan A-D y F-J), Math con 4 opciones desde 2025, Science opcional desde 2025. Las respuestas están dentro del mismo PDF (campo 'respuestas' = null)."
+ },
+ {
+  "id": "ap-exams-calculus-ab",
+  "examen": "ap-exams",
+  "nombre_es": "AP Cálculo AB – preguntas de respuesta libre",
+  "nombre_en": "AP Calculus AB – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-calculus-ab.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-calculus-ab.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-calculus-ab.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-calculus-ab.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-calculus-ab.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-calculus-ab.pdf",
+    "verificada": true,
+    "nota": "abierto y comprobado"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-calculus-ab.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-calculus-ab.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Límites y continuidad": [
+    "limit",
+    "continuity",
+    "continuous",
+    "discontinuity",
+    "asymptote",
+    "squeeze theorem",
+    "intermediate value theorem",
+    "one-sided"
+   ],
+   "Definición y reglas de la derivada": [
+    "derivative",
+    "difference quotient",
+    "power rule",
+    "product rule",
+    "quotient rule",
+    "tangent line",
+    "differentiable"
+   ],
+   "Derivación compuesta, implícita e inversa": [
+    "chain rule",
+    "implicit",
+    "inverse function",
+    "dy/dx",
+    "second derivative",
+    "higher-order"
+   ],
+   "Derivadas en contexto (tasas relacionadas, movimiento)": [
+    "related rates",
+    "rate of change",
+    "velocity",
+    "acceleration",
+    "position",
+    "particle",
+    "linear approximation",
+    "l'hospital"
+   ],
+   "Análisis de funciones con derivadas": [
+    "increasing",
+    "decreasing",
+    "relative maximum",
+    "relative minimum",
+    "concave",
+    "point of inflection",
+    "mean value theorem",
+    "extreme value",
+    "optimization"
+   ],
+   "Integración y acumulación": [
+    "integral",
+    "riemann sum",
+    "trapezoidal",
+    "accumulation",
+    "fundamental theorem",
+    "antiderivative",
+    "definite integral",
+    "u-substitution"
+   ],
+   "Ecuaciones diferenciales": [
+    "differential equation",
+    "slope field",
+    "separation of variables",
+    "initial condition",
+    "exponential growth",
+    "particular solution"
+   ],
+   "Aplicaciones de la integral": [
+    "area between",
+    "volume",
+    "cross sections",
+    "disc",
+    "washer",
+    "average value",
+    "total distance",
+    "net change"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-calculus-bc",
+  "examen": "ap-exams",
+  "nombre_es": "AP Cálculo BC – preguntas de respuesta libre",
+  "nombre_en": "AP Calculus BC – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-calculus-bc.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-calculus-bc.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-calculus-bc.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-calculus-bc.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-calculus-bc.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-calculus-bc.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-calculus-bc.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-calculus-bc.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Límites y continuidad": [
+    "limit",
+    "continuity",
+    "asymptote",
+    "intermediate value theorem",
+    "discontinuity"
+   ],
+   "Derivadas y reglas": [
+    "derivative",
+    "chain rule",
+    "implicit",
+    "product rule",
+    "quotient rule",
+    "tangent line"
+   ],
+   "Aplicaciones de la derivada": [
+    "related rates",
+    "velocity",
+    "acceleration",
+    "mean value theorem",
+    "concave",
+    "relative maximum",
+    "l'hospital",
+    "linearization"
+   ],
+   "Integración y acumulación": [
+    "integral",
+    "riemann sum",
+    "fundamental theorem",
+    "antiderivative",
+    "integration by parts",
+    "partial fractions",
+    "improper integral"
+   ],
+   "Ecuaciones diferenciales": [
+    "differential equation",
+    "slope field",
+    "euler's method",
+    "logistic",
+    "separation of variables"
+   ],
+   "Aplicaciones de la integral": [
+    "area",
+    "volume",
+    "arc length",
+    "average value",
+    "cross sections",
+    "washer"
+   ],
+   "Paramétricas, polares y vectoriales": [
+    "parametric",
+    "polar",
+    "vector-valued",
+    "r(theta)",
+    "speed",
+    "area enclosed",
+    "x(t)",
+    "y(t)"
+   ],
+   "Series infinitas": [
+    "series",
+    "converge",
+    "diverge",
+    "taylor polynomial",
+    "maclaurin",
+    "ratio test",
+    "radius of convergence",
+    "alternating series",
+    "lagrange error"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-calculus-bc/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-biology",
+  "examen": "ap-exams",
+  "nombre_es": "AP Biología – preguntas de respuesta libre",
+  "nombre_en": "AP Biology – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-biology.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-biology.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-biology.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-biology.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-biology.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-biology.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-biology.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-biology.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Química de la vida": [
+    "water",
+    "hydrogen bond",
+    "macromolecule",
+    "carbohydrate",
+    "lipid",
+    "protein",
+    "nucleic acid",
+    "monomer"
+   ],
+   "Estructura y función celular": [
+    "cell membrane",
+    "organelle",
+    "mitochondria",
+    "chloroplast",
+    "osmosis",
+    "diffusion",
+    "surface area",
+    "endomembrane"
+   ],
+   "Energética celular": [
+    "enzyme",
+    "atp",
+    "photosynthesis",
+    "cellular respiration",
+    "glycolysis",
+    "krebs",
+    "electron transport",
+    "activation energy"
+   ],
+   "Comunicación celular y ciclo celular": [
+    "signal transduction",
+    "receptor",
+    "ligand",
+    "feedback",
+    "cell cycle",
+    "mitosis",
+    "checkpoint",
+    "apoptosis"
+   ],
+   "Herencia": [
+    "meiosis",
+    "allele",
+    "mendelian",
+    "punnett",
+    "chi-square",
+    "linked genes",
+    "nondisjunction",
+    "genotype",
+    "phenotype"
+   ],
+   "Expresión génica y regulación": [
+    "dna replication",
+    "transcription",
+    "translation",
+    "mrna",
+    "operon",
+    "mutation",
+    "gene expression",
+    "biotechnology",
+    "pcr"
+   ],
+   "Selección natural y evolución": [
+    "natural selection",
+    "hardy-weinberg",
+    "allele frequency",
+    "phylogenetic",
+    "speciation",
+    "genetic drift",
+    "fitness",
+    "common ancestry"
+   ],
+   "Ecología": [
+    "ecosystem",
+    "population",
+    "community",
+    "energy flow",
+    "trophic",
+    "carrying capacity",
+    "biodiversity",
+    "invasive"
+   ],
+   "Diseño experimental y análisis de datos": [
+    "hypothesis",
+    "control",
+    "independent variable",
+    "dependent variable",
+    "error bars",
+    "standard error",
+    "graph",
+    "predict"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-biology/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-chemistry",
+  "examen": "ap-exams",
+  "nombre_es": "AP Química – preguntas de respuesta libre",
+  "nombre_en": "AP Chemistry – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-chemistry.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-chemistry.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-chemistry.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-chemistry.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-chemistry.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-chemistry.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-chemistry.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-chemistry.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Estructura y propiedades atómicas": [
+    "mole",
+    "mass spectrum",
+    "electron configuration",
+    "photoelectron",
+    "periodic trends",
+    "ionization energy",
+    "atomic radius"
+   ],
+   "Estructura molecular e iónica": [
+    "lewis diagram",
+    "vsepr",
+    "hybridization",
+    "bond",
+    "resonance",
+    "formal charge",
+    "polarity"
+   ],
+   "Fuerzas intermoleculares y propiedades": [
+    "intermolecular",
+    "london dispersion",
+    "dipole",
+    "hydrogen bonding",
+    "ideal gas",
+    "solution",
+    "molarity",
+    "chromatography"
+   ],
+   "Reacciones químicas": [
+    "balanced equation",
+    "stoichiometry",
+    "limiting reactant",
+    "precipitation",
+    "redox",
+    "net ionic",
+    "titration"
+   ],
+   "Cinética": [
+    "rate law",
+    "rate constant",
+    "half-life",
+    "order",
+    "mechanism",
+    "catalyst",
+    "activation energy",
+    "elementary step"
+   ],
+   "Termodinámica": [
+    "enthalpy",
+    "calorimetry",
+    "heat",
+    "hess's law",
+    "bond energy",
+    "endothermic",
+    "exothermic",
+    "specific heat"
+   ],
+   "Equilibrio": [
+    "equilibrium",
+    "k",
+    "le chatelier",
+    "reaction quotient",
+    "ksp",
+    "solubility",
+    "ice table"
+   ],
+   "Ácidos y bases": [
+    "acid",
+    "base",
+    "ph",
+    "pka",
+    "buffer",
+    "titration curve",
+    "conjugate",
+    "weak acid"
+   ],
+   "Aplicaciones de la termodinámica y electroquímica": [
+    "entropy",
+    "gibbs free energy",
+    "galvanic",
+    "electrolytic",
+    "cell potential",
+    "faraday",
+    "spontaneous"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-chemistry/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-statistics",
+  "examen": "ap-exams",
+  "nombre_es": "AP Estadística – preguntas de respuesta libre",
+  "nombre_en": "AP Statistics – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-statistics/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-statistics.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-statistics.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-statistics.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-statistics.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-statistics.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-statistics.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-statistics.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-statistics.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Exploración de datos de una variable": [
+    "histogram",
+    "boxplot",
+    "mean",
+    "median",
+    "standard deviation",
+    "outlier",
+    "skewed",
+    "z-score",
+    "normal distribution"
+   ],
+   "Exploración de datos de dos variables": [
+    "scatterplot",
+    "correlation",
+    "regression",
+    "residual",
+    "least-squares",
+    "r-squared",
+    "two-way table"
+   ],
+   "Recogida de datos": [
+    "sample",
+    "survey",
+    "bias",
+    "random assignment",
+    "experiment",
+    "observational study",
+    "stratified",
+    "blocking",
+    "control group"
+   ],
+   "Probabilidad y variables aleatorias": [
+    "probability",
+    "independent",
+    "conditional",
+    "random variable",
+    "expected value",
+    "binomial",
+    "geometric"
+   ],
+   "Distribuciones muestrales": [
+    "sampling distribution",
+    "central limit theorem",
+    "standard error",
+    "sample proportion",
+    "sample mean"
+   ],
+   "Inferencia de proporciones": [
+    "confidence interval",
+    "proportion",
+    "significance test",
+    "p-value",
+    "type i error",
+    "type ii error",
+    "power"
+   ],
+   "Inferencia de medias": [
+    "t-test",
+    "t-interval",
+    "paired",
+    "two-sample",
+    "degrees of freedom",
+    "mean difference"
+   ],
+   "Chi-cuadrado e inferencia de pendientes": [
+    "chi-square",
+    "goodness of fit",
+    "homogeneity",
+    "independence",
+    "slope",
+    "regression inference"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-statistics/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-us-history",
+  "examen": "ap-exams",
+  "nombre_es": "AP Historia de EE. UU. – preguntas de respuesta libre",
+  "nombre_en": "AP United States History – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-us-history.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-us-history.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-us-history-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-us-history-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-us-history-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-us-history-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-us-history-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-us-history-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-us-history-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-us-history-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-us-history-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-us-history-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-us-history-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-us-history-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Periodo 1: 1491-1607": [
+    "native american",
+    "columbian exchange",
+    "spanish",
+    "encomienda",
+    "maize",
+    "european exploration"
+   ],
+   "Periodo 2: 1607-1754 (colonias)": [
+    "colonies",
+    "puritan",
+    "jamestown",
+    "mercantilism",
+    "slavery",
+    "great awakening",
+    "indentured"
+   ],
+   "Periodo 3: 1754-1800 (independencia y Constitución)": [
+    "french and indian war",
+    "revolution",
+    "declaration of independence",
+    "articles of confederation",
+    "constitution",
+    "federalist",
+    "bill of rights"
+   ],
+   "Periodo 4: 1800-1848 (república temprana)": [
+    "jefferson",
+    "market revolution",
+    "jacksonian",
+    "second great awakening",
+    "monroe doctrine",
+    "indian removal",
+    "reform"
+   ],
+   "Periodo 5: 1844-1877 (expansión, Guerra Civil y Reconstrucción)": [
+    "manifest destiny",
+    "mexican-american war",
+    "civil war",
+    "lincoln",
+    "emancipation",
+    "reconstruction",
+    "13th amendment"
+   ],
+   "Periodo 6: 1865-1898 (Edad Dorada)": [
+    "industrialization",
+    "gilded age",
+    "immigration",
+    "railroad",
+    "labor union",
+    "populist",
+    "urbanization"
+   ],
+   "Periodo 7: 1890-1945 (progresismo, guerras y New Deal)": [
+    "progressive",
+    "imperialism",
+    "world war i",
+    "great depression",
+    "new deal",
+    "world war ii",
+    "roaring twenties"
+   ],
+   "Periodo 8: 1945-1980 (Guerra Fría y derechos civiles)": [
+    "cold war",
+    "containment",
+    "civil rights",
+    "vietnam",
+    "great society",
+    "counterculture",
+    "mccarthyism"
+   ],
+   "Periodo 9: 1980-presente": [
+    "reagan",
+    "conservatism",
+    "globalization",
+    "end of cold war",
+    "september 11",
+    "technology",
+    "immigration"
+   ],
+   "Habilidades históricas (DBQ, ensayo largo)": [
+    "document",
+    "historical context",
+    "causation",
+    "continuity and change",
+    "comparison",
+    "thesis",
+    "evidence"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-united-states-history/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-psychology",
+  "examen": "ap-exams",
+  "nombre_es": "AP Psicología – preguntas de respuesta libre",
+  "nombre_en": "AP Psychology – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-psychology/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-psychology.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-psychology.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-psychology-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-psychology-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-psychology-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-psychology-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-psychology-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-psychology-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-psychology-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-psychology-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-psychology-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-psychology-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-psychology-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-psychology-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Bases biológicas de la conducta": [
+    "neuron",
+    "neurotransmitter",
+    "brain",
+    "cortex",
+    "endocrine",
+    "nervous system",
+    "heredity",
+    "sleep"
+   ],
+   "Sensación y percepción": [
+    "sensation",
+    "perception",
+    "threshold",
+    "vision",
+    "hearing",
+    "gestalt",
+    "depth perception"
+   ],
+   "Cognición: memoria y pensamiento": [
+    "memory",
+    "encoding",
+    "retrieval",
+    "forgetting",
+    "heuristic",
+    "problem solving",
+    "intelligence",
+    "language"
+   ],
+   "Aprendizaje": [
+    "classical conditioning",
+    "operant conditioning",
+    "reinforcement",
+    "punishment",
+    "observational learning",
+    "extinction"
+   ],
+   "Desarrollo": [
+    "development",
+    "piaget",
+    "attachment",
+    "erikson",
+    "adolescence",
+    "moral development",
+    "infancy"
+   ],
+   "Psicología social y personalidad": [
+    "social",
+    "conformity",
+    "obedience",
+    "attribution",
+    "prejudice",
+    "personality",
+    "big five",
+    "group"
+   ],
+   "Motivación, emoción y estrés": [
+    "motivation",
+    "emotion",
+    "stress",
+    "drive",
+    "arousal",
+    "hunger",
+    "coping"
+   ],
+   "Trastornos y tratamiento": [
+    "disorder",
+    "dsm",
+    "depression",
+    "anxiety",
+    "schizophrenia",
+    "therapy",
+    "treatment",
+    "cognitive behavioral"
+   ],
+   "Métodos de investigación": [
+    "experiment",
+    "hypothesis",
+    "correlation",
+    "sample",
+    "operational definition",
+    "independent variable",
+    "ethics"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-psychology/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-english-language",
+  "examen": "ap-exams",
+  "nombre_es": "AP Lengua y Composición Inglesa – preguntas de respuesta libre",
+  "nombre_en": "AP English Language and Composition – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-english-language.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-english-language.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-english-language-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-english-language-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-english-language-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-english-language-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-english-language-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-english-language-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-english-language-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-english-language-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-english-language-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-english-language-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-english-language-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-english-language-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Ensayo de síntesis": [
+    "synthesis",
+    "sources",
+    "source a",
+    "cite",
+    "position",
+    "develop"
+   ],
+   "Análisis retórico": [
+    "rhetorical analysis",
+    "rhetorical choices",
+    "speaker",
+    "audience",
+    "purpose",
+    "exigence",
+    "persuasive"
+   ],
+   "Argumentación": [
+    "argument",
+    "claim",
+    "evidence",
+    "reasoning",
+    "defend",
+    "challenge",
+    "qualify"
+   ],
+   "Estilo y estructura": [
+    "line of reasoning",
+    "commentary",
+    "thesis",
+    "style",
+    "organization",
+    "syntax",
+    "diction"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-physics-1",
+  "examen": "ap-exams",
+  "nombre_es": "AP Física 1 – preguntas de respuesta libre",
+  "nombre_en": "AP Physics 1 – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-physics-1/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-physics-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-physics-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-physics-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-physics-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-physics-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-physics-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-physics-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-physics-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Cinemática": [
+    "kinematics",
+    "velocity",
+    "acceleration",
+    "displacement",
+    "projectile",
+    "free fall",
+    "position-time graph"
+   ],
+   "Fuerzas y dinámica": [
+    "force",
+    "newton's laws",
+    "free-body diagram",
+    "friction",
+    "tension",
+    "normal force",
+    "net force"
+   ],
+   "Trabajo, energía y potencia": [
+    "work",
+    "kinetic energy",
+    "potential energy",
+    "conservation of energy",
+    "power",
+    "spring"
+   ],
+   "Sistemas lineales y momento": [
+    "momentum",
+    "impulse",
+    "collision",
+    "elastic",
+    "inelastic",
+    "center of mass"
+   ],
+   "Rotación y momento angular": [
+    "torque",
+    "rotational",
+    "angular velocity",
+    "angular momentum",
+    "rotational inertia",
+    "angular acceleration"
+   ],
+   "Oscilaciones": [
+    "simple harmonic",
+    "oscillation",
+    "period",
+    "pendulum",
+    "spring-block",
+    "frequency",
+    "amplitude"
+   ],
+   "Fluidos": [
+    "fluid",
+    "pressure",
+    "buoyant",
+    "density",
+    "bernoulli",
+    "continuity",
+    "archimedes"
+   ],
+   "Diseño experimental y análisis cuantitativo": [
+    "experiment",
+    "procedure",
+    "graph",
+    "linearize",
+    "measurement",
+    "data",
+    "uncertainty"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-physics-1/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "ap-exams-macroeconomics",
+  "examen": "ap-exams",
+  "nombre_es": "AP Macroeconomía – preguntas de respuesta libre",
+  "nombre_en": "AP Macroeconomics – Free-Response Questions",
+  "institucion": "College Board",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://apcentral.collegeboard.org/courses/ap-macroeconomics/exam/past-exam-questions",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Mayo",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap26-frq-macroeconomics.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap26-sg-macroeconomics.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-macroeconomics-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-macroeconomics-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap25-frq-macroeconomics-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap25-sg-macroeconomics-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-macroeconomics-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-macroeconomics-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap24-frq-macroeconomics-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap24-sg-macroeconomics-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 1)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-macroeconomics-set-1.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-macroeconomics-set-1.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (set 2)",
+    "examen": "https://apcentral.collegeboard.org/media/pdf/ap23-frq-macroeconomics-set-2.pdf",
+    "respuestas": "https://apcentral.collegeboard.org/media/pdf/ap23-sg-macroeconomics-set-2.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Conceptos económicos básicos": [
+    "scarcity",
+    "opportunity cost",
+    "production possibilities",
+    "comparative advantage",
+    "supply",
+    "demand",
+    "equilibrium"
+   ],
+   "Indicadores económicos y ciclo": [
+    "gdp",
+    "unemployment",
+    "inflation",
+    "cpi",
+    "business cycle",
+    "real gdp",
+    "nominal"
+   ],
+   "Renta nacional y determinación de precios": [
+    "aggregate demand",
+    "aggregate supply",
+    "multiplier",
+    "short-run",
+    "long-run",
+    "recessionary gap",
+    "inflationary gap"
+   ],
+   "Sector financiero": [
+    "money",
+    "bank",
+    "reserve requirement",
+    "money supply",
+    "money market",
+    "loanable funds",
+    "interest rate",
+    "bond"
+   ],
+   "Política fiscal y monetaria a largo plazo": [
+    "fiscal policy",
+    "monetary policy",
+    "federal reserve",
+    "phillips curve",
+    "crowding out",
+    "deficit",
+    "national debt",
+    "economic growth"
+   ],
+   "Economía abierta y comercio internacional": [
+    "balance of payments",
+    "current account",
+    "exchange rate",
+    "foreign exchange",
+    "appreciation",
+    "depreciation",
+    "net exports"
+   ]
+  },
+  "temario_oficial": "https://apcentral.collegeboard.org/courses/ap-macroeconomics/course",
+  "notas": "Exámenes reales: College Board publica cada año la parte de respuesta libre (FRQ) del examen de mayo y los criterios de corrección (scoring guidelines, campo 'respuestas'). La parte tipo test NO se publica. Años anteriores a 2023 están en la misma web en la sección de archivo. Algunos años hay 'set 1' y 'set 2' (dos versiones por zonas horarias)."
+ },
+ {
+  "id": "hiset",
+  "examen": "hiset",
+  "nombre_es": "HiSET (equivalencia de secundaria)",
+  "nombre_en": "HiSET (High School Equivalency Test)",
+  "institucion": "ETS / PSI",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://hiset.org/practice-tests/",
+  "convocatorias": [
+   {
+    "anio": 2025,
+    "conv": "FPT9 – Lectura (inglés)",
+    "examen": "https://hiset.org/wp-content/uploads/2025/11/hiset_fpt9_en_reading.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; clave al final del PDF"
+   },
+   {
+    "anio": 2025,
+    "conv": "FPT9 – Escritura (inglés)",
+    "examen": "https://hiset.org/wp-content/uploads/2025/11/hiset_fpt9_en_writing.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; clave al final del PDF"
+   },
+   {
+    "anio": 2025,
+    "conv": "FPT9 – Matemáticas (inglés)",
+    "examen": "https://hiset.org/wp-content/uploads/2025/11/hiset_fpt9_en_mathematics.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado: 25 preguntas con clave y explicaciones al final"
+   },
+   {
+    "anio": 2025,
+    "conv": "FPT9 – Ciencias (inglés)",
+    "examen": "https://hiset.org/wp-content/uploads/2025/11/hiset_fpt9_en_science.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; clave al final del PDF"
+   },
+   {
+    "anio": 2025,
+    "conv": "FPT9 – Estudios sociales (inglés)",
+    "examen": "https://hiset.org/wp-content/uploads/2025/11/hiset_fpt9_en_socialstudies.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; clave al final del PDF"
+   },
+   {
+    "anio": 2026,
+    "conv": "FPT9 – Lectura (español)",
+    "examen": "https://hiset.org/wp-content/uploads/2026/07/hiset_fpt9_es_reading.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2026,
+    "conv": "FPT9 – Escritura (español)",
+    "examen": "https://hiset.org/wp-content/uploads/2026/07/hiset_fpt9_es_writing.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2026,
+    "conv": "FPT9 – Matemáticas (español)",
+    "examen": "https://hiset.org/wp-content/uploads/2026/07/hiset_fpt9_es_mathematics.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2026,
+    "conv": "FPT9 – Ciencias (español)",
+    "examen": "https://hiset.org/wp-content/uploads/2026/07/hiset_fpt9_es_science.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2026,
+    "conv": "FPT9 – Estudios sociales (español)",
+    "examen": "https://hiset.org/wp-content/uploads/2026/07/hiset_fpt9_es_social_studies.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "FPT6A – Estudios sociales",
+    "examen": "https://hiset.org/wp-content/uploads/2025/05/hiset_social_studies_fpt6a.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "FPT7 – Estudios sociales",
+    "examen": "https://hiset.org/wp-content/uploads/2025/05/hiset_social_studies_fpt7.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "FPT8 – Estudios sociales",
+    "examen": "https://hiset.org/wp-content/uploads/2025/05/hiset_fpt8_social_studies.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": null,
+    "conv": "FPT6A – Ciencias",
+    "examen": "https://hiset.org/wp-content/uploads/2025/05/hiset_science_fpt6a.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Lectura: comprensión de textos literarios": [
+    "poem",
+    "story",
+    "narrator",
+    "character",
+    "theme",
+    "figurative",
+    "author",
+    "passage"
+   ],
+   "Lectura: textos informativos": [
+    "informational",
+    "main idea",
+    "article",
+    "evidence",
+    "purpose",
+    "claim",
+    "infer"
+   ],
+   "Escritura: organización y desarrollo": [
+    "organization",
+    "transition",
+    "introduction",
+    "conclusion",
+    "paragraph",
+    "essay",
+    "develop"
+   ],
+   "Escritura: gramática y uso": [
+    "grammar",
+    "punctuation",
+    "capitalization",
+    "sentence structure",
+    "verb",
+    "agreement",
+    "spelling"
+   ],
+   "Matemáticas: números y operaciones": [
+    "fraction",
+    "decimal",
+    "percent",
+    "ratio",
+    "integer",
+    "exponent",
+    "square root"
+   ],
+   "Matemáticas: medida y geometría": [
+    "area",
+    "perimeter",
+    "volume",
+    "angle",
+    "triangle",
+    "circle",
+    "pythagorean"
+   ],
+   "Matemáticas: análisis de datos, probabilidad y estadística": [
+    "mean",
+    "median",
+    "probability",
+    "graph",
+    "table",
+    "data",
+    "range"
+   ],
+   "Matemáticas: conceptos algebraicos": [
+    "equation",
+    "inequality",
+    "expression",
+    "linear",
+    "function",
+    "slope",
+    "quadratic"
+   ],
+   "Ciencias: ciencias de la vida": [
+    "cell",
+    "organism",
+    "genetics",
+    "ecosystem",
+    "evolution",
+    "plant",
+    "human body"
+   ],
+   "Ciencias: ciencias físicas": [
+    "energy",
+    "force",
+    "motion",
+    "chemical",
+    "atom",
+    "reaction",
+    "matter"
+   ],
+   "Ciencias: tierra y espacio": [
+    "earth",
+    "weather",
+    "climate",
+    "rock",
+    "planet",
+    "solar system",
+    "plate"
+   ],
+   "Ciencias: investigación científica": [
+    "experiment",
+    "hypothesis",
+    "variable",
+    "data",
+    "conclusion",
+    "procedure"
+   ],
+   "Estudios sociales: historia": [
+    "history",
+    "colonial",
+    "revolution",
+    "civil war",
+    "world war",
+    "civil rights",
+    "historical"
+   ],
+   "Estudios sociales: educación cívica y gobierno": [
+    "constitution",
+    "government",
+    "congress",
+    "president",
+    "rights",
+    "amendment",
+    "court"
+   ],
+   "Estudios sociales: economía": [
+    "economy",
+    "supply",
+    "demand",
+    "market",
+    "trade",
+    "inflation",
+    "tax"
+   ],
+   "Estudios sociales: geografía": [
+    "map",
+    "region",
+    "population",
+    "geography",
+    "climate",
+    "resource",
+    "migration"
+   ]
+  },
+  "temario_oficial": null,
+  "notas": "muestra oficial: pruebas de práctica gratuitas de media longitud (FPT). Hay versión en inglés y en español. La clave de respuestas va dentro de cada PDF."
+ },
+ {
+  "id": "gre",
+  "examen": "gre",
+  "nombre_es": "GRE General Test",
+  "nombre_en": "GRE General Test",
+  "institucion": "ETS",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-E",
+  "fuente_oficial": "https://www.ets.org/gre/test-takers/general-test/prepare/prep-books-services.html",
+  "convocatorias": [
+   {
+    "anio": 2023,
+    "conv": "Practice Book for the Paper-delivered GRE General Test, 3rd ed. (1 prueba completa)",
+    "examen": "https://www.ets.org/content/dam/ets-org/pdfs/gre/paper-delivered-test-practice-book.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave de respuestas en el Apéndice B del mismo PDF"
+   }
+  ],
+  "clasificador": {
+   "Escritura analítica: analizar un tema": [
+    "analyze an issue",
+    "issue task",
+    "claim",
+    "position",
+    "agree or disagree",
+    "essay"
+   ],
+   "Verbal: comprensión lectora": [
+    "passage",
+    "author",
+    "primary purpose",
+    "inferred",
+    "according to the passage",
+    "main idea",
+    "select the sentence"
+   ],
+   "Verbal: completar textos": [
+    "text completion",
+    "blank (i)",
+    "blank (ii)",
+    "for each blank",
+    "fill"
+   ],
+   "Verbal: equivalencia de oraciones": [
+    "sentence equivalence",
+    "two answer choices",
+    "produce sentences",
+    "alike in meaning"
+   ],
+   "Verbal: razonamiento y argumentos": [
+    "argument",
+    "weaken",
+    "strengthen",
+    "assumption",
+    "conclusion",
+    "evidence"
+   ],
+   "Cuantitativo: aritmética": [
+    "integer",
+    "prime",
+    "divisible",
+    "remainder",
+    "exponent",
+    "root",
+    "percent",
+    "fraction",
+    "ratio"
+   ],
+   "Cuantitativo: álgebra": [
+    "equation",
+    "inequality",
+    "linear",
+    "quadratic",
+    "function",
+    "coordinate",
+    "slope",
+    "expression"
+   ],
+   "Cuantitativo: geometría": [
+    "triangle",
+    "circle",
+    "polygon",
+    "area",
+    "perimeter",
+    "angle",
+    "volume",
+    "pythagorean"
+   ],
+   "Cuantitativo: análisis de datos": [
+    "mean",
+    "median",
+    "standard deviation",
+    "probability",
+    "percentile",
+    "graph",
+    "distribution",
+    "permutation",
+    "combination"
+   ],
+   "Cuantitativo: comparación cuantitativa": [
+    "quantity a",
+    "quantity b",
+    "greater",
+    "equal",
+    "cannot be determined"
+   ]
+  },
+  "temario_oficial": null,
+  "notas": "muestra oficial. Formato: comparación cuantitativa con 4 opciones A-D, el resto A-E; algunas preguntas de 'seleccionar todas' o de respuesta numérica."
+ },
+ {
+  "id": "gre-subject",
+  "examen": "gre-subject",
+  "nombre_es": "GRE Subject Tests (Matemáticas, Física, Psicología)",
+  "nombre_en": "GRE Subject Tests (Mathematics, Physics, Psychology)",
+  "institucion": "ETS",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-E",
+  "fuente_oficial": "https://www.ets.org/gre/test-takers/subject-tests/prepare/practice-books.html",
+  "convocatorias": [
+   {
+    "anio": null,
+    "conv": "Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
+    "examen": "https://www.ets.org/content/dam/ets-org/pdfs/gre/practice-book-math.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave dentro del PDF"
+   },
+   {
+    "anio": null,
+    "conv": "Física – Practice Book (Form GR1775, 70 preguntas)",
+    "examen": "https://www.ets.org/content/dam/ets-org/pdfs/gre/practice-book-physics.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave dentro del PDF"
+   },
+   {
+    "anio": null,
+    "conv": "Psicología – Practice Book (Form GR1783, 144 preguntas)",
+    "examen": "https://www.ets.org/content/dam/ets-org/pdfs/gre/practice-book-psychology.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave dentro del PDF"
+   }
+  ],
+  "clasificador": {
+   "Matemáticas: cálculo": [
+    "derivative",
+    "integral",
+    "limit",
+    "series",
+    "taylor",
+    "differential equation",
+    "multivariable",
+    "partial derivative"
+   ],
+   "Matemáticas: álgebra lineal": [
+    "matrix",
+    "eigenvalue",
+    "determinant",
+    "vector space",
+    "linear transformation",
+    "rank",
+    "basis"
+   ],
+   "Matemáticas: álgebra abstracta y teoría de números": [
+    "group",
+    "ring",
+    "field",
+    "subgroup",
+    "homomorphism",
+    "prime",
+    "modulo",
+    "gcd"
+   ],
+   "Matemáticas: análisis, topología y otros": [
+    "real analysis",
+    "topology",
+    "metric",
+    "compact",
+    "complex",
+    "probability",
+    "combinatorics",
+    "numerical"
+   ],
+   "Física: mecánica clásica": [
+    "newton",
+    "lagrangian",
+    "momentum",
+    "angular momentum",
+    "orbit",
+    "rigid body",
+    "oscillator"
+   ],
+   "Física: electromagnetismo": [
+    "electric field",
+    "magnetic field",
+    "maxwell",
+    "capacitor",
+    "inductor",
+    "circuit",
+    "electromagnetic wave"
+   ],
+   "Física: óptica y ondas": [
+    "wave",
+    "interference",
+    "diffraction",
+    "lens",
+    "polarization",
+    "refraction"
+   ],
+   "Física: termodinámica y mecánica estadística": [
+    "entropy",
+    "temperature",
+    "heat",
+    "ideal gas",
+    "partition function",
+    "carnot",
+    "boltzmann"
+   ],
+   "Física: mecánica cuántica y física atómica": [
+    "quantum",
+    "wave function",
+    "hamiltonian",
+    "spin",
+    "hydrogen atom",
+    "uncertainty",
+    "eigenstate"
+   ],
+   "Física: relatividad y física nuclear/partículas": [
+    "relativity",
+    "lorentz",
+    "time dilation",
+    "nucleus",
+    "decay",
+    "particle",
+    "quark"
+   ],
+   "Psicología: biológica": [
+    "neuron",
+    "brain",
+    "neurotransmitter",
+    "hormone",
+    "sensation",
+    "perception",
+    "sleep"
+   ],
+   "Psicología: cognitiva y aprendizaje": [
+    "memory",
+    "learning",
+    "conditioning",
+    "cognition",
+    "language",
+    "thinking",
+    "attention"
+   ],
+   "Psicología: social": [
+    "attitude",
+    "conformity",
+    "attribution",
+    "persuasion",
+    "group",
+    "prejudice",
+    "social"
+   ],
+   "Psicología: del desarrollo": [
+    "development",
+    "infant",
+    "child",
+    "piaget",
+    "attachment",
+    "aging",
+    "adolescent"
+   ],
+   "Psicología: clínica y personalidad": [
+    "disorder",
+    "therapy",
+    "personality",
+    "dsm",
+    "anxiety",
+    "depression",
+    "schizophrenia"
+   ],
+   "Psicología: medición, métodos e historia": [
+    "reliability",
+    "validity",
+    "statistics",
+    "experiment",
+    "correlation",
+    "history",
+    "measurement"
+   ]
+  },
+  "temario_oficial": null,
+  "notas": "muestra oficial: un libro de práctica (prueba completa) por materia; ETS solo mantiene Matemáticas, Física y Psicología."
+ },
+ {
+  "id": "lsat",
+  "examen": "lsat",
+  "nombre_es": "LSAT – acceso a Derecho",
+  "nombre_en": "LSAT – Law School Admission Test",
+  "institucion": "Law School Admission Council (LSAC)",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-E",
+  "fuente_oficial": "https://lsac.org/lsat-disclosed-test-2023-2024",
+  "convocatorias": [
+   {
+    "anio": 2025,
+    "conv": "Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+    "examen": "https://www.lsac.org/document-library/1144",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado: examen real divulgado, 78 preguntas, clave y tabla de puntuación dentro del PDF"
+   },
+   {
+    "anio": 2024,
+    "conv": "Ciclo 2024-2025 (examen divulgado)",
+    "examen": "https://www.lsac.org/document-library/909",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; clave dentro del PDF"
+   },
+   {
+    "anio": 2023,
+    "conv": "Ciclo 2023-2024 (examen divulgado)",
+    "examen": "https://www.lsac.org/document-library/804",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; clave dentro del PDF"
+   }
+  ],
+  "clasificador": {
+   "Razonamiento lógico: supuestos (necesarios y suficientes)": [
+    "assumption",
+    "assumes",
+    "required",
+    "depends on",
+    "enable the conclusion",
+    "properly drawn"
+   ],
+   "Razonamiento lógico: reforzar y debilitar": [
+    "strengthen",
+    "weaken",
+    "most supports",
+    "undermines",
+    "calls into question",
+    "casts doubt"
+   ],
+   "Razonamiento lógico: errores de razonamiento": [
+    "flaw",
+    "vulnerable to criticism",
+    "error of reasoning",
+    "fails to consider",
+    "overlooks"
+   ],
+   "Razonamiento lógico: inferencias y deducciones": [
+    "must be true",
+    "most strongly supported",
+    "properly inferred",
+    "follows logically",
+    "could be true"
+   ],
+   "Razonamiento lógico: principios": [
+    "principle",
+    "conforms",
+    "justify",
+    "illustrates the principle"
+   ],
+   "Razonamiento lógico: paralelismo y método": [
+    "parallel",
+    "similar in its reasoning",
+    "method of reasoning",
+    "argumentative strategy",
+    "role",
+    "proceeds by"
+   ],
+   "Razonamiento lógico: paradojas y discrepancias": [
+    "resolve",
+    "discrepancy",
+    "paradox",
+    "explain",
+    "apparent conflict"
+   ],
+   "Razonamiento lógico: puntos de desacuerdo": [
+    "disagree",
+    "at issue",
+    "committed to",
+    "agree"
+   ],
+   "Comprensión lectora: idea principal y propósito": [
+    "main point",
+    "primary purpose",
+    "main idea",
+    "central",
+    "passage as a whole"
+   ],
+   "Comprensión lectora: detalles e inferencias": [
+    "according to the passage",
+    "inferred",
+    "the author would most likely",
+    "suggests",
+    "stated"
+   ],
+   "Comprensión lectora: actitud y estructura del autor": [
+    "author's attitude",
+    "tone",
+    "function",
+    "organization",
+    "serves to",
+    "structure"
+   ],
+   "Comprensión lectora: pasajes comparativos": [
+    "passage a",
+    "passage b",
+    "both passages",
+    "relationship between"
+   ],
+   "Comprensión lectora: analogía y aplicación": [
+    "analogous",
+    "most similar",
+    "apply",
+    "would be most consistent"
+   ]
+  },
+  "temario_oficial": "https://www.lsac.org/lsat/taking-lsat/test-format",
+  "notas": "Exámenes REALES divulgados (disclosure booklets), uno por ciclo. Los enlaces 'document-library' descargan PDF aunque no terminen en .pdf. Desde agosto 2024 el LSAT no tiene Logic Games (solo razonamiento lógico y comprensión lectora)."
+ },
+ {
+  "id": "usmle",
+  "examen": "usmle",
+  "nombre_es": "USMLE – Step 1, Step 2 CK y Step 3",
+  "nombre_en": "USMLE – Step 1, Step 2 CK and Step 3",
+  "institucion": "FSMB y NBME",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-H",
+  "fuente_oficial": "https://www.usmle.org/exam-resources",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Step 1 – Sample Test Questions (119 preguntas)",
+    "examen": "https://www.usmle.org/sites/default/files/2021-10/Step_1_Sample_Items.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave en la página 56 del mismo PDF"
+   },
+   {
+    "anio": 2023,
+    "conv": "Step 2 CK – Sample Test Questions (120 preguntas)",
+    "examen": "https://www.usmle.org/sites/default/files/2021-10/Step2_CK_Sample_Questions.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave en la página 64 del mismo PDF"
+   },
+   {
+    "anio": 2026,
+    "conv": "Step 3 – Sample Test Questions (137 preguntas)",
+    "examen": "https://www.usmle.org/sites/default/files/2021-10/Step3_Sample_Items.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave en las páginas 95-96 del mismo PDF"
+   }
+  ],
+  "clasificador": {
+   "Sistema cardiovascular": [
+    "myocardial infarction",
+    "heart failure",
+    "atrial fibrillation",
+    "murmur",
+    "hypertension",
+    "aortic",
+    "endocarditis",
+    "coronary",
+    "pericarditis",
+    "ecg"
+   ],
+   "Sistema respiratorio": [
+    "asthma",
+    "copd",
+    "pneumonia",
+    "pulmonary embolism",
+    "dyspnea",
+    "lung",
+    "pleural effusion",
+    "tuberculosis",
+    "spirometry"
+   ],
+   "Sistema gastrointestinal": [
+    "abdominal pain",
+    "liver",
+    "hepatitis",
+    "cirrhosis",
+    "pancreatitis",
+    "colon",
+    "diarrhea",
+    "gastrointestinal bleeding",
+    "crohn"
+   ],
+   "Sistema renal y urinario": [
+    "kidney",
+    "renal failure",
+    "creatinine",
+    "glomerulonephritis",
+    "proteinuria",
+    "urinary tract infection",
+    "nephrotic",
+    "dialysis"
+   ],
+   "Sistema endocrino": [
+    "diabetes",
+    "thyroid",
+    "insulin",
+    "adrenal",
+    "cortisol",
+    "pituitary",
+    "hypoglycemia",
+    "parathyroid"
+   ],
+   "Sistema reproductor": [
+    "ovary",
+    "testis",
+    "menstrual",
+    "infertility",
+    "contraception",
+    "breast",
+    "prostate",
+    "estrogen"
+   ],
+   "Embarazo, parto y puerperio": [
+    "pregnancy",
+    "gestation",
+    "labor",
+    "preeclampsia",
+    "prenatal",
+    "postpartum",
+    "fetal",
+    "cesarean"
+   ],
+   "Sistema musculoesquelético y piel": [
+    "fracture",
+    "arthritis",
+    "osteoporosis",
+    "rash",
+    "skin lesion",
+    "melanoma",
+    "gout",
+    "lupus",
+    "psoriasis"
+   ],
+   "Sistema nervioso y sentidos": [
+    "stroke",
+    "seizure",
+    "headache",
+    "multiple sclerosis",
+    "parkinson",
+    "neuropathy",
+    "meningitis",
+    "dementia",
+    "vision"
+   ],
+   "Salud mental y conducta": [
+    "depression",
+    "schizophrenia",
+    "bipolar",
+    "anxiety",
+    "substance use",
+    "suicide",
+    "personality disorder",
+    "antidepressant"
+   ],
+   "Sangre y sistema linfático (hematología/oncología)": [
+    "anemia",
+    "leukemia",
+    "lymphoma",
+    "platelet",
+    "coagulation",
+    "thrombosis",
+    "hemoglobin",
+    "sickle cell"
+   ],
+   "Sistema inmunitario y alergias": [
+    "immunodeficiency",
+    "hypersensitivity",
+    "allergy",
+    "anaphylaxis",
+    "antibody",
+    "complement",
+    "transplant"
+   ],
+   "Microbiología y enfermedades infecciosas": [
+    "bacteria",
+    "virus",
+    "fungal",
+    "antibiotic",
+    "hiv",
+    "sepsis",
+    "gram-positive",
+    "gram-negative",
+    "parasite"
+   ],
+   "Multisistema y genética": [
+    "genetic",
+    "autosomal",
+    "x-linked",
+    "chromosome",
+    "mutation",
+    "inheritance",
+    "syndrome",
+    "metabolic disorder"
+   ],
+   "Farmacología": [
+    "mechanism of action",
+    "adverse effect",
+    "drug interaction",
+    "pharmacokinetics",
+    "dose",
+    "inhibitor",
+    "receptor",
+    "half-life"
+   ],
+   "Bioquímica y nutrición": [
+    "enzyme",
+    "vitamin",
+    "deficiency",
+    "glycogen",
+    "metabolism",
+    "lipid",
+    "amino acid",
+    "nutrition"
+   ],
+   "Patología general": [
+    "necrosis",
+    "apoptosis",
+    "inflammation",
+    "neoplasia",
+    "edema",
+    "atrophy",
+    "hyperplasia",
+    "biopsy"
+   ],
+   "Fisiología y anatomía": [
+    "physiology",
+    "anatomy",
+    "nerve",
+    "artery",
+    "membrane potential",
+    "cardiac output",
+    "embryology",
+    "histology"
+   ],
+   "Bioestadística y epidemiología": [
+    "sensitivity",
+    "specificity",
+    "relative risk",
+    "odds ratio",
+    "incidence",
+    "prevalence",
+    "confidence interval",
+    "study design",
+    "bias"
+   ],
+   "Ética, profesionalismo y comunicación": [
+    "informed consent",
+    "confidentiality",
+    "ethics",
+    "capacity",
+    "advance directive",
+    "disclosure",
+    "interpreter",
+    "autonomy"
+   ],
+   "Seguridad del paciente y sistemas de salud": [
+    "medical error",
+    "patient safety",
+    "quality improvement",
+    "health care system",
+    "handoff",
+    "root cause"
+   ],
+   "Pediatría": [
+    "newborn",
+    "infant",
+    "child",
+    "vaccination",
+    "developmental milestone",
+    "neonatal",
+    "adolescent"
+   ],
+   "Cirugía y urgencias": [
+    "trauma",
+    "emergency department",
+    "surgery",
+    "appendicitis",
+    "shock",
+    "resuscitation",
+    "postoperative"
+   ],
+   "Medicina preventiva y cribado": [
+    "screening",
+    "prevention",
+    "immunization",
+    "counseling",
+    "risk factor",
+    "health maintenance"
+   ]
+  },
+  "temario_oficial": "https://www.usmle.org/prepare-your-exam",
+  "notas": "muestra oficial: el USMLE no publica exámenes reales. Las preguntas tienen 4 a 9 opciones (A-I). El año es el de la última actualización del folleto (la URL no cambia aunque se actualice: conviene volver a descargar). Hay imágenes y tablas de valores de laboratorio."
+ },
+ {
+  "id": "ube",
+  "examen": "ube",
+  "nombre_es": "Examen de abogacía (UBE) – MBE tipo test",
+  "nombre_en": "Uniform Bar Exam (UBE) – MBE multiple choice",
+  "institucion": "National Conference of Bar Examiners (NCBE)",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://www.ncbex.org/exams/mbe/preparing",
+  "convocatorias": [
+   {
+    "anio": 2025,
+    "conv": "MBE Sample Test Questions (21 preguntas)",
+    "examen": "https://www.ncbex.org/sites/default/files/2025-06/MBE%20Sample%20Test%20Questions.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave dentro del PDF"
+   }
+  ],
+  "clasificador": {
+   "Derecho civil procesal (Civil Procedure)": [
+    "jurisdiction",
+    "venue",
+    "pleading",
+    "summary judgment",
+    "joinder",
+    "class action",
+    "erie",
+    "discovery",
+    "res judicata"
+   ],
+   "Derecho constitucional": [
+    "first amendment",
+    "due process",
+    "equal protection",
+    "commerce clause",
+    "standing",
+    "state action",
+    "free speech",
+    "establishment clause"
+   ],
+   "Contratos y compraventa (UCC art. 2)": [
+    "contract",
+    "offer",
+    "acceptance",
+    "consideration",
+    "breach",
+    "statute of frauds",
+    "parol evidence",
+    "ucc",
+    "damages",
+    "goods"
+   ],
+   "Derecho penal y procesal penal": [
+    "murder",
+    "larceny",
+    "burglary",
+    "mens rea",
+    "fourth amendment",
+    "miranda",
+    "search",
+    "conspiracy",
+    "attempt",
+    "sixth amendment"
+   ],
+   "Prueba (Evidence)": [
+    "hearsay",
+    "relevance",
+    "character evidence",
+    "impeachment",
+    "privilege",
+    "expert",
+    "authentication",
+    "best evidence",
+    "witness"
+   ],
+   "Derechos reales (Real Property)": [
+    "easement",
+    "covenant",
+    "adverse possession",
+    "landlord",
+    "tenant",
+    "mortgage",
+    "recording act",
+    "fee simple",
+    "joint tenancy",
+    "deed"
+   ],
+   "Responsabilidad civil (Torts)": [
+    "negligence",
+    "duty",
+    "proximate cause",
+    "strict liability",
+    "products liability",
+    "defamation",
+    "battery",
+    "nuisance",
+    "trespass"
+   ]
+  },
+  "temario_oficial": "https://www.ncbex.org/exams/mbe/preparing",
+  "notas": "muestra oficial. Las preguntas reales completas del MBE solo se venden. El NextGen Bar Exam sustituye al UBE a partir de julio 2026 en varios estados."
+ },
+ {
+  "id": "ube-mee",
+  "examen": "ube",
+  "nombre_es": "Examen de abogacía (UBE) – MEE preguntas de desarrollo",
+  "nombre_en": "Uniform Bar Exam (UBE) – Multistate Essay Examination",
+  "institucion": "National Conference of Bar Examiners (NCBE)",
+  "pais": "US",
+  "tipo": "desarrollo",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://www.ncbex.org/exams/mee/preparing",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Julio (solo preguntas)",
+    "examen": "https://www.ncbex.org/sites/default/files/2026-11/July%202026%20MEEs%20Questions.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2020,
+    "conv": "Julio",
+    "examen": "https://www.ncbex.org/sites/default/files/2026-06/July%202020%20MEEs%20and%20Analyses.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2020,
+    "conv": "Febrero",
+    "examen": "https://www.ncbex.org/sites/default/files/2025-10/February%202020%20MEE_Complete.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2019,
+    "conv": "Julio",
+    "examen": "https://www.ncbex.org/sites/default/files/2025-05/July%202019%20MEE_Complete.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2019,
+    "conv": "Febrero",
+    "examen": "https://www.ncbex.org/sites/default/files/2024-10/February%202019%20MEE_COMPLETE_BOOK.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2018,
+    "conv": "Julio",
+    "examen": "https://www.ncbex.org/sites/default/files/2024-05/July2018_MEEQuestionsAnalyses_ONLINE.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2018,
+    "conv": "Febrero",
+    "examen": "https://www.ncbex.org/sites/default/files/2023-06/Feb_2018_MEE_QuestionsAnalyses.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2017,
+    "conv": "Julio",
+    "examen": "https://www.ncbex.org/sites/default/files/2023-03/MEE_July_2017.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2017,
+    "conv": "Febrero",
+    "examen": "https://www.ncbex.org/sites/default/files/2023-03/MEE_Feb_2017.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2016,
+    "conv": "Julio",
+    "examen": "https://www.ncbex.org/sites/default/files/2023-03/MEE_July_2016.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas; incluye análisis modelo (respuesta) salvo 2026"
+   },
+   {
+    "anio": 2016,
+    "conv": "Febrero",
+    "examen": "https://www.ncbex.org/sites/default/files/2023-03/MEE_Feb_2016.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado: 6 casos con análisis modelo"
+   }
+  ],
+  "clasificador": {
+   "Derecho civil procesal (Civil Procedure)": [
+    "jurisdiction",
+    "venue",
+    "pleading",
+    "summary judgment",
+    "joinder",
+    "class action",
+    "erie",
+    "discovery",
+    "res judicata"
+   ],
+   "Derecho constitucional": [
+    "first amendment",
+    "due process",
+    "equal protection",
+    "commerce clause",
+    "standing",
+    "state action",
+    "free speech",
+    "establishment clause"
+   ],
+   "Contratos y compraventa (UCC art. 2)": [
+    "contract",
+    "offer",
+    "acceptance",
+    "consideration",
+    "breach",
+    "statute of frauds",
+    "parol evidence",
+    "ucc",
+    "damages",
+    "goods"
+   ],
+   "Derecho penal y procesal penal": [
+    "murder",
+    "larceny",
+    "burglary",
+    "mens rea",
+    "fourth amendment",
+    "miranda",
+    "search",
+    "conspiracy",
+    "attempt",
+    "sixth amendment"
+   ],
+   "Prueba (Evidence)": [
+    "hearsay",
+    "relevance",
+    "character evidence",
+    "impeachment",
+    "privilege",
+    "expert",
+    "authentication",
+    "best evidence",
+    "witness"
+   ],
+   "Derechos reales (Real Property)": [
+    "easement",
+    "covenant",
+    "adverse possession",
+    "landlord",
+    "tenant",
+    "mortgage",
+    "recording act",
+    "fee simple",
+    "joint tenancy",
+    "deed"
+   ],
+   "Responsabilidad civil (Torts)": [
+    "negligence",
+    "duty",
+    "proximate cause",
+    "strict liability",
+    "products liability",
+    "defamation",
+    "battery",
+    "nuisance",
+    "trespass"
+   ],
+   "Sociedades y agencia (MEE)": [
+    "agency",
+    "partnership",
+    "corporation",
+    "fiduciary duty",
+    "shareholder",
+    "director",
+    "llc",
+    "piercing the corporate veil"
+   ],
+   "Garantías mobiliarias (Secured Transactions, MEE)": [
+    "security interest",
+    "attachment",
+    "perfection",
+    "priority",
+    "financing statement",
+    "collateral",
+    "article 9"
+   ],
+   "Sucesiones y fideicomisos (MEE)": [
+    "will",
+    "testator",
+    "intestate",
+    "trust",
+    "trustee",
+    "beneficiary",
+    "probate",
+    "decedent"
+   ],
+   "Derecho de familia (MEE)": [
+    "divorce",
+    "custody",
+    "child support",
+    "alimony",
+    "marital property",
+    "prenuptial",
+    "adoption"
+   ],
+   "Conflicto de leyes (MEE)": [
+    "conflict of laws",
+    "choice of law",
+    "domicile",
+    "full faith and credit",
+    "renvoi"
+   ]
+  },
+  "temario_oficial": "https://www.ncbex.org/exams/mee/preparing",
+  "notas": "Exámenes REALES del MEE (6 casos por convocatoria) con análisis oficial en el mismo PDF. Las de 2021-2025 son de pago; NCBE libera gratis las antiguas cada cierto tiempo."
+ },
+ {
+  "id": "mpre",
+  "examen": "mpre",
+  "nombre_es": "MPRE (ética profesional para abogados)",
+  "nombre_en": "MPRE – Multistate Professional Responsibility Examination",
+  "institucion": "National Conference of Bar Examiners (NCBE)",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://www.ncbex.org/exams/mpre/preparing-mpre",
+  "convocatorias": [
+   {
+    "anio": 2023,
+    "conv": "MPRE Sample Test Questions (15 preguntas)",
+    "examen": "https://www.ncbex.org/sites/default/files/2023-01/MPRE_Sample_Test_Questions.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave al final del PDF"
+   }
+  ],
+  "clasificador": {
+   "Regulación de la profesión": [
+    "bar admission",
+    "unauthorized practice",
+    "disciplinary",
+    "multijurisdictional",
+    "reporting misconduct",
+    "pro bono"
+   ],
+   "Relación abogado-cliente": [
+    "scope of representation",
+    "competence",
+    "diligence",
+    "communication",
+    "termination",
+    "withdraw",
+    "decline representation"
+   ],
+   "Secreto profesional": [
+    "confidential",
+    "attorney-client privilege",
+    "disclose",
+    "work product",
+    "consent"
+   ],
+   "Conflictos de intereses": [
+    "conflict of interest",
+    "current client",
+    "former client",
+    "imputed",
+    "business transaction",
+    "screening",
+    "informed consent"
+   ],
+   "Competencia, mala praxis y responsabilidad": [
+    "malpractice",
+    "competence",
+    "civil liability",
+    "negligence"
+   ],
+   "Litigación y otras formas de defensa": [
+    "candor",
+    "tribunal",
+    "frivolous",
+    "witness",
+    "prosecutor",
+    "trial publicity",
+    "perjury"
+   ],
+   "Comunicaciones con terceros": [
+    "represented person",
+    "unrepresented",
+    "truthfulness",
+    "third person"
+   ],
+   "Organizaciones de abogados": [
+    "law firm",
+    "supervisory",
+    "partner",
+    "nonlawyer",
+    "fee sharing",
+    "practice restriction"
+   ],
+   "Información pública sobre servicios legales": [
+    "advertising",
+    "solicitation",
+    "firm name",
+    "specialization",
+    "referral"
+   ],
+   "Honorarios y bienes del cliente": [
+    "fee",
+    "contingent fee",
+    "trust account",
+    "safekeeping",
+    "client property",
+    "retainer"
+   ],
+   "Deberes del abogado como asesor y funcionario": [
+    "advisor",
+    "intermediary",
+    "judge",
+    "judicial conduct",
+    "public official"
+   ],
+   "Seguridad y valores de la profesión": [
+    "integrity",
+    "dishonesty",
+    "fraud",
+    "criminal act",
+    "misconduct"
+   ]
+  },
+  "temario_oficial": "https://www.ncbex.org/exams/mpre/preparing-mpre",
+  "notas": "muestra oficial; las pruebas simuladas completas son de pago."
+ },
+ {
+  "id": "toefl",
+  "examen": "toefl",
+  "nombre_es": "TOEFL iBT",
+  "nombre_en": "TOEFL iBT",
+  "institucion": "ETS",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://www.ets.org/toefl/test-takers/ibt/prepare/practice-tests.html",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Practice Test 1 (formato 2026)",
+    "examen": "https://www.ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-1.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; claves de Reading, Listening y Writing dentro del PDF"
+   },
+   {
+    "anio": 2026,
+    "conv": "Practice Test 2 (formato 2026)",
+    "examen": "https://www.ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-2.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; claves dentro del PDF"
+   },
+   {
+    "anio": 2026,
+    "conv": "Teacher Resources – Practice Test 5 (formato 2026)",
+    "examen": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-5.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; claves dentro del PDF"
+   },
+   {
+    "anio": 2026,
+    "conv": "Teacher Resources – Practice Test 4",
+    "examen": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-4.pdf",
+    "respuestas": null,
+    "verificada": false,
+    "nota": "encontrado en el buscador, no abierto"
+   },
+   {
+    "anio": 2026,
+    "conv": "Teacher Resources – Practice Test 2",
+    "examen": "https://www.ets.org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-2.pdf",
+    "respuestas": null,
+    "verificada": false,
+    "nota": "encontrado en el buscador, no abierto"
+   }
+  ],
+  "clasificador": {
+   "Reading: completar palabras": [
+    "complete the words",
+    "missing letters",
+    "paragraph"
+   ],
+   "Reading: lectura de la vida diaria": [
+    "notice",
+    "email",
+    "schedule",
+    "advertisement",
+    "menu",
+    "daily life"
+   ],
+   "Reading: textos académicos": [
+    "academic passage",
+    "according to the passage",
+    "infer",
+    "vocabulary",
+    "author",
+    "main idea"
+   ],
+   "Listening: elegir la respuesta": [
+    "listen and choose",
+    "response",
+    "speaker"
+   ],
+   "Listening: conversaciones": [
+    "conversation",
+    "student",
+    "professor",
+    "why does the man",
+    "woman"
+   ],
+   "Listening: anuncios y charlas académicas": [
+    "announcement",
+    "lecture",
+    "talk",
+    "podcast",
+    "main topic"
+   ],
+   "Writing: construir una frase": [
+    "build a sentence",
+    "word order",
+    "arrange"
+   ],
+   "Writing: correo electrónico": [
+    "write an email",
+    "email",
+    "recipient"
+   ],
+   "Writing: debate académico": [
+    "academic discussion",
+    "discussion board",
+    "contribute",
+    "opinion"
+   ],
+   "Speaking: escuchar y repetir": [
+    "listen and repeat",
+    "repeat"
+   ],
+   "Speaking: entrevista": [
+    "interview",
+    "take an interview",
+    "answer the question"
+   ]
+  },
+  "temario_oficial": "https://www.ets.org/toefl/test-takers/ibt/about/content.html",
+  "notas": "muestra oficial. Formato nuevo desde el 21-01-2026 (módulos adaptativos). Los audios de Listening no están en el PDF (solo transcripciones o preguntas). Speaking sin clave."
+ },
+ {
+  "id": "ielts",
+  "examen": "ielts",
+  "nombre_es": "IELTS",
+  "nombre_en": "IELTS",
+  "institucion": "British Council, IDP y Cambridge University Press & Assessment",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+  "convocatorias": [
+   {
+    "anio": null,
+    "conv": "Academic Reading – cuadernillo de preguntas (letra grande, adaptación oficial)",
+    "examen": "https://ielts.org/cdn/ielts-access-arrangements-sample-tests/ielts-modified-large-print/ielts-academic-reading-access-arrangement-modified-large-print-question-booklet.pdf",
+    "respuestas": null,
+    "verificada": false,
+    "nota": "encontrado en el buscador en ielts.org, no abierto"
+   },
+   {
+    "anio": null,
+    "conv": "General Training Reading – cuadernillo de preguntas (letra grande)",
+    "examen": "https://ielts.org/cdn/ielts-access-arrangements-sample-tests/ielts-modified-large-print/ielts-general-training-reading-modified-large-print-question-booklet.pdf",
+    "respuestas": null,
+    "verificada": false,
+    "nota": "encontrado en el buscador en ielts.org, no abierto"
+   },
+   {
+    "anio": null,
+    "conv": "Academic Writing – respuestas de ejemplo con nota y comentarios del examinador",
+    "examen": "https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Listening: opción múltiple": [
+    "choose the correct letter",
+    "multiple choice",
+    "choose two letters"
+   ],
+   "Listening: completar notas, tablas y diagramas": [
+    "complete the notes",
+    "complete the table",
+    "flow-chart",
+    "label the map",
+    "plan",
+    "diagram"
+   ],
+   "Reading: verdadero/falso/no se dice": [
+    "true",
+    "false",
+    "not given",
+    "yes",
+    "no"
+   ],
+   "Reading: emparejar información y encabezados": [
+    "matching headings",
+    "matching information",
+    "matching features",
+    "match each statement",
+    "sentence endings"
+   ],
+   "Reading: completar resúmenes y oraciones": [
+    "summary completion",
+    "sentence completion",
+    "no more than two words",
+    "one word only"
+   ],
+   "Reading: preguntas de opción múltiple": [
+    "choose the correct letter",
+    "multiple choice",
+    "which two"
+   ],
+   "Writing tarea 1 (gráfico o carta)": [
+    "graph",
+    "chart",
+    "diagram",
+    "process",
+    "summarise the information",
+    "letter"
+   ],
+   "Writing tarea 2 (ensayo)": [
+    "essay",
+    "to what extent",
+    "discuss both views",
+    "advantages",
+    "disadvantages",
+    "opinion"
+   ],
+   "Speaking": [
+    "part 1",
+    "part 2",
+    "cue card",
+    "part 3",
+    "describe"
+   ]
+  },
+  "temario_oficial": null,
+  "notas": "muestra oficial. Las preguntas de muestra completas se hacen online (no en PDF); en PDF solo hay claves sueltas por tipo de pregunta y los cuadernillos de letra grande. Para más material oficial se necesitan los libros 'Cambridge IELTS' (de pago)."
+ },
+ {
+  "id": "praxis",
+  "examen": "praxis",
+  "nombre_es": "Praxis – Docentes",
+  "nombre_en": "Praxis – Teacher licensure tests",
+  "institucion": "ETS",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-D",
+  "fuente_oficial": "https://praxis.ets.org/test-preparation.html",
+  "convocatorias": [
+   {
+    "anio": null,
+    "conv": "Study Companion – Elementary Education: Multiple Subjects (5001), 57 preguntas",
+    "examen": "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5001.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; respuestas y explicaciones en el mismo PDF"
+   }
+  ],
+  "clasificador": {
+   "Lectura y lengua": [
+    "reading",
+    "phonics",
+    "phonemic awareness",
+    "fluency",
+    "comprehension",
+    "vocabulary",
+    "writing",
+    "grammar"
+   ],
+   "Matemáticas": [
+    "number",
+    "fraction",
+    "place value",
+    "algebra",
+    "geometry",
+    "measurement",
+    "data",
+    "probability"
+   ],
+   "Ciencias sociales": [
+    "history",
+    "geography",
+    "government",
+    "economics",
+    "civics",
+    "culture"
+   ],
+   "Ciencias": [
+    "earth science",
+    "life science",
+    "physical science",
+    "scientific inquiry",
+    "energy",
+    "matter"
+   ],
+   "Pedagogía y desarrollo del alumno (PLT)": [
+    "student development",
+    "learning theory",
+    "instruction",
+    "assessment",
+    "classroom management",
+    "differentiation",
+    "professional"
+   ],
+   "Habilidades básicas (Core)": [
+    "core",
+    "reading",
+    "writing",
+    "mathematics",
+    "essay",
+    "argument"
+   ]
+  },
+  "temario_oficial": null,
+  "notas": "muestra oficial. Cada prueba Praxis tiene su 'Study Companion' con preguntas de muestra; URL patrón: https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/<código>.pdf (p. ej. 5006, 5039, 5205, 5622...). Solo se ha comprobado 5001."
+ },
+ {
+  "id": "faa-private-pilot",
+  "examen": "faa-private-pilot",
+  "nombre_es": "Examen teórico de piloto privado (FAA)",
+  "nombre_en": "FAA Private Pilot Airplane (PAR) knowledge test",
+  "institucion": "Federal Aviation Administration (FAA)",
+  "pais": "US",
+  "tipo": "test",
+  "opciones": "A-C",
+  "fuente_oficial": "https://www.faa.gov/training_testing/testing",
+  "convocatorias": [
+   {
+    "anio": 2021,
+    "conv": "PAR – Private Pilot Airplane: preguntas de muestra (61)",
+    "examen": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/par_questions.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; NO marca la respuesta correcta"
+   }
+  ],
+  "clasificador": {
+   "Regulaciones (14 CFR)": [
+    "regulation",
+    "14 cfr",
+    "part 91",
+    "certificate",
+    "medical",
+    "currency",
+    "logbook",
+    "airworthiness"
+   ],
+   "Aerodinámica y principios de vuelo": [
+    "lift",
+    "drag",
+    "angle of attack",
+    "stall",
+    "spin",
+    "load factor",
+    "ground effect",
+    "stability"
+   ],
+   "Sistemas del avión": [
+    "engine",
+    "carburetor",
+    "fuel",
+    "magneto",
+    "propeller",
+    "electrical",
+    "vacuum",
+    "pitot-static"
+   ],
+   "Instrumentos de vuelo": [
+    "altimeter",
+    "airspeed indicator",
+    "attitude indicator",
+    "heading indicator",
+    "compass",
+    "vertical speed"
+   ],
+   "Prestaciones, peso y centrado": [
+    "performance",
+    "takeoff distance",
+    "density altitude",
+    "weight and balance",
+    "center of gravity",
+    "moment"
+   ],
+   "Meteorología": [
+    "weather",
+    "front",
+    "thunderstorm",
+    "icing",
+    "fog",
+    "turbulence",
+    "wind shear",
+    "stability"
+   ],
+   "Servicios meteorológicos": [
+    "metar",
+    "taf",
+    "pirep",
+    "airmet",
+    "sigmet",
+    "winds aloft",
+    "prog chart"
+   ],
+   "Espacio aéreo": [
+    "class b",
+    "class c",
+    "class d",
+    "class e",
+    "class g",
+    "restricted area",
+    "tfr",
+    "airspace"
+   ],
+   "Aeropuertos y comunicaciones": [
+    "runway",
+    "taxiway",
+    "airport sign",
+    "atis",
+    "traffic pattern",
+    "light signal",
+    "radio"
+   ],
+   "Navegación": [
+    "sectional chart",
+    "vor",
+    "gps",
+    "dead reckoning",
+    "magnetic variation",
+    "true course",
+    "pilotage"
+   ],
+   "Factores humanos y ADM": [
+    "hypoxia",
+    "spatial disorientation",
+    "aeronautical decision making",
+    "fatigue",
+    "hazardous attitude",
+    "alcohol"
+   ],
+   "Operaciones nocturnas y de emergencia": [
+    "night",
+    "emergency",
+    "lost procedures",
+    "forced landing",
+    "collision avoidance"
+   ]
+  },
+  "temario_oficial": "https://www.faa.gov/training_testing/testing/acs",
+  "notas": "muestra oficial; la FAA publica también muestras para otros certificados (commercial cax, instrument, etc.) en la misma carpeta /test_questions/. Sin clave de respuestas."
+ },
+ {
+  "id": "us-naturalization-test",
+  "examen": "us-naturalization-test",
+  "nombre_es": "Examen de naturalización de EE. UU.: cívica (USCIS)",
+  "nombre_en": "U.S. Naturalization Test: Civics (USCIS)",
+  "institucion": "U.S. Citizenship and Immigration Services (USCIS)",
+  "pais": "US",
+  "tipo": "banco",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
+  "convocatorias": [
+   {
+    "anio": 2025,
+    "conv": "Civics Test 2025 – 128 preguntas y respuestas",
+    "examen": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf",
+    "respuestas": null,
+    "verificada": false,
+    "nota": "el servidor de uscis.gov bloquea la descarga automática; nombre de archivo confirmado por copias de centros educativos. Respuestas incluidas en el mismo PDF"
+   },
+   {
+    "anio": 2008,
+    "conv": "Civics Test 2008 – 100 preguntas y respuestas",
+    "examen": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/100q.pdf",
+    "respuestas": null,
+    "verificada": false,
+    "nota": "uscis.gov bloquea la descarga automática; sigue vigente para solicitudes anteriores al 20-10-2025"
+   }
+  ],
+  "clasificador": {
+   "Principios de la democracia estadounidense": [
+    "constitution",
+    "supreme law",
+    "we the people",
+    "amendment",
+    "rule of law",
+    "self-government",
+    "declaration of independence",
+    "founding"
+   ],
+   "Sistema de gobierno: Congreso": [
+    "congress",
+    "senate",
+    "house of representatives",
+    "senator",
+    "representative",
+    "make federal laws",
+    "term"
+   ],
+   "Sistema de gobierno: Presidente y poder ejecutivo": [
+    "president",
+    "vice president",
+    "cabinet",
+    "commander in chief",
+    "veto",
+    "executive",
+    "signs bills"
+   ],
+   "Sistema de gobierno: tribunales": [
+    "supreme court",
+    "judicial",
+    "chief justice",
+    "justices",
+    "federal courts",
+    "review laws"
+   ],
+   "Sistema de gobierno: federalismo y estados": [
+    "states",
+    "governor",
+    "state capital",
+    "federal government",
+    "powers",
+    "checks and balances",
+    "separation of powers"
+   ],
+   "Derechos y responsabilidades": [
+    "rights",
+    "freedom of speech",
+    "vote",
+    "jury",
+    "pledge of allegiance",
+    "oath",
+    "selective service",
+    "taxes"
+   ],
+   "Historia: periodo colonial e independencia": [
+    "colonists",
+    "native americans",
+    "thirteen colonies",
+    "thomas jefferson",
+    "1776",
+    "independence",
+    "slaves",
+    "revolutionary war"
+   ],
+   "Historia: Constitución y padres fundadores": [
+    "constitutional convention",
+    "1787",
+    "federalist papers",
+    "james madison",
+    "benjamin franklin",
+    "george washington"
+   ],
+   "Historia: siglo XIX": [
+    "louisiana purchase",
+    "civil war",
+    "abraham lincoln",
+    "emancipation proclamation",
+    "susan b. anthony",
+    "war of 1812",
+    "mexican-american war"
+   ],
+   "Historia: siglos XX y XXI": [
+    "world war i",
+    "world war ii",
+    "cold war",
+    "great depression",
+    "civil rights",
+    "martin luther king",
+    "september 11",
+    "vietnam",
+    "korean war"
+   ],
+   "Geografía de EE. UU.": [
+    "river",
+    "ocean",
+    "territory",
+    "border",
+    "canada",
+    "mexico",
+    "mississippi",
+    "missouri",
+    "pacific",
+    "atlantic"
+   ],
+   "Símbolos y fiestas": [
+    "flag",
+    "stars",
+    "stripes",
+    "national anthem",
+    "star-spangled banner",
+    "statue of liberty",
+    "independence day",
+    "holidays",
+    "thanksgiving"
+   ]
+  },
+  "temario_oficial": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
+  "notas": "Banco oficial completo: en la entrevista el agente pregunta 20 de las 128 (hay que acertar 12) con la versión 2025, o 10 de las 100 (acertar 6) con la versión 2008. Preguntas abiertas (sin opciones); el PDF da las respuestas aceptadas. Algunas respuestas cambian según el estado o los cargos actuales (senadores, gobernador, presidente)."
+ },
+ {
+  "id": "einbuergerungstest",
+  "examen": "einbuergerungstest",
+  "nombre_es": "Test de naturalización alemán (Leben in Deutschland / Einbürgerungstest)",
+  "nombre_en": "German citizenship test (Einbürgerungstest)",
+  "institucion": "Bundesamt für Migration und Flüchtlinge (BAMF)",
+  "pais": "DE",
+  "tipo": "banco",
+  "opciones": "1-4",
+  "fuente_oficial": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html?nn=284310",
+  "convocatorias": [
+   {
+    "anio": 2025,
+    "conv": "Catálogo completo BAMF (versión del 26-05-2025)",
+    "examen": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile&v=23",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "enlace sacado de la página oficial del BAMF; el parámetro v= cambia con cada versión: si falla, volver a leer la página fuente"
+   },
+   {
+    "anio": null,
+    "conv": "Einbürgerungstestverordnung, Anexo 1 (texto legal con las 310 preguntas)",
+    "examen": "https://www.gesetze-im-internet.de/einbtestv/EinbTestV.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado: 300 preguntas generales + 10 por cada Land; casillas sin marcar"
+   }
+  ],
+  "clasificador": {
+   "Política: Ley Fundamental y derechos fundamentales": [
+    "grundgesetz",
+    "grundrechte",
+    "meinungsfreiheit",
+    "menschenwürde",
+    "religionsfreiheit",
+    "gleichberechtigung",
+    "artikel"
+   ],
+   "Política: Estado de derecho y democracia": [
+    "rechtsstaat",
+    "demokratie",
+    "gewaltenteilung",
+    "sozialstaat",
+    "bundesstaat",
+    "verfassung",
+    "volkssouveränität"
+   ],
+   "Política: órganos del Estado": [
+    "bundestag",
+    "bundesrat",
+    "bundesregierung",
+    "bundeskanzler",
+    "bundespräsident",
+    "bundesverfassungsgericht",
+    "minister"
+   ],
+   "Política: elecciones y partidos": [
+    "wahl",
+    "wählen",
+    "partei",
+    "erststimme",
+    "zweitstimme",
+    "wahlrecht",
+    "abgeordnete",
+    "koalition",
+    "opposition"
+   ],
+   "Política: federalismo, Länder y municipios": [
+    "bundesland",
+    "landtag",
+    "ministerpräsident",
+    "gemeinde",
+    "kommune",
+    "bürgermeister",
+    "landesregierung"
+   ],
+   "Política: Europa y relaciones exteriores": [
+    "europäische union",
+    "euro",
+    "europäisches parlament",
+    "nato",
+    "vereinte nationen",
+    "schengen",
+    "römische verträge"
+   ],
+   "Política: obligaciones, tribunales y vida pública": [
+    "gericht",
+    "richter",
+    "polizei",
+    "steuern",
+    "schulpflicht",
+    "gewerkschaft",
+    "bürgerinitiative",
+    "ehrenamt"
+   ],
+   "Historia: nacionalsocialismo": [
+    "nationalsozialismus",
+    "hitler",
+    "1933",
+    "holocaust",
+    "judenverfolgung",
+    "zweiter weltkrieg",
+    "widerstand",
+    "1945"
+   ],
+   "Historia: posguerra y RFA": [
+    "1949",
+    "besatzungszonen",
+    "bundesrepublik",
+    "wirtschaftswunder",
+    "adenauer",
+    "soziale marktwirtschaft"
+   ],
+   "Historia: RDA, muro y reunificación": [
+    "ddr",
+    "mauer",
+    "1961",
+    "stasi",
+    "sed",
+    "1989",
+    "mauerfall",
+    "wiedervereinigung",
+    "1990",
+    "3. oktober"
+   ],
+   "Sociedad: religión, familia y convivencia": [
+    "religion",
+    "kirche",
+    "familie",
+    "ehe",
+    "kinder",
+    "erziehung",
+    "gleichgeschlechtlich",
+    "toleranz"
+   ],
+   "Sociedad: educación, trabajo y sistema social": [
+    "schule",
+    "ausbildung",
+    "beruf",
+    "arbeit",
+    "rente",
+    "krankenversicherung",
+    "arbeitslosengeld",
+    "sozialversicherung"
+   ],
+   "Sociedad: cultura, fiestas y símbolos": [
+    "feiertag",
+    "weihnachten",
+    "ostern",
+    "flagge",
+    "wappen",
+    "nationalhymne",
+    "schwarz-rot-gold",
+    "bundesadler"
+   ],
+   "Preguntas del Land (Bundesland)": [
+    "baden-württemberg",
+    "bayern",
+    "berlin",
+    "hamburg",
+    "hessen",
+    "nordrhein-westfalen",
+    "sachsen",
+    "landeshauptstadt",
+    "landeswappen"
+   ]
+  },
+  "temario_oficial": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html",
+  "notas": "Banco oficial de 310 preguntas (300 generales + 10 por Land; 460 en total contando los 16 Länder). En el examen salen 33 (30 generales + 3 del Land) y se aprueba con 17. 4 opciones por pregunta. OJO: los PDF oficiales NO marcan la respuesta correcta; hay que resolverla o usar fuentes aparte. Varias preguntas son de imagen (escudos, papeletas)."
+ },
+ {
+  "id": "indfodsretsproven",
+  "examen": "indfodsretsproven",
+  "nombre_es": "Examen de ciudadanía danesa (Indfødsretsprøven)",
+  "nombre_en": "Danish citizenship test (Indfødsretsprøven)",
+  "institucion": "Uddannelses- og Forskningsministeriet / danskogproever.dk",
+  "pais": "DK",
+  "tipo": "test",
+  "opciones": "A-C",
+  "fuente_oficial": "https://danskogproever.dk/borger/indfoedsretsproeve-statsborgerskab/forberedelse-til-indfoedsretsproeven/",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Noviembre (invierno)",
+    "examen": "https://danskogproever.dk/media/sntfymke/indfoedsretsproeven-2026-11.pdf",
+    "respuestas": "https://danskogproever.dk/media/sx4kp2iw/indfoedsretsproeven-2026-11-retteark.pdf",
+    "verificada": true,
+    "nota": "abierto y comprobado: 45 preguntas; plantilla 'retteark' comprobada"
+   },
+   {
+    "anio": 2026,
+    "conv": "Junio (verano)",
+    "examen": "https://danskogproever.dk/media/olza4evy/indfoedsretsproeven-2026-06.pdf",
+    "respuestas": "https://danskogproever.dk/media/uyspi1xi/indfoedsretsproeven-2026-06-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Noviembre (invierno)",
+    "examen": "https://danskogproever.dk/media/szvlnl5x/indfoedsretsproeven-2025-11.pdf",
+    "respuestas": "https://danskogproever.dk/media/5q2l442n/indfoedsretsproeven-2025-11-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2025,
+    "conv": "Mayo (verano)",
+    "examen": "https://danskogproever.dk/media/lwxou1oq/indfoedsretsproeven-2025-05.pdf",
+    "respuestas": "https://danskogproever.dk/media/lruk42s5/indfoedsretsproeven-2025-05-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Noviembre (invierno)",
+    "examen": "https://danskogproever.dk/media/0ajdmdql/indfoedsretsproeven-2024-11.pdf",
+    "respuestas": "https://danskogproever.dk/media/flmdlg0u/indfoedsretsproeven-2024-11-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2024,
+    "conv": "Mayo (verano)",
+    "examen": "https://danskogproever.dk/media/ylmf1tdq/indfoedsretsproeven-2024-05.pdf",
+    "respuestas": "https://danskogproever.dk/media/pdkprgkg/indfoedsretsproeven-2024-05-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Noviembre (invierno)",
+    "examen": "https://danskogproever.dk/media/x3vcejp1/indfoedsretsproeven-2023-11.pdf",
+    "respuestas": "https://danskogproever.dk/media/edjpqoyw/indfoedsretsproeven-2023-11-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2023,
+    "conv": "Mayo (verano)",
+    "examen": "https://danskogproever.dk/media/0qgkii0s/indfoedsretsproeven-2023-05.pdf",
+    "respuestas": "https://danskogproever.dk/media/4vcnp542/indfoedsretsproeven-2023-05-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2022,
+    "conv": "Noviembre (invierno)",
+    "examen": "https://danskogproever.dk/media/0gsm03il/indfoedsretsproeven-2022-11.pdf",
+    "respuestas": "https://danskogproever.dk/media/0qqiknz2/indfoedsretsproeven-2022-11-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2022,
+    "conv": "Junio (verano)",
+    "examen": "https://danskogproever.dk/media/ostotbif/indfoedsretsproeven-2022-06.pdf",
+    "respuestas": "https://danskogproever.dk/media/v1ajvi0d/indfoedsretsproeven-2022-06-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2021,
+    "conv": "Noviembre (invierno)",
+    "examen": "https://danskogproever.dk/media/4hznqjjq/indfoedsretsproeven-2021-11.pdf",
+    "respuestas": "https://danskogproever.dk/media/rjxiemyq/indfoedsretsproeven-2021-11-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2021,
+    "conv": "Junio (verano)",
+    "examen": "https://danskogproever.dk/media/jk4inhpt/indfoedsretsproeven-2021-06.pdf",
+    "respuestas": "https://danskogproever.dk/media/au0pinbm/indfoedsretsproeven-2021-06-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2020,
+    "conv": "Noviembre (invierno)",
+    "examen": "https://danskogproever.dk/media/gcppyafs/indfoedsretsproeven-2020-11.pdf",
+    "respuestas": "https://danskogproever.dk/media/xjej1r3i/indfoedsretsproeven-2020-11-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   },
+   {
+    "anio": 2020,
+    "conv": "Junio (verano)",
+    "examen": "https://danskogproever.dk/media/z1qhvz0v/indfoedsretsproeven-2020-06.pdf",
+    "respuestas": "https://danskogproever.dk/media/0bqhngsc/indfoedsretsproeven-2020-06-retteark.pdf",
+    "verificada": true,
+    "nota": "enlace copiado de la página oficial de descargas"
+   }
+  ],
+  "clasificador": {
+   "Historia: Edad Antigua, vikingos y Edad Media": [
+    "oldtid",
+    "vikingetiden",
+    "harald blåtand",
+    "jellingstenene",
+    "middelalderen",
+    "kalmarunionen",
+    "dronning margrete"
+   ],
+   "Historia: Reforma y absolutismo": [
+    "reformationen",
+    "1536",
+    "enevælden",
+    "1660",
+    "christian iv",
+    "svenskekrigene",
+    "landboreformerne"
+   ],
+   "Historia: siglo XIX y Constitución": [
+    "grundloven",
+    "1849",
+    "1864",
+    "slesvig",
+    "treårskrigen",
+    "frederik vii",
+    "andelsbevægelsen",
+    "højskole"
+   ],
+   "Historia: siglo XX": [
+    "genforeningen",
+    "1920",
+    "besættelsen",
+    "1940",
+    "befrielsen",
+    "1945",
+    "nato",
+    "eu",
+    "ef",
+    "velfærdsstaten",
+    "kvindernes valgret"
+   ],
+   "Constitución, monarquía y democracia": [
+    "grundloven",
+    "monarki",
+    "kongehuset",
+    "dronning",
+    "konge",
+    "demokrati",
+    "magtens tredeling"
+   ],
+   "Folketing, Gobierno y partidos": [
+    "folketinget",
+    "regeringen",
+    "statsminister",
+    "minister",
+    "parti",
+    "valg",
+    "lovforslag",
+    "ombudsmand"
+   ],
+   "Tribunales y derechos": [
+    "domstolene",
+    "højesteret",
+    "ytringsfrihed",
+    "forsamlingsfrihed",
+    "religionsfrihed",
+    "ligestilling",
+    "retssikkerhed"
+   ],
+   "Regiones, municipios y Estado del bienestar": [
+    "kommune",
+    "region",
+    "skat",
+    "sundhedsvæsen",
+    "folkeskole",
+    "pension",
+    "dagpenge",
+    "velfærd"
+   ],
+   "Dinamarca en el mundo": [
+    "eu",
+    "nato",
+    "fn",
+    "norden",
+    "grønland",
+    "færøerne",
+    "rigsfællesskabet",
+    "udviklingsbistand"
+   ],
+   "Cultura, lengua y tradiciones": [
+    "h.c. andersen",
+    "kierkegaard",
+    "carl nielsen",
+    "jul",
+    "fastelavn",
+    "sankthans",
+    "flaget",
+    "dannebrog",
+    "nationalsang"
+   ],
+   "Geografía y sociedad actual": [
+    "jylland",
+    "sjælland",
+    "fyn",
+    "bornholm",
+    "københavn",
+    "befolkning",
+    "landbrug",
+    "vindmøller"
+   ],
+   "Valores daneses (preguntas 41-45)": [
+    "værdier",
+    "ligeværd",
+    "frihed",
+    "tillid",
+    "tolerance",
+    "demokratiske værdier",
+    "ligestilling mellem kønnene"
+   ]
+  },
+  "temario_oficial": "https://danskogproever.dk/media/natdfdrw/laeremateriale-til-indfoedsretsproeven.pdf",
+  "notas": "Exámenes REALES con plantilla oficial ('retteark'). 45 preguntas (40 de conocimientos + 5 de valores daneses, 41-45) con 2-3 opciones; se aprueba con 36 aciertos y al menos 4 de 5 en valores. Las preguntas 1-40 salen en gran parte del 'læremateriale' (temario_oficial) y ~5 son de actualidad. Las URL de danskogproever.dk/media llevan un código aleatorio: si cambian, volver a leer la página fuente."
+ },
+ {
+  "id": "gr-pegp",
+  "examen": "gr-pegp",
+  "nombre_es": "Certificado de conocimientos para la naturalización griega (ΠΕΓΠ)",
+  "nombre_en": "Greek Certificate of Adequate Knowledge for Naturalisation (PEGP)",
+  "institucion": "Υπουργείο Εσωτερικών – Γενική Γραμματεία Ιθαγένειας",
+  "pais": "GR",
+  "tipo": "banco",
+  "opciones": "ninguna",
+  "fuente_oficial": "https://exetaseis-ithageneia.ypes.gr/",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Banco de temas – Historia (≈80 temas, con respuestas)",
+    "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057888",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado (versión noviembre 2026)"
+   },
+   {
+    "anio": 2026,
+    "conv": "Banco de temas – Geografía (≈70 temas, con respuestas)",
+    "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057886",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado (noviembre 2026); hay algún error en las respuestas oficiales"
+   },
+   {
+    "anio": 2026,
+    "conv": "Banco de temas – Cultura (70 preguntas, con respuestas)",
+    "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057885",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado (noviembre 2026)"
+   },
+   {
+    "anio": 2026,
+    "conv": "Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+    "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057887",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado (noviembre 2026)"
+   },
+   {
+    "anio": 2026,
+    "conv": "Banco de temas – Lengua griega, comprensión y expresión escrita (100 temas, respuestas)",
+    "examen": "https://exetaseis-ithageneia.ypes.gr/PAPYROS/services/CustomServices/getExamTopic/1057901",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado (noviembre 2026)"
+   }
+  ],
+  "clasificador": {
+   "Historia: Antigüedad": [
+    "αρχαία",
+    "αθήνα",
+    "σπάρτη",
+    "μέγας αλέξανδρος",
+    "περικλής",
+    "μαραθώνας",
+    "θερμοπύλες",
+    "δημοκρατία"
+   ],
+   "Historia: Bizancio y dominación otomana": [
+    "βυζάντιο",
+    "κωνσταντινούπολη",
+    "1453",
+    "οθωμανική",
+    "τουρκοκρατία",
+    "ιουστινιανός"
+   ],
+   "Historia: Revolución de 1821 y Estado moderno": [
+    "1821",
+    "επανάσταση",
+    "καποδίστριας",
+    "όθωνας",
+    "κολοκοτρώνης",
+    "ναύπλιο",
+    "ανεξαρτησία"
+   ],
+   "Historia: siglo XX": [
+    "βαλκανικοί πόλεμοι",
+    "μικρασιατική καταστροφή",
+    "1940",
+    "όχι",
+    "κατοχή",
+    "εμφύλιος",
+    "δικτατορία",
+    "1974",
+    "πολυτεχνείο"
+   ],
+   "Geografía física": [
+    "βουνό",
+    "ποταμός",
+    "λίμνη",
+    "νησί",
+    "όλυμπος",
+    "κρήτη",
+    "κυκλάδες",
+    "αιγαίο",
+    "ιόνιο"
+   ],
+   "Geografía humana y económica": [
+    "νομός",
+    "περιφέρεια",
+    "πόλη",
+    "πληθυσμός",
+    "γεωργία",
+    "τουρισμός",
+    "λιμάνι",
+    "σύνορα"
+   ],
+   "Cultura: patrimonio y monumentos": [
+    "ακρόπολη",
+    "παρθενώνας",
+    "μουσείο",
+    "μνημείο",
+    "δελφοί",
+    "ολυμπία",
+    "unesco",
+    "μυθολογία"
+   ],
+   "Cultura: costumbres, fiestas y cultura contemporánea": [
+    "πάσχα",
+    "χριστούγεννα",
+    "έθιμο",
+    "γιορτή",
+    "μουσική",
+    "ποίηση",
+    "κινηματογράφος",
+    "αθλητισμός",
+    "νομπέλ"
+   ],
+   "Instituciones: Constitución y Estado": [
+    "σύνταγμα",
+    "πρόεδρος της δημοκρατίας",
+    "βουλή",
+    "κυβέρνηση",
+    "πρωθυπουργός",
+    "δικαιοσύνη",
+    "προεδρευόμενη"
+   ],
+   "Instituciones: elecciones, derechos y administración": [
+    "εκλογές",
+    "ψήφος",
+    "δικαιώματα",
+    "δήμος",
+    "περιφέρεια",
+    "δημόσιες υπηρεσίες",
+    "φορολογία"
+   ],
+   "Instituciones: Unión Europea": [
+    "ευρωπαϊκή ένωση",
+    "ευρώ",
+    "ευρωβουλή",
+    "κράτη-μέλη"
+   ],
+   "Lengua griega": [
+    "κατανόηση",
+    "κείμενο",
+    "γραπτός λόγος",
+    "συμπληρώστε",
+    "σωστό",
+    "λάθος"
+   ]
+  },
+  "temario_oficial": null,
+  "notas": "Banco oficial de temas (Τράπεζα Θεμάτων) con respuestas, del que salen las preguntas del examen. Las versiones comprobadas son las de noviembre 2026 para candidatos orales (mayores de 62 o con dificultades), que estudian el mismo material que los escritos. Los enlaces son de un servicio que entrega PDF por número (getExamTopic/<id>); los números cambian con cada versión del banco. Formato variado: opción múltiple, verdadero/falso (Σ/Λ), emparejar y rellenar huecos."
+ },
+ {
+  "id": "cz-zkouska-obcanstvi",
+  "examen": "cz-zkouska-obcanstvi",
+  "nombre_es": "Examen de realidades checas para la ciudadanía",
+  "nombre_en": "Czech citizenship exam: Czech realia",
+  "institucion": "Národní pedagogický institut ČR (NPI)",
+  "pais": "CZ",
+  "tipo": "banco",
+  "opciones": "A-D",
+  "fuente_oficial": "https://cestina-pro-cizince.cz/obcanstvi/",
+  "convocatorias": [
+   {
+    "anio": 2024,
+    "conv": "Banco de preguntas (databanka testových úloh), 9.ª ed., 16-12-2024 – ≈300 preguntas con soluciones",
+    "examen": "https://cestina-pro-cizince.cz/obcanstvi/wp-content/uploads/2024/12/OBC_databanka_testovychuloh_241216.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado: 30 temas x 10 preguntas; línea 'SPRÁVNÉ ŘEŠENÍ' al final de cada tema"
+   },
+   {
+    "anio": 2024,
+    "conv": "Test modelo (30 preguntas) con clave",
+    "examen": "https://cestina-pro-cizince.cz/obcanstvi/wp-content/uploads/2024/12/OBC_modelovytest_241216.pdf",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave al final"
+   }
+  ],
+  "clasificador": {
+   "Costumbres y tradiciones": [
+    "tradice",
+    "zvyky",
+    "vánoce",
+    "velikonoce",
+    "svátek",
+    "státní svátek"
+   ],
+   "Transporte": [
+    "doprava",
+    "řidičský průkaz",
+    "dálnice",
+    "vlak",
+    "silniční"
+   ],
+   "Sanidad y sistema de rescate": [
+    "zdravotnictví",
+    "pojištění",
+    "lékař",
+    "záchranný systém",
+    "155",
+    "112"
+   ],
+   "Educación": [
+    "vzdělávání",
+    "škola",
+    "povinná školní docházka",
+    "maturita",
+    "univerzita"
+   ],
+   "Sistema político": [
+    "politický systém",
+    "ústava",
+    "demokracie",
+    "politická strana",
+    "parlament"
+   ],
+   "Poder legislativo y ejecutivo": [
+    "poslanecká sněmovna",
+    "senát",
+    "vláda",
+    "prezident",
+    "zákon",
+    "ministr"
+   ],
+   "Tribunales y protección del ciudadano": [
+    "soud",
+    "ústavní soud",
+    "veřejný ochránce práv",
+    "ombudsman",
+    "policie"
+   ],
+   "Elecciones": [
+    "volby",
+    "volební právo",
+    "kandidát",
+    "hlasování"
+   ],
+   "Derecho civil y de familia": [
+    "občanský zákoník",
+    "smlouva",
+    "manželství",
+    "rodina",
+    "dědictví",
+    "vlastnictví"
+   ],
+   "Moneda, banca e impuestos": [
+    "koruna",
+    "česká národní banka",
+    "daň",
+    "dph",
+    "banka"
+   ],
+   "Seguridad social, empleo y empresa": [
+    "sociální zabezpečení",
+    "důchod",
+    "zaměstnání",
+    "úřad práce",
+    "živnost",
+    "podnikání"
+   ],
+   "Geografía y naturaleza": [
+    "poloha",
+    "rozloha",
+    "řeka",
+    "hory",
+    "sněžka",
+    "vltava",
+    "národní park",
+    "ochrana přírody"
+   ],
+   "Regiones y lugares": [
+    "kraj",
+    "praha",
+    "brno",
+    "ostrava",
+    "plzeň",
+    "památka unesco"
+   ],
+   "Contexto internacional": [
+    "evropská unie",
+    "nato",
+    "osn",
+    "sousední státy",
+    "schengen"
+   ],
+   "Historia: Edad Media y Edad Moderna": [
+    "přemyslovci",
+    "karel iv",
+    "jan hus",
+    "husité",
+    "habsburkové",
+    "bílá hora",
+    "1620"
+   ],
+   "Historia: Checoslovaquia hasta 1948": [
+    "1918",
+    "masaryk",
+    "první republika",
+    "mnichov",
+    "1938",
+    "protektorát",
+    "okupace"
+   ],
+   "Historia: 1948-1989": [
+    "1948",
+    "komunismus",
+    "pražské jaro",
+    "1968",
+    "normalizace",
+    "charta 77"
+   ],
+   "Historia: desde 1989": [
+    "sametová revoluce",
+    "1989",
+    "havel",
+    "1993",
+    "vznik české republiky",
+    "2004"
+   ],
+   "Personalidades y arte": [
+    "smetana",
+    "dvořák",
+    "čapek",
+    "mucha",
+    "kafka",
+    "osobnosti",
+    "umění",
+    "architektura"
+   ]
+  },
+  "temario_oficial": "https://cestina-pro-cizince.cz/obcanstvi/",
+  "notas": "Banco oficial público: el examen real (30 preguntas, una de cada tema, 4 opciones) se compone de estas preguntas. Se aprueba con 18 de 30. El examen de checo B1 es aparte (también en esa web)."
+ },
+ {
+  "id": "lv-naturalizacija",
+  "examen": "lv-naturalizacija",
+  "nombre_es": "Pruebas de naturalización de Letonia (conocimientos)",
+  "nombre_en": "Latvian naturalisation knowledge test",
+  "institucion": "Pilsonības un migrācijas lietu pārvalde (PMLP)",
+  "pais": "LV",
+  "tipo": "test",
+  "opciones": "a-c",
+  "fuente_oficial": "https://www.pmlp.gov.lv/en/examinations-determined-citizenship-law",
+  "convocatorias": [
+   {
+    "anio": null,
+    "conv": "Prueba de conocimientos de muestra (himno, historia y cultura, Constitución): 18 preguntas",
+    "examen": "https://www.pmlp.gov.lv/en/media/5816/download?attachment",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "abierto y comprobado; clave al final del PDF"
+   }
+  ],
+  "clasificador": {
+   "Himno nacional": [
+    "himna",
+    "dievs, svētī latviju",
+    "baumanis",
+    "vārdi"
+   ],
+   "Historia: hasta 1918": [
+    "senie latvieši",
+    "krustneši",
+    "livonija",
+    "hercogiste",
+    "zviedru laiki",
+    "krievijas impērija",
+    "tautas atmoda"
+   ],
+   "Historia: independencia 1918-1940": [
+    "1918",
+    "18. novembris",
+    "neatkarība",
+    "ulmanis",
+    "brīvības cīņas",
+    "satversmes sapulce"
+   ],
+   "Historia: ocupaciones y II Guerra Mundial": [
+    "molotova-ribentropa pakts",
+    "okupācija",
+    "1940",
+    "deportācijas",
+    "1941",
+    "1949"
+   ],
+   "Historia: restauración de la independencia": [
+    "atmoda",
+    "baltijas ceļš",
+    "barikādes",
+    "4. maijs",
+    "1990",
+    "1991",
+    "eiropas savienība",
+    "nato"
+   ],
+   "Cultura y tradiciones": [
+    "lāčplēsis",
+    "jāņi",
+    "dziesmu svētki",
+    "tautasdziesmas",
+    "rainis",
+    "valoda"
+   ],
+   "Constitución (Satversme) y Estado": [
+    "satversme",
+    "saeima",
+    "valsts prezidents",
+    "ministru kabinets",
+    "tiesa",
+    "karogs",
+    "ģerbonis"
+   ],
+   "Derechos y deberes del ciudadano": [
+    "pilsonis",
+    "vēlēšanas",
+    "cilvēktiesības",
+    "pienākumi",
+    "referendums"
+   ]
+  },
+  "temario_oficial": null,
+  "notas": "muestra oficial. La práctica completa está online (pilsonibasparbaude.pmlp.gov.lv). En la misma página hay muestras del examen de idioma letón (lectura, audición, expresión oral) en PDF: /en/media/5825, 5828, 5822, 5831."
+ },
+ {
+  "id": "examen-civique-naturalisation",
+  "examen": "examen-civique-naturalisation",
+  "nombre_es": "Examen cívico para la naturalización francesa",
+  "nombre_en": "French civic exam for naturalisation",
+  "institucion": "Ministère de l'Intérieur (preguntas); recopilación publicada en data.gouv.fr",
+  "pais": "FR",
+  "tipo": "banco",
+  "opciones": "A-D",
+  "fuente_oficial": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39426",
+  "convocatorias": [
+   {
+    "anio": 2026,
+    "conv": "Preguntas de conocimiento oficiales (≈258) – archivo JSON en data.gouv.fr",
+    "examen": "https://www.data.gouv.fr/api/1/datasets/r/a2cf1830-2514-4c97-aaf9-c65a174dbef5",
+    "respuestas": null,
+    "verificada": true,
+    "nota": "página del conjunto de datos abierta y comprobada; OJO: las preguntas vienen del Ministerio del Interior pero las respuestas las propone el autor del conjunto (leqcmcivique.fr), NO son oficiales. No es PDF"
+   }
+  ],
+  "clasificador": {
+   "Principios y valores de la República": [
+    "liberté",
+    "égalité",
+    "fraternité",
+    "laïcité",
+    "devise",
+    "marianne",
+    "république",
+    "valeurs"
+   ],
+   "Símbolos de la República": [
+    "drapeau",
+    "marseillaise",
+    "14 juillet",
+    "bleu blanc rouge",
+    "coq",
+    "hymne"
+   ],
+   "Sistema institucional y político": [
+    "président de la république",
+    "premier ministre",
+    "assemblée nationale",
+    "sénat",
+    "constitution",
+    "ve république",
+    "gouvernement"
+   ],
+   "Elecciones y participación": [
+    "élection",
+    "vote",
+    "suffrage universel",
+    "député",
+    "maire",
+    "référendum",
+    "citoyen"
+   ],
+   "Derechos y deberes": [
+    "droits",
+    "devoirs",
+    "déclaration des droits de l'homme",
+    "impôts",
+    "justice",
+    "égalité femmes-hommes",
+    "liberté d'expression"
+   ],
+   "Historia de Francia": [
+    "révolution française",
+    "1789",
+    "napoléon",
+    "première guerre mondiale",
+    "seconde guerre mondiale",
+    "de gaulle",
+    "résistance"
+   ],
+   "Geografía y Francia en Europa": [
+    "union européenne",
+    "outre-mer",
+    "régions",
+    "paris",
+    "europe",
+    "euro"
+   ],
+   "Vida en sociedad": [
+    "école",
+    "santé",
+    "sécurité sociale",
+    "travail",
+    "logement",
+    "laïcité à l'école"
+   ]
+  },
+  "temario_oficial": "https://formation-civique.interieur.gouv.fr/",
+  "notas": "Examen tipo test obligatorio desde el 01-01-2026 (40 preguntas, aprobar con 32). El Ministerio publicó las preguntas de conocimiento pero no un PDF propio localizable; se usa la recopilación de data.gouv.fr (fuente pública oficial de datos, contenido de un tercero). Revisar respuestas antes de mostrarlas."
+ }
+]
