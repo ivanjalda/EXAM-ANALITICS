@@ -32,12 +32,12 @@ jobs:
                   print("PREGUNTAS:", len(ps))
                   lin = banco.limpiar_lineas(t)
                   import re
-                  nums = [(i, l[:60]) for i, l in enumerate(lin) if re.match(r"^\d{1,3}\s*\.\s+\S", l)]
-                  print("NUMEROS:", len(nums))
-                  for i, l in nums[:70]:
-                      print("#", i, l)
-                  k = [i for i, l in nums if l.startswith("5.")]
-                  if k:
-                      for l in lin[k[0]-15:k[0]+25]:
-                          print("|", l[:100])
+                  ult = ps[-1]["n"] if ps else 0
+                  print("ULTIMA:", ult, ps[-1]["opciones"] if ps else "")
+                  k = [i for i, l in enumerate(lin) if re.match(r"^%d\s*\." % (ult + 1), l)]
+                  j = [i for i, l in enumerate(lin) if re.match(r"^%d\s*\." % ult, l)]
+                  print("POS", ult, j[:5], "POS", ult + 1, k[:5])
+                  ini = j[-1] if j else 0
+                  for l in lin[ini:ini + 45]:
+                      print("|", l[:90])
           PY
