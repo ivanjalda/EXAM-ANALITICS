@@ -119,12 +119,16 @@ RUIDO = re.compile(r"^(ver\.?:?\s*\d+|-\s*\d+\s*-|‐\s*\d+\s*‐|p[aá]gina:?\s
 
 
 def limpiar_lineas(texto):
-    out = []
+    out, pend = [], ""
     for l in texto.replace("\x0c", "\n").splitlines():
         l = l.strip()
-        if len(l) <= 2 or RUIDO.match(l):
+        if re.match(r"^(\d{1,3}|[A-Ha-h])\s*[\.\)]$", l):  # número u opción sola en su línea: se une a la siguiente
+            pend = l + " "
             continue
-        out.append(l)
+        if (len(l) <= 2 and not pend) or RUIDO.match(l):
+            continue
+        out.append(pend + l)
+        pend = ""
     return out
 
 
