@@ -219,13 +219,17 @@ def indexar():
             continue
         convs = d.get("convocatorias", [])
         anios = sorted({int(re.findall(r"\d{4}", c)[0]) for c in convs if re.findall(r"\d{4}", c)})
+        banco = d.get("generado") == "motor-banco"
         asigs.append({"id": d["id"], "examen": d.get("examen", ""), "institucion": d.get("institucion", ""),
+                      "pais": d.get("pais") or "ES", "tipo": d.get("tipo", ""),
                       "fase": d.get("fase", "especifica"), "asignatura_es": d.get("asignatura_es", ""),
                       "asignatura_en": d.get("asignatura_en", ""), "n_conv": len(convs),
                       "rango": "%s–%s" % (anios[0], anios[-1]) if anios else "",
                       "dificultad": d.get("dificultad", 3), "previsibilidad": d.get("previsibilidad", 3),
-                      "top": [{"es": t.get("tema_es", ""), "en": t.get("tema_en", ""), "pct": t.get("porcentaje", 0)}
-                              for t in d["temas"][:5]]})
+                      "top": [dict({"es": t.get("tema_es", ""), "en": t.get("tema_en", ""), "pct": t.get("porcentaje", 0)},
+                                   **({"peso": t.get("peso", 0)} if banco else {})) for t in d["temas"][:5]]})
+        if banco:
+            continue  # su archivo de estadísticas ya lo escribe el motor de bancos
         # archivo para el motor estadístico (Pareto)
         por_anio = {}
         for p in d.get("preguntas", []):
