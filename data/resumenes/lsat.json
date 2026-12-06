@@ -1,0 +1,822 @@
+{
+ "id": "lsat",
+ "examen": "lsat",
+ "institucion": "Law School Admission Council (LSAC)",
+ "pais": "US",
+ "prueba_es": "LSAT – acceso a Derecho",
+ "prueba_en": "LSAT – Law School Admission Test",
+ "asignatura_es": "LSAT – acceso a Derecho",
+ "asignatura_en": "LSAT – Law School Admission Test",
+ "fase": "unica",
+ "fuente": "https://lsac.org/lsat-disclosed-test-2023-2024",
+ "tipo": "test",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2023 Ciclo 2023-2024 (examen divulgado)",
+  "2024 Ciclo 2024-2025 (examen divulgado)",
+  "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026"
+ ],
+ "estructura_es": "Examen de desarrollo: 3 convocatorias oficiales analizadas; de media se tocan 24 puntos del temario en cada examen.",
+ "temas": [
+  {
+   "tema_es": "Razonamiento lógico: inferencias y deducciones",
+   "tema_en": "Razonamiento lógico: inferencias y deducciones",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 20.8,
+   "preguntas": 15,
+   "media_por_examen": 5.0,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "could be true",
+    "must be true",
+    "most strongly supported",
+    "follows logically"
+   ]
+  },
+  {
+   "tema_es": "Comprensión lectora: pasajes comparativos",
+   "tema_en": "Comprensión lectora: pasajes comparativos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 12.5,
+   "preguntas": 9,
+   "media_por_examen": 3.0,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "passage a",
+    "passage b",
+    "both passages",
+    "relationship between"
+   ]
+  },
+  {
+   "tema_es": "Razonamiento lógico: errores de razonamiento",
+   "tema_en": "Razonamiento lógico: errores de razonamiento",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 11.1,
+   "preguntas": 8,
+   "media_por_examen": 2.7,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "flaw",
+    "overlooks",
+    "fails to consider",
+    "vulnerable to criticism"
+   ]
+  },
+  {
+   "tema_es": "Razonamiento lógico: supuestos (necesarios y suficientes)",
+   "tema_en": "Razonamiento lógico: supuestos (necesarios y suficientes)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 8.3,
+   "preguntas": 6,
+   "media_por_examen": 2.0,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "required",
+    "assumption",
+    "properly drawn"
+   ]
+  },
+  {
+   "tema_es": "Comprensión lectora: analogía y aplicación",
+   "tema_en": "Comprensión lectora: analogía y aplicación",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 100,
+   "peso": 5.6,
+   "preguntas": 4,
+   "media_por_examen": 1.3,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "apply",
+    "most similar",
+    "analogous"
+   ]
+  },
+  {
+   "tema_es": "Razonamiento lógico: principios",
+   "tema_en": "Razonamiento lógico: principios",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 4.2,
+   "preguntas": 3,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "principle",
+    "justify",
+    "conforms"
+   ]
+  },
+  {
+   "tema_es": "Razonamiento lógico: paralelismo y método",
+   "tema_en": "Razonamiento lógico: paralelismo y método",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 2.8,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "role",
+    "similar in its reasoning"
+   ]
+  },
+  {
+   "tema_es": "Comprensión lectora: detalles e inferencias",
+   "tema_en": "Comprensión lectora: detalles e inferencias",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 2.8,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "inferred"
+   ]
+  },
+  {
+   "tema_es": "Razonamiento lógico: paradojas y discrepancias",
+   "tema_en": "Razonamiento lógico: paradojas y discrepancias",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 2.8,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "discrepancy",
+    "resolve",
+    "explain"
+   ]
+  },
+  {
+   "tema_es": "Razonamiento lógico: puntos de desacuerdo",
+   "tema_en": "Razonamiento lógico: puntos de desacuerdo",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 2.8,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "agree",
+    "disagree"
+   ]
+  },
+  {
+   "tema_es": "Comprensión lectora: idea principal y propósito",
+   "tema_en": "Comprensión lectora: idea principal y propósito",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 2.8,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "primary purpose",
+    "main point"
+   ]
+  },
+  {
+   "tema_es": "Razonamiento lógico: reforzar y debilitar",
+   "tema_en": "Razonamiento lógico: reforzar y debilitar",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 1.4,
+   "preguntas": 1,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "strengthen"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 100,
+   "peso": 22.2,
+   "preguntas": 16,
+   "media_por_examen": 5.3,
+   "ultima": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 2,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 3,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 5,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 6,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 8,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 9,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 11,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 12,
+   "tema": "Comprensión lectora: analogía y aplicación"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 14,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 15,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 16,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 17,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 18,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 20,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 23,
+   "tema": "Razonamiento lógico: paralelismo y método"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 24,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 25,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ciclo 2023-2024 (examen divulgado)",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 1,
+   "tema": "Razonamiento lógico: principios"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 3,
+   "tema": "Razonamiento lógico: puntos de desacuerdo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 4,
+   "tema": "Razonamiento lógico: supuestos (necesarios y suficientes)"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 6,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 7,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 8,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 9,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 10,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 11,
+   "tema": "Razonamiento lógico: puntos de desacuerdo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 12,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 13,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 14,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 15,
+   "tema": "Comprensión lectora: idea principal y propósito"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 16,
+   "tema": "Comprensión lectora: idea principal y propósito"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 17,
+   "tema": "Comprensión lectora: detalles e inferencias"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 18,
+   "tema": "Comprensión lectora: analogía y aplicación"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Ciclo 2024-2025 (examen divulgado)",
+   "n": 19,
+   "tema": "Razonamiento lógico: paradojas y discrepancias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 1,
+   "tema": "Razonamiento lógico: supuestos (necesarios y suficientes)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 2,
+   "tema": "Comprensión lectora: analogía y aplicación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 3,
+   "tema": "Razonamiento lógico: reforzar y debilitar"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 4,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 6,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 7,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 8,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 9,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 11,
+   "tema": "Razonamiento lógico: principios"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 12,
+   "tema": "Razonamiento lógico: paralelismo y método"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 13,
+   "tema": "Razonamiento lógico: principios"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 14,
+   "tema": "Razonamiento lógico: supuestos (necesarios y suficientes)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 15,
+   "tema": "Razonamiento lógico: supuestos (necesarios y suficientes)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 16,
+   "tema": "Razonamiento lógico: paradojas y discrepancias"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 17,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 18,
+   "tema": "Razonamiento lógico: supuestos (necesarios y suficientes)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 19,
+   "tema": "Razonamiento lógico: errores de razonamiento"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 20,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 21,
+   "tema": "Razonamiento lógico: supuestos (necesarios y suficientes)"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 23,
+   "tema": "Comprensión lectora: analogía y aplicación"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 24,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 25,
+   "tema": "Razonamiento lógico: inferencias y deducciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 26,
+   "tema": "Comprensión lectora: pasajes comparativos"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "n": 27,
+   "tema": "Comprensión lectora: detalles e inferencias"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "passage a",
+   "tema": "Comprensión lectora: pasajes comparativos",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2024 Ciclo 2024-2025 (examen divulgado)",
+    "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026"
+   ]
+  },
+  {
+   "concepto": "passage b",
+   "tema": "Comprensión lectora: pasajes comparativos",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2024 Ciclo 2024-2025 (examen divulgado)",
+    "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026"
+   ]
+  },
+  {
+   "concepto": "flaw",
+   "tema": "Razonamiento lógico: errores de razonamiento",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2023 Ciclo 2023-2024 (examen divulgado)",
+    "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026"
+   ]
+  },
+  {
+   "concepto": "principle",
+   "tema": "Razonamiento lógico: principios",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2024 Ciclo 2024-2025 (examen divulgado)",
+    "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026"
+   ]
+  },
+  {
+   "concepto": "apply",
+   "tema": "Comprensión lectora: analogía y aplicación",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2023 Ciclo 2023-2024 (examen divulgado)",
+    "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026"
+   ]
+  },
+  {
+   "concepto": "inferred",
+   "tema": "Comprensión lectora: detalles e inferencias",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2024 Ciclo 2024-2025 (examen divulgado)",
+    "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026"
+   ]
+  }
+ ],
+ "repetidas": [],
+ "simulacro": [],
+ "oficiales": [
+  {
+   "anio": 2023,
+   "conv": "Ciclo 2023-2024 (examen divulgado)",
+   "examen": "https://www.lsac.org/document-library/804",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Ciclo 2024-2025 (examen divulgado)",
+   "examen": "https://www.lsac.org/document-library/909",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+   "examen": "https://www.lsac.org/document-library/1144",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 72,
+ "datos": null,
+ "claves_es": [
+  "Los 5 temas que más pesan (Razonamiento lógico: inferencias y deducciones, Comprensión lectora: pasajes comparativos, Razonamiento lógico: errores de razonamiento, Razonamiento lógico: supuestos (necesarios y suficientes), Comprensión lectora: analogía y aplicación) suman el 58 % de todas las preguntas: empieza por ellos.",
+  "6 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 28 % de las preguntas."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-6",
+   "tarea": "Razonamiento lógico: inferencias y deducciones: conceptos que más salen (could be true, must be true, most strongly supported) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-10",
+   "tarea": "Comprensión lectora: pasajes comparativos: conceptos que más salen (passage a, passage b, both passages) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-13",
+   "tarea": "Razonamiento lógico: errores de razonamiento: conceptos que más salen (flaw, overlooks, fails to consider) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Razonamiento lógico: supuestos (necesarios y suficientes): conceptos que más salen (required, assumption, properly drawn) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Comprensión lectora: analogía y aplicación: conceptos que más salen (apply, most similar, analogous) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Razonamiento lógico: principios: conceptos que más salen (principle, justify, conforms) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Razonamiento lógico: paralelismo y método: conceptos que más salen (role, similar in its reasoning) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Comprensión lectora: detalles e inferencias: conceptos que más salen (inferred) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Razonamiento lógico: paradojas y discrepancias: conceptos que más salen (discrepancy, resolve, explain) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Razonamiento lógico: puntos de desacuerdo: conceptos que más salen (agree, disagree) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Comprensión lectora: idea principal y propósito: conceptos que más salen (primary purpose, main point) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "Exámenes REALES divulgados (disclosure booklets), uno por ciclo. Los enlaces 'document-library' descargan PDF aunque no terminen en .pdf. Desde agosto 2024 el LSAT no tiene Logic Games (solo razonamiento lógico y comprensión lectora)."
+}

@@ -86,8 +86,8 @@
    "tema_en": "Reacciones redox",
    "convocatorias_con_tema": 13,
    "porcentaje": 93,
-   "peso": 14.1,
-   "preguntas": 69,
+   "peso": 13.9,
+   "preguntas": 68,
    "media_por_examen": 4.9,
    "ultima": "2026 Junio",
    "tendencia": "baja",
@@ -110,8 +110,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "equilibrio",
-    "le chatelier",
-    "grado de disociacion"
+    "grado de disociacion",
+    "le chatelier"
    ]
   },
   {
@@ -119,7 +119,7 @@
    "tema_en": "Quimica organica",
    "convocatorias_con_tema": 11,
    "porcentaje": 79,
-   "peso": 6.9,
+   "peso": 7.0,
    "preguntas": 34,
    "media_por_examen": 2.4,
    "ultima": "2026 Junio",
@@ -177,8 +177,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "arrhenius",
-    "velocidad de reaccion",
     "catalizador",
+    "velocidad de reaccion",
     "energia de activacion"
    ]
   },
@@ -194,8 +194,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "solubilidad",
-    "producto de solubilidad",
     "precipitado",
+    "producto de solubilidad",
     "efecto ion comun"
    ]
   },
@@ -212,7 +212,7 @@
    "ejemplos_es": [
     "entalpia",
     "exotermica",
-    "espontaneidad",
+    "entropia",
     "gibbs"
    ]
   }
@@ -1326,7 +1326,7 @@
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 39,
-   "tema": "Reacciones redox"
+   "tema": "Quimica organica"
   },
   {
    "anio": 2022,
@@ -1338,13 +1338,13 @@
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 41,
-   "tema": "Quimica organica"
+   "tema": "Formulacion y estequiometria"
   },
   {
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 42,
-   "tema": "Formulacion y estequiometria"
+   "tema": "Equilibrio quimico"
   },
   {
    "anio": 2022,
@@ -1356,7 +1356,7 @@
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 44,
-   "tema": "Equilibrio quimico"
+   "tema": "Acidos y bases"
   },
   {
    "anio": 2022,
@@ -1368,13 +1368,13 @@
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 46,
-   "tema": "Acidos y bases"
+   "tema": "Equilibrio quimico"
   },
   {
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 47,
-   "tema": "Equilibrio quimico"
+   "tema": "Reacciones redox"
   },
   {
    "anio": 2022,
@@ -1386,12 +1386,6 @@
    "anio": 2022,
    "conv": "2022 Julio",
    "n": 49,
-   "tema": "Reacciones redox"
-  },
-  {
-   "anio": 2022,
-   "conv": "2022 Julio",
-   "n": 50,
    "tema": "Termoquimica y espontaneidad"
   },
   {
@@ -3280,7 +3274,7 @@
    "salio": 11,
    "de": 14,
    "pct": 79,
-   "preguntas": 28,
+   "preguntas": 27,
    "anios": [
     "2020 Julio (ordinaria)",
     "2021 Julio",
@@ -4192,7 +4186,7 @@
   },
   {
    "tema": "Enlace quimico",
-   "texto": "En las moléculas CH3OH y CH4, el C presenta hibridación sp3 y su geometría es tetraédrica",
+   "texto": "b) En las moléculas CH3OH y CH4, el C presenta hibridación sp3 y su geometría es tetraédrica",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -4768,7 +4762,7 @@
   },
   {
    "tema": "Enlace quimico",
-   "texto": "En las moléculas CH3OH y CH4, el C presenta hibridación sp3 y su geometría es tetraédrica",
+   "texto": "b) En las moléculas CH3OH y CH4, el C presenta hibridación sp3 y su geometría es tetraédrica",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -5318,7 +5312,7 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 490,
+ "n_preguntas": 489,
  "datos": null,
  "claves_es": [
   "Los 5 temas que más pesan (Formulacion y estequiometria, Enlace quimico, Acidos y bases, Reacciones redox, Equilibrio quimico) suman el 72 % de todas las preguntas: empieza por ellos.",
@@ -5353,7 +5347,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Equilibrio quimico: conceptos que más salen (equilibrio, le chatelier, grado de disociacion) y sus preguntas repetidas."
+   "tarea": "Equilibrio quimico: conceptos que más salen (equilibrio, grado de disociacion, le chatelier) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",
@@ -5369,11 +5363,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Cinetica quimica: conceptos que más salen (arrhenius, velocidad de reaccion, catalizador) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (arrhenius, catalizador, velocidad de reaccion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Solubilidad y precipitacion: conceptos que más salen (solubilidad, producto de solubilidad, precipitado) y sus preguntas repetidas."
+   "tarea": "Solubilidad y precipitacion: conceptos que más salen (solubilidad, precipitado, producto de solubilidad) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

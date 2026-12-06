@@ -13,7 +13,9 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2017 Julio",
   "2017 Junio",
+  "2018 Julio",
   "2018 Junio",
   "2019 Julio",
   "2019 Junio",
@@ -32,16 +34,16 @@
   "2026 Julio",
   "2026 Junio"
  ],
- "estructura_es": "Examen de desarrollo: 18 convocatorias oficiales analizadas; de media se tocan 21 puntos del temario en cada examen.",
+ "estructura_es": "Examen de desarrollo: 20 convocatorias oficiales analizadas; de media se tocan 22 puntos del temario en cada examen.",
  "temas": [
   {
    "tema_es": "Inferencia: muestreo e intervalos",
    "tema_en": "Inferencia: muestreo e intervalos",
-   "convocatorias_con_tema": 18,
+   "convocatorias_con_tema": 20,
    "porcentaje": 100,
-   "peso": 24.7,
-   "preguntas": 95,
-   "media_por_examen": 5.3,
+   "peso": 25.6,
+   "preguntas": 110,
+   "media_por_examen": 5.5,
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
@@ -54,13 +56,13 @@
   {
    "tema_es": "Programacion lineal",
    "tema_en": "Programacion lineal",
-   "convocatorias_con_tema": 18,
+   "convocatorias_con_tema": 20,
    "porcentaje": 100,
-   "peso": 19.3,
-   "preguntas": 74,
-   "media_por_examen": 4.1,
+   "peso": 18.1,
+   "preguntas": 78,
+   "media_por_examen": 3.9,
    "ultima": "2026 Junio",
-   "tendencia": "estable",
+   "tendencia": "sube",
    "ejemplos_es": [
     "beneficio",
     "region factible",
@@ -71,28 +73,28 @@
   {
    "tema_es": "Derivadas y optimizacion",
    "tema_en": "Derivadas y optimizacion",
-   "convocatorias_con_tema": 17,
-   "porcentaje": 94,
-   "peso": 16.7,
-   "preguntas": 64,
-   "media_por_examen": 3.6,
+   "convocatorias_con_tema": 19,
+   "porcentaje": 95,
+   "peso": 16.3,
+   "preguntas": 70,
+   "media_por_examen": 3.5,
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
     "maximo",
     "coste",
     "minimo",
-    "crecimiento"
+    "decrecimiento"
    ]
   },
   {
    "tema_es": "Probabilidad",
    "tema_en": "Probabilidad",
-   "convocatorias_con_tema": 14,
-   "porcentaje": 78,
-   "peso": 15.9,
-   "preguntas": 61,
-   "media_por_examen": 3.4,
+   "convocatorias_con_tema": 16,
+   "porcentaje": 80,
+   "peso": 16.3,
+   "preguntas": 70,
+   "media_por_examen": 3.5,
    "ultima": "2026 Junio",
    "tendencia": "baja",
    "ejemplos_es": [
@@ -103,10 +105,10 @@
   {
    "tema_es": "Distribuciones binomial y normal",
    "tema_en": "Distribuciones binomial y normal",
-   "convocatorias_con_tema": 17,
-   "porcentaje": 94,
-   "peso": 9.9,
-   "preguntas": 38,
+   "convocatorias_con_tema": 19,
+   "porcentaje": 95,
+   "peso": 9.8,
+   "preguntas": 42,
    "media_por_examen": 2.1,
    "ultima": "2026 Junio",
    "tendencia": "estable",
@@ -119,13 +121,13 @@
   {
    "tema_es": "Funciones y limites",
    "tema_en": "Funciones y limites",
-   "convocatorias_con_tema": 15,
-   "porcentaje": 83,
-   "peso": 7.0,
-   "preguntas": 27,
-   "media_por_examen": 1.5,
+   "convocatorias_con_tema": 17,
+   "porcentaje": 85,
+   "peso": 7.4,
+   "preguntas": 32,
+   "media_por_examen": 1.6,
    "ultima": "2026 Junio",
-   "tendencia": "sube",
+   "tendencia": "estable",
    "ejemplos_es": [
     "funcion",
     "continuidad"
@@ -134,10 +136,10 @@
   {
    "tema_es": "Sistemas de ecuaciones",
    "tema_en": "Sistemas de ecuaciones",
-   "convocatorias_con_tema": 17,
-   "porcentaje": 94,
+   "convocatorias_con_tema": 19,
+   "porcentaje": 95,
    "peso": 6.0,
-   "preguntas": 23,
+   "preguntas": 26,
    "media_por_examen": 1.3,
    "ultima": "2026 Junio",
    "tendencia": "estable",
@@ -150,7 +152,7 @@
    "tema_es": "Integrales",
    "tema_en": "Integrales",
    "convocatorias_con_tema": 2,
-   "porcentaje": 11,
+   "porcentaje": 10,
    "peso": 0.5,
    "preguntas": 2,
    "media_por_examen": 0.1,
@@ -162,6 +164,138 @@
   }
  ],
  "preguntas": [
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 1,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 2,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 3,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 4,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 7,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 8,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 9,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 10,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 11,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 12,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 13,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 14,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 15,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 16,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 17,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 18,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 19,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 20,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 21,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 22,
+   "tema": "Programacion lineal"
+  },
   {
    "anio": 2017,
    "conv": "2017 Junio",
@@ -269,6 +403,150 @@
    "conv": "2017 Junio",
    "n": 18,
    "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 1,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 2,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 3,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 4,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 5,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 6,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 7,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 8,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 9,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 10,
+   "tema": "Distribuciones binomial y normal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 11,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 12,
+   "tema": "Programacion lineal"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 13,
+   "tema": "Derivadas y optimizacion"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 14,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 15,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 16,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 17,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 18,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 19,
+   "tema": "Inferencia: muestreo e intervalos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 20,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 21,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 22,
+   "tema": "Funciones y limites"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 23,
+   "tema": "Sistemas de ecuaciones"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 24,
+   "tema": "Sistemas de ecuaciones"
   },
   {
    "anio": 2018,
@@ -2471,12 +2749,14 @@
   {
    "concepto": "muestra",
    "tema": "Inferencia: muestreo e intervalos",
-   "salio": 18,
-   "de": 18,
+   "salio": 20,
+   "de": 20,
    "pct": 100,
-   "preguntas": 52,
+   "preguntas": 59,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2499,12 +2779,14 @@
   {
    "concepto": "desviacion tipica",
    "tema": "Distribuciones binomial y normal",
-   "salio": 17,
-   "de": 18,
-   "pct": 94,
-   "preguntas": 28,
+   "salio": 19,
+   "de": 20,
+   "pct": 95,
+   "preguntas": 30,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2526,12 +2808,14 @@
   {
    "concepto": "sistema",
    "tema": "Sistemas de ecuaciones",
-   "salio": 17,
-   "de": 18,
-   "pct": 94,
-   "preguntas": 23,
+   "salio": 19,
+   "de": 20,
+   "pct": 95,
+   "preguntas": 26,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2553,12 +2837,14 @@
   {
    "concepto": "region factible",
    "tema": "Programacion lineal",
-   "salio": 17,
-   "de": 18,
-   "pct": 94,
-   "preguntas": 17,
+   "salio": 19,
+   "de": 20,
+   "pct": 95,
+   "preguntas": 19,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2580,11 +2866,13 @@
   {
    "concepto": "proporcion",
    "tema": "Inferencia: muestreo e intervalos",
-   "salio": 16,
-   "de": 18,
-   "pct": 89,
-   "preguntas": 39,
+   "salio": 18,
+   "de": 20,
+   "pct": 90,
+   "preguntas": 46,
    "anios": [
+    "2017 Julio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2606,11 +2894,13 @@
   {
    "concepto": "maximo",
    "tema": "Derivadas y optimizacion",
-   "salio": 16,
-   "de": 18,
-   "pct": 89,
-   "preguntas": 38,
+   "salio": 18,
+   "de": 20,
+   "pct": 90,
+   "preguntas": 40,
    "anios": [
+    "2017 Julio",
+    "2018 Julio",
     "2019 Julio",
     "2019 Junio",
     "2020 Julio",
@@ -2632,11 +2922,13 @@
   {
    "concepto": "intervalo de confianza",
    "tema": "Inferencia: muestreo e intervalos",
-   "salio": 16,
-   "de": 18,
-   "pct": 89,
-   "preguntas": 30,
+   "salio": 18,
+   "de": 20,
+   "pct": 90,
+   "preguntas": 33,
    "anios": [
+    "2017 Julio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2658,12 +2950,14 @@
   {
    "concepto": "funcion",
    "tema": "Funciones y limites",
-   "salio": 15,
-   "de": 18,
-   "pct": 83,
-   "preguntas": 25,
+   "salio": 17,
+   "de": 20,
+   "pct": 85,
+   "preguntas": 30,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
+    "2018 Julio",
     "2019 Julio",
     "2020 Julio",
     "2020 Septiembre",
@@ -2677,68 +2971,20 @@
     "2024 Junio",
     "2025 Julio",
     "2025 Junio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "media",
-   "tema": "Distribuciones binomial y normal",
-   "salio": 15,
-   "de": 18,
-   "pct": 83,
-   "preguntas": 23,
-   "anios": [
-    "2017 Junio",
-    "2018 Junio",
-    "2019 Julio",
-    "2019 Junio",
-    "2020 Julio",
-    "2020 Septiembre",
-    "2021 Junio",
-    "2022 Julio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio",
-    "2025 Junio",
-    "2026 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "ecuaciones",
-   "tema": "Sistemas de ecuaciones",
-   "salio": 15,
-   "de": 18,
-   "pct": 83,
-   "preguntas": 15,
-   "anios": [
-    "2017 Junio",
-    "2018 Junio",
-    "2019 Julio",
-    "2019 Junio",
-    "2020 Julio",
-    "2021 Julio",
-    "2021 Junio",
-    "2022 Junio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio",
-    "2025 Julio",
-    "2025 Junio",
-    "2026 Julio",
     "2026 Junio"
    ]
   },
   {
    "concepto": "probabilidad",
    "tema": "Probabilidad",
-   "salio": 14,
-   "de": 18,
-   "pct": 78,
-   "preguntas": 59,
+   "salio": 16,
+   "de": 20,
+   "pct": 80,
+   "preguntas": 68,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2750,6 +2996,32 @@
     "2022 Junio",
     "2023 Julio",
     "2023 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "media",
+   "tema": "Distribuciones binomial y normal",
+   "salio": 16,
+   "de": 20,
+   "pct": 80,
+   "preguntas": 26,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Junio",
     "2026 Julio",
     "2026 Junio"
    ]
@@ -2757,12 +3029,14 @@
   {
    "concepto": "maximizar",
    "tema": "Programacion lineal",
-   "salio": 14,
-   "de": 18,
-   "pct": 78,
-   "preguntas": 16,
+   "salio": 16,
+   "de": 20,
+   "pct": 80,
+   "preguntas": 18,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
+    "2018 Julio",
     "2019 Julio",
     "2019 Junio",
     "2020 Julio",
@@ -2779,13 +3053,64 @@
    ]
   },
   {
+   "concepto": "ecuaciones",
+   "tema": "Sistemas de ecuaciones",
+   "salio": 16,
+   "de": 20,
+   "pct": 80,
+   "preguntas": 16,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "nivel de confianza",
+   "tema": "Inferencia: muestreo e intervalos",
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 28,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
    "concepto": "normal",
    "tema": "Distribuciones binomial y normal",
-   "salio": 13,
-   "de": 18,
-   "pct": 72,
-   "preguntas": 19,
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 20,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
     "2018 Junio",
     "2019 Julio",
@@ -2802,57 +3127,15 @@
    ]
   },
   {
-   "concepto": "beneficio",
-   "tema": "Programacion lineal",
-   "salio": 12,
-   "de": 18,
-   "pct": 67,
-   "preguntas": 44,
-   "anios": [
-    "2019 Julio",
-    "2019 Junio",
-    "2020 Septiembre",
-    "2021 Julio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Junio",
-    "2025 Julio",
-    "2026 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "nivel de confianza",
-   "tema": "Inferencia: muestreo e intervalos",
-   "salio": 12,
-   "de": 18,
-   "pct": 67,
-   "preguntas": 23,
-   "anios": [
-    "2017 Junio",
-    "2018 Junio",
-    "2019 Julio",
-    "2019 Junio",
-    "2020 Septiembre",
-    "2021 Junio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio",
-    "2024 Junio",
-    "2025 Junio"
-   ]
-  },
-  {
    "concepto": "coste",
    "tema": "Derivadas y optimizacion",
-   "salio": 12,
-   "de": 18,
-   "pct": 67,
-   "preguntas": 16,
+   "salio": 14,
+   "de": 20,
+   "pct": 70,
+   "preguntas": 19,
    "anios": [
+    "2017 Julio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -2868,11 +3151,34 @@
    ]
   },
   {
+   "concepto": "beneficio",
+   "tema": "Programacion lineal",
+   "salio": 13,
+   "de": 20,
+   "pct": 65,
+   "preguntas": 45,
+   "anios": [
+    "2017 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Junio",
+    "2025 Julio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
    "concepto": "minimo",
    "tema": "Derivadas y optimizacion",
    "salio": 10,
-   "de": 18,
-   "pct": 56,
+   "de": 20,
+   "pct": 50,
    "preguntas": 12,
    "anios": [
     "2019 Julio",
@@ -2891,8 +3197,8 @@
    "concepto": "estimacion",
    "tema": "Inferencia: muestreo e intervalos",
    "salio": 8,
-   "de": 18,
-   "pct": 44,
+   "de": 20,
+   "pct": 40,
    "preguntas": 11,
    "anios": [
     "2019 Junio",
@@ -2906,11 +3212,47 @@
    ]
   },
   {
+   "concepto": "decrecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 8,
+   "de": 20,
+   "pct": 40,
+   "preguntas": 8,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "crecimiento",
+   "tema": "Derivadas y optimizacion",
+   "salio": 8,
+   "de": 20,
+   "pct": 40,
+   "preguntas": 8,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2023 Julio",
+    "2024 Junio",
+    "2025 Julio",
+    "2025 Junio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
    "concepto": "programacion lineal",
    "tema": "Programacion lineal",
    "salio": 8,
-   "de": 18,
-   "pct": 44,
+   "de": 20,
+   "pct": 40,
    "preguntas": 8,
    "anios": [
     "2019 Julio",
@@ -2927,8 +3269,8 @@
    "concepto": "vertices",
    "tema": "Programacion lineal",
    "salio": 7,
-   "de": 18,
-   "pct": 39,
+   "de": 20,
+   "pct": 35,
    "preguntas": 7,
    "anios": [
     "2020 Septiembre",
@@ -2941,45 +3283,11 @@
    ]
   },
   {
-   "concepto": "decrecimiento",
-   "tema": "Derivadas y optimizacion",
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "preguntas": 7,
-   "anios": [
-    "2020 Septiembre",
-    "2023 Julio",
-    "2024 Junio",
-    "2025 Julio",
-    "2025 Junio",
-    "2026 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "crecimiento",
-   "tema": "Derivadas y optimizacion",
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "preguntas": 7,
-   "anios": [
-    "2020 Septiembre",
-    "2023 Julio",
-    "2024 Junio",
-    "2025 Julio",
-    "2025 Junio",
-    "2026 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
    "concepto": "error maximo",
    "tema": "Inferencia: muestreo e intervalos",
    "salio": 7,
-   "de": 18,
-   "pct": 39,
+   "de": 20,
+   "pct": 35,
    "preguntas": 7,
    "anios": [
     "2022 Julio",
@@ -2994,11 +3302,12 @@
   {
    "concepto": "media muestral",
    "tema": "Inferencia: muestreo e intervalos",
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "preguntas": 4,
+   "salio": 5,
+   "de": 20,
+   "pct": 25,
+   "preguntas": 5,
    "anios": [
+    "2017 Julio",
     "2017 Junio",
     "2018 Junio",
     "2019 Junio",
@@ -3009,8 +3318,8 @@
    "concepto": "tamano muestral",
    "tema": "Inferencia: muestreo e intervalos",
    "salio": 4,
-   "de": 18,
-   "pct": 22,
+   "de": 20,
+   "pct": 20,
    "preguntas": 4,
    "anios": [
     "2019 Julio",
@@ -3023,8 +3332,8 @@
    "concepto": "diagrama de arbol",
    "tema": "Probabilidad",
    "salio": 3,
-   "de": 18,
-   "pct": 17,
+   "de": 20,
+   "pct": 15,
    "preguntas": 3,
    "anios": [
     "2020 Julio",
@@ -3036,8 +3345,8 @@
    "concepto": "derivada",
    "tema": "Derivadas y optimizacion",
    "salio": 3,
-   "de": 18,
-   "pct": 17,
+   "de": 20,
+   "pct": 15,
    "preguntas": 3,
    "anios": [
     "2025 Julio",
@@ -3046,11 +3355,35 @@
    ]
   },
   {
+   "concepto": "ingresos",
+   "tema": "Derivadas y optimizacion",
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "preguntas": 3,
+   "anios": [
+    "2018 Julio",
+    "2020 Julio"
+   ]
+  },
+  {
+   "concepto": "funcion objetivo",
+   "tema": "Programacion lineal",
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
    "concepto": "area",
    "tema": "Integrales",
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "preguntas": 2,
    "anios": [
     "2021 Julio",
@@ -3061,8 +3394,8 @@
    "concepto": "continuidad",
    "tema": "Funciones y limites",
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "preguntas": 2,
    "anios": [
     "2023 Julio",
@@ -3076,11 +3409,12 @@
    "texto": "(1,5 puntos) Plantea el correspondiente sistema de ecuaciones",
    "opciones": {},
    "correcta": null,
-   "salio": 15,
-   "de": 18,
-   "pct": 83,
+   "salio": 16,
+   "de": 20,
+   "pct": 80,
    "anios": [
     "2017 Junio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -3098,13 +3432,35 @@
    ]
   },
   {
+   "tema": "Programacion lineal",
+   "texto": "Formular el correspondiente problema de programación lineal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 11,
+   "de": 20,
+   "pct": 55,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
    "tema": "Derivadas y optimizacion",
    "texto": "Se deberá además resolver un máximo de 3 preguntas eligiendo UNA entre 2A y 2B, UNA entre 3A y 3B y UNA entre 4A y 4B",
    "opciones": {},
    "correcta": null,
    "salio": 9,
-   "de": 18,
-   "pct": 50,
+   "de": 20,
+   "pct": 45,
    "anios": [
     "2020 Julio",
     "2020 Septiembre",
@@ -3118,67 +3474,13 @@
    ]
   },
   {
-   "tema": "Programacion lineal",
-   "texto": "Formular el correspondiente problema de programación lineal",
-   "opciones": {},
-   "correcta": null,
-   "salio": 9,
-   "de": 18,
-   "pct": 50,
-   "anios": [
-    "2019 Julio",
-    "2019 Junio",
-    "2020 Julio",
-    "2021 Julio",
-    "2021 Junio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio"
-   ]
-  },
-  {
-   "tema": "Programacion lineal",
-   "texto": "Representar la región factible e indicar cuáles son sus vértices. (0,75 puntos)",
-   "opciones": {},
-   "correcta": null,
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "anios": [
-    "2020 Septiembre",
-    "2021 Julio",
-    "2023 Julio",
-    "2024 Julio",
-    "2024 Junio",
-    "2025 Julio",
-    "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Inferencia: muestreo e intervalos",
-   "texto": "Usando como valor de la media la estimación puntual obtenida en el apartado (a), y tomando una muestra de 576 hogares, ¿cuál es la probabilidad de que el gasto medio en electricidad de dichos hogares sea mayor que 130 €?",
-   "opciones": {},
-   "correcta": null,
-   "salio": 5,
-   "de": 18,
-   "pct": 28,
-   "anios": [
-    "2017 Junio",
-    "2018 Junio",
-    "2019 Junio",
-    "2021 Junio",
-    "2022 Junio"
-   ]
-  },
-  {
    "tema": "Distribuciones binomial y normal",
    "texto": "Estudios recientes indican que en Canarias el salario mensual de los jóvenes de entre 25 y 35 años sigue aproximadamente una distribución normal con una media de 1236€ y una desviación típica de 254€",
    "opciones": {},
    "correcta": null,
    "salio": 5,
-   "de": 18,
-   "pct": 28,
+   "de": 20,
+   "pct": 25,
    "anios": [
     "2019 Julio",
     "2019 Junio",
@@ -3188,13 +3490,43 @@
    ]
   },
   {
+   "tema": "Probabilidad",
+   "texto": "Usando la estimación puntual de la media de horas semanales dedicadas a hacer ejercicio obtenida en el apartado a), ¿cuál es la probabilidad de que la media de horas semanales dedicadas por 16 adultos a hacer ejercicio sea mayor o igual que 4,1 horas?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Determina sus intervalos de crecimiento y decrecimiento",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2023 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Distribuciones binomial y normal",
    "texto": "Suponiendo que esta variable es normal:",
    "opciones": {},
    "correcta": null,
    "salio": 4,
-   "de": 18,
-   "pct": 22,
+   "de": 20,
+   "pct": 20,
    "anios": [
     "2017 Junio",
     "2018 Junio",
@@ -3208,8 +3540,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 3,
-   "de": 18,
-   "pct": 17,
+   "de": 20,
+   "pct": 15,
    "anios": [
     "2018 Junio",
     "2019 Junio",
@@ -3222,8 +3554,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 3,
-   "de": 18,
-   "pct": 17,
+   "de": 20,
+   "pct": 15,
    "anios": [
     "2021 Junio",
     "2022 Julio",
@@ -3236,8 +3568,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Junio",
     "2024 Junio"
@@ -3249,11 +3581,24 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Junio",
     "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Si se mantiene la misma proporción muestral, con un nivel de confianza del 95%, ¿cuál debería ser el tamaño de la muestra para estimar la proporción de mayores de 70 años con un error menor que 0,03?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio"
    ]
   },
   {
@@ -3262,24 +3607,11 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2019 Junio",
     "2021 Junio"
-   ]
-  },
-  {
-   "tema": "Distribuciones binomial y normal",
-   "texto": "Para ello, se selecciona una muestra aleatoria de 100 vehículos y se encuentra que la cantidad media de CO2 emitida por vehículo es de 150 g/km, con una desviación típica de 25 g/km",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "anios": [
-    "2021 Julio",
-    "2024 Junio"
    ]
   },
   {
@@ -3288,11 +3620,50 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2021 Julio",
     "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "¿Cuál ha sido el nivel de confianza empleado si, con los mismos datos, el intervalo de confianza obtenido es [0,1905, 0,2895]?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Plantear el problema que determina el número de móviles de cada calidad que se deben fabricar para maximizar el beneficio",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Representar la región factible, determinar una solución óptima y hallar el valor óptimo de la función objetivo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
@@ -3301,24 +3672,11 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2019 Julio",
     "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Probabilidad",
-   "texto": "Si poseyéramos un vehículo modelo Ancer, ¿cuál es la probabilidad de que haya sido fabricado en España?",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "anios": [
-    "2019 Junio",
-    "2020 Julio"
    ]
   },
   {
@@ -3327,8 +3685,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2022 Julio",
     "2023 Junio"
@@ -3340,8 +3698,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2024 Junio",
     "2025 Julio"
@@ -3353,24 +3711,11 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2019 Junio",
     "2021 Junio"
-   ]
-  },
-  {
-   "tema": "Probabilidad",
-   "texto": "¿Cuál es la probabilidad de que su salario medio supere los 1300€?",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "anios": [
-    "2017 Junio",
-    "2026 Julio"
    ]
   },
   {
@@ -3379,8 +3724,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2020 Septiembre",
     "2021 Julio"
@@ -3392,8 +3737,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2021 Julio",
     "2021 Junio"
@@ -3405,8 +3750,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2020 Septiembre",
     "2023 Junio"
@@ -3418,8 +3763,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Junio",
     "2024 Julio"
@@ -3431,8 +3776,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2020 Julio",
     "2021 Junio"
@@ -3444,11 +3789,24 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Julio",
     "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones",
+   "texto": "Resolver el sistema anterior:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio"
    ]
   }
  ],
@@ -3458,11 +3816,12 @@
    "texto": "(1,5 puntos) Plantea el correspondiente sistema de ecuaciones",
    "opciones": {},
    "correcta": null,
-   "salio": 15,
-   "de": 18,
-   "pct": 83,
+   "salio": 16,
+   "de": 20,
+   "pct": 80,
    "anios": [
     "2017 Junio",
+    "2018 Julio",
     "2018 Junio",
     "2019 Julio",
     "2019 Junio",
@@ -3480,13 +3839,35 @@
    ]
   },
   {
+   "tema": "Programacion lineal",
+   "texto": "Formular el correspondiente problema de programación lineal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 11,
+   "de": 20,
+   "pct": 55,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio"
+   ]
+  },
+  {
    "tema": "Derivadas y optimizacion",
    "texto": "Se deberá además resolver un máximo de 3 preguntas eligiendo UNA entre 2A y 2B, UNA entre 3A y 3B y UNA entre 4A y 4B",
    "opciones": {},
    "correcta": null,
    "salio": 9,
-   "de": 18,
-   "pct": 50,
+   "de": 20,
+   "pct": 45,
    "anios": [
     "2020 Julio",
     "2020 Septiembre",
@@ -3500,67 +3881,13 @@
    ]
   },
   {
-   "tema": "Programacion lineal",
-   "texto": "Formular el correspondiente problema de programación lineal",
-   "opciones": {},
-   "correcta": null,
-   "salio": 9,
-   "de": 18,
-   "pct": 50,
-   "anios": [
-    "2019 Julio",
-    "2019 Junio",
-    "2020 Julio",
-    "2021 Julio",
-    "2021 Junio",
-    "2022 Julio",
-    "2022 Junio",
-    "2023 Julio",
-    "2023 Junio"
-   ]
-  },
-  {
-   "tema": "Programacion lineal",
-   "texto": "Representar la región factible e indicar cuáles son sus vértices. (0,75 puntos)",
-   "opciones": {},
-   "correcta": null,
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "anios": [
-    "2020 Septiembre",
-    "2021 Julio",
-    "2023 Julio",
-    "2024 Julio",
-    "2024 Junio",
-    "2025 Julio",
-    "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Inferencia: muestreo e intervalos",
-   "texto": "Usando como valor de la media la estimación puntual obtenida en el apartado (a), y tomando una muestra de 576 hogares, ¿cuál es la probabilidad de que el gasto medio en electricidad de dichos hogares sea mayor que 130 €?",
-   "opciones": {},
-   "correcta": null,
-   "salio": 5,
-   "de": 18,
-   "pct": 28,
-   "anios": [
-    "2017 Junio",
-    "2018 Junio",
-    "2019 Junio",
-    "2021 Junio",
-    "2022 Junio"
-   ]
-  },
-  {
    "tema": "Distribuciones binomial y normal",
    "texto": "Estudios recientes indican que en Canarias el salario mensual de los jóvenes de entre 25 y 35 años sigue aproximadamente una distribución normal con una media de 1236€ y una desviación típica de 254€",
    "opciones": {},
    "correcta": null,
    "salio": 5,
-   "de": 18,
-   "pct": 28,
+   "de": 20,
+   "pct": 25,
    "anios": [
     "2019 Julio",
     "2019 Junio",
@@ -3570,13 +3897,43 @@
    ]
   },
   {
+   "tema": "Probabilidad",
+   "texto": "Usando la estimación puntual de la media de horas semanales dedicadas a hacer ejercicio obtenida en el apartado a), ¿cuál es la probabilidad de que la media de horas semanales dedicadas por 16 adultos a hacer ejercicio sea mayor o igual que 4,1 horas?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Derivadas y optimizacion",
+   "texto": "Determina sus intervalos de crecimiento y decrecimiento",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2017 Julio",
+    "2020 Septiembre",
+    "2023 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Distribuciones binomial y normal",
    "texto": "Suponiendo que esta variable es normal:",
    "opciones": {},
    "correcta": null,
    "salio": 4,
-   "de": 18,
-   "pct": 22,
+   "de": 20,
+   "pct": 20,
    "anios": [
     "2017 Junio",
     "2018 Junio",
@@ -3590,8 +3947,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 3,
-   "de": 18,
-   "pct": 17,
+   "de": 20,
+   "pct": 15,
    "anios": [
     "2018 Junio",
     "2019 Junio",
@@ -3604,8 +3961,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 3,
-   "de": 18,
-   "pct": 17,
+   "de": 20,
+   "pct": 15,
    "anios": [
     "2021 Junio",
     "2022 Julio",
@@ -3618,8 +3975,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Junio",
     "2024 Junio"
@@ -3631,11 +3988,24 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Junio",
     "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "Si se mantiene la misma proporción muestral, con un nivel de confianza del 95%, ¿cuál debería ser el tamaño de la muestra para estimar la proporción de mayores de 70 años con un error menor que 0,03?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio"
    ]
   },
   {
@@ -3644,24 +4014,11 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2019 Junio",
     "2021 Junio"
-   ]
-  },
-  {
-   "tema": "Distribuciones binomial y normal",
-   "texto": "Para ello, se selecciona una muestra aleatoria de 100 vehículos y se encuentra que la cantidad media de CO2 emitida por vehículo es de 150 g/km, con una desviación típica de 25 g/km",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "anios": [
-    "2021 Julio",
-    "2024 Junio"
    ]
   },
   {
@@ -3670,11 +4027,50 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2021 Julio",
     "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Inferencia: muestreo e intervalos",
+   "texto": "¿Cuál ha sido el nivel de confianza empleado si, con los mismos datos, el intervalo de confianza obtenido es [0,1905, 0,2895]?",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Plantear el problema que determina el número de móviles de cada calidad que se deben fabricar para maximizar el beneficio",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
+   ]
+  },
+  {
+   "tema": "Programacion lineal",
+   "texto": "Representar la región factible, determinar una solución óptima y hallar el valor óptimo de la función objetivo",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
@@ -3683,24 +4079,11 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2019 Julio",
     "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Probabilidad",
-   "texto": "Si poseyéramos un vehículo modelo Ancer, ¿cuál es la probabilidad de que haya sido fabricado en España?",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "anios": [
-    "2019 Junio",
-    "2020 Julio"
    ]
   },
   {
@@ -3709,8 +4092,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2022 Julio",
     "2023 Junio"
@@ -3722,8 +4105,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2024 Junio",
     "2025 Julio"
@@ -3735,24 +4118,11 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2019 Junio",
     "2021 Junio"
-   ]
-  },
-  {
-   "tema": "Probabilidad",
-   "texto": "¿Cuál es la probabilidad de que su salario medio supere los 1300€?",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "anios": [
-    "2017 Junio",
-    "2026 Julio"
    ]
   },
   {
@@ -3761,8 +4131,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2020 Septiembre",
     "2021 Julio"
@@ -3774,8 +4144,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2021 Julio",
     "2021 Junio"
@@ -3787,8 +4157,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2020 Septiembre",
     "2023 Junio"
@@ -3800,8 +4170,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Junio",
     "2024 Julio"
@@ -3813,8 +4183,8 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2020 Julio",
     "2021 Junio"
@@ -3826,11 +4196,24 @@
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 18,
-   "pct": 11,
+   "de": 20,
+   "pct": 10,
    "anios": [
     "2023 Julio",
     "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Sistemas de ecuaciones",
+   "texto": "Resolver el sistema anterior:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 20,
+   "pct": 10,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio"
    ]
   }
  ],
@@ -3956,13 +4339,13 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 384,
+ "n_preguntas": 430,
  "datos": null,
  "claves_es": [
   "Los 5 temas que más pesan (Inferencia: muestreo e intervalos, Programacion lineal, Derivadas y optimizacion, Probabilidad, Distribuciones binomial y normal) suman el 86 % de todas las preguntas: empieza por ellos.",
-  "16 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 93 % de las preguntas.",
-  "Hemos encontrado 26 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Funciones y limites está subiendo en los últimos años (1.5 preguntas de media por examen)."
+  "16 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 94 % de las preguntas.",
+  "Hemos encontrado 28 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Programacion lineal está subiendo en los últimos años (3.9 preguntas de media por examen)."
  ],
  "trampas_es": [],
  "tecnica_es": [
@@ -3976,28 +4359,32 @@
    "tarea": "Inferencia: muestreo e intervalos: conceptos que más salen (muestra, proporcion, intervalo de confianza) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 7-11",
+   "dias": "Días 7-10",
    "tarea": "Programacion lineal: conceptos que más salen (beneficio, region factible, maximizar) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 12-15",
+   "dias": "Días 11-14",
    "tarea": "Derivadas y optimizacion: conceptos que más salen (maximo, coste, minimo) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 16-19",
+   "dias": "Días 15-18",
    "tarea": "Probabilidad: conceptos que más salen (probabilidad, diagrama de arbol) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 20-21",
+   "dias": "Días 19-20",
    "tarea": "Distribuciones binomial y normal: conceptos que más salen (desviacion tipica, media, normal) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 22-23",
+   "dias": "Días 21-22",
    "tarea": "Funciones y limites: conceptos que más salen (funcion, continuidad) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 24",
+   "dias": "Día 23",
    "tarea": "Sistemas de ecuaciones: conceptos que más salen (sistema, ecuaciones) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Integrales: conceptos que más salen (area) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

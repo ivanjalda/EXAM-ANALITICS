@@ -16,35 +16,273 @@
   "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
   "2026 Step 1 – Sample Test Questions (119 preguntas)"
  ],
- "estructura_es": "Examen de desarrollo: 2 convocatorias oficiales analizadas; de media se tocan 78 puntos del temario en cada examen.",
+ "estructura_es": "Examen de desarrollo: 2 convocatorias oficiales analizadas; de media se tocan 120 puntos del temario en cada examen.",
  "temas": [
   {
-   "tema_es": "Embarazo, parto y puerperio",
-   "tema_en": "Embarazo, parto y puerperio",
+   "tema_es": "Cirugía y urgencias",
+   "tema_en": "Cirugía y urgencias",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 1.3,
-   "preguntas": 2,
-   "media_por_examen": 1.0,
+   "peso": 13.8,
+   "preguntas": 33,
+   "media_por_examen": 16.5,
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "labor"
+    "emergency department",
+    "trauma",
+    "postoperative",
+    "surgery"
+   ]
+  },
+  {
+   "tema_es": "Sistema gastrointestinal",
+   "tema_en": "Sistema gastrointestinal",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 11.3,
+   "preguntas": 27,
+   "media_por_examen": 13.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "abdominal pain",
+    "liver",
+    "diarrhea",
+    "colon"
+   ]
+  },
+  {
+   "tema_es": "Sistema cardiovascular",
+   "tema_en": "Sistema cardiovascular",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 8.8,
+   "preguntas": 21,
+   "media_por_examen": 10.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "hypertension",
+    "murmur",
+    "ecg",
+    "aortic"
    ]
   },
   {
    "tema_es": "Sistema endocrino",
    "tema_en": "Sistema endocrino",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 8.4,
+   "preguntas": 20,
+   "media_por_examen": 10.0,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "diabetes",
+    "thyroid",
+    "insulin",
+    "parathyroid"
+   ]
+  },
+  {
+   "tema_es": "Embarazo, parto y puerperio",
+   "tema_en": "Embarazo, parto y puerperio",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 7.9,
+   "preguntas": 19,
+   "media_por_examen": 9.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "gestation",
+    "labor",
+    "pregnancy",
+    "prenatal"
+   ]
+  },
+  {
+   "tema_es": "Sistema respiratorio",
+   "tema_en": "Sistema respiratorio",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 7.9,
+   "preguntas": 19,
+   "media_por_examen": 9.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "lung",
+    "asthma",
+    "pneumonia",
+    "tuberculosis"
+   ]
+  },
+  {
+   "tema_es": "Sistema reproductor",
+   "tema_en": "Sistema reproductor",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 5.4,
+   "preguntas": 13,
+   "media_por_examen": 6.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "breast",
+    "menstrual",
+    "estrogen",
+    "prostate"
+   ]
+  },
+  {
+   "tema_es": "Sistema renal y urinario",
+   "tema_en": "Sistema renal y urinario",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 3.8,
+   "preguntas": 9,
+   "media_por_examen": 4.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "kidney",
+    "urinary tract infection",
+    "creatinine",
+    "dialysis"
+   ]
+  },
+  {
+   "tema_es": "Sistema musculoesquelético y piel",
+   "tema_en": "Sistema musculoesquelético y piel",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 3.3,
+   "preguntas": 8,
+   "media_por_examen": 4.0,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "rash",
+    "fracture",
+    "melanoma",
+    "osteoporosis"
+   ]
+  },
+  {
+   "tema_es": "Sangre y sistema linfático (hematología/oncología)",
+   "tema_en": "Sangre y sistema linfático (hematología/oncología)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 2.9,
+   "preguntas": 7,
+   "media_por_examen": 3.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "platelet",
+    "hemoglobin",
+    "leukemia",
+    "sickle cell"
+   ]
+  },
+  {
+   "tema_es": "Sistema nervioso y sentidos",
+   "tema_en": "Sistema nervioso y sentidos",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 2.9,
+   "preguntas": 7,
+   "media_por_examen": 3.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "headache",
+    "seizure",
+    "meningitis",
+    "vision"
+   ]
+  },
+  {
+   "tema_es": "Farmacología",
+   "tema_en": "Farmacología",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 2.5,
+   "preguntas": 6,
+   "media_por_examen": 3.0,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "dose",
+    "inhibitor",
+    "receptor",
+    "adverse effect"
+   ]
+  },
+  {
+   "tema_es": "Medicina preventiva y cribado",
+   "tema_en": "Medicina preventiva y cribado",
    "convocatorias_con_tema": 1,
    "porcentaje": 50,
-   "peso": 0.6,
-   "preguntas": 1,
-   "media_por_examen": 0.5,
+   "peso": 2.5,
+   "preguntas": 6,
+   "media_por_examen": 3.0,
    "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "cortisol",
-    "thyroid"
+    "health maintenance"
+   ]
+  },
+  {
+   "tema_es": "Pediatría",
+   "tema_en": "Pediatría",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 1.7,
+   "preguntas": 4,
+   "media_por_examen": 2.0,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "child",
+    "vaccination",
+    "developmental milestone"
+   ]
+  },
+  {
+   "tema_es": "Patología general",
+   "tema_en": "Patología general",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 1.7,
+   "preguntas": 4,
+   "media_por_examen": 2.0,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "edema",
+    "atrophy",
+    "biopsy"
+   ]
+  },
+  {
+   "tema_es": "Bioquímica y nutrición",
+   "tema_en": "Bioquímica y nutrición",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 1.3,
+   "preguntas": 3,
+   "media_por_examen": 1.5,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "enzyme",
+    "deficiency",
+    "lipid",
+    "amino acid"
    ]
   },
   {
@@ -52,56 +290,103 @@
    "tema_en": "Bioestadística y epidemiología",
    "convocatorias_con_tema": 1,
    "porcentaje": 50,
-   "peso": 0.6,
-   "preguntas": 1,
-   "media_por_examen": 0.5,
+   "peso": 0.8,
+   "preguntas": 2,
+   "media_por_examen": 1.0,
    "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
+    "bias",
     "confidence interval"
    ]
   },
   {
-   "tema_es": "Sistema renal y urinario",
-   "tema_en": "Sistema renal y urinario",
+   "tema_es": "Sistema inmunitario y alergias",
+   "tema_en": "Sistema inmunitario y alergias",
    "convocatorias_con_tema": 1,
    "porcentaje": 50,
-   "peso": 0.6,
+   "peso": 0.8,
+   "preguntas": 2,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "antibody",
+    "hypersensitivity",
+    "complement"
+   ]
+  },
+  {
+   "tema_es": "Microbiología y enfermedades infecciosas",
+   "tema_en": "Microbiología y enfermedades infecciosas",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 0.4,
    "preguntas": 1,
    "media_por_examen": 0.5,
    "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "kidney",
-    "creatinine"
+    "antibiotic",
+    "bacteria"
    ]
   },
   {
-   "tema_es": "Sistema gastrointestinal",
-   "tema_en": "Sistema gastrointestinal",
+   "tema_es": "Fisiología y anatomía",
+   "tema_en": "Fisiología y anatomía",
    "convocatorias_con_tema": 1,
    "porcentaje": 50,
-   "peso": 0.6,
+   "peso": 0.4,
+   "preguntas": 1,
+   "media_por_examen": 0.5,
+   "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "artery"
+   ]
+  },
+  {
+   "tema_es": "Salud mental y conducta",
+   "tema_en": "Salud mental y conducta",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 0.4,
+   "preguntas": 1,
+   "media_por_examen": 0.5,
+   "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "substance use"
+   ]
+  },
+  {
+   "tema_es": "Ética, profesionalismo y comunicación",
+   "tema_en": "Ética, profesionalismo y comunicación",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 0.4,
    "preguntas": 1,
    "media_por_examen": 0.5,
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "crohn"
+    "interpreter",
+    "ethics"
    ]
   },
   {
-   "tema_es": "Sistema nervioso y sentidos",
-   "tema_en": "Sistema nervioso y sentidos",
+   "tema_es": "Multisistema y genética",
+   "tema_en": "Multisistema y genética",
    "convocatorias_con_tema": 1,
    "porcentaje": 50,
-   "peso": 0.6,
+   "peso": 0.4,
    "preguntas": 1,
    "media_por_examen": 0.5,
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "headache"
+    "genetic",
+    "mutation"
    ]
   },
   {
@@ -109,9 +394,9 @@
    "tema_en": "Otros",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 95.5,
-   "preguntas": 148,
-   "media_por_examen": 74.0,
+   "peso": 10.0,
+   "preguntas": 24,
+   "media_por_examen": 12.0,
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": []
@@ -146,79 +431,79 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 5,
-   "tema": "Bioestadística y epidemiología"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 6,
-   "tema": "Sistema renal y urinario"
+   "tema": "Sistema reproductor"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 7,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 8,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 9,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 10,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 11,
-   "tema": "Otros"
+   "tema": "Medicina preventiva y cribado"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 12,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 13,
-   "tema": "Otros"
+   "tema": "Sistema musculoesquelético y piel"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 14,
-   "tema": "Otros"
+   "tema": "Pediatría"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 15,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 16,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 17,
-   "tema": "Otros"
+   "tema": "Farmacología"
   },
   {
    "anio": 2023,
@@ -230,31 +515,31 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 19,
-   "tema": "Otros"
+   "tema": "Bioestadística y epidemiología"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 20,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 21,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 22,
-   "tema": "Otros"
+   "tema": "Microbiología y enfermedades infecciosas"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 23,
-   "tema": "Otros"
+   "tema": "Sistema renal y urinario"
   },
   {
    "anio": 2023,
@@ -266,37 +551,37 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 25,
-   "tema": "Otros"
+   "tema": "Fisiología y anatomía"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 26,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 27,
-   "tema": "Otros"
+   "tema": "Medicina preventiva y cribado"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 28,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 29,
-   "tema": "Otros"
+   "tema": "Sistema musculoesquelético y piel"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 30,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
@@ -314,115 +599,115 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 33,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 34,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 35,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 36,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 37,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 38,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 39,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 40,
-   "tema": "Otros"
+   "tema": "Farmacología"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 41,
-   "tema": "Otros"
+   "tema": "Sangre y sistema linfático (hematología/oncología)"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 42,
-   "tema": "Otros"
+   "tema": "Sistema renal y urinario"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 43,
-   "tema": "Otros"
+   "tema": "Sistema nervioso y sentidos"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 44,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 45,
-   "tema": "Otros"
+   "tema": "Sistema nervioso y sentidos"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 46,
-   "tema": "Otros"
+   "tema": "Medicina preventiva y cribado"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 47,
-   "tema": "Otros"
+   "tema": "Sistema musculoesquelético y piel"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 48,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 49,
-   "tema": "Otros"
+   "tema": "Sangre y sistema linfático (hematología/oncología)"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 50,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 51,
-   "tema": "Otros"
+   "tema": "Sistema reproductor"
   },
   {
    "anio": 2023,
@@ -434,31 +719,31 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 53,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 54,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 55,
-   "tema": "Otros"
+   "tema": "Sistema reproductor"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 56,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 57,
-   "tema": "Otros"
+   "tema": "Farmacología"
   },
   {
    "anio": 2023,
@@ -470,91 +755,91 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 59,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 60,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 61,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 62,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 63,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 64,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 65,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 66,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 67,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 68,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 69,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 70,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 71,
-   "tema": "Otros"
+   "tema": "Medicina preventiva y cribado"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 72,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 73,
-   "tema": "Otros"
+   "tema": "Sistema reproductor"
   },
   {
    "anio": 2023,
@@ -566,49 +851,49 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 75,
-   "tema": "Otros"
+   "tema": "Sistema renal y urinario"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 76,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 77,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 78,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 79,
-   "tema": "Otros"
+   "tema": "Sistema nervioso y sentidos"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 80,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 81,
-   "tema": "Otros"
+   "tema": "Sistema musculoesquelético y piel"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 82,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
@@ -620,37 +905,37 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 84,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 85,
-   "tema": "Otros"
+   "tema": "Medicina preventiva y cribado"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 86,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 87,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 88,
-   "tema": "Otros"
+   "tema": "Sistema reproductor"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 89,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
@@ -662,7 +947,7 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 91,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
@@ -674,19 +959,19 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 93,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 94,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 95,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
@@ -698,49 +983,49 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 97,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 98,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 99,
-   "tema": "Otros"
+   "tema": "Sistema nervioso y sentidos"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 100,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 101,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 102,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 103,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 104,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2023,
@@ -752,91 +1037,91 @@
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 106,
-   "tema": "Otros"
+   "tema": "Sistema nervioso y sentidos"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 107,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 108,
-   "tema": "Otros"
+   "tema": "Salud mental y conducta"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 109,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 110,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 111,
-   "tema": "Otros"
+   "tema": "Sistema musculoesquelético y piel"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 112,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 113,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 114,
-   "tema": "Otros"
+   "tema": "Sistema reproductor"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 115,
-   "tema": "Otros"
+   "tema": "Medicina preventiva y cribado"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 116,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 117,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 118,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 119,
-   "tema": "Otros"
+   "tema": "Bioestadística y epidemiología"
   },
   {
    "anio": 2023,
    "conv": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "n": 120,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2026,
@@ -866,37 +1151,37 @@
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 5,
-   "tema": "Sistema nervioso y sentidos"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 6,
-   "tema": "Otros"
+   "tema": "Sistema nervioso y sentidos"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 7,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 8,
-   "tema": "Otros"
+   "tema": "Sistema respiratorio"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 9,
-   "tema": "Otros"
+   "tema": "Pediatría"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 10,
-   "tema": "Otros"
+   "tema": "Sistema musculoesquelético y piel"
   },
   {
    "anio": 2026,
@@ -908,19 +1193,19 @@
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 12,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 13,
-   "tema": "Otros"
+   "tema": "Sistema reproductor"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 14,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2026,
@@ -932,7 +1217,7 @@
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 16,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2026,
@@ -944,19 +1229,19 @@
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 18,
-   "tema": "Otros"
+   "tema": "Sistema gastrointestinal"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 19,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 20,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2026,
@@ -968,91 +1253,1027 @@
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 22,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 23,
-   "tema": "Otros"
+   "tema": "Sistema renal y urinario"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 24,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 25,
-   "tema": "Otros"
+   "tema": "Bioquímica y nutrición"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 26,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 27,
-   "tema": "Otros"
+   "tema": "Cirugía y urgencias"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 28,
-   "tema": "Otros"
+   "tema": "Sistema renal y urinario"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 29,
-   "tema": "Otros"
+   "tema": "Sistema endocrino"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 30,
-   "tema": "Otros"
+   "tema": "Pediatría"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 31,
-   "tema": "Otros"
+   "tema": "Embarazo, parto y puerperio"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 32,
-   "tema": "Otros"
+   "tema": "Patología general"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 33,
-   "tema": "Otros"
+   "tema": "Sistema cardiovascular"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 34,
-   "tema": "Otros"
+   "tema": "Patología general"
   },
   {
    "anio": 2026,
    "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "n": 35,
+   "tema": "Sistema respiratorio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 36,
+   "tema": "Sangre y sistema linfático (hematología/oncología)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 37,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 38,
+   "tema": "Sistema respiratorio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 39,
+   "tema": "Farmacología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 40,
+   "tema": "Sistema endocrino"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 41,
+   "tema": "Sistema gastrointestinal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 42,
+   "tema": "Sangre y sistema linfático (hematología/oncología)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 43,
+   "tema": "Sistema nervioso y sentidos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 44,
+   "tema": "Embarazo, parto y puerperio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 45,
+   "tema": "Sistema inmunitario y alergias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 46,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 47,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 48,
+   "tema": "Sistema endocrino"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 49,
+   "tema": "Sistema gastrointestinal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 50,
+   "tema": "Sistema gastrointestinal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 51,
+   "tema": "Sistema endocrino"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 52,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 53,
+   "tema": "Patología general"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 54,
+   "tema": "Sistema respiratorio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 55,
+   "tema": "Sistema reproductor"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 56,
+   "tema": "Sistema endocrino"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 57,
+   "tema": "Sistema reproductor"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 58,
+   "tema": "Sistema renal y urinario"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 59,
+   "tema": "Sistema inmunitario y alergias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 60,
+   "tema": "Patología general"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 61,
+   "tema": "Embarazo, parto y puerperio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 62,
+   "tema": "Sistema respiratorio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 63,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 64,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 65,
+   "tema": "Sangre y sistema linfático (hematología/oncología)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 66,
+   "tema": "Embarazo, parto y puerperio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 67,
+   "tema": "Sangre y sistema linfático (hematología/oncología)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 68,
+   "tema": "Bioquímica y nutrición"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 69,
+   "tema": "Sistema gastrointestinal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 70,
+   "tema": "Sistema gastrointestinal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 71,
+   "tema": "Pediatría"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 72,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 73,
+   "tema": "Sistema renal y urinario"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 74,
    "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 75,
+   "tema": "Sistema endocrino"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 77,
+   "tema": "Sistema endocrino"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 78,
+   "tema": "Sistema reproductor"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 79,
+   "tema": "Embarazo, parto y puerperio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 80,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 81,
+   "tema": "Sistema reproductor"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 82,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 83,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 84,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 85,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 86,
+   "tema": "Embarazo, parto y puerperio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 87,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 88,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 89,
+   "tema": "Sistema musculoesquelético y piel"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 90,
+   "tema": "Sangre y sistema linfático (hematología/oncología)"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 91,
+   "tema": "Sistema gastrointestinal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 92,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 93,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 94,
+   "tema": "Sistema respiratorio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 95,
+   "tema": "Sistema reproductor"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 96,
+   "tema": "Sistema renal y urinario"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 97,
+   "tema": "Sistema gastrointestinal"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 98,
+   "tema": "Sistema musculoesquelético y piel"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 99,
+   "tema": "Ética, profesionalismo y comunicación"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 100,
+   "tema": "Sistema respiratorio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 101,
+   "tema": "Farmacología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 102,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 103,
+   "tema": "Farmacología"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 104,
+   "tema": "Sistema endocrino"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 105,
+   "tema": "Sistema respiratorio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 106,
+   "tema": "Embarazo, parto y puerperio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 107,
+   "tema": "Bioquímica y nutrición"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 108,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 109,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 110,
+   "tema": "Sistema reproductor"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 111,
+   "tema": "Sistema cardiovascular"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 112,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 113,
+   "tema": "Embarazo, parto y puerperio"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 114,
+   "tema": "Multisistema y genética"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 115,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 116,
+   "tema": "Sistema renal y urinario"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 117,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 118,
+   "tema": "Cirugía y urgencias"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+   "n": 119,
+   "tema": "Cirugía y urgencias"
   }
  ],
  "subtemas": [
   {
+   "concepto": "emergency department",
+   "tema": "Cirugía y urgencias",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 32,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "abdominal pain",
+   "tema": "Sistema gastrointestinal",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 15,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "lung",
+   "tema": "Sistema respiratorio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 14,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "gestation",
+   "tema": "Embarazo, parto y puerperio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 14,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "hypertension",
+   "tema": "Sistema cardiovascular",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 11,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "diabetes",
+   "tema": "Sistema endocrino",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "thyroid",
+   "tema": "Sistema endocrino",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 9,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "insulin",
+   "tema": "Sistema endocrino",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 9,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
    "concepto": "labor",
    "tema": "Embarazo, parto y puerperio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "pregnancy",
+   "tema": "Embarazo, parto y puerperio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "prenatal",
+   "tema": "Embarazo, parto y puerperio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "breast",
+   "tema": "Sistema reproductor",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "fetal",
+   "tema": "Embarazo, parto y puerperio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "diarrhea",
+   "tema": "Sistema gastrointestinal",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "liver",
+   "tema": "Sistema gastrointestinal",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "colon",
+   "tema": "Sistema gastrointestinal",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "kidney",
+   "tema": "Sistema renal y urinario",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "murmur",
+   "tema": "Sistema cardiovascular",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "platelet",
+   "tema": "Sangre y sistema linfático (hematología/oncología)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "menstrual",
+   "tema": "Sistema reproductor",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 5,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "asthma",
+   "tema": "Sistema respiratorio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "ecg",
+   "tema": "Sistema cardiovascular",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "hemoglobin",
+   "tema": "Sangre y sistema linfático (hematología/oncología)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "pneumonia",
+   "tema": "Sistema respiratorio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "child",
+   "tema": "Pediatría",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "creatinine",
+   "tema": "Sistema renal y urinario",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "trauma",
+   "tema": "Cirugía y urgencias",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "headache",
+   "tema": "Sistema nervioso y sentidos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "seizure",
+   "tema": "Sistema nervioso y sentidos",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "rash",
+   "tema": "Sistema musculoesquelético y piel",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "leukemia",
+   "tema": "Sangre y sistema linfático (hematología/oncología)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "cesarean",
+   "tema": "Embarazo, parto y puerperio",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "urinary tract infection",
+   "tema": "Sistema renal y urinario",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "dose",
+   "tema": "Farmacología",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "estrogen",
+   "tema": "Sistema reproductor",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "coronary",
+   "tema": "Sistema cardiovascular",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+    "2026 Step 1 – Sample Test Questions (119 preguntas)"
+   ]
+  },
+  {
+   "concepto": "pancreatitis",
+   "tema": "Sistema gastrointestinal",
    "salio": 2,
    "de": 2,
    "pct": 100,
@@ -1113,11 +2334,11 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 155,
+ "n_preguntas": 239,
  "datos": null,
  "claves_es": [
-  "Los 5 temas que más pesan (Embarazo, parto y puerperio, Sistema endocrino, Bioestadística y epidemiología, Sistema renal y urinario, Sistema gastrointestinal) suman el 4 % de todas las preguntas: empieza por ellos.",
-  "1 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 1 % de las preguntas.",
+  "Los 5 temas que más pesan (Cirugía y urgencias, Sistema gastrointestinal, Sistema cardiovascular, Sistema endocrino, Embarazo, parto y puerperio) suman el 50 % de todas las preguntas: empieza por ellos.",
+  "37 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 71 % de las preguntas.",
   "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
  ],
  "trampas_es": [],
@@ -1128,32 +2349,52 @@
  ],
  "plan_es": [
   {
-   "dias": "Día 1",
-   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (labor) y sus preguntas repetidas."
+   "dias": "Días 1-4",
+   "tarea": "Cirugía y urgencias: conceptos que más salen (emergency department, trauma, postoperative) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 2",
-   "tarea": "Sistema endocrino: conceptos que más salen (cortisol, thyroid) y sus preguntas repetidas."
+   "dias": "Días 5-7",
+   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, liver, diarrhea) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 3",
-   "tarea": "Bioestadística y epidemiología: conceptos que más salen (confidence interval) y sus preguntas repetidas."
+   "dias": "Días 8-10",
+   "tarea": "Sistema cardiovascular: conceptos que más salen (hypertension, murmur, ecg) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 4",
-   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, creatinine) y sus preguntas repetidas."
+   "dias": "Días 11-13",
+   "tarea": "Sistema endocrino: conceptos que más salen (diabetes, thyroid, insulin) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 5",
-   "tarea": "Sistema gastrointestinal: conceptos que más salen (crohn) y sus preguntas repetidas."
+   "dias": "Días 14-15",
+   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, labor, pregnancy) y sus preguntas repetidas."
   },
   {
-   "dias": "Día 6",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache) y sus preguntas repetidas."
+   "dias": "Días 16-17",
+   "tarea": "Sistema respiratorio: conceptos que más salen (lung, asthma, pneumonia) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 7-24",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+   "dias": "Días 18-19",
+   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, estrogen) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, urinary tract infection, creatinine) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, melanoma) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Sangre y sistema linfático (hematología/oncología): conceptos que más salen (platelet, hemoglobin, leukemia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, meningitis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Farmacología: conceptos que más salen (dose, inhibitor, receptor) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
@@ -1165,6 +2406,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 2,
+ "previsibilidad": 5,
  "nota_es": "muestra oficial: el USMLE no publica exámenes reales. Las preguntas tienen 4 a 9 opciones (A-I). El año es el de la última actualización del folleto (la URL no cambia aunque se actualice: conviene volver a descargar). Hay imágenes y tablas de valores de laboratorio."
 }

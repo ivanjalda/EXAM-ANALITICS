@@ -194,6 +194,496 @@
     }
    ]
   },
+  "administrativo-estado": {
+   "nombre": "Cuerpo General Administrativo del Estado (INAP) – ingreso libre",
+   "examen": "administrativo-estado",
+   "fuente": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado",
+   "convocatorias": [
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "preguntas": 551,
+   "temas": 16,
+   "pareto_temas": 7,
+   "ranking": [
+    {
+     "tema": "Informatica y ofimatica",
+     "preguntas": 190,
+     "porcentaje": 34.48,
+     "porcentaje_recientes": 33.69,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 26
+      },
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 26
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 25
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 23
+      },
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 23
+      }
+     ],
+     "acumulado": 34.48,
+     "rango": 1
+    },
+    {
+     "tema": "Gobierno y Administracion General del Estado",
+     "preguntas": 71,
+     "porcentaje": 12.89,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 12
+      },
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 10
+      },
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 10
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 9
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 9
+      }
+     ],
+     "acumulado": 47.37,
+     "rango": 2
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 55,
+     "porcentaje": 9.98,
+     "porcentaje_recientes": 10.75,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único – Modelo A",
+       "n": 9
+      },
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 9
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 8
+      },
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 7
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 6
+      }
+     ],
+     "acumulado": 57.35,
+     "rango": 3
+    },
+    {
+     "tema": "Empleo publico (TREBEP)",
+     "preguntas": 44,
+     "porcentaje": 7.99,
+     "porcentaje_recientes": 7.17,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 7
+      },
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 7
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 5
+      },
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 5
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único – Modelo A",
+       "n": 5
+      }
+     ],
+     "acumulado": 65.34,
+     "rango": 4
+    },
+    {
+     "tema": "Cortes Generales",
+     "preguntas": 36,
+     "porcentaje": 6.53,
+     "porcentaje_recientes": 8.6,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 7
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 6
+      },
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 6
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único – Modelo A",
+       "n": 6
+      },
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 5
+      }
+     ],
+     "acumulado": 71.87,
+     "rango": 5
+    },
+    {
+     "tema": "Procedimiento administrativo (Ley 39/2015)",
+     "preguntas": 32,
+     "porcentaje": 5.81,
+     "porcentaje_recientes": 5.02,
+     "aparece_en": 6,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único – Modelo A",
+       "n": 6
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 5
+      },
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 4
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 4
+      },
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 4
+      }
+     ],
+     "acumulado": 77.68,
+     "rango": 6
+    },
+    {
+     "tema": "Gestion presupuestaria y financiera",
+     "preguntas": 32,
+     "porcentaje": 5.81,
+     "porcentaje_recientes": 5.38,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 7
+      },
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 5
+      },
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 5
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 4
+      },
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 4
+      }
+     ],
+     "acumulado": 83.49,
+     "rango": 7
+    },
+    {
+     "tema": "Constitucion Espanola",
+     "preguntas": 21,
+     "porcentaje": 3.81,
+     "porcentaje_recientes": 5.02,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 6
+      },
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 5
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 3
+      },
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 3
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único – Modelo A",
+       "n": 2
+      }
+     ],
+     "acumulado": 87.3,
+     "rango": 8
+    },
+    {
+     "tema": "Igualdad, transparencia y proteccion de datos",
+     "preguntas": 19,
+     "porcentaje": 3.45,
+     "porcentaje_recientes": 3.23,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 5
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 3
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único – Modelo A",
+       "n": 3
+      },
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 3
+      },
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 2
+      }
+     ],
+     "acumulado": 90.75,
+     "rango": 9
+    },
+    {
+     "tema": "Union Europea",
+     "preguntas": 17,
+     "porcentaje": 3.09,
+     "porcentaje_recientes": 3.23,
+     "aparece_en": 5,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 4
+      },
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 3
+      },
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 3
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 2
+      },
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 2
+      }
+     ],
+     "acumulado": 93.84,
+     "rango": 10
+    },
+    {
+     "tema": "Poder Judicial",
+     "preguntas": 10,
+     "porcentaje": 1.81,
+     "porcentaje_recientes": 2.51,
+     "aparece_en": 4,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 3
+      },
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 2
+      },
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 2
+      },
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 1
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único – Modelo A",
+       "n": 1
+      }
+     ],
+     "acumulado": 95.65,
+     "rango": 11
+    },
+    {
+     "tema": "Organizacion territorial",
+     "preguntas": 10,
+     "porcentaje": 1.81,
+     "porcentaje_recientes": 1.79,
+     "aparece_en": 4,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 OEP 2021-2022 – 16-17/09/2023",
+       "n": 2
+      },
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 2
+      },
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 2
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 1
+      },
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.46,
+     "rango": 12
+    },
+    {
+     "tema": "Atencion al ciudadano y administracion electronica",
+     "preguntas": 8,
+     "porcentaje": 1.45,
+     "porcentaje_recientes": 1.08,
+     "aparece_en": 4,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 2
+      },
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 2
+      },
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 2
+      },
+      {
+       "s": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+       "n": 1
+      },
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.91,
+     "rango": 13
+    },
+    {
+     "tema": "Regimen juridico del sector publico (Ley 40/2015)",
+     "preguntas": 4,
+     "porcentaje": 0.73,
+     "porcentaje_recientes": 1.08,
+     "aparece_en": 3,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – llamamiento extraordinario",
+       "n": 2
+      },
+      {
+       "s": "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+       "n": 1
+      },
+      {
+       "s": "2025 OEP 2023-2024 – llamamiento extraordinario",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.64,
+     "rango": 14
+    },
+    {
+     "tema": "Psicotecnicos y razonamiento",
+     "preguntas": 1,
+     "porcentaje": 0.18,
+     "porcentaje_recientes": 0.36,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2024 OEP 2023-2024 – Modelo A",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.82,
+     "rango": 15
+    },
+    {
+     "tema": "Corona",
+     "preguntas": 1,
+     "porcentaje": 0.18,
+     "porcentaje_recientes": 0.0,
+     "aparece_en": 1,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2022 OEP 2019-2020 – llamamiento extraordinario",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 16
+    }
+   ]
+  },
   "ap-exams-biology": {
    "nombre": "AP Biología – preguntas de respuesta libre",
    "examen": "ap-exams",
@@ -2394,6 +2884,239 @@
     }
    ]
   },
+  "auxiliar-estado": {
+   "nombre": "Auxiliar Administrativo del Estado (INAP) – ingreso libre",
+   "examen": "auxiliar-estado",
+   "fuente": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-general-auxiliar-de-la-administracion-del-estado",
+   "convocatorias": [
+    2026
+   ],
+   "preguntas": 120,
+   "temas": 11,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 38,
+     "porcentaje": 31.67,
+     "porcentaje_recientes": 31.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 19
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 19
+      }
+     ],
+     "acumulado": 31.67,
+     "rango": 1
+    },
+    {
+     "tema": "Psicotecnicos y razonamiento",
+     "preguntas": 22,
+     "porcentaje": 18.33,
+     "porcentaje_recientes": 18.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 11
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 11
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 2
+    },
+    {
+     "tema": "Gobierno y Administracion General del Estado",
+     "preguntas": 14,
+     "porcentaje": 11.67,
+     "porcentaje_recientes": 11.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 7
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 7
+      }
+     ],
+     "acumulado": 61.67,
+     "rango": 3
+    },
+    {
+     "tema": "Cortes Generales",
+     "preguntas": 8,
+     "porcentaje": 6.67,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 4
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 4
+      }
+     ],
+     "acumulado": 68.34,
+     "rango": 4
+    },
+    {
+     "tema": "Constitucion Espanola",
+     "preguntas": 8,
+     "porcentaje": 6.67,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 4
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 4
+      }
+     ],
+     "acumulado": 75.01,
+     "rango": 5
+    },
+    {
+     "tema": "Empleo publico (TREBEP)",
+     "preguntas": 8,
+     "porcentaje": 6.67,
+     "porcentaje_recientes": 6.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 4
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 4
+      }
+     ],
+     "acumulado": 81.68,
+     "rango": 6
+    },
+    {
+     "tema": "Igualdad, transparencia y proteccion de datos",
+     "preguntas": 6,
+     "porcentaje": 5.0,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 3
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 3
+      }
+     ],
+     "acumulado": 86.68,
+     "rango": 7
+    },
+    {
+     "tema": "Procedimiento administrativo (Ley 39/2015)",
+     "preguntas": 6,
+     "porcentaje": 5.0,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 3
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 3
+      }
+     ],
+     "acumulado": 91.68,
+     "rango": 8
+    },
+    {
+     "tema": "Organizacion territorial",
+     "preguntas": 4,
+     "porcentaje": 3.33,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 2
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 2
+      }
+     ],
+     "acumulado": 95.01,
+     "rango": 9
+    },
+    {
+     "tema": "Union Europea",
+     "preguntas": 4,
+     "porcentaje": 3.33,
+     "porcentaje_recientes": 3.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 2
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 2
+      }
+     ],
+     "acumulado": 98.34,
+     "rango": 10
+    },
+    {
+     "tema": "Poder Judicial",
+     "preguntas": 2,
+     "porcentaje": 1.67,
+     "porcentaje_recientes": 1.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+       "n": 1
+      },
+      {
+       "s": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 11
+    }
+   ]
+  },
   "eoi-euskadi-ingles": {
    "nombre": "EOI País Vasco – Certificación de Inglés (B1, B2, C1)",
    "examen": "eoi",
@@ -2550,21 +3273,21 @@
    "convocatorias": [
     2026
    ],
-   "preguntas": 124,
+   "preguntas": 162,
    "temas": 12,
-   "pareto_temas": 7,
+   "pareto_temas": 6,
    "ranking": [
     {
      "tema": "Geografía humana y económica",
-     "preguntas": 29,
-     "porcentaje": 23.39,
-     "porcentaje_recientes": 23.39,
+     "preguntas": 31,
+     "porcentaje": 19.14,
+     "porcentaje_recientes": 19.14,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
-       "n": 25
+       "n": 26
       },
       {
        "s": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
@@ -2573,42 +3296,78 @@
       {
        "s": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
        "n": 1
+      },
+      {
+       "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+       "n": 1
       }
      ],
-     "acumulado": 23.39,
+     "acumulado": 19.14,
      "rango": 1
     },
     {
      "tema": "Geografía física",
-     "preguntas": 22,
-     "porcentaje": 17.74,
-     "porcentaje_recientes": 17.74,
+     "preguntas": 29,
+     "porcentaje": 17.9,
+     "porcentaje_recientes": 17.9,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
-       "n": 20
+       "n": 26
       },
       {
        "s": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
        "n": 2
+      },
+      {
+       "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+       "n": 1
       }
      ],
-     "acumulado": 41.13,
+     "acumulado": 37.04,
      "rango": 2
     },
     {
-     "tema": "Historia: Antigüedad",
-     "preguntas": 16,
-     "porcentaje": 12.9,
-     "porcentaje_recientes": 12.9,
+     "tema": "Lengua griega",
+     "preguntas": 21,
+     "porcentaje": 12.96,
+     "porcentaje_recientes": 12.96,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
-       "n": 9
+       "n": 11
+      },
+      {
+       "s": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+       "n": 4
+      },
+      {
+       "s": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+       "n": 4
+      },
+      {
+       "s": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 3
+    },
+    {
+     "tema": "Historia: Antigüedad",
+     "preguntas": 20,
+     "porcentaje": 12.35,
+     "porcentaje_recientes": 12.35,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+       "n": 13
       },
       {
        "s": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
@@ -2619,14 +3378,34 @@
        "n": 3
       }
      ],
-     "acumulado": 54.03,
-     "rango": 3
+     "acumulado": 62.35,
+     "rango": 4
+    },
+    {
+     "tema": "Historia: Bizancio y dominación otomana",
+     "preguntas": 17,
+     "porcentaje": 10.49,
+     "porcentaje_recientes": 10.49,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
+       "n": 13
+      },
+      {
+       "s": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
+       "n": 4
+      }
+     ],
+     "acumulado": 72.84,
+     "rango": 5
     },
     {
      "tema": "Cultura: patrimonio y monumentos",
      "preguntas": 12,
-     "porcentaje": 9.68,
-     "porcentaje_recientes": 9.68,
+     "porcentaje": 7.41,
+     "porcentaje_recientes": 7.41,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -2639,40 +3418,20 @@
        "n": 1
       }
      ],
-     "acumulado": 63.71,
-     "rango": 4
+     "acumulado": 80.25,
+     "rango": 6
     },
     {
-     "tema": "Historia: Bizancio y dominación otomana",
-     "preguntas": 11,
-     "porcentaje": 8.87,
-     "porcentaje_recientes": 8.87,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
-       "n": 7
-      },
-      {
-       "s": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
-       "n": 4
-      }
-     ],
-     "acumulado": 72.58,
-     "rango": 5
-    },
-    {
-     "tema": "Lengua griega",
+     "tema": "Instituciones: Unión Europea",
      "preguntas": 9,
-     "porcentaje": 7.26,
-     "porcentaje_recientes": 7.26,
+     "porcentaje": 5.56,
+     "porcentaje_recientes": 5.56,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2026 Banco de temas – Cultura (70 preguntas, con respuestas)",
-       "n": 4
+       "s": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
+       "n": 6
       },
       {
        "s": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
@@ -2680,21 +3439,17 @@
       },
       {
        "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
-       "n": 2
-      },
-      {
-       "s": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
        "n": 1
       }
      ],
-     "acumulado": 79.84,
-     "rango": 6
+     "acumulado": 85.81,
+     "rango": 7
     },
     {
      "tema": "Cultura: costumbres, fiestas y cultura contemporánea",
      "preguntas": 7,
-     "porcentaje": 5.65,
-     "porcentaje_recientes": 5.65,
+     "porcentaje": 4.32,
+     "porcentaje_recientes": 4.32,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -2707,30 +3462,30 @@
        "n": 1
       }
      ],
-     "acumulado": 85.49,
-     "rango": 7
+     "acumulado": 90.13,
+     "rango": 8
     },
     {
      "tema": "Historia: Revolución de 1821 y Estado moderno",
-     "preguntas": 5,
-     "porcentaje": 4.03,
-     "porcentaje_recientes": 4.03,
+     "preguntas": 6,
+     "porcentaje": 3.7,
+     "porcentaje_recientes": 3.7,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
-       "n": 5
+       "n": 6
       }
      ],
-     "acumulado": 89.52,
-     "rango": 8
+     "acumulado": 93.83,
+     "rango": 9
     },
     {
      "tema": "Instituciones: Constitución y Estado",
      "preguntas": 5,
-     "porcentaje": 4.03,
-     "porcentaje_recientes": 4.03,
+     "porcentaje": 3.09,
+     "porcentaje_recientes": 3.09,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -2739,54 +3494,34 @@
        "n": 5
       }
      ],
-     "acumulado": 93.55,
-     "rango": 9
-    },
-    {
-     "tema": "Instituciones: Unión Europea",
-     "preguntas": 4,
-     "porcentaje": 3.23,
-     "porcentaje_recientes": 3.23,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2026 Banco de temas – Geografía (≈70 temas, con respuestas)",
-       "n": 2
-      },
-      {
-       "s": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
-       "n": 2
-      }
-     ],
-     "acumulado": 96.78,
+     "acumulado": 96.92,
      "rango": 10
     },
     {
      "tema": "Historia: siglo XX",
-     "preguntas": 3,
-     "porcentaje": 2.42,
-     "porcentaje_recientes": 2.42,
+     "preguntas": 4,
+     "porcentaje": 2.47,
+     "porcentaje_recientes": 2.47,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2026 Banco de temas – Historia (≈80 temas, con respuestas)",
-       "n": 2
+       "n": 3
       },
       {
        "s": "2026 Banco de temas – Instituciones del Estado (80 temas, con respuestas)",
        "n": 1
       }
      ],
-     "acumulado": 99.2,
+     "acumulado": 99.39,
      "rango": 11
     },
     {
      "tema": "Instituciones: elecciones, derechos y administración",
      "preguntas": 1,
-     "porcentaje": 0.81,
-     "porcentaje_recientes": 0.81,
+     "porcentaje": 0.62,
+     "porcentaje_recientes": 0.62,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -2797,6 +3532,115 @@
      ],
      "acumulado": 100.01,
      "rango": 12
+    }
+   ]
+  },
+  "gre-subject": {
+   "nombre": "GRE Subject Tests (Matemáticas, Física, Psicología)",
+   "examen": "gre-subject",
+   "fuente": "https://www.ets.org/gre/test-takers/subject-tests/prepare/practice-books.html",
+   "convocatorias": [
+    null
+   ],
+   "preguntas": 66,
+   "temas": 6,
+   "pareto_temas": 3,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 40,
+     "porcentaje": 60.61,
+     "porcentaje_recientes": 60.61,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
+       "n": 40
+      }
+     ],
+     "acumulado": 60.61,
+     "rango": 1
+    },
+    {
+     "tema": "Matemáticas: cálculo",
+     "preguntas": 7,
+     "porcentaje": 10.61,
+     "porcentaje_recientes": 10.61,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
+       "n": 7
+      }
+     ],
+     "acumulado": 71.22,
+     "rango": 2
+    },
+    {
+     "tema": "Matemáticas: álgebra abstracta y teoría de números",
+     "preguntas": 7,
+     "porcentaje": 10.61,
+     "porcentaje_recientes": 10.61,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
+       "n": 7
+      }
+     ],
+     "acumulado": 81.83,
+     "rango": 3
+    },
+    {
+     "tema": "Matemáticas: análisis, topología y otros",
+     "preguntas": 6,
+     "porcentaje": 9.09,
+     "porcentaje_recientes": 9.09,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
+       "n": 6
+      }
+     ],
+     "acumulado": 90.92,
+     "rango": 4
+    },
+    {
+     "tema": "Matemáticas: álgebra lineal",
+     "preguntas": 5,
+     "porcentaje": 7.58,
+     "porcentaje_recientes": 7.58,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
+       "n": 5
+      }
+     ],
+     "acumulado": 98.5,
+     "rango": 5
+    },
+    {
+     "tema": "Psicología: medición, métodos e historia",
+     "preguntas": 1,
+     "porcentaje": 1.52,
+     "porcentaje_recientes": 1.52,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.02,
+     "rango": 6
     }
    ]
   },
@@ -2886,6 +3730,99 @@
       {
        "s": "2023 Practice Book for the Paper-delivered GRE General Test, 3rd ed. (1 prueba completa)",
        "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 5
+    }
+   ]
+  },
+  "guardia-civil": {
+   "nombre": "Guardia Civil – ingreso en la Escala de Cabos y Guardias",
+   "examen": "guardia-civil",
+   "fuente": "https://web.guardiacivil.es/",
+   "convocatorias": [
+    2022
+   ],
+   "preguntas": 10,
+   "temas": 5,
+   "pareto_temas": 3,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 4,
+     "porcentaje": 40.0,
+     "porcentaje_recientes": 40.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 4
+      }
+     ],
+     "acumulado": 40.0,
+     "rango": 1
+    },
+    {
+     "tema": "Ingles",
+     "preguntas": 3,
+     "porcentaje": 30.0,
+     "porcentaje_recientes": 30.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 3
+      }
+     ],
+     "acumulado": 70.0,
+     "rango": 2
+    },
+    {
+     "tema": "Ortografia y gramatica",
+     "preguntas": 1,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 1
+      }
+     ],
+     "acumulado": 80.0,
+     "rango": 3
+    },
+    {
+     "tema": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
+     "preguntas": 1,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 1
+      }
+     ],
+     "acumulado": 90.0,
+     "rango": 4
+    },
+    {
+     "tema": "Derechos humanos y proteccion civil",
+     "preguntas": 1,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 1
       }
      ],
      "acumulado": 100.0,
@@ -3501,6 +4438,277 @@
       },
       {
        "s": "2022 Noviembre (invierno)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 13
+    }
+   ]
+  },
+  "lsat": {
+   "nombre": "LSAT – acceso a Derecho",
+   "examen": "lsat",
+   "fuente": "https://lsac.org/lsat-disclosed-test-2023-2024",
+   "convocatorias": [
+    2023,
+    2024,
+    2025
+   ],
+   "preguntas": 72,
+   "temas": 13,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 16,
+     "porcentaje": 22.22,
+     "porcentaje_recientes": 22.22,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Ciclo 2023-2024 (examen divulgado)",
+       "n": 10
+      },
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 4
+      },
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 2
+      }
+     ],
+     "acumulado": 22.22,
+     "rango": 1
+    },
+    {
+     "tema": "Razonamiento lógico: inferencias y deducciones",
+     "preguntas": 15,
+     "porcentaje": 20.83,
+     "porcentaje_recientes": 20.83,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Ciclo 2023-2024 (examen divulgado)",
+       "n": 13
+      },
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 2
+      }
+     ],
+     "acumulado": 43.05,
+     "rango": 2
+    },
+    {
+     "tema": "Comprensión lectora: pasajes comparativos",
+     "preguntas": 9,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 8
+      },
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 1
+      }
+     ],
+     "acumulado": 55.55,
+     "rango": 3
+    },
+    {
+     "tema": "Razonamiento lógico: errores de razonamiento",
+     "preguntas": 8,
+     "porcentaje": 11.11,
+     "porcentaje_recientes": 11.11,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 7
+      },
+      {
+       "s": "2023 Ciclo 2023-2024 (examen divulgado)",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.66,
+     "rango": 4
+    },
+    {
+     "tema": "Razonamiento lógico: supuestos (necesarios y suficientes)",
+     "preguntas": 6,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 5
+      },
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 1
+      }
+     ],
+     "acumulado": 74.99,
+     "rango": 5
+    },
+    {
+     "tema": "Comprensión lectora: analogía y aplicación",
+     "preguntas": 4,
+     "porcentaje": 5.56,
+     "porcentaje_recientes": 5.56,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 2
+      },
+      {
+       "s": "2023 Ciclo 2023-2024 (examen divulgado)",
+       "n": 1
+      },
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 1
+      }
+     ],
+     "acumulado": 80.55,
+     "rango": 6
+    },
+    {
+     "tema": "Razonamiento lógico: principios",
+     "preguntas": 3,
+     "porcentaje": 4.17,
+     "porcentaje_recientes": 4.17,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 2
+      },
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 1
+      }
+     ],
+     "acumulado": 84.72,
+     "rango": 7
+    },
+    {
+     "tema": "Razonamiento lógico: paralelismo y método",
+     "preguntas": 2,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 2.78,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Ciclo 2023-2024 (examen divulgado)",
+       "n": 1
+      },
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 1
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 8
+    },
+    {
+     "tema": "Comprensión lectora: detalles e inferencias",
+     "preguntas": 2,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 2.78,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 1
+      },
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 1
+      }
+     ],
+     "acumulado": 90.28,
+     "rango": 9
+    },
+    {
+     "tema": "Razonamiento lógico: paradojas y discrepancias",
+     "preguntas": 2,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 2.78,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 1
+      },
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.06,
+     "rango": 10
+    },
+    {
+     "tema": "Razonamiento lógico: puntos de desacuerdo",
+     "preguntas": 2,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 2.78,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 2
+      }
+     ],
+     "acumulado": 95.84,
+     "rango": 11
+    },
+    {
+     "tema": "Comprensión lectora: idea principal y propósito",
+     "preguntas": 2,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 2.78,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Ciclo 2024-2025 (examen divulgado)",
+       "n": 2
+      }
+     ],
+     "acumulado": 98.62,
+     "rango": 12
+    },
+    {
+     "tema": "Razonamiento lógico: reforzar y debilitar",
+     "preguntas": 1,
+     "porcentaje": 1.39,
+     "porcentaje_recientes": 1.39,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Septiembre 2025 (Form LTEB01) – ciclo 2025-2026",
        "n": 1
       }
      ],
@@ -4236,14 +5444,14 @@
     2025,
     2026
    ],
-   "preguntas": 388,
+   "preguntas": 389,
    "temas": 10,
    "pareto_temas": 6,
    "ranking": [
     {
      "tema": "Interaccion gravitatoria",
      "preguntas": 76,
-     "porcentaje": 19.59,
+     "porcentaje": 19.54,
      "porcentaje_recientes": 24.7,
      "aparece_en": 9,
      "tendencia": "sube",
@@ -4269,13 +5477,13 @@
        "n": 6
       }
      ],
-     "acumulado": 19.59,
+     "acumulado": 19.54,
      "rango": 1
     },
     {
      "tema": "Ondas",
      "preguntas": 72,
-     "porcentaje": 18.56,
+     "porcentaje": 18.51,
      "porcentaje_recientes": 18.67,
      "aparece_en": 9,
      "tendencia": "estable",
@@ -4301,13 +5509,13 @@
        "n": 9
       }
      ],
-     "acumulado": 38.15,
+     "acumulado": 38.05,
      "rango": 2
     },
     {
      "tema": "Movimiento armonico simple",
      "preguntas": 57,
-     "porcentaje": 14.69,
+     "porcentaje": 14.65,
      "porcentaje_recientes": 15.06,
      "aparece_en": 9,
      "tendencia": "estable",
@@ -4333,13 +5541,13 @@
        "n": 6
       }
      ],
-     "acumulado": 52.84,
+     "acumulado": 52.7,
      "rango": 3
     },
     {
      "tema": "Campo electrico",
      "preguntas": 46,
-     "porcentaje": 11.86,
+     "porcentaje": 11.83,
      "porcentaje_recientes": 13.25,
      "aparece_en": 9,
      "tendencia": "estable",
@@ -4365,13 +5573,13 @@
        "n": 5
       }
      ],
-     "acumulado": 64.7,
+     "acumulado": 64.53,
      "rango": 4
     },
     {
      "tema": "Optica geometrica",
      "preguntas": 51,
-     "porcentaje": 13.14,
+     "porcentaje": 13.11,
      "porcentaje_recientes": 7.83,
      "aparece_en": 9,
      "tendencia": "baja",
@@ -4397,13 +5605,13 @@
        "n": 5
       }
      ],
-     "acumulado": 77.84,
+     "acumulado": 77.64,
      "rango": 5
     },
     {
      "tema": "Campo magnetico",
      "preguntas": 29,
-     "porcentaje": 7.47,
+     "porcentaje": 7.46,
      "porcentaje_recientes": 6.02,
      "aparece_en": 9,
      "tendencia": "baja",
@@ -4429,13 +5637,13 @@
        "n": 2
       }
      ],
-     "acumulado": 85.31,
+     "acumulado": 85.1,
      "rango": 6
     },
     {
      "tema": "Fisica nuclear",
      "preguntas": 23,
-     "porcentaje": 5.93,
+     "porcentaje": 5.91,
      "porcentaje_recientes": 4.22,
      "aparece_en": 8,
      "tendencia": "baja",
@@ -4461,13 +5669,13 @@
        "n": 2
       }
      ],
-     "acumulado": 91.24,
+     "acumulado": 91.01,
      "rango": 7
     },
     {
      "tema": "Fisica relativista",
      "preguntas": 16,
-     "porcentaje": 4.12,
+     "porcentaje": 4.11,
      "porcentaje_recientes": 5.42,
      "aparece_en": 9,
      "tendencia": "sube",
@@ -4493,13 +5701,13 @@
        "n": 1
       }
      ],
-     "acumulado": 95.36,
+     "acumulado": 95.12,
      "rango": 8
     },
     {
      "tema": "Fisica cuantica",
-     "preguntas": 14,
-     "porcentaje": 3.61,
+     "preguntas": 15,
+     "porcentaje": 3.86,
      "porcentaje_recientes": 3.61,
      "aparece_en": 7,
      "tendencia": "estable",
@@ -4513,19 +5721,19 @@
        "n": 3
       },
       {
+       "s": "2020 Convocatoria anual",
+       "n": 2
+      },
+      {
        "s": "2022 Convocatoria anual",
        "n": 2
       },
       {
        "s": "2023 Convocatoria anual",
        "n": 2
-      },
-      {
-       "s": "2017 Convocatoria anual",
-       "n": 1
       }
      ],
-     "acumulado": 98.97,
+     "acumulado": 98.98,
      "rango": 9
     },
     {
@@ -4549,7 +5757,7 @@
        "n": 1
       }
      ],
-     "acumulado": 100.0,
+     "acumulado": 100.01,
      "rango": 10
     }
    ]
@@ -6783,6 +7991,160 @@
     }
    ]
   },
+  "mpre": {
+   "nombre": "MPRE (ética profesional para abogados)",
+   "examen": "mpre",
+   "fuente": "https://www.ncbex.org/exams/mpre/preparing-mpre",
+   "convocatorias": [
+    2023
+   ],
+   "preguntas": 15,
+   "temas": 2,
+   "pareto_temas": 1,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 13,
+     "porcentaje": 86.67,
+     "porcentaje_recientes": 86.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 MPRE Sample Test Questions (15 preguntas)",
+       "n": 13
+      }
+     ],
+     "acumulado": 86.67,
+     "rango": 1
+    },
+    {
+     "tema": "Litigación y otras formas de defensa",
+     "preguntas": 2,
+     "porcentaje": 13.33,
+     "porcentaje_recientes": 13.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 MPRE Sample Test Questions (15 preguntas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 2
+    }
+   ]
+  },
+  "ope-sanidad-madrid-tcae": {
+   "nombre": "OPE Comunidad de Madrid – Técnico en Cuidados Auxiliares de Enfermería (TCAE)",
+   "examen": "ope-sanidad",
+   "fuente": "https://www.comunidad.madrid/salud/pruebas-selectivas-tecnico-medio-sanitario-cuidados-auxiliares-enfermeria-2021",
+   "convocatorias": [
+    2025
+   ],
+   "preguntas": 100,
+   "temas": 6,
+   "pareto_temas": 2,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 67,
+     "porcentaje": 67.0,
+     "porcentaje_recientes": 67.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+       "n": 67
+      }
+     ],
+     "acumulado": 67.0,
+     "rango": 1
+    },
+    {
+     "tema": "Cuidados de enfermería y TCAE",
+     "preguntas": 13,
+     "porcentaje": 13.0,
+     "porcentaje_recientes": 13.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+       "n": 13
+      }
+     ],
+     "acumulado": 80.0,
+     "rango": 2
+    },
+    {
+     "tema": "Legislación sanitaria y estatutaria",
+     "preguntas": 9,
+     "porcentaje": 9.0,
+     "porcentaje_recientes": 9.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+       "n": 9
+      }
+     ],
+     "acumulado": 89.0,
+     "rango": 3
+    },
+    {
+     "tema": "Calidad, gestión y documentación",
+     "preguntas": 6,
+     "porcentaje": 6.0,
+     "porcentaje_recientes": 6.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+       "n": 6
+      }
+     ],
+     "acumulado": 95.0,
+     "rango": 4
+    },
+    {
+     "tema": "Higiene, esterilización y prevención de infecciones",
+     "preguntas": 3,
+     "porcentaje": 3.0,
+     "porcentaje_recientes": 3.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+       "n": 3
+      }
+     ],
+     "acumulado": 98.0,
+     "rango": 5
+    },
+    {
+     "tema": "Atención de enfermería especializada",
+     "preguntas": 2,
+     "porcentaje": 2.0,
+     "porcentaje_recientes": 2.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 6
+    }
+   ]
+  },
   "ope-sanidad-sacyl-enfermeria": {
    "nombre": "OPE Sacyl (Castilla y León) – Enfermero/a",
    "examen": "ope-sanidad",
@@ -7454,14 +8816,14 @@
     2025,
     2026
    ],
-   "preguntas": 145,
+   "preguntas": 150,
    "temas": 8,
    "pareto_temas": 4,
    "ranking": [
     {
      "tema": "Aristoteles",
-     "preguntas": 49,
-     "porcentaje": 33.79,
+     "preguntas": 51,
+     "porcentaje": 34.0,
      "porcentaje_recientes": 40.0,
      "aparece_en": 10,
      "tendencia": "sube",
@@ -7487,17 +8849,25 @@
        "n": 4
       }
      ],
-     "acumulado": 33.79,
+     "acumulado": 34.0,
      "rango": 1
     },
     {
      "tema": "Platon",
-     "preguntas": 27,
-     "porcentaje": 18.62,
+     "preguntas": 29,
+     "porcentaje": 19.33,
      "porcentaje_recientes": 20.0,
      "aparece_en": 8,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2018 Junio",
+       "n": 3
+      },
+      {
+       "s": "2019 Junio",
+       "n": 3
+      },
       {
        "s": "2021 Junio",
        "n": 3
@@ -7509,23 +8879,15 @@
       {
        "s": "2024 Junio (Ciencias)",
        "n": 3
-      },
-      {
-       "s": "2024 Junio (HCCSS/Artes/General)",
-       "n": 3
-      },
-      {
-       "s": "2018 Junio",
-       "n": 2
       }
      ],
-     "acumulado": 52.41,
+     "acumulado": 53.33,
      "rango": 2
     },
     {
      "tema": "Ilustracion y Kant",
      "preguntas": 32,
-     "porcentaje": 22.07,
+     "porcentaje": 21.33,
      "porcentaje_recientes": 5.0,
      "aparece_en": 8,
      "tendencia": "baja",
@@ -7551,13 +8913,13 @@
        "n": 3
       }
      ],
-     "acumulado": 74.48,
+     "acumulado": 74.66,
      "rango": 3
     },
     {
      "tema": "Filosofia antigua: presocraticos y sofistas",
      "preguntas": 10,
-     "porcentaje": 6.9,
+     "porcentaje": 6.67,
      "porcentaje_recientes": 10.0,
      "aparece_en": 6,
      "tendencia": "sube",
@@ -7583,13 +8945,13 @@
        "n": 1
       }
      ],
-     "acumulado": 81.38,
+     "acumulado": 81.33,
      "rango": 4
     },
     {
      "tema": "Nietzsche",
      "preguntas": 10,
-     "porcentaje": 6.9,
+     "porcentaje": 6.67,
      "porcentaje_recientes": 10.0,
      "aparece_en": 5,
      "tendencia": "sube",
@@ -7615,17 +8977,21 @@
        "n": 1
       }
      ],
-     "acumulado": 88.28,
+     "acumulado": 88.0,
      "rango": 5
     },
     {
      "tema": "Empirismo: Hume y Locke",
-     "preguntas": 3,
-     "porcentaje": 2.07,
+     "preguntas": 4,
+     "porcentaje": 2.67,
      "porcentaje_recientes": 7.5,
-     "aparece_en": 1,
+     "aparece_en": 2,
      "tendencia": "sube",
      "subtemas": [
+      {
+       "s": "2017 Junio",
+       "n": 1
+      },
       {
        "s": "2025 Julio",
        "n": 1
@@ -7639,13 +9005,13 @@
        "n": 1
       }
      ],
-     "acumulado": 90.35,
+     "acumulado": 90.67,
      "rango": 6
     },
     {
      "tema": "Marx",
      "preguntas": 12,
-     "porcentaje": 8.28,
+     "porcentaje": 8.0,
      "porcentaje_recientes": 2.5,
      "aparece_en": 4,
      "tendencia": "baja",
@@ -7667,13 +9033,13 @@
        "n": 1
       }
      ],
-     "acumulado": 98.63,
+     "acumulado": 98.67,
      "rango": 7
     },
     {
      "tema": "Filosofia contemporanea",
      "preguntas": 2,
-     "porcentaje": 1.38,
+     "porcentaje": 1.33,
      "porcentaje_recientes": 5.0,
      "aparece_en": 1,
      "tendencia": "sube",
@@ -7687,7 +9053,7 @@
        "n": 1
       }
      ],
-     "acumulado": 100.01,
+     "acumulado": 100.0,
      "rango": 8
     }
    ]
@@ -8499,18 +9865,22 @@
     2025,
     2026
    ],
-   "preguntas": 432,
+   "preguntas": 482,
    "temas": 12,
    "pareto_temas": 6,
    "ranking": [
     {
      "tema": "Writing: opinion essay",
-     "preguntas": 83,
-     "porcentaje": 19.21,
-     "porcentaje_recientes": 19.38,
+     "preguntas": 97,
+     "porcentaje": 20.12,
+     "porcentaje_recientes": 19.84,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2022 Julio",
+       "n": 8
+      },
       {
        "s": "2022 Junio (Ciencias)",
        "n": 8
@@ -8524,22 +9894,18 @@
        "n": 8
       },
       {
-       "s": "2023 Junio (HCCSS/Artes)",
-       "n": 8
-      },
-      {
-       "s": "2024 Julio",
+       "s": "2023 Junio (Ciencias)",
        "n": 8
       }
      ],
-     "acumulado": 19.21,
+     "acumulado": 20.12,
      "rango": 1
     },
     {
      "tema": "Relative clauses",
-     "preguntas": 73,
-     "porcentaje": 16.9,
-     "porcentaje_recientes": 18.5,
+     "preguntas": 81,
+     "porcentaje": 16.8,
+     "porcentaje_recientes": 17.81,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
@@ -8564,14 +9930,14 @@
        "n": 6
       }
      ],
-     "acumulado": 36.11,
+     "acumulado": 36.92,
      "rango": 2
     },
     {
      "tema": "Modal verbs",
-     "preguntas": 67,
-     "porcentaje": 15.51,
-     "porcentaje_recientes": 15.42,
+     "preguntas": 68,
+     "porcentaje": 14.11,
+     "porcentaje_recientes": 14.17,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
@@ -8596,14 +9962,14 @@
        "n": 5
       }
      ],
-     "acumulado": 51.62,
+     "acumulado": 51.03,
      "rango": 3
     },
     {
      "tema": "Verb tenses",
-     "preguntas": 65,
-     "porcentaje": 15.05,
-     "porcentaje_recientes": 13.22,
+     "preguntas": 70,
+     "porcentaje": 14.52,
+     "porcentaje_recientes": 12.55,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
@@ -8628,14 +9994,14 @@
        "n": 6
       }
      ],
-     "acumulado": 66.67,
+     "acumulado": 65.55,
      "rango": 4
     },
     {
      "tema": "Reading comprehension",
-     "preguntas": 37,
-     "porcentaje": 8.56,
-     "porcentaje_recientes": 8.37,
+     "preguntas": 44,
+     "porcentaje": 9.13,
+     "porcentaje_recientes": 9.31,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
@@ -8656,24 +10022,28 @@
        "n": 4
       },
       {
-       "s": "2022 Junio (HCCSS/Artes)",
-       "n": 3
+       "s": "2026 Julio",
+       "n": 4
       }
      ],
-     "acumulado": 75.23,
+     "acumulado": 74.68,
      "rango": 5
     },
     {
      "tema": "Gerunds, infinitives and linking words",
-     "preguntas": 22,
-     "porcentaje": 5.09,
-     "porcentaje_recientes": 6.61,
+     "preguntas": 26,
+     "porcentaje": 5.39,
+     "porcentaje_recientes": 6.48,
      "aparece_en": 5,
      "tendencia": "sube",
      "subtemas": [
       {
        "s": "2024 Julio",
        "n": 4
+      },
+      {
+       "s": "2023 Junio (Ciencias)",
+       "n": 3
       },
       {
        "s": "2024 Junio (Ciencias)",
@@ -8686,20 +10056,16 @@
       {
        "s": "2023 Junio (HCCSS/Artes)",
        "n": 2
-      },
-      {
-       "s": "2024 Junio (HCCSS/Artes/General)",
-       "n": 2
       }
      ],
-     "acumulado": 80.32,
+     "acumulado": 80.07,
      "rango": 6
     },
     {
      "tema": "Reported speech",
-     "preguntas": 25,
-     "porcentaje": 5.79,
-     "porcentaje_recientes": 5.29,
+     "preguntas": 28,
+     "porcentaje": 5.81,
+     "porcentaje_recientes": 5.26,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
@@ -8724,14 +10090,14 @@
        "n": 3
       }
      ],
-     "acumulado": 86.11,
+     "acumulado": 85.88,
      "rango": 7
     },
     {
      "tema": "Rewriting and transformation",
-     "preguntas": 24,
-     "porcentaje": 5.56,
-     "porcentaje_recientes": 4.41,
+     "preguntas": 28,
+     "porcentaje": 5.81,
+     "porcentaje_recientes": 4.86,
      "aparece_en": 5,
      "tendencia": "baja",
      "subtemas": [
@@ -8752,20 +10118,20 @@
        "n": 2
       },
       {
-       "s": "2023 Junio (HCCSS/Artes)",
+       "s": "2023 Junio (Ciencias)",
        "n": 2
       }
      ],
-     "acumulado": 91.67,
+     "acumulado": 91.69,
      "rango": 8
     },
     {
      "tema": "Writing: email, letter and narrative",
-     "preguntas": 16,
-     "porcentaje": 3.7,
-     "porcentaje_recientes": 3.96,
-     "aparece_en": 4,
-     "tendencia": "estable",
+     "preguntas": 18,
+     "porcentaje": 3.73,
+     "porcentaje_recientes": 4.45,
+     "aparece_en": 5,
+     "tendencia": "sube",
      "subtemas": [
       {
        "s": "2022 Julio",
@@ -8784,23 +10150,27 @@
        "n": 2
       },
       {
-       "s": "2022 Junio (Ciencias)",
-       "n": 1
+       "s": "2026 Julio",
+       "n": 2
       }
      ],
-     "acumulado": 95.37,
+     "acumulado": 95.42,
      "rango": 9
     },
     {
      "tema": "Vocabulary and word formation",
-     "preguntas": 12,
-     "porcentaje": 2.78,
-     "porcentaje_recientes": 2.64,
+     "preguntas": 14,
+     "porcentaje": 2.9,
+     "porcentaje_recientes": 3.24,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2022 Julio",
+       "n": 2
+      },
+      {
+       "s": "2026 Julio",
        "n": 2
       },
       {
@@ -8814,20 +10184,16 @@
       {
        "s": "2023 Julio",
        "n": 1
-      },
-      {
-       "s": "2023 Junio (HCCSS/Artes)",
-       "n": 1
       }
      ],
-     "acumulado": 98.15,
+     "acumulado": 98.32,
      "rango": 10
     },
     {
      "tema": "Pronunciation and phonetics",
      "preguntas": 6,
-     "porcentaje": 1.39,
-     "porcentaje_recientes": 1.76,
+     "porcentaje": 1.24,
+     "porcentaje_recientes": 1.62,
      "aparece_en": 3,
      "tendencia": "sube",
      "subtemas": [
@@ -8852,14 +10218,14 @@
        "n": 1
       }
      ],
-     "acumulado": 99.54,
+     "acumulado": 99.56,
      "rango": 11
     },
     {
      "tema": "Conditionals and wishes",
      "preguntas": 2,
-     "porcentaje": 0.46,
-     "porcentaje_recientes": 0.44,
+     "porcentaje": 0.41,
+     "porcentaje_recientes": 0.4,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -8872,7 +10238,7 @@
        "n": 1
       }
      ],
-     "acumulado": 100.0,
+     "acumulado": 99.97,
      "rango": 12
     }
    ]
@@ -8890,15 +10256,15 @@
     2025,
     2026
    ],
-   "preguntas": 141,
+   "preguntas": 148,
    "temas": 12,
    "pareto_temas": 7,
    "ranking": [
     {
      "tema": "Coherencia, cohesion y adecuacion",
-     "preguntas": 26,
-     "porcentaje": 18.44,
-     "porcentaje_recientes": 22.92,
+     "preguntas": 28,
+     "porcentaje": 18.92,
+     "porcentaje_recientes": 23.64,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -8923,14 +10289,14 @@
        "n": 2
       }
      ],
-     "acumulado": 18.44,
+     "acumulado": 18.92,
      "rango": 1
     },
     {
      "tema": "Comprension y comentario de texto",
-     "preguntas": 42,
-     "porcentaje": 29.79,
-     "porcentaje_recientes": 8.33,
+     "preguntas": 44,
+     "porcentaje": 29.73,
+     "porcentaje_recientes": 10.91,
      "aparece_en": 5,
      "tendencia": "baja",
      "subtemas": [
@@ -8955,46 +10321,14 @@
        "n": 2
       }
      ],
-     "acumulado": 48.23,
+     "acumulado": 48.65,
      "rango": 2
-    },
-    {
-     "tema": "Modalidad y subjetividad",
-     "preguntas": 10,
-     "porcentaje": 7.09,
-     "porcentaje_recientes": 14.58,
-     "aparece_en": 4,
-     "tendencia": "sube",
-     "subtemas": [
-      {
-       "s": "2025 Junio (HCCSS/Artes/General)",
-       "n": 2
-      },
-      {
-       "s": "2026 Junio (HCCSS/Artes/General)",
-       "n": 2
-      },
-      {
-       "s": "2020 Julio (Ciencias)",
-       "n": 1
-      },
-      {
-       "s": "2020 Julio (Humanidades/Artes)",
-       "n": 1
-      },
-      {
-       "s": "2020 Septiembre",
-       "n": 1
-      }
-     ],
-     "acumulado": 55.32,
-     "rango": 3
     },
     {
      "tema": "Literatura: teatro del siglo XX",
      "preguntas": 14,
-     "porcentaje": 9.93,
-     "porcentaje_recientes": 10.42,
+     "porcentaje": 9.46,
+     "porcentaje_recientes": 9.09,
      "aparece_en": 7,
      "tendencia": "estable",
      "subtemas": [
@@ -9019,46 +10353,46 @@
        "n": 1
       }
      ],
-     "acumulado": 65.25,
-     "rango": 4
+     "acumulado": 58.11,
+     "rango": 3
     },
     {
-     "tema": "Literatura: poesia del siglo XX",
+     "tema": "Modalidad y subjetividad",
      "preguntas": 10,
-     "porcentaje": 7.09,
-     "porcentaje_recientes": 10.42,
-     "aparece_en": 5,
+     "porcentaje": 6.76,
+     "porcentaje_recientes": 12.73,
+     "aparece_en": 4,
      "tendencia": "sube",
      "subtemas": [
       {
-       "s": "2021 Julio",
+       "s": "2025 Junio (HCCSS/Artes/General)",
        "n": 2
       },
       {
-       "s": "2021 Junio (Humanidades/Artes)",
+       "s": "2026 Junio (HCCSS/Artes/General)",
        "n": 2
       },
       {
-       "s": "2025 Junio (Ciencias)",
-       "n": 2
-      },
-      {
-       "s": "2023 Junio (Ciencias)",
+       "s": "2020 Julio (Ciencias)",
        "n": 1
       },
       {
-       "s": "2024 Junio (HCCSS/Artes/General)",
+       "s": "2020 Julio (Humanidades/Artes)",
+       "n": 1
+      },
+      {
+       "s": "2020 Septiembre",
        "n": 1
       }
      ],
-     "acumulado": 72.34,
-     "rango": 5
+     "acumulado": 64.87,
+     "rango": 4
     },
     {
      "tema": "Oracion compuesta y subordinacion",
-     "preguntas": 10,
-     "porcentaje": 7.09,
-     "porcentaje_recientes": 8.33,
+     "preguntas": 11,
+     "porcentaje": 7.43,
+     "porcentaje_recientes": 9.09,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -9083,14 +10417,78 @@
        "n": 1
       }
      ],
-     "acumulado": 79.43,
+     "acumulado": 72.3,
+     "rango": 5
+    },
+    {
+     "tema": "Literatura: poesia del siglo XX",
+     "preguntas": 10,
+     "porcentaje": 6.76,
+     "porcentaje_recientes": 9.09,
+     "aparece_en": 5,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2021 Julio",
+       "n": 2
+      },
+      {
+       "s": "2021 Junio (Humanidades/Artes)",
+       "n": 2
+      },
+      {
+       "s": "2025 Junio (Ciencias)",
+       "n": 2
+      },
+      {
+       "s": "2023 Junio (Ciencias)",
+       "n": 1
+      },
+      {
+       "s": "2024 Junio (HCCSS/Artes/General)",
+       "n": 1
+      }
+     ],
+     "acumulado": 79.06,
      "rango": 6
+    },
+    {
+     "tema": "Literatura hispanoamericana y actual",
+     "preguntas": 10,
+     "porcentaje": 6.76,
+     "porcentaje_recientes": 5.45,
+     "aparece_en": 5,
+     "tendencia": "baja",
+     "subtemas": [
+      {
+       "s": "2020 Julio (Ciencias)",
+       "n": 1
+      },
+      {
+       "s": "2020 Julio (Humanidades/Artes)",
+       "n": 1
+      },
+      {
+       "s": "2020 Septiembre",
+       "n": 1
+      },
+      {
+       "s": "2021 Julio",
+       "n": 1
+      },
+      {
+       "s": "2021 Junio (Ciencias)",
+       "n": 1
+      }
+     ],
+     "acumulado": 85.82,
+     "rango": 7
     },
     {
      "tema": "Lexico y semantica",
      "preguntas": 5,
-     "porcentaje": 3.55,
-     "porcentaje_recientes": 8.33,
+     "porcentaje": 3.38,
+     "porcentaje_recientes": 7.27,
      "aparece_en": 4,
      "tendencia": "sube",
      "subtemas": [
@@ -9115,70 +10513,14 @@
        "n": 1
       }
      ],
-     "acumulado": 82.98,
-     "rango": 7
-    },
-    {
-     "tema": "Literatura hispanoamericana y actual",
-     "preguntas": 9,
-     "porcentaje": 6.38,
-     "porcentaje_recientes": 4.17,
-     "aparece_en": 4,
-     "tendencia": "baja",
-     "subtemas": [
-      {
-       "s": "2020 Julio (Ciencias)",
-       "n": 1
-      },
-      {
-       "s": "2020 Julio (Humanidades/Artes)",
-       "n": 1
-      },
-      {
-       "s": "2020 Septiembre",
-       "n": 1
-      },
-      {
-       "s": "2021 Julio",
-       "n": 1
-      },
-      {
-       "s": "2021 Junio (Ciencias)",
-       "n": 1
-      }
-     ],
-     "acumulado": 89.36,
+     "acumulado": 89.2,
      "rango": 8
     },
     {
-     "tema": "Sintaxis de la oracion simple",
-     "preguntas": 3,
-     "porcentaje": 2.13,
-     "porcentaje_recientes": 6.25,
-     "aparece_en": 1,
-     "tendencia": "sube",
-     "subtemas": [
-      {
-       "s": "2026 Julio",
-       "n": 1
-      },
-      {
-       "s": "2026 Junio (Ciencias)",
-       "n": 1
-      },
-      {
-       "s": "2026 Junio (HCCSS/Artes/General)",
-       "n": 1
-      }
-     ],
-     "acumulado": 91.49,
-     "rango": 9
-    },
-    {
      "tema": "Literatura: novela del siglo XX",
-     "preguntas": 8,
-     "porcentaje": 5.67,
-     "porcentaje_recientes": 2.08,
+     "preguntas": 9,
+     "porcentaje": 6.08,
+     "porcentaje_recientes": 3.64,
      "aparece_en": 5,
      "tendencia": "baja",
      "subtemas": [
@@ -9203,14 +10545,38 @@
        "n": 1
       }
      ],
-     "acumulado": 97.16,
+     "acumulado": 95.28,
+     "rango": 9
+    },
+    {
+     "tema": "Sintaxis de la oracion simple",
+     "preguntas": 3,
+     "porcentaje": 2.03,
+     "porcentaje_recientes": 5.45,
+     "aparece_en": 1,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2026 Julio",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio (Ciencias)",
+       "n": 1
+      },
+      {
+       "s": "2026 Junio (HCCSS/Artes/General)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.31,
      "rango": 10
     },
     {
      "tema": "Variedades del espanol",
      "preguntas": 3,
-     "porcentaje": 2.13,
-     "porcentaje_recientes": 4.17,
+     "porcentaje": 2.03,
+     "porcentaje_recientes": 3.64,
      "aparece_en": 2,
      "tendencia": "sube",
      "subtemas": [
@@ -9227,13 +10593,13 @@
        "n": 1
       }
      ],
-     "acumulado": 99.29,
+     "acumulado": 99.34,
      "rango": 11
     },
     {
      "tema": "Tipologia textual y generos",
      "preguntas": 1,
-     "porcentaje": 0.71,
+     "porcentaje": 0.68,
      "porcentaje_recientes": 0.0,
      "aparece_en": 1,
      "tendencia": "baja",
@@ -9243,7 +10609,7 @@
        "n": 1
       }
      ],
-     "acumulado": 100.0,
+     "acumulado": 100.02,
      "rango": 12
     }
    ]
@@ -9264,18 +10630,22 @@
     2025,
     2026
    ],
-   "preguntas": 384,
+   "preguntas": 430,
    "temas": 8,
    "pareto_temas": 6,
    "ranking": [
     {
      "tema": "Inferencia: muestreo e intervalos",
-     "preguntas": 95,
-     "porcentaje": 24.74,
+     "preguntas": 110,
+     "porcentaje": 25.58,
      "porcentaje_recientes": 20.83,
      "aparece_en": 10,
      "tendencia": "baja",
      "subtemas": [
+      {
+       "s": "2017 Julio",
+       "n": 11
+      },
       {
        "s": "2022 Julio",
        "n": 10
@@ -9291,19 +10661,47 @@
       {
        "s": "2020 Septiembre",
        "n": 7
-      },
-      {
-       "s": "2022 Junio",
-       "n": 7
       }
      ],
-     "acumulado": 24.74,
+     "acumulado": 25.58,
      "rango": 1
     },
     {
+     "tema": "Derivadas y optimizacion",
+     "preguntas": 70,
+     "porcentaje": 16.28,
+     "porcentaje_recientes": 22.92,
+     "aparece_en": 10,
+     "tendencia": "sube",
+     "subtemas": [
+      {
+       "s": "2020 Julio",
+       "n": 9
+      },
+      {
+       "s": "2020 Septiembre",
+       "n": 9
+      },
+      {
+       "s": "2025 Junio",
+       "n": 7
+      },
+      {
+       "s": "2021 Junio",
+       "n": 5
+      },
+      {
+       "s": "2026 Julio",
+       "n": 5
+      }
+     ],
+     "acumulado": 41.86,
+     "rango": 2
+    },
+    {
      "tema": "Programacion lineal",
-     "preguntas": 74,
-     "porcentaje": 19.27,
+     "preguntas": 78,
+     "porcentaje": 18.14,
      "porcentaje_recientes": 19.79,
      "aparece_en": 10,
      "tendencia": "estable",
@@ -9329,45 +10727,13 @@
        "n": 5
       }
      ],
-     "acumulado": 44.01,
-     "rango": 2
-    },
-    {
-     "tema": "Derivadas y optimizacion",
-     "preguntas": 64,
-     "porcentaje": 16.67,
-     "porcentaje_recientes": 22.92,
-     "aparece_en": 9,
-     "tendencia": "sube",
-     "subtemas": [
-      {
-       "s": "2020 Julio",
-       "n": 9
-      },
-      {
-       "s": "2020 Septiembre",
-       "n": 9
-      },
-      {
-       "s": "2025 Junio",
-       "n": 7
-      },
-      {
-       "s": "2021 Junio",
-       "n": 5
-      },
-      {
-       "s": "2026 Julio",
-       "n": 5
-      }
-     ],
-     "acumulado": 60.68,
+     "acumulado": 60.0,
      "rango": 3
     },
     {
      "tema": "Distribuciones binomial y normal",
-     "preguntas": 38,
-     "porcentaje": 9.9,
+     "preguntas": 42,
+     "porcentaje": 9.77,
      "porcentaje_recientes": 15.62,
      "aparece_en": 10,
      "tendencia": "sube",
@@ -9381,29 +10747,33 @@
        "n": 3
       },
       {
+       "s": "2018 Julio",
+       "n": 3
+      },
+      {
        "s": "2019 Julio",
        "n": 3
       },
       {
        "s": "2023 Junio",
        "n": 3
-      },
-      {
-       "s": "2025 Junio",
-       "n": 3
       }
      ],
-     "acumulado": 70.58,
+     "acumulado": 69.77,
      "rango": 4
     },
     {
      "tema": "Funciones y limites",
-     "preguntas": 27,
-     "porcentaje": 7.03,
+     "preguntas": 32,
+     "porcentaje": 7.44,
      "porcentaje_recientes": 11.46,
-     "aparece_en": 9,
+     "aparece_en": 10,
      "tendencia": "sube",
      "subtemas": [
+      {
+       "s": "2018 Julio",
+       "n": 4
+      },
       {
        "s": "2020 Julio",
        "n": 3
@@ -9419,19 +10789,15 @@
       {
        "s": "2025 Junio",
        "n": 3
-      },
-      {
-       "s": "2017 Junio",
-       "n": 2
       }
      ],
-     "acumulado": 77.61,
+     "acumulado": 77.21,
      "rango": 5
     },
     {
      "tema": "Probabilidad",
-     "preguntas": 61,
-     "porcentaje": 15.89,
+     "preguntas": 70,
+     "porcentaje": 16.28,
      "porcentaje_recientes": 3.12,
      "aparece_en": 8,
      "tendencia": "baja",
@@ -9439,6 +10805,10 @@
       {
        "s": "2017 Junio",
        "n": 7
+      },
+      {
+       "s": "2018 Julio",
+       "n": 6
       },
       {
        "s": "2021 Junio",
@@ -9451,19 +10821,15 @@
       {
        "s": "2021 Julio",
        "n": 5
-      },
-      {
-       "s": "2022 Julio",
-       "n": 5
       }
      ],
-     "acumulado": 93.5,
+     "acumulado": 93.49,
      "rango": 6
     },
     {
      "tema": "Sistemas de ecuaciones",
-     "preguntas": 23,
-     "porcentaje": 5.99,
+     "preguntas": 26,
+     "porcentaje": 6.05,
      "porcentaje_recientes": 6.25,
      "aparece_en": 10,
      "tendencia": "estable",
@@ -9477,25 +10843,25 @@
        "n": 2
       },
       {
+       "s": "2018 Julio",
+       "n": 2
+      },
+      {
        "s": "2019 Julio",
        "n": 2
       },
       {
        "s": "2021 Junio",
        "n": 2
-      },
-      {
-       "s": "2023 Junio",
-       "n": 2
       }
      ],
-     "acumulado": 99.49,
+     "acumulado": 99.54,
      "rango": 7
     },
     {
      "tema": "Integrales",
      "preguntas": 2,
-     "porcentaje": 0.52,
+     "porcentaje": 0.47,
      "porcentaje_recientes": 0.0,
      "aparece_en": 2,
      "tendencia": "baja",
@@ -9530,15 +10896,15 @@
     2025,
     2026
    ],
-   "preguntas": 354,
+   "preguntas": 355,
    "temas": 10,
    "pareto_temas": 4,
    "ranking": [
     {
      "tema": "Probabilidad",
      "preguntas": 94,
-     "porcentaje": 26.55,
-     "porcentaje_recientes": 32.32,
+     "porcentaje": 26.48,
+     "porcentaje_recientes": 32.0,
      "aparece_en": 9,
      "tendencia": "sube",
      "subtemas": [
@@ -9563,14 +10929,14 @@
        "n": 6
       }
      ],
-     "acumulado": 26.55,
+     "acumulado": 26.48,
      "rango": 1
     },
     {
      "tema": "Geometria: vectores, rectas y planos",
      "preguntas": 104,
-     "porcentaje": 29.38,
-     "porcentaje_recientes": 25.25,
+     "porcentaje": 29.3,
+     "porcentaje_recientes": 25.0,
      "aparece_en": 10,
      "tendencia": "estable",
      "subtemas": [
@@ -9595,14 +10961,14 @@
        "n": 6
       }
      ],
-     "acumulado": 55.93,
+     "acumulado": 55.78,
      "rango": 2
     },
     {
      "tema": "Matrices y determinantes",
-     "preguntas": 53,
-     "porcentaje": 14.97,
-     "porcentaje_recientes": 13.13,
+     "preguntas": 54,
+     "porcentaje": 15.21,
+     "porcentaje_recientes": 14.0,
      "aparece_en": 10,
      "tendencia": "estable",
      "subtemas": [
@@ -9627,14 +10993,14 @@
        "n": 4
       }
      ],
-     "acumulado": 70.9,
+     "acumulado": 70.99,
      "rango": 3
     },
     {
      "tema": "Sistemas de ecuaciones lineales",
      "preguntas": 40,
-     "porcentaje": 11.3,
-     "porcentaje_recientes": 7.07,
+     "porcentaje": 11.27,
+     "porcentaje_recientes": 7.0,
      "aparece_en": 9,
      "tendencia": "baja",
      "subtemas": [
@@ -9659,14 +11025,14 @@
        "n": 3
       }
      ],
-     "acumulado": 82.2,
+     "acumulado": 82.26,
      "rango": 4
     },
     {
      "tema": "Derivadas y aplicaciones",
      "preguntas": 18,
-     "porcentaje": 5.08,
-     "porcentaje_recientes": 9.09,
+     "porcentaje": 5.07,
+     "porcentaje_recientes": 9.0,
      "aparece_en": 9,
      "tendencia": "sube",
      "subtemas": [
@@ -9691,14 +11057,14 @@
        "n": 1
       }
      ],
-     "acumulado": 87.28,
+     "acumulado": 87.33,
      "rango": 5
     },
     {
      "tema": "Distribuciones de probabilidad",
      "preguntas": 14,
-     "porcentaje": 3.95,
-     "porcentaje_recientes": 5.05,
+     "porcentaje": 3.94,
+     "porcentaje_recientes": 5.0,
      "aparece_en": 7,
      "tendencia": "sube",
      "subtemas": [
@@ -9723,14 +11089,14 @@
        "n": 1
       }
      ],
-     "acumulado": 91.23,
+     "acumulado": 91.27,
      "rango": 6
     },
     {
      "tema": "Geometria metrica",
      "preguntas": 11,
-     "porcentaje": 3.11,
-     "porcentaje_recientes": 2.02,
+     "porcentaje": 3.1,
+     "porcentaje_recientes": 2.0,
      "aparece_en": 7,
      "tendencia": "baja",
      "subtemas": [
@@ -9755,14 +11121,14 @@
        "n": 1
       }
      ],
-     "acumulado": 94.34,
+     "acumulado": 94.37,
      "rango": 7
     },
     {
      "tema": "Limites y continuidad",
      "preguntas": 7,
-     "porcentaje": 1.98,
-     "porcentaje_recientes": 3.03,
+     "porcentaje": 1.97,
+     "porcentaje_recientes": 3.0,
      "aparece_en": 5,
      "tendencia": "sube",
      "subtemas": [
@@ -9787,14 +11153,14 @@
        "n": 1
       }
      ],
-     "acumulado": 96.32,
+     "acumulado": 96.34,
      "rango": 8
     },
     {
      "tema": "Integrales",
      "preguntas": 10,
      "porcentaje": 2.82,
-     "porcentaje_recientes": 2.02,
+     "porcentaje_recientes": 2.0,
      "aparece_en": 7,
      "tendencia": "baja",
      "subtemas": [
@@ -9819,14 +11185,14 @@
        "n": 1
       }
      ],
-     "acumulado": 99.14,
+     "acumulado": 99.16,
      "rango": 9
     },
     {
      "tema": "Representacion de funciones",
      "preguntas": 3,
      "porcentaje": 0.85,
-     "porcentaje_recientes": 1.01,
+     "porcentaje_recientes": 1.0,
      "aparece_en": 3,
      "tendencia": "sube",
      "subtemas": [
@@ -9843,7 +11209,7 @@
        "n": 1
       }
      ],
-     "acumulado": 99.99,
+     "acumulado": 100.01,
      "rango": 10
     }
    ]
@@ -10260,8 +11626,8 @@
     },
     {
      "tema": "Acidos nucleicos",
-     "preguntas": 147,
-     "porcentaje": 13.04,
+     "preguntas": 145,
+     "porcentaje": 12.87,
      "porcentaje_recientes": 15.54,
      "aparece_en": 6,
      "tendencia": "sube",
@@ -10284,10 +11650,10 @@
       },
       {
        "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 20
+       "n": 18
       }
      ],
-     "acumulado": 40.46,
+     "acumulado": 40.29,
      "rango": 2
     },
     {
@@ -10319,7 +11685,7 @@
        "n": 8
       }
      ],
-     "acumulado": 52.17,
+     "acumulado": 52.0,
      "rango": 3
     },
     {
@@ -10351,7 +11717,7 @@
        "n": 11
       }
      ],
-     "acumulado": 60.16,
+     "acumulado": 59.99,
      "rango": 4
     },
     {
@@ -10383,7 +11749,7 @@
        "n": 8
       }
      ],
-     "acumulado": 68.41,
+     "acumulado": 68.24,
      "rango": 5
     },
     {
@@ -10411,17 +11777,21 @@
        "n": 14
       }
      ],
-     "acumulado": 75.42,
+     "acumulado": 75.25,
      "rango": 6
     },
     {
      "tema": "Organulos celulares",
-     "preguntas": 38,
-     "porcentaje": 3.37,
+     "preguntas": 40,
+     "porcentaje": 3.55,
      "porcentaje_recientes": 4.6,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
+      {
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 9
+      },
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
        "n": 9
@@ -10429,10 +11799,6 @@
       {
        "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
        "n": 9
-      },
-      {
-       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 7
       },
       {
        "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
@@ -10443,7 +11809,7 @@
        "n": 4
       }
      ],
-     "acumulado": 78.79,
+     "acumulado": 78.8,
      "rango": 7
     },
     {
@@ -10475,7 +11841,7 @@
        "n": 6
       }
      ],
-     "acumulado": 82.25,
+     "acumulado": 82.26,
      "rango": 8
     },
     {
@@ -10507,7 +11873,7 @@
        "n": 4
       }
      ],
-     "acumulado": 86.15,
+     "acumulado": 86.16,
      "rango": 9
     },
     {
@@ -10539,7 +11905,7 @@
        "n": 4
       }
      ],
-     "acumulado": 88.72,
+     "acumulado": 88.73,
      "rango": 10
     },
     {
@@ -10571,7 +11937,7 @@
        "n": 1
       }
      ],
-     "acumulado": 91.47,
+     "acumulado": 91.48,
      "rango": 11
     },
     {
@@ -10603,7 +11969,7 @@
        "n": 3
       }
      ],
-     "acumulado": 94.4,
+     "acumulado": 94.41,
      "rango": 12
     },
     {
@@ -10631,7 +11997,7 @@
        "n": 3
       }
      ],
-     "acumulado": 96.53,
+     "acumulado": 96.54,
      "rango": 13
     },
     {
@@ -10651,7 +12017,7 @@
        "n": 6
       }
      ],
-     "acumulado": 98.13,
+     "acumulado": 98.14,
      "rango": 14
     },
     {
@@ -10679,7 +12045,7 @@
        "n": 1
       }
      ],
-     "acumulado": 99.64,
+     "acumulado": 99.65,
      "rango": 15
     },
     {
@@ -10703,7 +12069,7 @@
        "n": 1
       }
      ],
-     "acumulado": 99.99,
+     "acumulado": 100.0,
      "rango": 16
     }
    ]
@@ -11874,21 +13240,21 @@
     2024,
     2025
    ],
-   "preguntas": 578,
+   "preguntas": 582,
    "temas": 13,
    "pareto_temas": 7,
    "ranking": [
     {
      "tema": "Relative clauses",
-     "preguntas": 157,
-     "porcentaje": 27.16,
-     "porcentaje_recientes": 26.42,
+     "preguntas": 159,
+     "porcentaje": 27.32,
+     "porcentaje_recientes": 26.67,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 36
+       "n": 37
       },
       {
        "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
@@ -11900,21 +13266,21 @@
       },
       {
        "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 26
+       "n": 27
       },
       {
        "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
        "n": 24
       }
      ],
-     "acumulado": 27.16,
+     "acumulado": 27.32,
      "rango": 1
     },
     {
      "tema": "Modal verbs",
-     "preguntas": 71,
-     "porcentaje": 12.28,
-     "porcentaje_recientes": 14.38,
+     "preguntas": 72,
+     "porcentaje": 12.37,
+     "porcentaje_recientes": 14.33,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -11932,27 +13298,27 @@
       },
       {
        "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 9
+       "n": 10
       },
       {
        "s": "2025 Julio (extraordinaria)",
        "n": 8
       }
      ],
-     "acumulado": 39.44,
+     "acumulado": 39.69,
      "rango": 2
     },
     {
      "tema": "Verb tenses",
-     "preguntas": 62,
-     "porcentaje": 10.73,
-     "porcentaje_recientes": 11.37,
+     "preguntas": 61,
+     "porcentaje": 10.48,
+     "porcentaje_recientes": 11.0,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 18
+       "n": 17
       },
       {
        "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -11977,8 +13343,8 @@
     {
      "tema": "Writing: opinion essay",
      "preguntas": 60,
-     "porcentaje": 10.38,
-     "porcentaje_recientes": 9.36,
+     "porcentaje": 10.31,
+     "porcentaje_recientes": 9.33,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -12003,14 +13369,14 @@
        "n": 9
       }
      ],
-     "acumulado": 60.55,
+     "acumulado": 60.48,
      "rango": 4
     },
     {
      "tema": "Pronunciation and phonetics",
-     "preguntas": 51,
-     "porcentaje": 8.82,
-     "porcentaje_recientes": 10.37,
+     "preguntas": 52,
+     "porcentaje": 8.93,
+     "porcentaje_recientes": 10.33,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -12031,18 +13397,18 @@
        "n": 6
       },
       {
-       "s": "2025 Julio (extraordinaria)",
+       "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
        "n": 6
       }
      ],
-     "acumulado": 69.37,
+     "acumulado": 69.41,
      "rango": 5
     },
     {
      "tema": "Vocabulary and word formation",
      "preguntas": 42,
-     "porcentaje": 7.27,
-     "porcentaje_recientes": 9.03,
+     "porcentaje": 7.22,
+     "porcentaje_recientes": 9.0,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -12067,14 +13433,14 @@
        "n": 4
       }
      ],
-     "acumulado": 76.64,
+     "acumulado": 76.63,
      "rango": 6
     },
     {
      "tema": "Rewriting and transformation",
-     "preguntas": 44,
-     "porcentaje": 7.61,
-     "porcentaje_recientes": 4.68,
+     "preguntas": 45,
+     "porcentaje": 7.73,
+     "porcentaje_recientes": 5.0,
      "aparece_en": 6,
      "tendencia": "baja",
      "subtemas": [
@@ -12084,7 +13450,7 @@
       },
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 11
+       "n": 12
       },
       {
        "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -12099,14 +13465,14 @@
        "n": 2
       }
      ],
-     "acumulado": 84.25,
+     "acumulado": 84.36,
      "rango": 7
     },
     {
      "tema": "Reading comprehension",
      "preguntas": 32,
-     "porcentaje": 5.54,
-     "porcentaje_recientes": 5.35,
+     "porcentaje": 5.5,
+     "porcentaje_recientes": 5.33,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
@@ -12131,14 +13497,14 @@
        "n": 4
       }
      ],
-     "acumulado": 89.79,
+     "acumulado": 89.86,
      "rango": 8
     },
     {
      "tema": "Reported speech",
      "preguntas": 33,
-     "porcentaje": 5.71,
-     "porcentaje_recientes": 4.01,
+     "porcentaje": 5.67,
+     "porcentaje_recientes": 4.0,
      "aparece_en": 5,
      "tendencia": "baja",
      "subtemas": [
@@ -12163,14 +13529,14 @@
        "n": 4
       }
      ],
-     "acumulado": 95.5,
+     "acumulado": 95.53,
      "rango": 9
     },
     {
      "tema": "Gerunds, infinitives and linking words",
      "preguntas": 15,
-     "porcentaje": 2.6,
-     "porcentaje_recientes": 3.01,
+     "porcentaje": 2.58,
+     "porcentaje_recientes": 3.0,
      "aparece_en": 4,
      "tendencia": "sube",
      "subtemas": [
@@ -12191,14 +13557,14 @@
        "n": 1
       }
      ],
-     "acumulado": 98.1,
+     "acumulado": 98.11,
      "rango": 10
     },
     {
      "tema": "Conditionals and wishes",
      "preguntas": 6,
-     "porcentaje": 1.04,
-     "porcentaje_recientes": 1.34,
+     "porcentaje": 1.03,
+     "porcentaje_recientes": 1.33,
      "aparece_en": 4,
      "tendencia": "sube",
      "subtemas": [
@@ -12245,7 +13611,7 @@
     {
      "tema": "Passive voice and causative",
      "preguntas": 2,
-     "porcentaje": 0.35,
+     "porcentaje": 0.34,
      "porcentaje_recientes": 0.33,
      "aparece_en": 2,
      "tendencia": "estable",
@@ -12259,7 +13625,7 @@
        "n": 1
       }
      ],
-     "acumulado": 100.01,
+     "acumulado": 100.0,
      "rango": 13
     }
    ]
@@ -12638,47 +14004,47 @@
     2024,
     2025
    ],
-   "preguntas": 875,
+   "preguntas": 896,
    "temas": 10,
    "pareto_temas": 5,
    "ranking": [
     {
      "tema": "Probabilidad",
-     "preguntas": 211,
-     "porcentaje": 24.11,
-     "porcentaje_recientes": 26.02,
+     "preguntas": 221,
+     "porcentaje": 24.67,
+     "porcentaje_recientes": 25.76,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 51
+       "n": 55
       },
       {
        "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 47
+       "n": 49
       },
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 37
+       "n": 39
       },
       {
        "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 30
+       "n": 32
       },
       {
        "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
        "n": 25
       }
      ],
-     "acumulado": 24.11,
+     "acumulado": 24.67,
      "rango": 1
     },
     {
      "tema": "Derivadas y optimizacion",
-     "preguntas": 142,
-     "porcentaje": 16.23,
-     "porcentaje_recientes": 14.73,
+     "preguntas": 143,
+     "porcentaje": 15.96,
+     "porcentaje_recientes": 14.55,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -12700,31 +14066,31 @@
       },
       {
        "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 14
+       "n": 15
       }
      ],
-     "acumulado": 40.34,
+     "acumulado": 40.63,
      "rango": 2
     },
     {
      "tema": "Funciones y limites",
-     "preguntas": 120,
-     "porcentaje": 13.71,
-     "porcentaje_recientes": 15.67,
+     "preguntas": 125,
+     "porcentaje": 13.95,
+     "porcentaje_recientes": 16.06,
      "aparece_en": 6,
-     "tendencia": "estable",
+     "tendencia": "sube",
      "subtemas": [
       {
        "s": "2022 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 42
+       "n": 44
+      },
+      {
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 22
       },
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
        "n": 20
-      },
-      {
-       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 19
       },
       {
        "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
@@ -12735,14 +14101,14 @@
        "n": 14
       }
      ],
-     "acumulado": 54.05,
+     "acumulado": 54.58,
      "rango": 3
     },
     {
      "tema": "Matrices",
-     "preguntas": 108,
-     "porcentaje": 12.34,
-     "porcentaje_recientes": 15.67,
+     "preguntas": 109,
+     "porcentaje": 12.17,
+     "porcentaje_recientes": 15.45,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -12755,11 +14121,11 @@
        "n": 18
       },
       {
-       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 16
+       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "n": 17
       },
       {
-       "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
+       "s": "2021 Ordinaria y extraordinaria (mismo PDF)",
        "n": 16
       },
       {
@@ -12767,14 +14133,14 @@
        "n": 8
       }
      ],
-     "acumulado": 66.39,
+     "acumulado": 66.75,
      "rango": 4
     },
     {
      "tema": "Programacion lineal",
-     "preguntas": 123,
-     "porcentaje": 14.06,
-     "porcentaje_recientes": 8.78,
+     "preguntas": 127,
+     "porcentaje": 14.17,
+     "porcentaje_recientes": 9.7,
      "aparece_en": 6,
      "tendencia": "baja",
      "subtemas": [
@@ -12792,21 +14158,21 @@
       },
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 16
+       "n": 17
       },
       {
        "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 10
+       "n": 13
       }
      ],
-     "acumulado": 80.45,
+     "acumulado": 80.92,
      "rango": 5
     },
     {
      "tema": "Inferencia: muestreo e intervalos",
      "preguntas": 79,
-     "porcentaje": 9.03,
-     "porcentaje_recientes": 7.21,
+     "porcentaje": 8.82,
+     "porcentaje_recientes": 6.97,
      "aparece_en": 6,
      "tendencia": "baja",
      "subtemas": [
@@ -12831,14 +14197,14 @@
        "n": 4
       }
      ],
-     "acumulado": 89.48,
+     "acumulado": 89.74,
      "rango": 6
     },
     {
      "tema": "Sistemas de ecuaciones",
      "preguntas": 52,
-     "porcentaje": 5.94,
-     "porcentaje_recientes": 6.27,
+     "porcentaje": 5.8,
+     "porcentaje_recientes": 6.06,
      "aparece_en": 5,
      "tendencia": "estable",
      "subtemas": [
@@ -12863,14 +14229,14 @@
        "n": 4
       }
      ],
-     "acumulado": 95.42,
+     "acumulado": 95.54,
      "rango": 7
     },
     {
      "tema": "Distribuciones binomial y normal",
      "preguntas": 31,
-     "porcentaje": 3.54,
-     "porcentaje_recientes": 4.7,
+     "porcentaje": 3.46,
+     "porcentaje_recientes": 4.55,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -12895,14 +14261,14 @@
        "n": 3
       }
      ],
-     "acumulado": 98.96,
+     "acumulado": 99.0,
      "rango": 8
     },
     {
      "tema": "Integrales",
      "preguntas": 6,
-     "porcentaje": 0.69,
-     "porcentaje_recientes": 0.94,
+     "porcentaje": 0.67,
+     "porcentaje_recientes": 0.91,
      "aparece_en": 4,
      "tendencia": "sube",
      "subtemas": [
@@ -12923,13 +14289,13 @@
        "n": 1
       }
      ],
-     "acumulado": 99.65,
+     "acumulado": 99.67,
      "rango": 9
     },
     {
      "tema": "Contraste de hipotesis",
      "preguntas": 3,
-     "porcentaje": 0.34,
+     "porcentaje": 0.33,
      "porcentaje_recientes": 0.0,
      "aparece_en": 1,
      "tendencia": "baja",
@@ -12939,7 +14305,7 @@
        "n": 3
       }
      ],
-     "acumulado": 99.99,
+     "acumulado": 100.0,
      "rango": 10
     }
    ]
@@ -12956,15 +14322,15 @@
     2024,
     2025
    ],
-   "preguntas": 752,
+   "preguntas": 755,
    "temas": 10,
    "pareto_temas": 5,
    "ranking": [
     {
      "tema": "Geometria: vectores, rectas y planos",
      "preguntas": 208,
-     "porcentaje": 27.66,
-     "porcentaje_recientes": 30.61,
+     "porcentaje": 27.55,
+     "porcentaje_recientes": 30.35,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -12989,14 +14355,14 @@
        "n": 22
       }
      ],
-     "acumulado": 27.66,
+     "acumulado": 27.55,
      "rango": 1
     },
     {
      "tema": "Probabilidad",
      "preguntas": 154,
-     "porcentaje": 20.48,
-     "porcentaje_recientes": 20.41,
+     "porcentaje": 20.4,
+     "porcentaje_recientes": 20.23,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -13021,14 +14387,14 @@
        "n": 9
       }
      ],
-     "acumulado": 48.14,
+     "acumulado": 47.95,
      "rango": 2
     },
     {
      "tema": "Sistemas de ecuaciones lineales",
-     "preguntas": 121,
-     "porcentaje": 16.09,
-     "porcentaje_recientes": 15.45,
+     "preguntas": 124,
+     "porcentaje": 16.42,
+     "porcentaje_recientes": 16.18,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -13038,11 +14404,11 @@
       },
       {
        "s": "2023 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 29
+       "n": 30
       },
       {
        "s": "2024 Ordinaria y extraordinaria (mismo PDF)",
-       "n": 20
+       "n": 22
       },
       {
        "s": "2020 Ordinaria y extraordinaria (mismo PDF)",
@@ -13053,14 +14419,14 @@
        "n": 17
       }
      ],
-     "acumulado": 64.23,
+     "acumulado": 64.37,
      "rango": 3
     },
     {
      "tema": "Matrices y determinantes",
      "preguntas": 76,
-     "porcentaje": 10.11,
-     "porcentaje_recientes": 9.04,
+     "porcentaje": 10.07,
+     "porcentaje_recientes": 8.96,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -13085,14 +14451,14 @@
        "n": 7
       }
      ],
-     "acumulado": 74.34,
+     "acumulado": 74.44,
      "rango": 4
     },
     {
      "tema": "Derivadas y aplicaciones",
      "preguntas": 59,
-     "porcentaje": 7.85,
-     "porcentaje_recientes": 7.0,
+     "porcentaje": 7.81,
+     "porcentaje_recientes": 6.94,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -13117,14 +14483,14 @@
        "n": 4
       }
      ],
-     "acumulado": 82.19,
+     "acumulado": 82.25,
      "rango": 5
     },
     {
      "tema": "Limites y continuidad",
      "preguntas": 51,
-     "porcentaje": 6.78,
-     "porcentaje_recientes": 5.25,
+     "porcentaje": 6.75,
+     "porcentaje_recientes": 5.2,
      "aparece_en": 6,
      "tendencia": "baja",
      "subtemas": [
@@ -13149,14 +14515,14 @@
        "n": 3
       }
      ],
-     "acumulado": 88.97,
+     "acumulado": 89.0,
      "rango": 6
     },
     {
      "tema": "Distribuciones de probabilidad",
      "preguntas": 44,
-     "porcentaje": 5.85,
-     "porcentaje_recientes": 5.25,
+     "porcentaje": 5.83,
+     "porcentaje_recientes": 5.2,
      "aparece_en": 6,
      "tendencia": "estable",
      "subtemas": [
@@ -13181,14 +14547,14 @@
        "n": 2
       }
      ],
-     "acumulado": 94.82,
+     "acumulado": 94.83,
      "rango": 7
     },
     {
      "tema": "Geometria metrica",
      "preguntas": 21,
-     "porcentaje": 2.79,
-     "porcentaje_recientes": 3.5,
+     "porcentaje": 2.78,
+     "porcentaje_recientes": 3.47,
      "aparece_en": 6,
      "tendencia": "sube",
      "subtemas": [
@@ -13220,7 +14586,7 @@
      "tema": "Integrales",
      "preguntas": 15,
      "porcentaje": 1.99,
-     "porcentaje_recientes": 2.92,
+     "porcentaje_recientes": 2.89,
      "aparece_en": 3,
      "tendencia": "sube",
      "subtemas": [
@@ -16761,14 +18127,14 @@
     2025,
     2026
    ],
-   "preguntas": 490,
+   "preguntas": 489,
    "temas": 11,
    "pareto_temas": 7,
    "ranking": [
     {
      "tema": "Formulacion y estequiometria",
      "preguntas": 96,
-     "porcentaje": 19.59,
+     "porcentaje": 19.63,
      "porcentaje_recientes": 18.01,
      "aparece_en": 7,
      "tendencia": "estable",
@@ -16794,13 +18160,13 @@
        "n": 10
       }
      ],
-     "acumulado": 19.59,
+     "acumulado": 19.63,
      "rango": 1
     },
     {
      "tema": "Enlace quimico",
      "preguntas": 76,
-     "porcentaje": 15.51,
+     "porcentaje": 15.54,
      "porcentaje_recientes": 21.8,
      "aparece_en": 7,
      "tendencia": "sube",
@@ -16826,13 +18192,13 @@
        "n": 7
       }
      ],
-     "acumulado": 35.1,
+     "acumulado": 35.17,
      "rango": 2
     },
     {
      "tema": "Acidos y bases",
      "preguntas": 72,
-     "porcentaje": 14.69,
+     "porcentaje": 14.72,
      "porcentaje_recientes": 11.85,
      "aparece_en": 7,
      "tendencia": "baja",
@@ -16858,16 +18224,16 @@
        "n": 7
       }
      ],
-     "acumulado": 49.79,
+     "acumulado": 49.89,
      "rango": 3
     },
     {
      "tema": "Reacciones redox",
-     "preguntas": 69,
-     "porcentaje": 14.08,
+     "preguntas": 68,
+     "porcentaje": 13.91,
      "porcentaje_recientes": 11.85,
      "aparece_en": 7,
-     "tendencia": "baja",
+     "tendencia": "estable",
      "subtemas": [
       {
        "s": "2021 Julio",
@@ -16878,25 +18244,25 @@
        "n": 8
       },
       {
-       "s": "2022 Julio",
-       "n": 7
-      },
-      {
        "s": "2020 Julio (ordinaria)",
        "n": 6
       },
       {
        "s": "2021 Junio",
        "n": 6
+      },
+      {
+       "s": "2022 Julio",
+       "n": 6
       }
      ],
-     "acumulado": 63.87,
+     "acumulado": 63.8,
      "rango": 4
     },
     {
      "tema": "Quimica organica",
      "preguntas": 34,
-     "porcentaje": 6.94,
+     "porcentaje": 6.95,
      "porcentaje_recientes": 9.0,
      "aparece_en": 7,
      "tendencia": "sube",
@@ -16922,13 +18288,13 @@
        "n": 3
       }
      ],
-     "acumulado": 70.81,
+     "acumulado": 70.75,
      "rango": 5
     },
     {
      "tema": "Estructura atomica",
      "preguntas": 29,
-     "porcentaje": 5.92,
+     "porcentaje": 5.93,
      "porcentaje_recientes": 7.58,
      "aparece_en": 7,
      "tendencia": "sube",
@@ -16954,13 +18320,13 @@
        "n": 3
       }
      ],
-     "acumulado": 76.73,
+     "acumulado": 76.68,
      "rango": 6
     },
     {
      "tema": "Equilibrio quimico",
      "preguntas": 40,
-     "porcentaje": 8.16,
+     "porcentaje": 8.18,
      "porcentaje_recientes": 4.27,
      "aparece_en": 7,
      "tendencia": "baja",
@@ -16986,13 +18352,13 @@
        "n": 4
       }
      ],
-     "acumulado": 84.89,
+     "acumulado": 84.86,
      "rango": 7
     },
     {
      "tema": "Sistema periodico y propiedades",
      "preguntas": 29,
-     "porcentaje": 5.92,
+     "porcentaje": 5.93,
      "porcentaje_recientes": 5.21,
      "aparece_en": 7,
      "tendencia": "estable",
@@ -17018,13 +18384,13 @@
        "n": 2
       }
      ],
-     "acumulado": 90.81,
+     "acumulado": 90.79,
      "rango": 8
     },
     {
      "tema": "Cinetica quimica",
      "preguntas": 24,
-     "porcentaje": 4.9,
+     "porcentaje": 4.91,
      "porcentaje_recientes": 5.21,
      "aparece_en": 7,
      "tendencia": "estable",
@@ -17050,13 +18416,13 @@
        "n": 2
       }
      ],
-     "acumulado": 95.71,
+     "acumulado": 95.7,
      "rango": 9
     },
     {
      "tema": "Solubilidad y precipitacion",
      "preguntas": 15,
-     "porcentaje": 3.06,
+     "porcentaje": 3.07,
      "porcentaje_recientes": 2.84,
      "aparece_en": 7,
      "tendencia": "estable",
@@ -17088,7 +18454,7 @@
     {
      "tema": "Termoquimica y espontaneidad",
      "preguntas": 6,
-     "porcentaje": 1.22,
+     "porcentaje": 1.23,
      "porcentaje_recientes": 2.37,
      "aparece_en": 3,
      "tendencia": "sube",
@@ -17110,7 +18476,7 @@
        "n": 1
       }
      ],
-     "acumulado": 99.99,
+     "acumulado": 100.0,
      "rango": 11
     }
    ]
@@ -17332,14 +18698,14 @@
     2020,
     2026
    ],
-   "preguntas": 3050,
+   "preguntas": 3056,
    "temas": 12,
    "pareto_temas": 7,
    "ranking": [
     {
      "tema": "Contratos y compraventa (UCC art. 2)",
-     "preguntas": 761,
-     "porcentaje": 24.95,
+     "preguntas": 764,
+     "porcentaje": 25.0,
      "porcentaje_recientes": 23.31,
      "aparece_en": 6,
      "tendencia": "estable",
@@ -17362,16 +18728,16 @@
       },
       {
        "s": "2016 Julio",
-       "n": 79
+       "n": 80
       }
      ],
-     "acumulado": 24.95,
+     "acumulado": 25.0,
      "rango": 1
     },
     {
      "tema": "Sucesiones y fideicomisos (MEE)",
      "preguntas": 495,
-     "porcentaje": 16.23,
+     "porcentaje": 16.2,
      "porcentaje_recientes": 19.11,
      "aparece_en": 6,
      "tendencia": "sube",
@@ -17397,13 +18763,13 @@
        "n": 69
       }
      ],
-     "acumulado": 41.18,
+     "acumulado": 41.2,
      "rango": 2
     },
     {
      "tema": "Sociedades y agencia (MEE)",
      "preguntas": 462,
-     "porcentaje": 15.15,
+     "porcentaje": 15.12,
      "porcentaje_recientes": 14.22,
      "aparece_en": 6,
      "tendencia": "estable",
@@ -17429,13 +18795,13 @@
        "n": 49
       }
      ],
-     "acumulado": 56.33,
+     "acumulado": 56.32,
      "rango": 3
     },
     {
      "tema": "Derecho civil procesal (Civil Procedure)",
      "preguntas": 260,
-     "porcentaje": 8.52,
+     "porcentaje": 8.51,
      "porcentaje_recientes": 9.95,
      "aparece_en": 6,
      "tendencia": "sube",
@@ -17461,13 +18827,13 @@
        "n": 24
       }
      ],
-     "acumulado": 64.85,
+     "acumulado": 64.83,
      "rango": 4
     },
     {
      "tema": "Garantías mobiliarias (Secured Transactions, MEE)",
      "preguntas": 225,
-     "porcentaje": 7.38,
+     "porcentaje": 7.36,
      "porcentaje_recientes": 9.25,
      "aparece_en": 5,
      "tendencia": "sube",
@@ -17493,13 +18859,13 @@
        "n": 30
       }
      ],
-     "acumulado": 72.23,
+     "acumulado": 72.19,
      "rango": 5
     },
     {
      "tema": "Prueba (Evidence)",
      "preguntas": 196,
-     "porcentaje": 6.43,
+     "porcentaje": 6.41,
      "porcentaje_recientes": 5.13,
      "aparece_en": 6,
      "tendencia": "baja",
@@ -17525,13 +18891,13 @@
        "n": 27
       }
      ],
-     "acumulado": 78.66,
+     "acumulado": 78.6,
      "rango": 6
     },
     {
      "tema": "Derechos reales (Real Property)",
-     "preguntas": 198,
-     "porcentaje": 6.49,
+     "preguntas": 200,
+     "porcentaje": 6.54,
      "porcentaje_recientes": 3.65,
      "aparece_en": 5,
      "tendencia": "baja",
@@ -17546,7 +18912,7 @@
       },
       {
        "s": "2018 Febrero",
-       "n": 38
+       "n": 40
       },
       {
        "s": "2017 Julio",
@@ -17557,13 +18923,13 @@
        "n": 13
       }
      ],
-     "acumulado": 85.15,
+     "acumulado": 85.14,
      "rango": 7
     },
     {
      "tema": "Derecho penal y procesal penal",
      "preguntas": 115,
-     "porcentaje": 3.77,
+     "porcentaje": 3.76,
      "porcentaje_recientes": 5.05,
      "aparece_en": 6,
      "tendencia": "sube",
@@ -17589,16 +18955,16 @@
        "n": 4
       }
      ],
-     "acumulado": 88.92,
+     "acumulado": 88.9,
      "rango": 8
     },
     {
      "tema": "Derecho de familia (MEE)",
      "preguntas": 134,
-     "porcentaje": 4.39,
+     "porcentaje": 4.38,
      "porcentaje_recientes": 3.73,
      "aparece_en": 5,
-     "tendencia": "baja",
+     "tendencia": "estable",
      "subtemas": [
       {
        "s": "2018 Febrero",
@@ -17621,7 +18987,7 @@
        "n": 18
       }
      ],
-     "acumulado": 93.31,
+     "acumulado": 93.28,
      "rango": 9
     },
     {
@@ -17653,13 +19019,13 @@
        "n": 7
       }
      ],
-     "acumulado": 96.16,
+     "acumulado": 96.13,
      "rango": 10
     },
     {
      "tema": "Derecho constitucional",
-     "preguntas": 74,
-     "porcentaje": 2.43,
+     "preguntas": 75,
+     "porcentaje": 2.45,
      "porcentaje_recientes": 2.49,
      "aparece_en": 6,
      "tendencia": "estable",
@@ -17674,7 +19040,7 @@
       },
       {
        "s": "2018 Febrero",
-       "n": 11
+       "n": 12
       },
       {
        "s": "2017 Febrero",
@@ -17685,7 +19051,7 @@
        "n": 7
       }
      ],
-     "acumulado": 98.59,
+     "acumulado": 98.58,
      "rango": 11
     },
     {
@@ -17717,8 +19083,69 @@
        "n": 6
       }
      ],
-     "acumulado": 100.0,
+     "acumulado": 99.99,
      "rango": 12
+    }
+   ]
+  },
+  "ube": {
+   "nombre": "Examen de abogacía (UBE) – MBE tipo test",
+   "examen": "ube",
+   "fuente": "https://www.ncbex.org/exams/mbe/preparing",
+   "convocatorias": [
+    2025
+   ],
+   "preguntas": 21,
+   "temas": 3,
+   "pareto_temas": 1,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 19,
+     "porcentaje": 90.48,
+     "porcentaje_recientes": 90.48,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 MBE Sample Test Questions (21 preguntas)",
+       "n": 19
+      }
+     ],
+     "acumulado": 90.48,
+     "rango": 1
+    },
+    {
+     "tema": "Contratos y compraventa (UCC art. 2)",
+     "preguntas": 1,
+     "porcentaje": 4.76,
+     "porcentaje_recientes": 4.76,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 MBE Sample Test Questions (21 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 95.24,
+     "rango": 2
+    },
+    {
+     "tema": "Responsabilidad civil (Torts)",
+     "preguntas": 1,
+     "porcentaje": 4.76,
+     "porcentaje_recientes": 4.76,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 MBE Sample Test Questions (21 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 3
     }
    ]
   },
@@ -22714,15 +24141,15 @@
     2008,
     2025
    ],
-   "preguntas": 251,
+   "preguntas": 253,
    "temas": 12,
    "pareto_temas": 8,
    "ranking": [
     {
      "tema": "Principios de la democracia estadounidense",
-     "preguntas": 49,
-     "porcentaje": 19.52,
-     "porcentaje_recientes": 19.52,
+     "preguntas": 51,
+     "porcentaje": 20.16,
+     "porcentaje_recientes": 20.16,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22732,17 +24159,17 @@
       },
       {
        "s": "2008 Civics Test 2008 – 100 preguntas y respuestas",
-       "n": 18
+       "n": 20
       }
      ],
-     "acumulado": 19.52,
+     "acumulado": 20.16,
      "rango": 1
     },
     {
      "tema": "Sistema de gobierno: Congreso",
      "preguntas": 33,
-     "porcentaje": 13.15,
-     "porcentaje_recientes": 13.15,
+     "porcentaje": 13.04,
+     "porcentaje_recientes": 13.04,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22755,14 +24182,14 @@
        "n": 13
       }
      ],
-     "acumulado": 32.67,
+     "acumulado": 33.2,
      "rango": 2
     },
     {
      "tema": "Sistema de gobierno: federalismo y estados",
      "preguntas": 31,
-     "porcentaje": 12.35,
-     "porcentaje_recientes": 12.35,
+     "porcentaje": 12.25,
+     "porcentaje_recientes": 12.25,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22775,14 +24202,14 @@
        "n": 13
       }
      ],
-     "acumulado": 45.02,
+     "acumulado": 45.45,
      "rango": 3
     },
     {
      "tema": "Sistema de gobierno: Presidente y poder ejecutivo",
      "preguntas": 31,
-     "porcentaje": 12.35,
-     "porcentaje_recientes": 12.35,
+     "porcentaje": 12.25,
+     "porcentaje_recientes": 12.25,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22795,14 +24222,14 @@
        "n": 14
       }
      ],
-     "acumulado": 57.37,
+     "acumulado": 57.7,
      "rango": 4
     },
     {
      "tema": "Historia: siglos XX y XXI",
      "preguntas": 27,
-     "porcentaje": 10.76,
-     "porcentaje_recientes": 10.76,
+     "porcentaje": 10.67,
+     "porcentaje_recientes": 10.67,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22815,14 +24242,14 @@
        "n": 11
       }
      ],
-     "acumulado": 68.13,
+     "acumulado": 68.37,
      "rango": 5
     },
     {
      "tema": "Historia: siglo XIX",
      "preguntas": 15,
-     "porcentaje": 5.98,
-     "porcentaje_recientes": 5.98,
+     "porcentaje": 5.93,
+     "porcentaje_recientes": 5.93,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22835,14 +24262,14 @@
        "n": 5
       }
      ],
-     "acumulado": 74.11,
+     "acumulado": 74.3,
      "rango": 6
     },
     {
      "tema": "Derechos y responsabilidades",
      "preguntas": 14,
-     "porcentaje": 5.58,
-     "porcentaje_recientes": 5.58,
+     "porcentaje": 5.53,
+     "porcentaje_recientes": 5.53,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22855,14 +24282,14 @@
        "n": 6
       }
      ],
-     "acumulado": 79.69,
+     "acumulado": 79.83,
      "rango": 7
     },
     {
      "tema": "Símbolos y fiestas",
      "preguntas": 14,
-     "porcentaje": 5.58,
-     "porcentaje_recientes": 5.58,
+     "porcentaje": 5.53,
+     "porcentaje_recientes": 5.53,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22875,14 +24302,14 @@
        "n": 6
       }
      ],
-     "acumulado": 85.27,
+     "acumulado": 85.36,
      "rango": 8
     },
     {
      "tema": "Sistema de gobierno: tribunales",
      "preguntas": 10,
-     "porcentaje": 3.98,
-     "porcentaje_recientes": 3.98,
+     "porcentaje": 3.95,
+     "porcentaje_recientes": 3.95,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22895,14 +24322,14 @@
        "n": 3
       }
      ],
-     "acumulado": 89.25,
+     "acumulado": 89.31,
      "rango": 9
     },
     {
      "tema": "Historia: periodo colonial e independencia",
      "preguntas": 10,
-     "porcentaje": 3.98,
-     "porcentaje_recientes": 3.98,
+     "porcentaje": 3.95,
+     "porcentaje_recientes": 3.95,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22915,14 +24342,14 @@
        "n": 4
       }
      ],
-     "acumulado": 93.23,
+     "acumulado": 93.26,
      "rango": 10
     },
     {
      "tema": "Historia: Constitución y padres fundadores",
      "preguntas": 9,
-     "porcentaje": 3.59,
-     "porcentaje_recientes": 3.59,
+     "porcentaje": 3.56,
+     "porcentaje_recientes": 3.56,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22941,8 +24368,8 @@
     {
      "tema": "Geografía de EE. UU.",
      "preguntas": 8,
-     "porcentaje": 3.19,
-     "porcentaje_recientes": 3.19,
+     "porcentaje": 3.16,
+     "porcentaje_recientes": 3.16,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
@@ -22955,7 +24382,7 @@
        "n": 1
       }
      ],
-     "acumulado": 100.01,
+     "acumulado": 99.98,
      "rango": 12
     }
    ]
@@ -22968,87 +24395,375 @@
     2023,
     2026
    ],
-   "preguntas": 155,
-   "temas": 7,
-   "pareto_temas": 1,
+   "preguntas": 239,
+   "temas": 24,
+   "pareto_temas": 10,
    "ranking": [
     {
-     "tema": "Otros",
-     "preguntas": 148,
-     "porcentaje": 95.48,
-     "porcentaje_recientes": 95.48,
+     "tema": "Cirugía y urgencias",
+     "preguntas": 33,
+     "porcentaje": 13.81,
+     "porcentaje_recientes": 13.81,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
       {
-       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
-       "n": 116
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 17
       },
       {
-       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
-       "n": 32
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 16
       }
      ],
-     "acumulado": 95.48,
+     "acumulado": 13.81,
      "rango": 1
     },
     {
-     "tema": "Embarazo, parto y puerperio",
-     "preguntas": 2,
-     "porcentaje": 1.29,
-     "porcentaje_recientes": 1.29,
+     "tema": "Sistema gastrointestinal",
+     "preguntas": 27,
+     "porcentaje": 11.3,
+     "porcentaje_recientes": 11.3,
      "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
-       "n": 1
+       "n": 16
       },
       {
        "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
-       "n": 1
+       "n": 11
       }
      ],
-     "acumulado": 96.77,
+     "acumulado": 25.11,
      "rango": 2
     },
     {
-     "tema": "Sistema endocrino",
-     "preguntas": 1,
-     "porcentaje": 0.65,
-     "porcentaje_recientes": 0.65,
-     "aparece_en": 1,
+     "tema": "Otros",
+     "preguntas": 24,
+     "porcentaje": 10.04,
+     "porcentaje_recientes": 10.04,
+     "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
-       "n": 1
+       "n": 14
+      },
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 10
       }
      ],
-     "acumulado": 97.42,
+     "acumulado": 35.15,
      "rango": 3
     },
     {
-     "tema": "Bioestadística y epidemiología",
-     "preguntas": 1,
-     "porcentaje": 0.65,
-     "porcentaje_recientes": 0.65,
-     "aparece_en": 1,
+     "tema": "Sistema cardiovascular",
+     "preguntas": 21,
+     "porcentaje": 8.79,
+     "porcentaje_recientes": 8.79,
+     "aparece_en": 2,
      "tendencia": "estable",
      "subtemas": [
       {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 13
+      },
+      {
        "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
-       "n": 1
+       "n": 8
       }
      ],
-     "acumulado": 98.07,
+     "acumulado": 43.94,
      "rango": 4
     },
     {
+     "tema": "Sistema endocrino",
+     "preguntas": 20,
+     "porcentaje": 8.37,
+     "porcentaje_recientes": 8.37,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 10
+      },
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 10
+      }
+     ],
+     "acumulado": 52.31,
+     "rango": 5
+    },
+    {
+     "tema": "Embarazo, parto y puerperio",
+     "preguntas": 19,
+     "porcentaje": 7.95,
+     "porcentaje_recientes": 7.95,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 10
+      },
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 9
+      }
+     ],
+     "acumulado": 60.26,
+     "rango": 6
+    },
+    {
+     "tema": "Sistema respiratorio",
+     "preguntas": 19,
+     "porcentaje": 7.95,
+     "porcentaje_recientes": 7.95,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 11
+      },
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 8
+      }
+     ],
+     "acumulado": 68.21,
+     "rango": 7
+    },
+    {
+     "tema": "Sistema reproductor",
+     "preguntas": 13,
+     "porcentaje": 5.44,
+     "porcentaje_recientes": 5.44,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 7
+      },
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 6
+      }
+     ],
+     "acumulado": 73.65,
+     "rango": 8
+    },
+    {
      "tema": "Sistema renal y urinario",
+     "preguntas": 9,
+     "porcentaje": 3.77,
+     "porcentaje_recientes": 3.77,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 6
+      },
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 3
+      }
+     ],
+     "acumulado": 77.42,
+     "rango": 9
+    },
+    {
+     "tema": "Sistema musculoesquelético y piel",
+     "preguntas": 8,
+     "porcentaje": 3.35,
+     "porcentaje_recientes": 3.35,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 5
+      },
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 3
+      }
+     ],
+     "acumulado": 80.77,
+     "rango": 10
+    },
+    {
+     "tema": "Sangre y sistema linfático (hematología/oncología)",
+     "preguntas": 7,
+     "porcentaje": 2.93,
+     "porcentaje_recientes": 2.93,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 5
+      },
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 83.7,
+     "rango": 11
+    },
+    {
+     "tema": "Sistema nervioso y sentidos",
+     "preguntas": 7,
+     "porcentaje": 2.93,
+     "porcentaje_recientes": 2.93,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 5
+      },
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 86.63,
+     "rango": 12
+    },
+    {
+     "tema": "Farmacología",
+     "preguntas": 6,
+     "porcentaje": 2.51,
+     "porcentaje_recientes": 2.51,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 3
+      },
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 3
+      }
+     ],
+     "acumulado": 89.14,
+     "rango": 13
+    },
+    {
+     "tema": "Medicina preventiva y cribado",
+     "preguntas": 6,
+     "porcentaje": 2.51,
+     "porcentaje_recientes": 2.51,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 6
+      }
+     ],
+     "acumulado": 91.65,
+     "rango": 14
+    },
+    {
+     "tema": "Pediatría",
+     "preguntas": 4,
+     "porcentaje": 1.67,
+     "porcentaje_recientes": 1.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 3
+      },
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.32,
+     "rango": 15
+    },
+    {
+     "tema": "Patología general",
+     "preguntas": 4,
+     "porcentaje": 1.67,
+     "porcentaje_recientes": 1.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 4
+      }
+     ],
+     "acumulado": 94.99,
+     "rango": 16
+    },
+    {
+     "tema": "Bioquímica y nutrición",
+     "preguntas": 3,
+     "porcentaje": 1.26,
+     "porcentaje_recientes": 1.26,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 3
+      }
+     ],
+     "acumulado": 96.25,
+     "rango": 17
+    },
+    {
+     "tema": "Bioestadística y epidemiología",
+     "preguntas": 2,
+     "porcentaje": 0.84,
+     "porcentaje_recientes": 0.84,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 97.09,
+     "rango": 18
+    },
+    {
+     "tema": "Sistema inmunitario y alergias",
+     "preguntas": 2,
+     "porcentaje": 0.84,
+     "porcentaje_recientes": 0.84,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2026 Step 1 – Sample Test Questions (119 preguntas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 97.93,
+     "rango": 19
+    },
+    {
+     "tema": "Microbiología y enfermedades infecciosas",
      "preguntas": 1,
-     "porcentaje": 0.65,
-     "porcentaje_recientes": 0.65,
+     "porcentaje": 0.42,
+     "porcentaje_recientes": 0.42,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -23057,14 +24772,46 @@
        "n": 1
       }
      ],
-     "acumulado": 98.72,
-     "rango": 5
+     "acumulado": 98.35,
+     "rango": 20
     },
     {
-     "tema": "Sistema gastrointestinal",
+     "tema": "Fisiología y anatomía",
      "preguntas": 1,
-     "porcentaje": 0.65,
-     "porcentaje_recientes": 0.65,
+     "porcentaje": 0.42,
+     "porcentaje_recientes": 0.42,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.77,
+     "rango": 21
+    },
+    {
+     "tema": "Salud mental y conducta",
+     "preguntas": 1,
+     "porcentaje": 0.42,
+     "porcentaje_recientes": 0.42,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.19,
+     "rango": 22
+    },
+    {
+     "tema": "Ética, profesionalismo y comunicación",
+     "preguntas": 1,
+     "porcentaje": 0.42,
+     "porcentaje_recientes": 0.42,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -23073,14 +24820,14 @@
        "n": 1
       }
      ],
-     "acumulado": 99.37,
-     "rango": 6
+     "acumulado": 99.61,
+     "rango": 23
     },
     {
-     "tema": "Sistema nervioso y sentidos",
+     "tema": "Multisistema y genética",
      "preguntas": 1,
-     "porcentaje": 0.65,
-     "porcentaje_recientes": 0.65,
+     "porcentaje": 0.42,
+     "porcentaje_recientes": 0.42,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -23089,8 +24836,8 @@
        "n": 1
       }
      ],
-     "acumulado": 100.02,
-     "rango": 7
+     "acumulado": 100.03,
+     "rango": 24
     }
    ]
   }

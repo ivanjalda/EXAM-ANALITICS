@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-06",
- "total": 78,
- "examenes_analizados": 844,
+ "total": 86,
+ "examenes_analizados": 868,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -771,13 +771,13 @@
      "es": "Interaccion gravitatoria",
      "en": "Interaccion gravitatoria",
      "pct": 100,
-     "peso": 19.6
+     "peso": 19.5
     },
     {
      "es": "Ondas",
      "en": "Ondas",
      "pct": 100,
-     "peso": 18.6
+     "peso": 18.5
     },
     {
      "es": "Movimiento armonico simple",
@@ -795,7 +795,7 @@
      "es": "Campo electrico",
      "en": "Campo electrico",
      "pct": 100,
-     "peso": 11.9
+     "peso": 11.8
     }
    ]
   },
@@ -1168,6 +1168,52 @@
    ]
   },
   {
+   "id": "auxiliar-estado",
+   "examen": "auxiliar-estado",
+   "institucion": "INAP – Comisión Permanente de Selección",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "Auxiliar Administrativo del Estado (INAP) – ingreso libre",
+   "asignatura_en": "State Administrative Assistant (INAP)",
+   "n_conv": 2,
+   "rango": "2026–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Psicotecnicos y razonamiento",
+     "en": "Psicotecnicos y razonamiento",
+     "pct": 100,
+     "peso": 18.3
+    },
+    {
+     "es": "Gobierno y Administracion General del Estado",
+     "en": "Gobierno y Administracion General del Estado",
+     "pct": 100,
+     "peso": 11.7
+    },
+    {
+     "es": "Cortes Generales",
+     "en": "Cortes Generales",
+     "pct": 100,
+     "peso": 6.7
+    },
+    {
+     "es": "Constitucion Espanola",
+     "en": "Constitucion Espanola",
+     "pct": 100,
+     "peso": 6.7
+    },
+    {
+     "es": "Empleo publico (TREBEP)",
+     "en": "Empleo publico (TREBEP)",
+     "pct": 100,
+     "peso": 6.7
+    }
+   ]
+  },
+  {
    "id": "uned-m25-biologia",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -1225,32 +1271,78 @@
     {
      "es": "Geografía humana y económica",
      "en": "Geografía humana y económica",
-     "pct": 75,
-     "peso": 23.4
+     "pct": 100,
+     "peso": 19.1
     },
     {
      "es": "Geografía física",
      "en": "Geografía física",
-     "pct": 50,
-     "peso": 17.7
+     "pct": 75,
+     "peso": 17.9
+    },
+    {
+     "es": "Lengua griega",
+     "en": "Lengua griega",
+     "pct": 100,
+     "peso": 13.0
     },
     {
      "es": "Historia: Antigüedad",
      "en": "Historia: Antigüedad",
      "pct": 75,
-     "peso": 12.9
-    },
-    {
-     "es": "Cultura: patrimonio y monumentos",
-     "en": "Cultura: patrimonio y monumentos",
-     "pct": 50,
-     "peso": 9.7
+     "peso": 12.3
     },
     {
      "es": "Historia: Bizancio y dominación otomana",
      "en": "Historia: Bizancio y dominación otomana",
      "pct": 50,
-     "peso": 8.9
+     "peso": 10.5
+    }
+   ]
+  },
+  {
+   "id": "administrativo-estado",
+   "examen": "administrativo-estado",
+   "institucion": "INAP – Comisión Permanente de Selección",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "Cuerpo General Administrativo del Estado (INAP) – ingreso libre",
+   "asignatura_en": "State General Administrative Corps (INAP)",
+   "n_conv": 9,
+   "rango": "2019–2026",
+   "dificultad": 3,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Informatica y ofimatica",
+     "en": "Informatica y ofimatica",
+     "pct": 89,
+     "peso": 34.5
+    },
+    {
+     "es": "Gobierno y Administracion General del Estado",
+     "en": "Gobierno y Administracion General del Estado",
+     "pct": 89,
+     "peso": 12.9
+    },
+    {
+     "es": "Empleo publico (TREBEP)",
+     "en": "Empleo publico (TREBEP)",
+     "pct": 100,
+     "peso": 8.0
+    },
+    {
+     "es": "Cortes Generales",
+     "en": "Cortes Generales",
+     "pct": 78,
+     "peso": 6.5
+    },
+    {
+     "es": "Procedimiento administrativo (Ley 39/2015)",
+     "en": "Procedimiento administrativo (Ley 39/2015)",
+     "pct": 100,
+     "peso": 5.8
     }
    ]
   },
@@ -1383,6 +1475,40 @@
    ]
   },
   {
+   "id": "ube",
+   "examen": "ube",
+   "institucion": "National Conference of Bar Examiners (NCBE)",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "Examen de abogacía (UBE) – MBE tipo test",
+   "asignatura_en": "Uniform Bar Exam (UBE) – MBE multiple choice",
+   "n_conv": 1,
+   "rango": "2025–2025",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Contratos y compraventa (UCC art. 2)",
+     "en": "Contratos y compraventa (UCC art. 2)",
+     "pct": 100,
+     "peso": 4.8
+    },
+    {
+     "es": "Responsabilidad civil (Torts)",
+     "en": "Responsabilidad civil (Torts)",
+     "pct": 100,
+     "peso": 4.8
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 90.5
+    }
+   ]
+  },
+  {
    "id": "ube-mee",
    "examen": "ube",
    "institucion": "National Conference of Bar Examiners (NCBE)",
@@ -1492,31 +1618,31 @@
      "es": "Principios de la democracia estadounidense",
      "en": "Principios de la democracia estadounidense",
      "pct": 100,
-     "peso": 19.5
+     "peso": 20.2
     },
     {
      "es": "Sistema de gobierno: Congreso",
      "en": "Sistema de gobierno: Congreso",
      "pct": 100,
-     "peso": 13.1
+     "peso": 13.0
     },
     {
      "es": "Sistema de gobierno: federalismo y estados",
      "en": "Sistema de gobierno: federalismo y estados",
      "pct": 100,
-     "peso": 12.4
+     "peso": 12.3
     },
     {
      "es": "Sistema de gobierno: Presidente y poder ejecutivo",
      "en": "Sistema de gobierno: Presidente y poder ejecutivo",
      "pct": 100,
-     "peso": 12.4
+     "peso": 12.3
     },
     {
      "es": "Historia: siglos XX y XXI",
      "en": "Historia: siglos XX y XXI",
      "pct": 100,
-     "peso": 10.8
+     "peso": 10.7
     }
    ]
   },
@@ -1649,6 +1775,52 @@
    ]
   },
   {
+   "id": "gre-subject",
+   "examen": "gre-subject",
+   "institucion": "ETS",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "GRE Subject Tests (Matemáticas, Física, Psicología)",
+   "asignatura_en": "GRE Subject Tests (Mathematics, Physics, Psychology)",
+   "n_conv": 1,
+   "rango": "3768–3768",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Matemáticas: cálculo",
+     "en": "Matemáticas: cálculo",
+     "pct": 100,
+     "peso": 10.6
+    },
+    {
+     "es": "Matemáticas: álgebra abstracta y teoría de números",
+     "en": "Matemáticas: álgebra abstracta y teoría de números",
+     "pct": 100,
+     "peso": 10.6
+    },
+    {
+     "es": "Matemáticas: análisis, topología y otros",
+     "en": "Matemáticas: análisis, topología y otros",
+     "pct": 100,
+     "peso": 9.1
+    },
+    {
+     "es": "Matemáticas: álgebra lineal",
+     "en": "Matemáticas: álgebra lineal",
+     "pct": 100,
+     "peso": 7.6
+    },
+    {
+     "es": "Psicología: medición, métodos e historia",
+     "en": "Psicología: medición, métodos e historia",
+     "pct": 100,
+     "peso": 1.5
+    }
+   ]
+  },
+  {
    "id": "uned-m25-geografia",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -1686,6 +1858,52 @@
      "es": "Climatología: dinámica atmosférica, presión, temperatura y corrientes oceánicas",
      "en": "Climatology: atmospheric dynamics, pressure, temperature and ocean currents",
      "pct": 44
+    }
+   ]
+  },
+  {
+   "id": "guardia-civil",
+   "examen": "guardia-civil",
+   "institucion": "Dirección General de la Guardia Civil – Jefatura de Enseñanza",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "Guardia Civil – ingreso en la Escala de Cabos y Guardias",
+   "asignatura_en": "Civil Guard – Corporals and Guards entry exam",
+   "n_conv": 1,
+   "rango": "2022–2022",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Ingles",
+     "en": "Ingles",
+     "pct": 100,
+     "peso": 30.0
+    },
+    {
+     "es": "Ortografia y gramatica",
+     "en": "Ortografia y gramatica",
+     "pct": 100,
+     "peso": 10.0
+    },
+    {
+     "es": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
+     "en": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
+     "pct": 100,
+     "peso": 10.0
+    },
+    {
+     "es": "Derechos humanos y proteccion civil",
+     "en": "Derechos humanos y proteccion civil",
+     "pct": 100,
+     "peso": 10.0
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 40.0
     }
    ]
   },
@@ -1818,6 +2036,52 @@
    ]
   },
   {
+   "id": "lsat",
+   "examen": "lsat",
+   "institucion": "Law School Admission Council (LSAC)",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "LSAT – acceso a Derecho",
+   "asignatura_en": "LSAT – Law School Admission Test",
+   "n_conv": 3,
+   "rango": "2023–2025",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Razonamiento lógico: inferencias y deducciones",
+     "en": "Razonamiento lógico: inferencias y deducciones",
+     "pct": 67,
+     "peso": 20.8
+    },
+    {
+     "es": "Comprensión lectora: pasajes comparativos",
+     "en": "Comprensión lectora: pasajes comparativos",
+     "pct": 67,
+     "peso": 12.5
+    },
+    {
+     "es": "Razonamiento lógico: errores de razonamiento",
+     "en": "Razonamiento lógico: errores de razonamiento",
+     "pct": 67,
+     "peso": 11.1
+    },
+    {
+     "es": "Razonamiento lógico: supuestos (necesarios y suficientes)",
+     "en": "Razonamiento lógico: supuestos (necesarios y suficientes)",
+     "pct": 67,
+     "peso": 8.3
+    },
+    {
+     "es": "Comprensión lectora: analogía y aplicación",
+     "en": "Comprensión lectora: analogía y aplicación",
+     "pct": 100,
+     "peso": 5.6
+    }
+   ]
+  },
+  {
    "id": "uned-m25-lengua-y-culturas-latinas",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -1900,6 +2164,34 @@
    ]
   },
   {
+   "id": "mpre",
+   "examen": "mpre",
+   "institucion": "National Conference of Bar Examiners (NCBE)",
+   "pais": "US",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "MPRE (ética profesional para abogados)",
+   "asignatura_en": "MPRE – Multistate Professional Responsibility Examination",
+   "n_conv": 1,
+   "rango": "2023–2023",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Litigación y otras formas de defensa",
+     "en": "Litigación y otras formas de defensa",
+     "pct": 100,
+     "peso": 13.3
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 86.7
+    }
+   ]
+  },
+  {
    "id": "uned-m25-matematicas-aplicadas",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -1978,6 +2270,52 @@
      "es": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales",
      "en": "Matrices and determinants: product, inverse, rank and matrix equations",
      "pct": 71
+    }
+   ]
+  },
+  {
+   "id": "ope-sanidad-madrid-tcae",
+   "examen": "ope-sanidad",
+   "institucion": "Comunidad de Madrid – Consejería de Sanidad",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "OPE Comunidad de Madrid – Técnico en Cuidados Auxiliares de Enfermería (TCAE)",
+   "asignatura_en": "Madrid regional health service – Nursing assistant (TCAE)",
+   "n_conv": 1,
+   "rango": "2025–2025",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Cuidados de enfermería y TCAE",
+     "en": "Cuidados de enfermería y TCAE",
+     "pct": 100,
+     "peso": 13.0
+    },
+    {
+     "es": "Legislación sanitaria y estatutaria",
+     "en": "Legislación sanitaria y estatutaria",
+     "pct": 100,
+     "peso": 9.0
+    },
+    {
+     "es": "Calidad, gestión y documentación",
+     "en": "Calidad, gestión y documentación",
+     "pct": 100,
+     "peso": 6.0
+    },
+    {
+     "es": "Higiene, esterilización y prevención de infecciones",
+     "en": "Higiene, esterilización y prevención de infecciones",
+     "pct": 100,
+     "peso": 3.0
+    },
+    {
+     "es": "Atención de enfermería especializada",
+     "en": "Atención de enfermería especializada",
+     "pct": 100,
+     "peso": 2.0
     }
    ]
   },
@@ -2183,31 +2521,31 @@
      "es": "Aristoteles",
      "en": "Aristoteles",
      "pct": 86,
-     "peso": 33.8
+     "peso": 34.0
     },
     {
      "es": "Ilustracion y Kant",
      "en": "Ilustracion y Kant",
      "pct": 62,
-     "peso": 22.1
+     "peso": 21.3
     },
     {
      "es": "Platon",
      "en": "Platon",
      "pct": 67,
-     "peso": 18.6
+     "peso": 19.3
     },
     {
      "es": "Marx",
      "en": "Marx",
      "pct": 19,
-     "peso": 8.3
+     "peso": 8.0
     },
     {
      "es": "Filosofia antigua: presocraticos y sofistas",
      "en": "Filosofia antigua: presocraticos y sofistas",
      "pct": 38,
-     "peso": 6.9
+     "peso": 6.7
     }
    ]
   },
@@ -2220,7 +2558,7 @@
    "fase": "unica",
    "asignatura_es": "PAU Canarias – Inglés (Lengua Extranjera II)",
    "asignatura_en": "University Entrance Exam Canary Islands – English (Foreign Language II)",
-   "n_conv": 13,
+   "n_conv": 15,
    "rango": "2022–2026",
    "dificultad": 3,
    "previsibilidad": 5,
@@ -2229,31 +2567,31 @@
      "es": "Writing: opinion essay",
      "en": "Writing: opinion essay",
      "pct": 100,
-     "peso": 19.2
+     "peso": 20.1
     },
     {
      "es": "Relative clauses",
      "en": "Relative clauses",
      "pct": 100,
-     "peso": 16.9
-    },
-    {
-     "es": "Modal verbs",
-     "en": "Modal verbs",
-     "pct": 92,
-     "peso": 15.5
+     "peso": 16.8
     },
     {
      "es": "Verb tenses",
      "en": "Verb tenses",
      "pct": 100,
-     "peso": 15.0
+     "peso": 14.5
+    },
+    {
+     "es": "Modal verbs",
+     "en": "Modal verbs",
+     "pct": 87,
+     "peso": 14.1
     },
     {
      "es": "Reading comprehension",
      "en": "Reading comprehension",
      "pct": 100,
-     "peso": 8.6
+     "peso": 9.1
     }
    ]
   },
@@ -2266,7 +2604,7 @@
    "fase": "unica",
    "asignatura_es": "PAU Canarias – Lengua Castellana y Literatura II",
    "asignatura_en": "University Entrance Exam Canary Islands – Spanish Language and Literature II",
-   "n_conv": 20,
+   "n_conv": 21,
    "rango": "2020–2026",
    "dificultad": 3,
    "previsibilidad": 4,
@@ -2274,32 +2612,32 @@
     {
      "es": "Comprension y comentario de texto",
      "en": "Comprension y comentario de texto",
-     "pct": 70,
-     "peso": 29.8
+     "pct": 71,
+     "peso": 29.7
     },
     {
      "es": "Coherencia, cohesion y adecuacion",
      "en": "Coherencia, cohesion y adecuacion",
-     "pct": 75,
-     "peso": 18.4
+     "pct": 76,
+     "peso": 18.9
     },
     {
      "es": "Literatura: teatro del siglo XX",
      "en": "Literatura: teatro del siglo XX",
-     "pct": 70,
-     "peso": 9.9
-    },
-    {
-     "es": "Modalidad y subjetividad",
-     "en": "Modalidad y subjetividad",
-     "pct": 40,
-     "peso": 7.1
+     "pct": 67,
+     "peso": 9.5
     },
     {
      "es": "Oracion compuesta y subordinacion",
      "en": "Oracion compuesta y subordinacion",
-     "pct": 40,
-     "peso": 7.1
+     "pct": 43,
+     "peso": 7.4
+    },
+    {
+     "es": "Literatura hispanoamericana y actual",
+     "en": "Literatura hispanoamericana y actual",
+     "pct": 48,
+     "peso": 6.8
     }
    ]
   },
@@ -2312,7 +2650,7 @@
    "fase": "unica",
    "asignatura_es": "PAU Canarias – Matemáticas Aplicadas a las CCSS II",
    "asignatura_en": "University Entrance Exam Canary Islands – Mathematics Applied to Social Sciences II",
-   "n_conv": 18,
+   "n_conv": 20,
    "rango": "2017–2026",
    "dificultad": 3,
    "previsibilidad": 5,
@@ -2321,31 +2659,31 @@
      "es": "Inferencia: muestreo e intervalos",
      "en": "Inferencia: muestreo e intervalos",
      "pct": 100,
-     "peso": 24.7
+     "peso": 25.6
     },
     {
      "es": "Programacion lineal",
      "en": "Programacion lineal",
      "pct": 100,
-     "peso": 19.3
+     "peso": 18.1
     },
     {
      "es": "Derivadas y optimizacion",
      "en": "Derivadas y optimizacion",
-     "pct": 94,
-     "peso": 16.7
+     "pct": 95,
+     "peso": 16.3
     },
     {
      "es": "Probabilidad",
      "en": "Probabilidad",
-     "pct": 78,
-     "peso": 15.9
+     "pct": 80,
+     "peso": 16.3
     },
     {
      "es": "Distribuciones binomial y normal",
      "en": "Distribuciones binomial y normal",
-     "pct": 94,
-     "peso": 9.9
+     "pct": 95,
+     "peso": 9.8
     }
    ]
   },
@@ -2367,19 +2705,19 @@
      "es": "Geometria: vectores, rectas y planos",
      "en": "Geometria: vectores, rectas y planos",
      "pct": 100,
-     "peso": 29.4
+     "peso": 29.3
     },
     {
      "es": "Probabilidad",
      "en": "Probabilidad",
      "pct": 90,
-     "peso": 26.6
+     "peso": 26.5
     },
     {
      "es": "Matrices y determinantes",
      "en": "Matrices y determinantes",
      "pct": 90,
-     "peso": 15.0
+     "peso": 15.2
     },
     {
      "es": "Sistemas de ecuaciones lineales",
@@ -2845,7 +3183,7 @@
      "es": "Reacciones redox",
      "en": "Reacciones redox",
      "pct": 93,
-     "peso": 14.1
+     "peso": 13.9
     },
     {
      "es": "Equilibrio quimico",
@@ -2879,7 +3217,7 @@
      "es": "Acidos nucleicos",
      "en": "Acidos nucleicos",
      "pct": 100,
-     "peso": 13.0
+     "peso": 12.9
     },
     {
      "es": "Microbiologia",
@@ -3057,31 +3395,31 @@
      "es": "Relative clauses",
      "en": "Relative clauses",
      "pct": 100,
-     "peso": 27.2
+     "peso": 27.3
     },
     {
      "es": "Modal verbs",
      "en": "Modal verbs",
      "pct": 100,
-     "peso": 12.3
+     "peso": 12.4
     },
     {
      "es": "Verb tenses",
      "en": "Verb tenses",
      "pct": 100,
-     "peso": 10.7
+     "peso": 10.5
     },
     {
      "es": "Writing: opinion essay",
      "en": "Writing: opinion essay",
      "pct": 100,
-     "peso": 10.4
+     "peso": 10.3
     },
     {
      "es": "Pronunciation and phonetics",
      "en": "Pronunciation and phonetics",
      "pct": 100,
-     "peso": 8.8
+     "peso": 8.9
     }
    ]
   },
@@ -3149,31 +3487,31 @@
      "es": "Probabilidad",
      "en": "Probabilidad",
      "pct": 100,
-     "peso": 24.1
+     "peso": 24.7
     },
     {
      "es": "Derivadas y optimizacion",
      "en": "Derivadas y optimizacion",
      "pct": 100,
-     "peso": 16.2
+     "peso": 16.0
     },
     {
      "es": "Programacion lineal",
      "en": "Programacion lineal",
      "pct": 100,
-     "peso": 14.1
+     "peso": 14.2
     },
     {
      "es": "Funciones y limites",
      "en": "Funciones y limites",
      "pct": 100,
-     "peso": 13.7
+     "peso": 14.0
     },
     {
      "es": "Matrices",
      "en": "Matrices",
      "pct": 100,
-     "peso": 12.3
+     "peso": 12.2
     }
    ]
   },
@@ -3195,19 +3533,19 @@
      "es": "Geometria: vectores, rectas y planos",
      "en": "Geometria: vectores, rectas y planos",
      "pct": 100,
-     "peso": 27.7
+     "peso": 27.5
     },
     {
      "es": "Probabilidad",
      "en": "Probabilidad",
      "pct": 100,
-     "peso": 20.5
+     "peso": 20.4
     },
     {
      "es": "Sistemas de ecuaciones lineales",
      "en": "Sistemas de ecuaciones lineales",
      "pct": 100,
-     "peso": 16.1
+     "peso": 16.4
     },
     {
      "es": "Matrices y determinantes",
@@ -3450,37 +3788,37 @@
    "n_conv": 2,
    "rango": "2023–2026",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 5,
    "top": [
     {
-     "es": "Embarazo, parto y puerperio",
-     "en": "Embarazo, parto y puerperio",
+     "es": "Cirugía y urgencias",
+     "en": "Cirugía y urgencias",
      "pct": 100,
-     "peso": 1.3
-    },
-    {
-     "es": "Sistema endocrino",
-     "en": "Sistema endocrino",
-     "pct": 50,
-     "peso": 0.6
-    },
-    {
-     "es": "Bioestadística y epidemiología",
-     "en": "Bioestadística y epidemiología",
-     "pct": 50,
-     "peso": 0.6
-    },
-    {
-     "es": "Sistema renal y urinario",
-     "en": "Sistema renal y urinario",
-     "pct": 50,
-     "peso": 0.6
+     "peso": 13.8
     },
     {
      "es": "Sistema gastrointestinal",
      "en": "Sistema gastrointestinal",
-     "pct": 50,
-     "peso": 0.6
+     "pct": 100,
+     "peso": 11.3
+    },
+    {
+     "es": "Sistema cardiovascular",
+     "en": "Sistema cardiovascular",
+     "pct": 100,
+     "peso": 8.8
+    },
+    {
+     "es": "Sistema endocrino",
+     "en": "Sistema endocrino",
+     "pct": 100,
+     "peso": 8.4
+    },
+    {
+     "es": "Embarazo, parto y puerperio",
+     "en": "Embarazo, parto y puerperio",
+     "pct": 100,
+     "peso": 7.9
     }
    ]
   }

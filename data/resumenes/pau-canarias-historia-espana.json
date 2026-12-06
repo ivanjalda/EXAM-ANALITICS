@@ -86,8 +86,8 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "cuba",
     "nacionalismo",
+    "cuba",
     "alfonso xii",
     "restauracion"
    ]
@@ -155,9 +155,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "castilla",
-    "cortes",
     "repoblacion",
-    "fueros"
+    "cortes",
+    "aragon"
    ]
   },
   {
@@ -172,8 +172,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "fernando vii",
-    "guerra de la independencia",
     "absolutismo",
+    "guerra de la independencia",
     "constitucion de 1812"
    ]
   },
@@ -189,8 +189,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "transicion",
-    "pactos de la moncloa",
     "constitucion de 1978",
+    "pactos de la moncloa",
     "estado de las autonomias"
    ]
   },
@@ -205,8 +205,8 @@
    "ultima": "2022 Junio (HCCSS y Arte)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "neolitico",
     "paleolitico",
+    "neolitico",
     "romanizacion"
    ]
   },
@@ -224,7 +224,7 @@
     "segunda republica",
     "estatuto de autonomia",
     "bienio reformista",
-    "frente popular"
+    "constitucion de 1931"
    ]
   },
   {
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "guerra de sucesion",
     "decretos de nueva planta",
-    "despotismo ilustrado",
-    "ilustracion"
+    "guerra de sucesion",
+    "ilustracion",
+    "despotismo ilustrado"
    ]
   },
   {
@@ -1980,7 +1980,7 @@
    "salio": 14,
    "de": 25,
    "pct": 56,
-   "preguntas": 23,
+   "preguntas": 22,
    "anios": [
     "2018 Julio",
     "2019 Julio",
@@ -2100,24 +2100,6 @@
    ]
   },
   {
-   "concepto": "guerra civil",
-   "tema": "Guerra Civil",
-   "salio": 8,
-   "de": 25,
-   "pct": 32,
-   "preguntas": 11,
-   "anios": [
-    "2017 Junio",
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio",
-    "2025 Junio (Ciencias)",
-    "2026 Julio",
-    "2026 Junio (Ciencias)",
-    "2026 Junio (HCCSS y Arte)"
-   ]
-  },
-  {
    "concepto": "nacionalismo",
    "tema": "Restauracion (1874-1902)",
    "salio": 8,
@@ -2133,6 +2115,23 @@
     "2024 Junio (Ciencias)",
     "2025 Julio",
     "2025 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "guerra civil",
+   "tema": "Guerra Civil",
+   "salio": 7,
+   "de": 25,
+   "pct": 28,
+   "preguntas": 10,
+   "anios": [
+    "2017 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2025 Junio (Ciencias)",
+    "2026 Julio",
+    "2026 Junio (Ciencias)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
@@ -2153,7 +2152,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2170,7 +2169,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2309,7 +2308,7 @@
    ]
   },
   {
-   "concepto": "mendizabal",
+   "concepto": "madoz",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2324,7 +2323,7 @@
    ]
   },
   {
-   "concepto": "madoz",
+   "concepto": "mendizabal",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2397,7 +2396,7 @@
    ]
   },
   {
-   "concepto": "textil catalan",
+   "concepto": "siderurgia",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2411,7 +2410,7 @@
    ]
   },
   {
-   "concepto": "siderurgia",
+   "concepto": "textil catalan",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2613,7 +2612,7 @@
    ]
   },
   {
-   "concepto": "espartero",
+   "concepto": "maria cristina",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -2626,7 +2625,7 @@
    ]
   },
   {
-   "concepto": "maria cristina",
+   "concepto": "espartero",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -3133,6 +3132,20 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
    "tema": "Economia y sociedad del siglo XIX",
    "texto": "(2 puntos) Describe la evolución de la industria textil catalana, la siderurgia y la minería a lo largo del siglo XIX B-5- Estándar 122.- (2 puntos) Explica las causas de la formación del Frente Popular y las actuaciones tras su triunfo electoral, hasta el comienzo de la guerra",
    "opciones": {},
@@ -3572,19 +3585,6 @@
    "anios": [
     "2026 Julio",
     "2026 Junio (Ciencias)"
-   ]
-  },
-  {
-   "tema": "Guerra Civil",
-   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "anios": [
-    "2020 Julio (Ciencias)",
-    "2021 Junio (HCCSS y Arte)"
    ]
   }
  ],
@@ -3876,6 +3876,20 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2020 Julio (Ciencias)",
+    "2021 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
    "tema": "Economia y sociedad del siglo XIX",
    "texto": "(2 puntos) Describe la evolución de la industria textil catalana, la siderurgia y la minería a lo largo del siglo XIX B-5- Estándar 122.- (2 puntos) Explica las causas de la formación del Frente Popular y las actuaciones tras su triunfo electoral, hasta el comienzo de la guerra",
    "opciones": {},
@@ -4316,19 +4330,6 @@
     "2026 Julio",
     "2026 Junio (Ciencias)"
    ]
-  },
-  {
-   "tema": "Guerra Civil",
-   "texto": "Las Palmas de Gran Canaria, 22 julio de 1936",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "anios": [
-    "2020 Julio (Ciencias)",
-    "2021 Junio (HCCSS y Arte)"
-   ]
   }
  ],
  "oficiales": [
@@ -4516,7 +4517,7 @@
   },
   {
    "dias": "Días 9-11",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (cuba, nacionalismo, alfonso xii) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (nacionalismo, cuba, alfonso xii) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-14",
@@ -4532,19 +4533,19 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, cortes, repoblacion) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, repoblacion, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, guerra de la independencia, absolutismo) y sus preguntas repetidas."
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, absolutismo, guerra de la independencia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Transicion y democracia: conceptos que más salen (transicion, pactos de la moncloa, constitucion de 1978) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (transicion, constitucion de 1978, pactos de la moncloa) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (neolitico, paleolitico, romanizacion) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (paleolitico, neolitico, romanizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",

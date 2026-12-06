@@ -55,8 +55,8 @@
    "ejemplos_es": [
     "derivada",
     "maximo",
-    "crecimiento",
-    "decrecimiento"
+    "decrecimiento",
+    "crecimiento"
    ]
   },
   {
@@ -72,8 +72,8 @@
    "ejemplos_es": [
     "matriz",
     "inversa",
-    "rango",
-    "matrices"
+    "matrices",
+    "rango"
    ]
   },
   {
@@ -106,7 +106,7 @@
    "ejemplos_es": [
     "sistema",
     "discutir",
-    "determinado",
+    "incompatible",
     "gauss"
    ]
   },
@@ -123,8 +123,8 @@
    "ejemplos_es": [
     "area",
     "volumen",
-    "tetraedro",
-    "angulo"
+    "angulo",
+    "tetraedro"
    ]
   },
   {
@@ -2054,7 +2054,7 @@
    ]
   },
   {
-   "concepto": "determinado",
+   "concepto": "incompatible",
    "tema": "Sistemas de ecuaciones lineales",
    "salio": 2,
    "de": 9,
@@ -2078,7 +2078,7 @@
    ]
   },
   {
-   "concepto": "incompatible",
+   "concepto": "determinado",
    "tema": "Sistemas de ecuaciones lineales",
    "salio": 2,
    "de": 9,
@@ -2103,6 +2103,22 @@
   }
  ],
  "repetidas": [
+  {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Estudiar la compatibilidad y solubilidad del siguiente sistema según los valores de K:  −x + 2y + 3z = 7, y − 2z = 0, x + y + Kz =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 9,
+   "pct": 56,
+   "anios": [
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
   {
    "tema": "Geometria: vectores, rectas y planos",
    "texto": "Hallar el plano paralelo a la recta r y que contiene a la recta s, donde:  x = 1 + λ, z+2 y = 2 − λ, =y−1= z = 3 + 2λ",
@@ -2149,21 +2165,6 @@
     "2021 Convocatoria anual",
     "2022 Convocatoria anual",
     "2023 Convocatoria anual"
-   ]
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Estudiar la compatibilidad y solubilidad del siguiente sistema según los valores de K:  −x + 2y + 3z = 7, y − 2z = 0, x + y + Kz =",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2021 Convocatoria anual",
-    "2022 Convocatoria anual",
-    "2023 Convocatoria anual",
-    "2025 Convocatoria anual"
    ]
   },
   {
@@ -2261,19 +2262,6 @@
    "anios": [
     "2021 Convocatoria anual",
     "2022 Convocatoria anual"
-   ]
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Estudiar la solubilidad del siguiente sistema según los valores de λ:  2x + y − 2z = −1, −x − 3y + z = −2, 2y + λz = ii) 1.25 ptos",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "anios": [
-    "2018 Convocatoria anual",
-    "2020 Convocatoria anual"
    ]
   },
   {
@@ -2474,6 +2462,22 @@
  ],
  "simulacro": [
   {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "Estudiar la compatibilidad y solubilidad del siguiente sistema según los valores de K:  −x + 2y + 3z = 7, y − 2z = 0, x + y + Kz =",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 9,
+   "pct": 56,
+   "anios": [
+    "2020 Convocatoria anual",
+    "2021 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual",
+    "2025 Convocatoria anual"
+   ]
+  },
+  {
    "tema": "Geometria: vectores, rectas y planos",
    "texto": "Hallar el plano paralelo a la recta r y que contiene a la recta s, donde:  x = 1 + λ, z+2 y = 2 − λ, =y−1= z = 3 + 2λ",
    "opciones": {},
@@ -2519,21 +2523,6 @@
     "2021 Convocatoria anual",
     "2022 Convocatoria anual",
     "2023 Convocatoria anual"
-   ]
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Estudiar la compatibilidad y solubilidad del siguiente sistema según los valores de K:  −x + 2y + 3z = 7, y − 2z = 0, x + y + Kz =",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "anios": [
-    "2021 Convocatoria anual",
-    "2022 Convocatoria anual",
-    "2023 Convocatoria anual",
-    "2025 Convocatoria anual"
    ]
   },
   {
@@ -2631,19 +2620,6 @@
    "anios": [
     "2021 Convocatoria anual",
     "2022 Convocatoria anual"
-   ]
-  },
-  {
-   "tema": "Sistemas de ecuaciones lineales",
-   "texto": "Estudiar la solubilidad del siguiente sistema según los valores de λ:  2x + y − 2z = −1, −x − 3y + z = −2, 2y + λz = ii) 1.25 ptos",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "anios": [
-    "2018 Convocatoria anual",
-    "2020 Convocatoria anual"
    ]
   },
   {
@@ -2955,7 +2931,7 @@
  "claves_es": [
   "Los 5 temas que más pesan (Geometria: vectores, rectas y planos, Derivadas y aplicaciones, Matrices y determinantes, Integrales, Sistemas de ecuaciones lineales) suman el 84 % de todas las preguntas: empieza por ellos.",
   "12 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 67 % de las preguntas.",
-  "Hemos encontrado 27 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Hemos encontrado 26 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
   "Probabilidad está subiendo en los últimos años (1.0 preguntas de media por examen)."
  ],
  "trampas_es": [
@@ -2973,11 +2949,11 @@
   },
   {
    "dias": "Días 9-13",
-   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, maximo, crecimiento) y sus preguntas repetidas."
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, maximo, decrecimiento) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-16",
-   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, inversa, rango) y sus preguntas repetidas."
+   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, inversa, matrices) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
@@ -2985,11 +2961,11 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, determinado) y sus preguntas repetidas."
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, incompatible) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Geometria metrica: conceptos que más salen (area, volumen, tetraedro) y sus preguntas repetidas."
+   "tarea": "Geometria metrica: conceptos que más salen (area, volumen, angulo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",

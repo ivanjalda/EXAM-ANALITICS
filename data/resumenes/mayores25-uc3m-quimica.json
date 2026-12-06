@@ -68,8 +68,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "acido",
-    "base",
     "neutralizacion",
+    "base",
     "hidrolisis"
    ]
   },
@@ -86,8 +86,8 @@
    "ejemplos_es": [
     "energia de ionizacion",
     "afinidad electronica",
-    "tabla periodica",
-    "sistema periodico"
+    "radio atomico",
+    "tabla periodica"
    ]
   },
   {
@@ -104,7 +104,7 @@
     "anodo",
     "catodo",
     "oxidacion",
-    "reduccion"
+    "pila"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "fuerzas intermoleculares"
+    "polaridad"
    ]
   },
   {
@@ -170,9 +170,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "cetona",
     "aldehido",
-    "ester"
+    "ester",
+    "cetona"
    ]
   },
   {
@@ -1832,18 +1832,6 @@
    ]
   },
   {
-   "concepto": "nomenclatura",
-   "tema": "Formulacion y estequiometria",
-   "salio": 2,
-   "de": 6,
-   "pct": 33,
-   "preguntas": 2,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
    "concepto": "formulacion",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
@@ -1856,8 +1844,8 @@
    ]
   },
   {
-   "concepto": "cetona",
-   "tema": "Quimica organica",
+   "concepto": "nomenclatura",
+   "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
    "pct": 33,
@@ -1881,6 +1869,18 @@
   },
   {
    "concepto": "grupo funcional",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "cetona",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2555,11 +2555,11 @@
   },
   {
    "dias": "Días 10-12",
-   "tarea": "Acidos y bases: conceptos que más salen (acido, base, neutralizacion) y sus preguntas repetidas."
+   "tarea": "Acidos y bases: conceptos que más salen (acido, neutralizacion, base) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
-   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, tabla periodica) y sus preguntas repetidas."
+   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, radio atomico) y sus preguntas repetidas."
   },
   {
    "dias": "Días 15-16",
@@ -2579,7 +2579,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, aldehido) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, aldehido, ester) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
