@@ -130,14 +130,15 @@ def limpiar_lineas(texto):
 def separar(texto, formato):
     """Devuelve [{n, enunciado, opciones:{clave:texto}}] siguiendo el orden 1,2,3... de las preguntas."""
     lineas = limpiar_lineas(texto)
-    if formato == "1-4":
+    m = re.match(r"^([1a-hA-H])-([1-9a-hA-H])$", formato or "")
+    if formato == "1-4" or (m and m.group(1) == "1"):
         claves = ["1", "2", "3", "4", "5"]
-    elif formato in ("a-d", "A-D", "A-C", "a-e", "A-E"):
-        claves = list("ABCDE")
+    elif m:
+        claves = [chr(c) for c in range(ord(m.group(1).upper()), ord(m.group(2).upper()) + 1)]
     else:
         claves = []
     re_q = re.compile(r"^(?:pregunta|cuesti[oó]n|ejercicio|problema|question)?\s*(\d{1,3})\s*[\.\)-]\s*(.*)$", re.I)
-    re_o = re.compile(r"^([1-5]|[A-Ea-e])\s*[\.\)]\s+(.*)$")
+    re_o = re.compile(r"^([1-5]|[A-Ha-h])\s*[\.\)]\s+(.*)$")
     pregs, actual, op = [], None, None
     esperada = 1
     for l in lineas:
@@ -176,7 +177,7 @@ def plantilla(texto, formato):
     if formato == "1-4":
         pares = re.findall(r"\b(\d{1,3})\s+([1-5])\b", t)
     else:
-        pares = re.findall(r"\b(\d{1,3})\s*[\.\-:]?\s+([A-Ea-e])\b", t)
+        pares = re.findall(r"\b(\d{1,3})\s*[\.\-:]?\s+([A-Ha-h])\b", t)
     res = {}
     for n, r in pares:
         n = int(n)
@@ -213,6 +214,27 @@ def palabras(texto):
     return {w for w in re.findall(r"[a-z0-9ñ]{4,}", norm(texto)) if w not in STOP and not w.isdigit()}
 
 
+INSTRUCCION = re.compile(r"\b(elija|responda|conteste|calificar|puntos?|minutos|extensi[oó]n|l[ií]neas|instrucciones|tiempo|"
+                         r"duraci[oó]n|opci[oó]n [ab]\b|criterios|se valorar)", re.I)
+
+
+def items_desarrollo(texto, clasif):
+    """Exámenes de desarrollo (PAU, etc.): cada frase o apartado que trata un tema del temario es un 'ítem'."""
+    plano = re.sub(r"\s+", " ", " ".join(limpiar_lineas(texto)))
+    trozos = re.split(r"(?<=[\.\?\!:])\s+(?=[A-ZÁÉÍÓÚ¿\d-])|\s-\.?\s|\s[a-h]\)\s|\s\d{1,2}[\.\)]-?\s", plano)
+    out, n = [], 0
+    for t in trozos:
+        t = t.strip(" -.")
+        if len(t) < 12 or len(t) > 600:
+            continue
+        tema, hits = clasificar(t, clasif)
+        if tema == "Otros" or (INSTRUCCION.search(t) and len(hits) < 2):
+            continue
+        n += 1
+        out.append({"n": n, "enunciado": t, "opciones": {}, "pre": (tema, hits)})
+    return out
+
+
 # ------------------------------------------------------------------ análisis de una prueba
 def analizar(b):
     formato = b.get("opciones", "1-4")
@@ -230,7 +252,8 @@ def analizar(b):
         if not bajar(c["examen"], pdf):
             continue
         tx = texto_pdf(pdf)
-        pregs = separar(tx, formato)
+        desarrollo = b.get("tipo") == "desarrollo" or formato in ("ninguna", None, "")
+        pregs = items_desarrollo(tx, clasif) if desarrollo else separar(tx, formato)
         DIAG[c["examen"]] = "texto %d letras, %d preguntas" % (len(tx), len(pregs))
         if len(pregs) < 3:
             continue
@@ -246,7 +269,7 @@ def analizar(b):
                 resp = plantilla(texto_pdf(pr), formato)
         for p in pregs:
             texto_cl = p["enunciado"] + " " + " ".join(p["opciones"].values())
-            p["tema"], p["claves"] = clasificar(texto_cl, clasif)
+            p["tema"], p["claves"] = p.pop("pre", None) or clasificar(texto_cl, clasif)
             p["correcta"] = resp.get(p["n"])
             p["conv"] = etiqueta
             p["anio"] = c.get("anio")
@@ -287,7 +310,7 @@ def resumir(b, convs, todas, oficiales):
                       "preguntas": len(ps), "media_por_examen": round(len(ps) / max(1, n), 1),
                       "ultima": cs[-1] if cs else "", "tendencia": tendencia(pc, convs),
                       "ejemplos_es": ejemplos})
-    temas.sort(key=lambda x: (-x["peso"], -x["porcentaje"]))
+    temas.sort(key=lambda x: (x["tema_es"] == "Otros", -x["peso"], -x["porcentaje"]))
 
     # conceptos (palabras clave del temario) que se repiten año tras año
     concepto_convs = defaultdict(set)
@@ -312,7 +335,7 @@ def resumir(b, convs, todas, oficiales):
             indice[w].append(i)
     usado, grupos = set(), []
     for i, s in enumerate(bolsas):
-        if i in usado or len(s) < 4:
+        if i in usado or len(s) < 4 or todas[i]["tema"] == "Otros" or (INSTRUCCION.search(todas[i]["enunciado"][:200]) and not todas[i]["opciones"]):
             continue
         cand = Counter()
         for w in s:
@@ -353,12 +376,14 @@ def resumir(b, convs, todas, oficiales):
         simulacro += extra[:60 - len(simulacro)]
 
     # datos útiles reales
-    neg = round(100 * sum(p["neg"] for p in todas) / max(1, len(todas)))
+    es_test = any(p["opciones"] for p in todas)
+    neg = round(100 * sum(p["neg"] for p in todas) / max(1, len(todas))) if es_test else 0
     corr = Counter(p["correcta"] for p in todas if p.get("correcta"))
     tot_c = sum(corr.values())
     reparto = {k: round(100 * v / tot_c) for k, v in sorted(corr.items())} if tot_c else {}
     media_preg = round(len(todas) / max(1, n))
-    top5 = sum(t["peso"] for t in temas[:5])
+    temas_ok = [t for t in temas if t["tema_es"] != "Otros"]
+    top5 = sum(t["peso"] for t in temas_ok[:5])
     altos = [s for s in subtemas if s["pct"] >= 60]
     cobertura = round(100 * sum(1 for p in todas if any(k in {s["concepto"] for s in altos} for k in p["claves"])) / max(1, len(todas)))
     nombre = b.get("nombre_es", b["id"])
@@ -366,7 +391,7 @@ def resumir(b, convs, todas, oficiales):
     claves = []
     if temas:
         claves.append("Los 5 temas que más pesan (%s) suman el %d %% de todas las preguntas: empieza por ellos." % (
-            ", ".join(t["tema_es"] for t in temas[:5]), round(top5)))
+            ", ".join(t["tema_es"] for t in temas_ok[:5]), round(top5)))
     if altos:
         claves.append("%d conceptos han salido en el 60 %% o más de los exámenes; dominándolos cubres en torno al %d %% de las preguntas." % (
             len(altos), cobertura))
@@ -376,7 +401,7 @@ def resumir(b, convs, todas, oficiales):
         if t["tendencia"] == "sube":
             claves.append("%s está subiendo en los últimos años (%s preguntas de media por examen)." % (t["tema_es"], t["media_por_examen"]))
     trampas = []
-    if neg:
+    if neg >= 3:
         trampas.append("El %d %% de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones." % neg)
     if reparto:
         trampas.append("Reparto real de respuestas correctas: %s. No hay una letra «favorita»: no contestes al azar por patrón." % (
@@ -403,8 +428,8 @@ def resumir(b, convs, todas, oficiales):
         estructura = "Todas las preguntas del examen salen de la lista oficial (%d preguntas analizadas)." % len(todas)
         previs = 5
     else:
-        estructura = "Unas %d preguntas por examen%s (media de %d convocatorias oficiales analizadas)." % (
-            media_preg, " tipo test" if b.get("opciones", "1-4") != "ninguna" else "", n)
+        estructura = ("Unas %d preguntas tipo test por examen (media de %d convocatorias oficiales analizadas)." % (media_preg, n)
+                      if es_test else "Examen de desarrollo: %d convocatorias oficiales analizadas; de media se tocan %d puntos del temario en cada examen." % (n, media_preg))
     return {
         "id": b["id"], "examen": b.get("examen", b["id"]), "institucion": b.get("institucion", ""),
         "pais": b.get("pais", ""), "prueba_es": nombre, "prueba_en": b.get("nombre_en", nombre),
@@ -414,7 +439,7 @@ def resumir(b, convs, todas, oficiales):
         "preguntas": [{"anio": p["anio"], "conv": p["conv"], "n": p["n"], "tema": p["tema"]} for p in todas],
         "subtemas": subtemas[:60], "repetidas": grupos[:MAX_REPETIDAS], "simulacro": simulacro,
         "oficiales": oficiales, "n_preguntas": len(todas),
-        "datos": {"negativas_pct": neg, "reparto_correctas": reparto, "media_preguntas": media_preg,
+        "datos": None if not es_test else {"negativas_pct": neg, "reparto_correctas": reparto, "media_preguntas": media_preg,
                   "cobertura_conceptos_60": cobertura},
         "claves_es": claves, "trampas_es": trampas, "tecnica_es": tecnica, "plan_es": plan,
         "dificultad": 4 if media_preg >= 150 else 3, "previsibilidad": previs,
