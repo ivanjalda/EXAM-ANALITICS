@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-06",
- "total": 86,
- "examenes_analizados": 868,
+ "total": 87,
+ "examenes_analizados": 873,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -1347,6 +1347,52 @@
    ]
   },
   {
+   "id": "eir",
+   "examen": "eir",
+   "institucion": "Ministerio de Sanidad",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "EIR – Enfermería",
+   "asignatura_en": "EIR – Nursing (Spanish nursing residency exam)",
+   "n_conv": 3,
+   "rango": "2020–2024",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Enfermería médico-quirúrgica",
+     "en": "Enfermería médico-quirúrgica",
+     "pct": 100,
+     "peso": 33.3
+    },
+    {
+     "es": "Investigación y estadística",
+     "en": "Investigación y estadística",
+     "pct": 33,
+     "peso": 16.7
+    },
+    {
+     "es": "Farmacología y administración de medicamentos",
+     "en": "Farmacología y administración de medicamentos",
+     "pct": 33,
+     "peso": 8.3
+    },
+    {
+     "es": "Metodología enfermera (NANDA-NIC-NOC)",
+     "en": "Metodología enfermera (NANDA-NIC-NOC)",
+     "pct": 33,
+     "peso": 8.3
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 33.3
+    }
+   ]
+  },
+  {
    "id": "eoi-euskadi-ingles",
    "examen": "eoi",
    "institucion": "Gobierno Vasco – Departamento de Educación",
@@ -1870,40 +1916,40 @@
    "fase": "unica",
    "asignatura_es": "Guardia Civil – ingreso en la Escala de Cabos y Guardias",
    "asignatura_en": "Civil Guard – Corporals and Guards entry exam",
-   "n_conv": 1,
+   "n_conv": 2,
    "rango": "2022–2022",
    "dificultad": 3,
-   "previsibilidad": 2,
+   "previsibilidad": 5,
    "top": [
-    {
-     "es": "Ingles",
-     "en": "Ingles",
-     "pct": 100,
-     "peso": 30.0
-    },
-    {
-     "es": "Ortografia y gramatica",
-     "en": "Ortografia y gramatica",
-     "pct": 100,
-     "peso": 10.0
-    },
     {
      "es": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
      "en": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
      "pct": 100,
-     "peso": 10.0
+     "peso": 22.4
     },
     {
-     "es": "Derechos humanos y proteccion civil",
-     "en": "Derechos humanos y proteccion civil",
+     "es": "Derecho constitucional",
+     "en": "Derecho constitucional",
      "pct": 100,
-     "peso": 10.0
+     "peso": 13.5
     },
     {
-     "es": "Otros",
-     "en": "Otros",
+     "es": "Derecho procesal penal",
+     "en": "Derecho procesal penal",
      "pct": 100,
-     "peso": 40.0
+     "peso": 6.8
+    },
+    {
+     "es": "Derecho penal",
+     "en": "Derecho penal",
+     "pct": 100,
+     "peso": 6.2
+    },
+    {
+     "es": "Proteccion de datos y seguridad ciudadana",
+     "en": "Proteccion de datos y seguridad ciudadana",
+     "pct": 100,
+     "peso": 6.2
     }
    ]
   },
@@ -2282,7 +2328,7 @@
    "fase": "unica",
    "asignatura_es": "OPE Comunidad de Madrid – Técnico en Cuidados Auxiliares de Enfermería (TCAE)",
    "asignatura_en": "Madrid regional health service – Nursing assistant (TCAE)",
-   "n_conv": 1,
+   "n_conv": 2,
    "rango": "2025–2025",
    "dificultad": 3,
    "previsibilidad": 2,
@@ -2291,7 +2337,7 @@
      "es": "Cuidados de enfermería y TCAE",
      "en": "Cuidados de enfermería y TCAE",
      "pct": 100,
-     "peso": 13.0
+     "peso": 13.5
     },
     {
      "es": "Legislación sanitaria y estatutaria",
@@ -2300,22 +2346,22 @@
      "peso": 9.0
     },
     {
-     "es": "Calidad, gestión y documentación",
-     "en": "Calidad, gestión y documentación",
-     "pct": 100,
-     "peso": 6.0
-    },
-    {
      "es": "Higiene, esterilización y prevención de infecciones",
      "en": "Higiene, esterilización y prevención de infecciones",
      "pct": 100,
      "peso": 3.0
     },
     {
+     "es": "Calidad, gestión y documentación",
+     "en": "Calidad, gestión y documentación",
+     "pct": 50,
+     "peso": 3.0
+    },
+    {
      "es": "Atención de enfermería especializada",
      "en": "Atención de enfermería especializada",
      "pct": 100,
-     "peso": 2.0
+     "peso": 2.5
     }
    ]
   },

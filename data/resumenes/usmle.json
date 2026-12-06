@@ -31,8 +31,8 @@
    "ejemplos_es": [
     "emergency department",
     "trauma",
-    "postoperative",
-    "surgery"
+    "surgery",
+    "postoperative"
    ]
   },
   {
@@ -117,7 +117,7 @@
     "lung",
     "asthma",
     "pneumonia",
-    "tuberculosis"
+    "pleural effusion"
    ]
   },
   {
@@ -133,8 +133,8 @@
    "ejemplos_es": [
     "breast",
     "menstrual",
-    "estrogen",
-    "prostate"
+    "prostate",
+    "estrogen"
    ]
   },
   {
@@ -149,8 +149,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "kidney",
-    "urinary tract infection",
     "creatinine",
+    "urinary tract infection",
     "dialysis"
    ]
   },
@@ -168,7 +168,7 @@
     "rash",
     "fracture",
     "melanoma",
-    "osteoporosis"
+    "gout"
    ]
   },
   {
@@ -199,10 +199,10 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "headache",
     "seizure",
+    "headache",
     "meningitis",
-    "vision"
+    "parkinson"
    ]
   },
   {
@@ -264,8 +264,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "edema",
-    "atrophy",
-    "biopsy"
+    "biopsy",
+    "atrophy"
    ]
   },
   {
@@ -370,8 +370,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "interpreter",
-    "ethics"
+    "ethics",
+    "interpreter"
    ]
   },
   {
@@ -385,8 +385,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "genetic",
-    "mutation"
+    "mutation",
+    "genetic"
    ]
   },
   {
@@ -2164,7 +2164,7 @@
    ]
   },
   {
-   "concepto": "headache",
+   "concepto": "seizure",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2176,7 +2176,7 @@
    ]
   },
   {
-   "concepto": "seizure",
+   "concepto": "headache",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2350,7 +2350,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cirugía y urgencias: conceptos que más salen (emergency department, trauma, postoperative) y sus preguntas repetidas."
+   "tarea": "Cirugía y urgencias: conceptos que más salen (emergency department, trauma, surgery) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -2374,11 +2374,11 @@
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, estrogen) y sus preguntas repetidas."
+   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, prostate) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, urinary tract infection, creatinine) y sus preguntas repetidas."
+   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, creatinine, urinary tract infection) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -2390,7 +2390,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, meningitis) y sus preguntas repetidas."
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (seizure, headache, meningitis) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

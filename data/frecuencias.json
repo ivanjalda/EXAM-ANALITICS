@@ -3117,6 +3117,117 @@
     }
    ]
   },
+  "eir": {
+   "nombre": "EIR – Enfermería",
+   "examen": "eir",
+   "fuente": "https://fse.sanidad.gob.es/fseweb/",
+   "convocatorias": [
+    2020,
+    2023,
+    2024
+   ],
+   "preguntas": 12,
+   "temas": 5,
+   "pareto_temas": 3,
+   "ranking": [
+    {
+     "tema": "Otros",
+     "preguntas": 4,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 33.33,
+     "rango": 1
+    },
+    {
+     "tema": "Enfermería médico-quirúrgica",
+     "preguntas": 4,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.66,
+     "rango": 2
+    },
+    {
+     "tema": "Investigación y estadística",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 2
+      }
+     ],
+     "acumulado": 83.33,
+     "rango": 3
+    },
+    {
+     "tema": "Farmacología y administración de medicamentos",
+     "preguntas": 1,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 91.66,
+     "rango": 4
+    },
+    {
+     "tema": "Metodología enfermera (NANDA-NIC-NOC)",
+     "preguntas": 1,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 99.99,
+     "rango": 5
+    }
+   ]
+  },
   "eoi-euskadi-ingles": {
    "nombre": "EOI País Vasco – Certificación de Inglés (B1, B2, C1)",
    "examen": "eoi",
@@ -3744,89 +3855,309 @@
    "convocatorias": [
     2022
    ],
-   "preguntas": 10,
-   "temas": 5,
-   "pareto_temas": 3,
+   "preguntas": 192,
+   "temas": 15,
+   "pareto_temas": 8,
    "ranking": [
     {
-     "tema": "Otros",
-     "preguntas": 4,
-     "porcentaje": 40.0,
-     "porcentaje_recientes": 40.0,
+     "tema": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
+     "preguntas": 43,
+     "porcentaje": 22.4,
+     "porcentaje_recientes": 22.4,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 25
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 18
+      }
+     ],
+     "acumulado": 22.4,
+     "rango": 1
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 34,
+     "porcentaje": 17.71,
+     "porcentaje_recientes": 17.71,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 18
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 16
+      }
+     ],
+     "acumulado": 40.11,
+     "rango": 2
+    },
+    {
+     "tema": "Derecho constitucional",
+     "preguntas": 26,
+     "porcentaje": 13.54,
+     "porcentaje_recientes": 13.54,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 14
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 12
+      }
+     ],
+     "acumulado": 53.65,
+     "rango": 3
+    },
+    {
+     "tema": "Derecho procesal penal",
+     "preguntas": 13,
+     "porcentaje": 6.77,
+     "porcentaje_recientes": 6.77,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 8
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 5
+      }
+     ],
+     "acumulado": 60.42,
+     "rango": 4
+    },
+    {
+     "tema": "Derecho penal",
+     "preguntas": 12,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 8
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 4
+      }
+     ],
+     "acumulado": 66.67,
+     "rango": 5
+    },
+    {
+     "tema": "Proteccion de datos y seguridad ciudadana",
+     "preguntas": 12,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 7
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 5
+      }
+     ],
+     "acumulado": 72.92,
+     "rango": 6
+    },
+    {
+     "tema": "Derechos humanos y proteccion civil",
+     "preguntas": 11,
+     "porcentaje": 5.73,
+     "porcentaje_recientes": 5.73,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 7
+      },
       {
        "s": "2022 Prueba de conocimientos – ejercicio 2A",
        "n": 4
       }
      ],
-     "acumulado": 40.0,
-     "rango": 1
+     "acumulado": 78.65,
+     "rango": 7
     },
     {
-     "tema": "Ingles",
-     "preguntas": 3,
-     "porcentaje": 30.0,
-     "porcentaje_recientes": 30.0,
+     "tema": "Union Europea y organizacion territorial",
+     "preguntas": 9,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 4.69,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 6
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 3
+      }
+     ],
+     "acumulado": 83.34,
+     "rango": 8
+    },
+    {
+     "tema": "Ingles",
+     "preguntas": 9,
+     "porcentaje": 4.69,
+     "porcentaje_recientes": 4.69,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 5
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 4
+      }
+     ],
+     "acumulado": 88.03,
+     "rango": 9
+    },
+    {
+     "tema": "Derecho administrativo",
+     "preguntas": 7,
+     "porcentaje": 3.65,
+     "porcentaje_recientes": 3.65,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 4
+      },
       {
        "s": "2022 Prueba de conocimientos – ejercicio 2A",
        "n": 3
       }
      ],
-     "acumulado": 70.0,
-     "rango": 2
+     "acumulado": 91.68,
+     "rango": 10
+    },
+    {
+     "tema": "Igualdad y violencia de genero",
+     "preguntas": 5,
+     "porcentaje": 2.6,
+     "porcentaje_recientes": 2.6,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 3
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 2
+      }
+     ],
+     "acumulado": 94.28,
+     "rango": 11
+    },
+    {
+     "tema": "Extranjeria",
+     "preguntas": 3,
+     "porcentaje": 1.56,
+     "porcentaje_recientes": 1.56,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 2
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 1
+      }
+     ],
+     "acumulado": 95.84,
+     "rango": 12
+    },
+    {
+     "tema": "Sociologia, tecnologia y cultura general",
+     "preguntas": 3,
+     "porcentaje": 1.56,
+     "porcentaje_recientes": 1.56,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 2
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.4,
+     "rango": 13
+    },
+    {
+     "tema": "Topografia",
+     "preguntas": 3,
+     "porcentaje": 1.56,
+     "porcentaje_recientes": 1.56,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "n": 2
+      },
+      {
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.96,
+     "rango": 14
     },
     {
      "tema": "Ortografia y gramatica",
-     "preguntas": 1,
-     "porcentaje": 10.0,
-     "porcentaje_recientes": 10.0,
+     "preguntas": 2,
+     "porcentaje": 1.04,
+     "porcentaje_recientes": 1.04,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "2022 Prueba de conocimientos – ejercicio 2A",
        "n": 1
-      }
-     ],
-     "acumulado": 80.0,
-     "rango": 3
-    },
-    {
-     "tema": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
-     "preguntas": 1,
-     "porcentaje": 10.0,
-     "porcentaje_recientes": 10.0,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
+      },
       {
-       "s": "2022 Prueba de conocimientos – ejercicio 2A",
-       "n": 1
-      }
-     ],
-     "acumulado": 90.0,
-     "rango": 4
-    },
-    {
-     "tema": "Derechos humanos y proteccion civil",
-     "preguntas": 1,
-     "porcentaje": 10.0,
-     "porcentaje_recientes": 10.0,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2022 Prueba de conocimientos – ejercicio 2A",
+       "s": "2022 Prueba de conocimientos – ejercicio 3B",
        "n": 1
       }
      ],
      "acumulado": 100.0,
-     "rango": 5
+     "rango": 15
     }
    ]
   },
@@ -8043,63 +8374,95 @@
    "convocatorias": [
     2025
    ],
-   "preguntas": 100,
-   "temas": 6,
+   "preguntas": 200,
+   "temas": 7,
    "pareto_temas": 2,
    "ranking": [
     {
      "tema": "Otros",
-     "preguntas": 67,
-     "porcentaje": 67.0,
-     "porcentaje_recientes": 67.0,
+     "preguntas": 136,
+     "porcentaje": 68.0,
+     "porcentaje_recientes": 68.0,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+       "n": 69
+      },
       {
        "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
        "n": 67
       }
      ],
-     "acumulado": 67.0,
+     "acumulado": 68.0,
      "rango": 1
     },
     {
      "tema": "Cuidados de enfermería y TCAE",
-     "preguntas": 13,
-     "porcentaje": 13.0,
-     "porcentaje_recientes": 13.0,
+     "preguntas": 27,
+     "porcentaje": 13.5,
+     "porcentaje_recientes": 13.5,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+       "n": 14
+      },
       {
        "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
        "n": 13
       }
      ],
-     "acumulado": 80.0,
+     "acumulado": 81.5,
      "rango": 2
     },
     {
      "tema": "Legislación sanitaria y estatutaria",
-     "preguntas": 9,
+     "preguntas": 18,
      "porcentaje": 9.0,
      "porcentaje_recientes": 9.0,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
+       "s": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+       "n": 9
+      },
+      {
        "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
        "n": 9
       }
      ],
-     "acumulado": 89.0,
+     "acumulado": 90.5,
      "rango": 3
+    },
+    {
+     "tema": "Higiene, esterilización y prevención de infecciones",
+     "preguntas": 6,
+     "porcentaje": 3.0,
+     "porcentaje_recientes": 3.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+       "n": 3
+      },
+      {
+       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+       "n": 3
+      }
+     ],
+     "acumulado": 93.5,
+     "rango": 4
     },
     {
      "tema": "Calidad, gestión y documentación",
      "preguntas": 6,
-     "porcentaje": 6.0,
-     "porcentaje_recientes": 6.0,
+     "porcentaje": 3.0,
+     "porcentaje_recientes": 3.0,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -8108,40 +8471,44 @@
        "n": 6
       }
      ],
-     "acumulado": 95.0,
-     "rango": 4
-    },
-    {
-     "tema": "Higiene, esterilización y prevención de infecciones",
-     "preguntas": 3,
-     "porcentaje": 3.0,
-     "porcentaje_recientes": 3.0,
-     "aparece_en": 1,
-     "tendencia": "estable",
-     "subtemas": [
-      {
-       "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
-       "n": 3
-      }
-     ],
-     "acumulado": 98.0,
+     "acumulado": 96.5,
      "rango": 5
     },
     {
      "tema": "Atención de enfermería especializada",
-     "preguntas": 2,
-     "porcentaje": 2.0,
-     "porcentaje_recientes": 2.0,
+     "preguntas": 5,
+     "porcentaje": 2.5,
+     "porcentaje_recientes": 2.5,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+       "n": 3
+      },
       {
        "s": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
        "n": 2
       }
      ],
-     "acumulado": 100.0,
+     "acumulado": 99.0,
      "rango": 6
+    },
+    {
+     "tema": "Celador: funciones y traslados",
+     "preguntas": 2,
+     "porcentaje": 1.0,
+     "porcentaje_recientes": 1.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 7
     }
    ]
   },

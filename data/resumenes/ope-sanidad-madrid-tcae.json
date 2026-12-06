@@ -13,106 +13,724 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
   "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
  ],
- "estructura_es": "Examen de desarrollo: 1 convocatorias oficiales analizadas; de media se tocan 100 puntos del temario en cada examen.",
+ "estructura_es": "Unas 100 preguntas tipo test por examen (media de 2 convocatorias oficiales analizadas).",
  "temas": [
   {
    "tema_es": "Cuidados de enfermería y TCAE",
    "tema_en": "Cuidados de enfermería y TCAE",
-   "convocatorias_con_tema": 1,
+   "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 13.0,
-   "preguntas": 13,
-   "media_por_examen": 13.0,
+   "peso": 13.5,
+   "preguntas": 27,
+   "media_por_examen": 13.5,
    "ultima": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
    "tendencia": "estable",
    "ejemplos_es": [
     "cama",
     "alimentacion",
-    "aseo",
-    "traslado"
+    "sonda",
+    "aseo"
    ]
   },
   {
    "tema_es": "Legislación sanitaria y estatutaria",
    "tema_en": "Legislación sanitaria y estatutaria",
-   "convocatorias_con_tema": 1,
+   "convocatorias_con_tema": 2,
    "porcentaje": 100,
    "peso": 9.0,
-   "preguntas": 9,
+   "preguntas": 18,
    "media_por_examen": 9.0,
    "ultima": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
    "tendencia": "estable",
    "ejemplos_es": [
+    "prevencion de riesgos laborales",
     "autonomia del paciente",
-    "ley 41/2002",
-    "estatuto marco",
-    "violencia de genero"
+    "violencia de genero",
+    "ley 41/2002"
+   ]
+  },
+  {
+   "tema_es": "Higiene, esterilización y prevención de infecciones",
+   "tema_en": "Higiene, esterilización y prevención de infecciones",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 3.0,
+   "preguntas": 6,
+   "media_por_examen": 3.0,
+   "ultima": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "esterilizacion",
+    "autoclave",
+    "infeccion nosocomial",
+    "equipo de proteccion"
    ]
   },
   {
    "tema_es": "Calidad, gestión y documentación",
    "tema_en": "Calidad, gestión y documentación",
    "convocatorias_con_tema": 1,
-   "porcentaje": 100,
-   "peso": 6.0,
+   "porcentaje": 50,
+   "peso": 3.0,
    "preguntas": 6,
-   "media_por_examen": 6.0,
+   "media_por_examen": 3.0,
    "ultima": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
    "tendencia": "estable",
    "ejemplos_es": [
     "historia clinica",
     "atencion primaria",
-    "documentacion",
-    "atencion hospitalaria"
-   ]
-  },
-  {
-   "tema_es": "Higiene, esterilización y prevención de infecciones",
-   "tema_en": "Higiene, esterilización y prevención de infecciones",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 100,
-   "peso": 3.0,
-   "preguntas": 3,
-   "media_por_examen": 3.0,
-   "ultima": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "desinfeccion",
-    "infeccion nosocomial",
-    "esterilizacion"
+    "calidad",
+    "documentacion"
    ]
   },
   {
    "tema_es": "Atención de enfermería especializada",
    "tema_en": "Atención de enfermería especializada",
-   "convocatorias_con_tema": 1,
+   "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 2.0,
-   "preguntas": 2,
-   "media_por_examen": 2.0,
+   "peso": 2.5,
+   "preguntas": 5,
+   "media_por_examen": 2.5,
    "ultima": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
    "tendencia": "estable",
    "ejemplos_es": [
     "cuidados paliativos",
-    "herida"
+    "herida",
+    "urgencias"
+   ]
+  },
+  {
+   "tema_es": "Celador: funciones y traslados",
+   "tema_en": "Celador: funciones y traslados",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "peso": 1.0,
+   "preguntas": 2,
+   "media_por_examen": 1.0,
+   "ultima": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "almacen",
+    "camilla"
    ]
   },
   {
    "tema_es": "Otros",
    "tema_en": "Otros",
-   "convocatorias_con_tema": 1,
+   "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 67.0,
-   "preguntas": 67,
-   "media_por_examen": 67.0,
+   "peso": 68.0,
+   "preguntas": 136,
+   "media_por_examen": 68.0,
    "ultima": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
    "tendencia": "estable",
    "ejemplos_es": []
   }
  ],
  "preguntas": [
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 1,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 2,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 3,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 4,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 7,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 9,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 10,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 15,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 24,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 25,
+   "tema": "Atención de enfermería especializada"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 27,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 29,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 30,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 31,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 33,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 34,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 36,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 37,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 39,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 40,
+   "tema": "Celador: funciones y traslados"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 41,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 42,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 44,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 45,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 47,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 50,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 51,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 52,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 53,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 54,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 55,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 56,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 58,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 59,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 60,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 61,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 62,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 63,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 64,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 65,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 66,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 67,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 68,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 69,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 70,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 71,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 72,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 73,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 74,
+   "tema": "Higiene, esterilización y prevención de infecciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 75,
+   "tema": "Higiene, esterilización y prevención de infecciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 77,
+   "tema": "Celador: funciones y traslados"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 78,
+   "tema": "Atención de enfermería especializada"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 79,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 81,
+   "tema": "Higiene, esterilización y prevención de infecciones"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 82,
+   "tema": "Atención de enfermería especializada"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 83,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 85,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 86,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 87,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 88,
+   "tema": "Legislación sanitaria y estatutaria"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 89,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 90,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 91,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 92,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 93,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 94,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 95,
+   "tema": "Cuidados de enfermería y TCAE"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 96,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 97,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 99,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+   "n": 100,
+   "tema": "Otros"
+  },
   {
    "anio": 2025,
    "conv": "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)",
@@ -714,9 +1332,814 @@
    "tema": "Otros"
   }
  ],
- "subtemas": [],
- "repetidas": [],
- "simulacro": [],
+ "subtemas": [
+  {
+   "concepto": "cama",
+   "tema": "Cuidados de enfermería y TCAE",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 8,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "alimentacion",
+   "tema": "Cuidados de enfermería y TCAE",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 7,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "autonomia del paciente",
+   "tema": "Legislación sanitaria y estatutaria",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "prevencion de riesgos laborales",
+   "tema": "Legislación sanitaria y estatutaria",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "aseo",
+   "tema": "Cuidados de enfermería y TCAE",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "sonda",
+   "tema": "Cuidados de enfermería y TCAE",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 4,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "ley 41/2002",
+   "tema": "Legislación sanitaria y estatutaria",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "violencia de genero",
+   "tema": "Legislación sanitaria y estatutaria",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 3,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "traslado",
+   "tema": "Cuidados de enfermería y TCAE",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "igualdad",
+   "tema": "Legislación sanitaria y estatutaria",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "esterilizacion",
+   "tema": "Higiene, esterilización y prevención de infecciones",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "herida",
+   "tema": "Atención de enfermería especializada",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "concepto": "cuidados paliativos",
+   "tema": "Atención de enfermería especializada",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Es un principio básico de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica:",
+   "opciones": {
+    "A": "Obtener el consentimiento del paciente por escrito según los supuestos previstos en la ley previamente a recibir la información adecuada.",
+    "B": "Aceptar el tratamiento siempre que lo indique el médico responsable del paciente.",
+    "C": "Los pacientes o usuarios tienen el deber de facilitar los datos sobre su estado físico o sobre su salud de forma leal y verdadera.",
+    "D": "La persona que colabore o tenga acceso a la información y documentación clínica no está obligada a guardar la reserva debida."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Es un principio básico de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica:",
+   "opciones": {
+    "A": "Obtener el consentimiento del paciente por escrito según los supuestos previstos en la ley previamente a recibir la información adecuada.",
+    "B": "Aceptar el tratamiento siempre que lo indique el médico responsable del paciente.",
+    "C": "Los pacientes o usuarios tienen el deber de facilitar los datos sobre su estado físico o sobre su salud de forma leal y verdadera.",
+    "D": "La persona que colabore o tenga acceso a la información y documentación clínica no está obligada a guardar la reserva debida."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)",
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ]
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Cuál de los siguientes es un principio general del ejercicio de las profesiones sanitarias según la Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias?",
+   "opciones": {
+    "A": "Participar activamente en proyectos que puedan beneficiar la salud de las personas.",
+    "B": "Desarrollar funciones meramente asistenciales.",
+    "C": "Acreditar la competencia profesional solo cuando existan traslados de hospital o centros de salud.",
+    "D": "Estar en posesión de un título expedido tanto por organismos oficiales como no oficiales que habilite expresamente para el ejercicio de la profesión sanitaria."
+   },
+   "correcta": "A",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "traslado"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Indique cuál de los siguientes derechos no es un derecho de las funcionarias públicas, de acuerdo con lo establecido en el capítulo III la Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género:",
+   "opciones": {
+    "A": "Reducción o reordenación de su tiempo de trabajo, en los términos que se determinen en su legislación específica.",
+    "B": "Las Ausencias totales o parciales al trabajo motivadas por la situación física o psicológica derivada de la violencia de género sufrida por una mujer funcionaria se consideran justificadas en los términos que se determine en su legislación específica.",
+    "C": "A la movilidad geográfica y a la excedencia en los términos que se determinen en su legislación específica.",
+    "D": "A un programa de acción específico de empleo, en los términos establecidos en la legislación laboral que le sea de aplicación."
+   },
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "violencia de genero"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Indique la respuesta correcta, según el artículo 17 de la ley 31/1995 de 8 de noviembre de Prevención de Riesgos Laborales, respecto de los equipos de trabajo y medios de protección:",
+   "opciones": {
+    "A": "Los Delegados de Prevención adoptarán las medidas necesarias con el fin de que los equipos de trabajo sean adecuados al trabajo que deba realizarse.",
+    "B": "Los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo.",
+    "C": "Cada trabajador debe adquirir por medios propios los equipos de protección individual que le parezca más oportuno en relación con las tareas a realizar.",
+    "D": "El empresario debe usar correctamente los medios y equipos de protección facilitados por los Delegados de Prevención, de acuerdo con las instrucciones recibidas de éste."
+   },
+   "correcta": "B",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "prevencion de riesgos laborales"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Indique la respuesta incorrecta, en virtud del artículo 38 de la ley 31/1995 de 8 de noviembre de Prevención de Riesgos Laborales, respecto al Comité de Seguridad y Salud:",
+   "opciones": {
+    "A": "Es un órgano paritario y colegiado de participación destinado a la consulta regular y periódica de las actuaciones de la empresa en materia de prevención de riesgos.",
+    "B": "Se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con 50 ó más trabajadores.",
+    "C": "En las reuniones del Comité de Seguridad y Salud, participarán, con voz y voto los Delegados Sindicales y los responsables técnicos de la prevención de la empresa.",
+    "D": "Está formado por Delegados de Prevención, de una parte y por el empresario y/o sus representantes en número igual al de los Delegados de Prevención, de la otra."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "prevencion de riesgos laborales"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "¿En qué consiste el principio fundamental bioético de Beneficencia?",
+   "opciones": {
+    "A": "Regula el trato igualitario disminuyendo las situaciones de desigualdad con equitativo reparto de recursos sanitarios.",
+    "B": "Es igual al principio fundamental de no maleficencia, se refieren a lo mismo.",
+    "C": "Obliga a hacer el bien, acutando en beneficio de otros promoviendo sus intereses y suprimiendo prejuicios.",
+    "D": "En dar atención sanitaria a aquellos que no pueden costearse los tratamientos sanitarios necesarios para preservar su salud."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "igualdad"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Seleccione que actividad no puede realizar un Técnico Medio Sanitario en Cuidados Auxiliares de Enfermería, según el B.O.E. del 26 de abril de 1973 en su artículo 84:",
+   "opciones": {
+    "A": "Aquellas actividades que sin tener un caracter profesional sanitario vienen a facilitar las funciones del médico y de la Enfermera o Ayudante Técnico Sanitario.",
+    "B": "El aseo y limpieza de los pacientes.",
+    "C": "La aplicación de tratamientos curativos de carácter no medicamentoso.",
+    "D": "Aplicar enemas de limpieza."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "aseo"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Durante el aseo de un paciente encamado, la higiene de los miembros inferiores se realizará de la siguiente manera:",
+   "opciones": {
+    "A": "Deslizando la esponja de abajo hacia arriba. En sentido ascendente.",
+    "B": "Realizando movimientos en zigzag para estimular la circulación.",
+    "C": "Realizando movimientos que eviten que las sábanas se mojen.",
+    "D": "Deslizando la esponja de arriba hacia abajo. En sentido descendente."
+   },
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "aseo"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿De qué posición anatómica hablamos cuando el respaldo de la cama forma un ángulo de 45º?",
+   "opciones": {
+    "A": "Morestin.",
+    "B": "Roser.",
+    "C": "Fowler.",
+    "D": "Trendelemburg."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Señala el primer paso a seguir en la realizacion de una cama hospitalaria:",
+   "opciones": {
+    "A": "Retirar ropa sucia.",
+    "B": "Ponerse guantes.",
+    "C": "Colocar la cama en posicion horizontal.",
+    "D": "Higiene de manos."
+   },
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Cuántos grados debe formar el respaldo/ cabecero de cama para colocar al paciente en posición Fowler?",
+   "opciones": {
+    "A": "0º.",
+    "B": "95º.",
+    "C": "45°.",
+    "D": "120º."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Qué tipo de sonda se emplea en el drenaje suprapúbico y renal?",
+   "opciones": {
+    "A": "Foley.",
+    "B": "Robinson.",
+    "C": "Pezzer.",
+    "D": "Tiemann."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "sonda"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Durante el procedimiento de recogida de orina en un paciente portador de sonda vesical, se ocluirá la sonda durante:",
+   "opciones": {
+    "A": "1 hora.",
+    "B": "2 horas.",
+    "C": "media hora",
+    "D": "unos minutos"
+   },
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "sonda"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Identifica cuál de los siguientes enunciados es correcto:",
+   "opciones": {
+    "A": "Los lípidos almacenan energía en el organismo.",
+    "B": "La dieta mediterránea es un modelo de alimentación que introduce el consumo de lípidos de origen animal como base de la alimentación.",
+    "C": "Las proteínas de origen vegetal están consideradas las de mayor valor biológico.",
+    "D": "Los minerales y las vitaminas no son esenciales para el metabolismo del cuerpo humano."
+   },
+   "correcta": "A",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "alimentacion"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "La nutrición enteral puede estar asociada a diversas complicaciones. Señala cuál de las siguientes intervenciones NO está orientada a la prevención:",
+   "opciones": {
+    "A": "Cuidados y lavados de la sonda.",
+    "B": "Movilizar periódicamente la sonda.",
+    "C": "Realizar la comprobación de la sonda nasogástrica mediante contraste opaco para visualización radiológica cada 24 horas.",
+    "D": "Colocar al paciente en la posición adecuada, valorar el residuo gástrico y vigilar el ritmo de alimentación o infusión."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "alimentacion"
+  },
+  {
+   "tema": "Higiene, esterilización y prevención de infecciones",
+   "texto": "NO es un método de esterilización:",
+   "opciones": {
+    "A": "Flameado.",
+    "B": "Horno Pasteur.",
+    "C": "Pulverización.",
+    "D": "Autoclave de vapor."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "esterilizacion"
+  },
+  {
+   "tema": "Atención de enfermería especializada",
+   "texto": "Con respecto al papel que desempeñan las manos en la transmisión de los gérmenes, señale la respuesta correcta:",
+   "opciones": {
+    "A": "Las manos no se consideran un vector de transmisión de gérmenes especialmente si utilizamos guantes.",
+    "B": "Los gérmenes y potenciales patógenos pueden ir colonizando las manos de los profesionales sanitarios durante el proceso de atención.",
+    "C": "Las manos son un medio de transmisión de microorganismos solamente en aquellos casos en las que el profesional tienen heridas que permitan anidamiaento de los mismos.",
+    "D": "La transmisión de los gérmenes potencialmente patógenos se produce unicamente por gotas a través de la respiración de individuos sanos como vehículo."
+   },
+   "correcta": "B",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "herida"
+  },
+  {
+   "tema": "Atención de enfermería especializada",
+   "texto": "El objetivo principal de los cuidados paliativos es:",
+   "opciones": {
+    "A": "Aliviar y controlar los síntomas.",
+    "B": "Curar lo antes posible.",
+    "C": "Emitir un diagnostico precoz.",
+    "D": "Promover la salud."
+   },
+   "correcta": "A",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "cuidados paliativos"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "En cuanto a la alimentación de la embarazada, esta debe ser:",
+   "opciones": {
+    "A": "Dieta hipercalórica.",
+    "B": "Dieta hiperproteica.",
+    "C": "La alimentación ha de ser suficiente, variada y equilibrada.",
+    "D": "Dieta rica en micronutrientes."
+   },
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (examen 18 mayo 2025, turno libre)"
+   ],
+   "concepto": "alimentacion"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "La Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, establece como objetivo de la misma regular los derechos y obligaciones de: d) Los pacientes. Los usuarios. Los pacientes, usuarios y profesionales y centros y servicios sanitarios públicos y privados. Los pacientes, usuarios y profesionales y centros y servicios sanitarios públicos. 1_5",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "autonomia del paciente"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "La definición de Centro Sanitario según la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica es: d) La unidad asistencial con organización propia, dotada de recursos técnicos y del personal cualificado para llevar a cabo actividades sanitarias. La persona que requiere asistencia sanitaria y está sometida a cuidados profesionales para el mantenimiento o la recuperación de su salud. Conjunto organizado de profesionales, instalaciones y medios técnicos que realiza actividades y presta servicios para cuidar la salud de los pacientes y usuarios. La persona que utiliza los servicios sanitarios. 1_7",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "autonomia del paciente"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Según el artículo 31 Ley 5/2005, de 20 de diciembre contra la violencia de género de la Comunidad de Madrid, con carácter ordinario se tendrá acceso al título habilitante que acreditará la condición de víctima de violencia de género y dará lugar al ejercicio de los derechos reconocidos en esta ley, en caso de que se haya presentado denuncia: d) Sentencia condenatoria por violencia de género, aunque no sea firme. Resolución administrativa por acoso sexual o acoso por razón de sexo. Informe técnico acreditativo de la condición de víctima de violencia de género elaborado por los servicios sociales y redes de la Administración pública autonómica y local y los servicios municipales de atención integral a mujeres víctimas de la violencia de género. Informes técnicos motivados, que se eleven a la Dirección General de la Mujer, por personal de la administración pública que desempeñe su trabajo c",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "violencia de genero"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Indique cuál de las siguientes es una actuación de las Administraciones Públicas, a través de sus Servicios de Salud y de los órganos competentes en cada caso, desarrollarán, de acuerdo con el principio de igualdad de oportunidades, según el artículo 27 de la Ley 3/2007 para igualdad efectiva de mujeres y hombres: d) Promover la presencia equilibrada de mujeres y hombres en la oferta artística y cultura pública. Realización de estudios e investigaciones especializadas en la materia. La integración del principio de igualdad en la formación del personal al servicio de las organizaciones sanitarias, garantizando en especial su capacidad para detectar y atender las situaciones de violencia de género. El Gobierno promoverá los contenidos creados por mujeres en el ámbito de la Sociedad de la Información 4_25",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "violencia de genero"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Indique la respuesta correcta, según el artículo 36 de la ley 31/1995, de 8 de noviembre de Prevención de Riesgos Laborales, el Delegado de Prevención: d) Tiene la obligación de planificar y organizar el trabajo en la empresa y la introducción de nuevas tecnologías, en lo relacionado con seguridad y salud de los trabajadores. Usar adecuadamente las máquinas, aparatos, herramientas, sustancias peligrosas, equipos de transporte y, en general, cualquier otro medio con los que desarrollen su actividad. Garantizar a los trabajadores a su servicio la vigilancia periódica de su estado de salud en función de los riesgos inherentes al trabajo. Ejercer una labor de vigilancia y control sobre el cumplimiento de la normativa de prevención de riesgos laborales. 5_28",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "prevencion de riesgos laborales"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Indique la respuesta correcta, según el artículo 22, de la ley 31/1995 de 8 de noviembre de Prevención de Riesgos Laborales, la Vigilancia de la Salud: d) Es obligatoria para el trabajador y no puede oponerse a ella, en ningún caso. Sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento, salvo excepciones. Es obligatoria en empresas con más de 100 trabajadores. Se llevará a cabo por los Delegados de Prevención 5_31",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "prevencion de riesgos laborales"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "En la comunicación intervienen diversos elementos que pueden dificultar o facilitar el proceso. Además del emisor, el receptor y la retroalimentación se encuentra: d) La distancia entre las personas. El tipo de dispositivo que usen. El estado de ánimo. El código. 9_60",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "alimentacion"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Señale las necesidades básicas humanas definidas por A. Maslow: d) Alimentación , sueño y descanso, salud, seguridad y afiliación. Alimentación, sueño y descanso, higiene y seguridad. Según A. Maslow las necesidades básicas son las necesidades fisiológicas. Fisiológicas, de seguridad, de afiliación, de reconocimiento y de autorealización. 10_75",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "alimentacion"
+  },
+  {
+   "tema": "Legislación sanitaria y estatutaria",
+   "texto": "Con respecto al incremento del bienestar y para ayudar en la resolución de problemas psicosociales que pueden presentar los pacientes durante la hospitalización, qué actividad de apoyo considera adecuada entre las siguientes a realizar por los Técnicos Medios Sanitarios en Cuidados Auxiliares de Enfermería: d) No fomentar la realización de actividades como comer solo, deambular, por si sucede un evento adverso. No fomentar la autonomía del paciente ya que no permite la autorealización de los profesionales. Los Técnicos Medios Sanitarios en Cuidados Auxiliares de Enfermería no participan en la resolución de problemas psicosociales nunca, es competencia de la trabajadora social o del terapeuta ocupacional. Fomento del autocuidado, con el soporte necesario, alabando cualquier logro en la recuperación de su autonomía. 10_76",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "autonomia del paciente"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "La higiene de la cavidad oral requiere la aplicación de la técnica de aspiración en los siguientes casos: d) Cuando utilizamos una jeringa con antiséptico y el paciente realiza enjuagues. Siempre que realicemos aseo en cama al paciente. Cuando se lleva a cabo la higiene oral en pacientes inconscientes y se aplica antiséptico con jeringa. En todos los pacientes que usen prótesis dental. 12_91",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Cuál de las siguientes escalas evalúa el nivel de ayuda que precisa un paciente para realizar su aseo personal? d) Escala Norton. Escala de Glasgow. Índice de Katz. Cuestionario de Pfeiffer. 12_93",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "aseo"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Qué recurso material obviaremos en la preparación de una cama hospitalaria cerrada? d) Sábanas. Funada almohada. Pijama o camisón. Entremetida. 13_100",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Cómo se coloca la sábana bajera en una cama hospitalaria? d) A lo largo con lado derecho hacia fuera. A lo largo con lado derecho hacia dentro. A lo ancho con lado dcho hacia dentro. A lo ancho con lado derecho hacia fuera. 13_101",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Cómo se denominan los cuidados del paciente desde la entrada al quirófano hasta su traslado a la sala de recuperación? d) Preoperatorios. Intraoperatorios. Postoperatorio inmediato. Postoperatorio intensivo. 15_124",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "traslado"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Para la recogida de líquido cefalorraquídeo (LCR) se colocará al paciente: d) En decúbito supino. En decúbito prono. Tumbado en decúbito lateral con las rodillas flexionadas hacia adelante y la cabeza también flexionada y colocada lo más cerca posible de las rodillas. Tumbado en decúbito lateral con las rodillas flexionadas hacia adelante y la cabeza en hiperextensión y colocada lo más cerca posible de la cabecera de la cama. 18_153",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Cuándo comienza la nutrición de un individuo? d) Con la alimentación. Con la prescripción médica de una dieta específica para su condición patológica. Está determinada por factores socioeconómicos, culturales, geográficos, religiosos, psicológicos, entre otros. Es un proceso involuntario e inconsciente que comienza después de la alimentación. 20_166",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "alimentacion"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Cuál es la finalidad principal de la nutrición enteral en un paciente? d) Mantener y/o restablecer un buen estado nutricional mediante el aporte de energía y nutrientes de forma artificial. Es la nutrición de primera elección cuando el intestino no conserva sus funciones de absorción. Es la alimentación más utilizada en pacientes institucionalizados debido a su carácter económico. En la nutrición enteral es difícil conocer la composición de los macronutrientes. 20_172",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "alimentacion"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "Qué precauciones de seguridad NO se deben tomar durante la oxigenoterapia: d) Colocar en el lado de la cama opuesto de la fuente de oxígeno los equipos de aspiración y de monitorización. Vigilar y almohadillar los puntos de apoyo de los dispositivos. Evitar el uso de sustancias inflamables o volátiles cerca de estos pacientes. Humedecer los labios de las personas con productos que contengan grasa,cómo la vaselina. 22_191",
+   "opciones": {},
+   "correcta": "D",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "cama"
+  },
+  {
+   "tema": "Cuidados de enfermería y TCAE",
+   "texto": "¿Qué dispositivo se utiliza para administrar oxígeno de forma rápida y durante cortos periodos de tiempo? d) Sonda nasal. Mascarilla. Gafa o cánula nasal. Tienda de oxígeno. 22_193",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "sonda"
+  },
+  {
+   "tema": "Higiene, esterilización y prevención de infecciones",
+   "texto": "Las esporas Bacillus Subtilis utilizadas como control de esterilización son: d) Indicadores biológicos. Indicadores químicos. Indicadores físicos. Indicadores mixtos. 24_206",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "esterilizacion"
+  },
+  {
+   "tema": "Atención de enfermería especializada",
+   "texto": "La definición de cuidados paliativos es: d) Tratamiento curativo para pacientes en situaciones difíciles. Cuidados exclusivos para pacientes con dificultad de movilidad. Cuidado integral y activo de los pacientes cuya enfermedad no responde a tratamientos curativos, diseñados para proporcionar confort y soporte al paciente y familiares. Conjunto de actuaciones dirigidas a proporcionar, solamente, confort a familiares de pacientes terminales. 26_226",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "cuidados paliativos"
+  },
+  {
+   "tema": "Atención de enfermería especializada",
+   "texto": "Entre los factores relacionados con la curación de una herida se encuentra: la edad, el estado nutricional, los fármacos y: d) El sexo. Procesos endocrinos. La disponibilidad de recursos. Los conocimientos del profesional. 28_248",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2025 Convocatoria 2021 (segundo llamamiento, junio 2025)"
+   ],
+   "concepto": "herida"
+  }
+ ],
  "oficiales": [
   {
    "anio": 2025,
@@ -731,13 +2154,26 @@
    "respuestas": "https://www.comunidad.madrid/docs/assets/2025/06/27/rrhh-ope-tcae_2021-2025-06-27-pl._prov._segundo_llam.pdf"
   }
  ],
- "n_preguntas": 100,
- "datos": null,
+ "n_preguntas": 200,
+ "datos": {
+  "negativas_pct": 4,
+  "reparto_correctas": {
+   "A": 19,
+   "B": 24,
+   "C": 37,
+   "D": 20
+  },
+  "media_preguntas": 100,
+  "cobertura_conceptos_60": 20
+ },
  "claves_es": [
-  "Los 5 temas que más pesan (Cuidados de enfermería y TCAE, Legislación sanitaria y estatutaria, Calidad, gestión y documentación, Higiene, esterilización y prevención de infecciones, Atención de enfermería especializada) suman el 33 % de todas las preguntas: empieza por ellos."
+  "Los 5 temas que más pesan (Cuidados de enfermería y TCAE, Legislación sanitaria y estatutaria, Higiene, esterilización y prevención de infecciones, Calidad, gestión y documentación, Atención de enfermería especializada) suman el 31 % de todas las preguntas: empieza por ellos.",
+  "13 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 20 % de las preguntas.",
+  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
  ],
  "trampas_es": [
-  "Reparto real de respuestas correctas: A → 18 %, B → 23 %, C → 37 %, D → 22 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "El 4 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: A → 19 %, B → 24 %, C → 37 %, D → 20 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -747,26 +2183,30 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Cuidados de enfermería y TCAE: conceptos que más salen (cama, alimentacion, aseo) y sus preguntas repetidas."
+   "tarea": "Cuidados de enfermería y TCAE: conceptos que más salen (cama, alimentacion, sonda) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-5",
-   "tarea": "Legislación sanitaria y estatutaria: conceptos que más salen (autonomia del paciente, ley 41/2002, estatuto marco) y sus preguntas repetidas."
+   "tarea": "Legislación sanitaria y estatutaria: conceptos que más salen (prevencion de riesgos laborales, autonomia del paciente, violencia de genero) y sus preguntas repetidas."
   },
   {
    "dias": "Día 6",
-   "tarea": "Calidad, gestión y documentación: conceptos que más salen (historia clinica, atencion primaria, documentacion) y sus preguntas repetidas."
+   "tarea": "Higiene, esterilización y prevención de infecciones: conceptos que más salen (esterilizacion, autoclave, infeccion nosocomial) y sus preguntas repetidas."
   },
   {
    "dias": "Día 7",
-   "tarea": "Higiene, esterilización y prevención de infecciones: conceptos que más salen (desinfeccion, infeccion nosocomial, esterilizacion) y sus preguntas repetidas."
+   "tarea": "Calidad, gestión y documentación: conceptos que más salen (historia clinica, atencion primaria, calidad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 8",
-   "tarea": "Atención de enfermería especializada: conceptos que más salen (cuidados paliativos, herida) y sus preguntas repetidas."
+   "tarea": "Atención de enfermería especializada: conceptos que más salen (cuidados paliativos, herida, urgencias) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 9-24",
+   "dias": "Día 9",
+   "tarea": "Celador: funciones y traslados: conceptos que más salen (almacen, camilla) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-24",
    "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
   },
   {

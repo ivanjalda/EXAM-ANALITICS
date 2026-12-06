@@ -30,8 +30,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "sinonimo",
-    "porcentaje",
     "antonimo",
+    "porcentaje",
     "secuencia"
    ]
   },
@@ -96,8 +96,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "estatuto basico",
-    "retribuciones",
-    "funcionario"
+    "funcionario",
+    "retribuciones"
    ]
   },
   {
@@ -111,10 +111,10 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "buen gobierno",
     "transparencia",
-    "ley organica 3/2007",
-    "igualdad"
+    "buen gobierno",
+    "igualdad",
+    "ley organica 3/2007"
    ]
   },
   {
@@ -1010,7 +1010,7 @@
    ]
   },
   {
-   "concepto": "retribuciones",
+   "concepto": "funcionario",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1022,7 +1022,7 @@
    ]
   },
   {
-   "concepto": "funcionario",
+   "concepto": "retribuciones",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1082,7 +1082,7 @@
    ]
   },
   {
-   "concepto": "buen gobierno",
+   "concepto": "transparencia",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1094,7 +1094,7 @@
    ]
   },
   {
-   "concepto": "transparencia",
+   "concepto": "buen gobierno",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1166,6 +1166,18 @@
    ]
   },
   {
+   "concepto": "congreso",
+   "tema": "Cortes Generales",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
    "concepto": "diputados",
    "tema": "Cortes Generales",
    "salio": 2,
@@ -1179,18 +1191,6 @@
   },
   {
    "concepto": "cortes generales",
-   "tema": "Cortes Generales",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
-   "concepto": "congreso",
    "tema": "Cortes Generales",
    "salio": 2,
    "de": 2,
@@ -2207,7 +2207,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (sinonimo, porcentaje, antonimo) y sus preguntas repetidas."
+   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (sinonimo, antonimo, porcentaje) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -2223,11 +2223,11 @@
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, retribuciones, funcionario) y sus preguntas repetidas."
+   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, funcionario, retribuciones) y sus preguntas repetidas."
   },
   {
    "dias": "Día 14",
-   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (buen gobierno, transparencia, ley organica 3/2007) y sus preguntas repetidas."
+   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (transparencia, buen gobierno, igualdad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 15",

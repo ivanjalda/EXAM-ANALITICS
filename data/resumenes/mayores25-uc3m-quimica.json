@@ -52,8 +52,8 @@
    "ejemplos_es": [
     "mol",
     "estequiometria",
-    "formulacion",
-    "nomenclatura"
+    "nomenclatura",
+    "formulacion"
    ]
   },
   {
@@ -68,9 +68,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "acido",
-    "neutralizacion",
     "base",
-    "hidrolisis"
+    "neutralizacion",
+    "poh"
    ]
   },
   {
@@ -86,8 +86,8 @@
    "ejemplos_es": [
     "energia de ionizacion",
     "afinidad electronica",
-    "radio atomico",
-    "tabla periodica"
+    "tabla periodica",
+    "radio atomico"
    ]
   },
   {
@@ -104,7 +104,7 @@
     "anodo",
     "catodo",
     "oxidacion",
-    "pila"
+    "reduccion"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ejemplos_es": [
     "cinetica",
     "catalizador",
-    "ecuacion de velocidad",
-    "velocidad de reaccion"
+    "velocidad de reaccion",
+    "ecuacion de velocidad"
    ]
   },
   {
@@ -170,9 +170,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "aldehido",
-    "ester",
-    "cetona"
+    "cetona",
+    "grupo funcional",
+    "aldehido"
    ]
   },
   {
@@ -186,10 +186,10 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "endotermica",
     "exotermica",
-    "entalpia",
-    "energia libre"
+    "endotermica",
+    "energia libre",
+    "entalpia"
    ]
   },
   {
@@ -1832,18 +1832,6 @@
    ]
   },
   {
-   "concepto": "formulacion",
-   "tema": "Formulacion y estequiometria",
-   "salio": 2,
-   "de": 6,
-   "pct": 33,
-   "preguntas": 2,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
    "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
@@ -1856,7 +1844,19 @@
    ]
   },
   {
-   "concepto": "aldehido",
+   "concepto": "formulacion",
+   "tema": "Formulacion y estequiometria",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "cetona",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -1880,7 +1880,7 @@
    ]
   },
   {
-   "concepto": "cetona",
+   "concepto": "aldehido",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2551,15 +2551,15 @@
   },
   {
    "dias": "Días 6-9",
-   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, formulacion) y sus preguntas repetidas."
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, nomenclatura) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
-   "tarea": "Acidos y bases: conceptos que más salen (acido, neutralizacion, base) y sus preguntas repetidas."
+   "tarea": "Acidos y bases: conceptos que más salen (acido, base, neutralizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
-   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, radio atomico) y sus preguntas repetidas."
+   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, tabla periodica) y sus preguntas repetidas."
   },
   {
    "dias": "Días 15-16",
@@ -2575,15 +2575,15 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, ecuacion de velocidad) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, velocidad de reaccion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, aldehido, ester) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, grupo funcional) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (endotermica, exotermica, entalpia) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, energia libre) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

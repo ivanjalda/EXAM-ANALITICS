@@ -47,8 +47,8 @@
    "ejemplos_es": [
     "granada",
     "al-andalus",
-    "taifas",
-    "nazari"
+    "nazari",
+    "taifas"
    ]
   },
   {
@@ -64,8 +64,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "reyes catolicos",
-    "union dinastica"
+    "union dinastica",
+    "reyes catolicos"
    ]
   },
   {
@@ -97,8 +97,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "colonizaciones",
-    "paleolitico",
     "neolitico",
+    "paleolitico",
     "reino visigodo"
    ]
   },
@@ -113,8 +113,8 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "castilla",
     "navarra",
+    "castilla",
     "cortes",
     "repoblacion"
    ]
@@ -166,8 +166,8 @@
    "ejemplos_es": [
     "restauracion",
     "alfonso xii",
-    "cuba",
-    "constitucion de 1876"
+    "constitucion de 1876",
+    "cuba"
    ]
   },
   {
@@ -200,8 +200,8 @@
    "ejemplos_es": [
     "union europea",
     "transicion",
-    "constitucion de 1978",
-    "estado de las autonomias"
+    "estado de las autonomias",
+    "constitucion de 1978"
    ]
   },
   {
@@ -218,7 +218,7 @@
     "isabel ii",
     "constitucion de 1869",
     "desamortizacion",
-    "primera republica"
+    "amadeo de saboya"
    ]
   },
   {
@@ -252,7 +252,7 @@
     "segunda republica",
     "constitucion de 1931",
     "bienio reformista",
-    "ceda"
+    "frente popular"
    ]
   },
   {
@@ -3321,7 +3321,7 @@
    ]
   },
   {
-   "concepto": "castilla",
+   "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3344,7 +3344,7 @@
    ]
   },
   {
-   "concepto": "aragon",
+   "concepto": "castilla",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3492,26 +3492,6 @@
    ]
   },
   {
-   "concepto": "paleolitico",
-   "tema": "Prehistoria y Hispania romana",
-   "salio": 10,
-   "de": 18,
-   "pct": 56,
-   "preguntas": 11,
-   "anios": [
-    "2020 Julio (ordinaria, día 6)",
-    "2021 Julio",
-    "2022 Junio (día 6)",
-    "2023 Julio",
-    "2023 Junio (día 5)",
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2025 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
    "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
@@ -3532,7 +3512,27 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "paleolitico",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 10,
+   "de": 18,
+   "pct": 56,
+   "preguntas": 11,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2021 Julio",
+    "2022 Junio (día 6)",
+    "2023 Julio",
+    "2023 Junio (día 5)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3551,7 +3551,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3820,23 +3820,6 @@
    ]
   },
   {
-   "concepto": "cordoba",
-   "tema": "Al-Andalus",
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "preguntas": 7,
-   "anios": [
-    "2020 Julio (ordinaria, día 6)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)",
-    "2022 Julio",
-    "2022 Junio (día 6)",
-    "2023 Junio (día 5)"
-   ]
-  },
-  {
    "concepto": "emirato",
    "tema": "Al-Andalus",
    "salio": 7,
@@ -3855,6 +3838,23 @@
   },
   {
    "concepto": "califato",
+   "tema": "Al-Andalus",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3905,7 +3905,7 @@
    ]
   },
   {
-   "concepto": "fenicios",
+   "concepto": "griegos",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -3922,7 +3922,7 @@
    ]
   },
   {
-   "concepto": "griegos",
+   "concepto": "fenicios",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -4638,21 +4638,6 @@
    ]
   },
   {
-   "tema": "Franquismo",
-   "texto": "Relacione esta imagen con las transformaciones económicas en el franquismo. (Puntuación máxima:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2022 Julio",
-    "2024 Julio",
-    "2025 Julio",
-    "2025 Junio"
-   ]
-  },
-  {
    "tema": "Monarquia hispanica (Austrias)",
    "texto": "Crisis y decadencia de la Monarquía Hispánica: el reinado de Carlos II y el problema sucesorio",
    "opciones": {},
@@ -4665,6 +4650,21 @@
     "2020 Septiembre (extraordinaria)",
     "2022 Julio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "Relacione esta imagen con la Guerra de la Independencia. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
    ]
   },
   {
@@ -5441,21 +5441,6 @@
    ]
   },
   {
-   "tema": "Franquismo",
-   "texto": "Relacione esta imagen con las transformaciones económicas en el franquismo. (Puntuación máxima:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2022 Julio",
-    "2024 Julio",
-    "2025 Julio",
-    "2025 Junio"
-   ]
-  },
-  {
    "tema": "Monarquia hispanica (Austrias)",
    "texto": "Crisis y decadencia de la Monarquía Hispánica: el reinado de Carlos II y el problema sucesorio",
    "opciones": {},
@@ -5468,6 +5453,21 @@
     "2020 Septiembre (extraordinaria)",
     "2022 Julio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "texto": "Relacione esta imagen con la Guerra de la Independencia. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
    ]
   },
   {
@@ -6051,11 +6051,11 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Al-Andalus: conceptos que más salen (granada, al-andalus, taifas) y sus preguntas repetidas."
+   "tarea": "Al-Andalus: conceptos que más salen (granada, al-andalus, nazari) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
   },
   {
    "dias": "Días 7-8",
@@ -6063,11 +6063,11 @@
   },
   {
    "dias": "Días 9-10",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (colonizaciones, paleolitico, neolitico) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (colonizaciones, neolitico, paleolitico) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-12",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, navarra, cortes) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (navarra, castilla, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -6079,7 +6079,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, cuba) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, constitucion de 1876) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
@@ -6087,7 +6087,7 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, constitucion de 1978) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, estado de las autonomias) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
