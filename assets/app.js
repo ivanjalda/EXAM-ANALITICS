@@ -208,7 +208,7 @@ V.inicio = () => {
     <div class="chips">${["MIR","EIR","PIR","USMLE","SAT","LSAT","Selectividad","Oposiciones"].map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
    <div class="panel"><div class="kpis">
     <div class="kpi"><b>${ri.total || "…"}</b><span>${t("hero_n1")}</span></div><div class="kpi"><b>${ri.examenes_analizados || "…"}</b><span>${t("hero_n2")}</span></div>
-    <div class="kpi"><b>${ri.preguntas_total ? ri.preguntas_total.toLocaleString(en() ? "en-US" : "es-ES") : "…"}</b><span>${t("hero_n3")}</span></div><div class="kpi"><b>${ex.length}</b><span>${t("hero_n4")}</span></div></div>
+    ${ri.preguntas_total ? `<div class="kpi"><b>${ri.preguntas_total.toLocaleString(en() ? "en-US" : "es-ES")}</b><span>${t("hero_n3")}</span></div>` : `<div class="kpi"><b>${(D.catalogo.universidades || []).length}</b><span>${t("m_universidades")}</span></div>`}<div class="kpi"><b>${ex.length}</b><span>${t("hero_n4")}</span></div></div>
     <div class="kpis" style="margin-top:12px"><div class="kpi"><b>${ex.filter(e => e.pais === "ES").length}</b><span>🇪🇸 ${t("pais_es")}</span></div><div class="kpi"><b>${ex.filter(e => e.pais === "US").length}</b><span>🇺🇸 ${t("pais_us")}</span></div><div class="kpi"><b>${car.length}</b><span>${t("k_car")}</span></div><div class="kpi"><b>${cur.filter(c => c.gratis === "si").length}</b><span>${t("k_free")}</span></div></div></div>
   </section>
   ${pub.fecha ? `<section class="sec"><h2>📡 ${t("hoy")}</h2><p class="sub">${esc(pub.fecha)}</p><div class="grid g3">
