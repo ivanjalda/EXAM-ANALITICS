@@ -115,7 +115,7 @@ def texto_pdf(pdf):
 
 def texto_columnas(pdf):
     """pdftotext -layout y separa las dos columnas de cada página (izquierda primero, luego derecha)."""
-    txt = pdf[:-4] + "_col.txt"
+    txt = pdf[:-4] + "_col2.txt"
     if os.path.exists(txt):
         return open(txt, encoding="utf-8", errors="ignore").read()
     try:
@@ -134,9 +134,19 @@ def texto_columnas(pdf):
                     votos[m.end(1) - 1] += 1
         if votos and votos.most_common(1)[0][1] >= 5:
             corte = votos.most_common(1)[0][0]
-            izq = [l[:corte].rstrip() for l in lineas]
-            der = [l[corte:].strip() for l in lineas]
-            paginas.append("\n".join(x.strip() for x in izq) + "\n" + "\n".join(der))
+            izq, der = [], []
+            for l in lineas:
+                if not l[:max(0, corte - 10)].strip():
+                    der.append(l.strip())
+                    continue
+                cand = [m for m in re.finditer(r" {3,}", l) if l[:m.start()].strip() and corte - 10 <= m.end() and m.start() <= corte]
+                if cand:
+                    m = min(cand, key=lambda m: m.end())
+                    izq.append(l[:m.start()].strip())
+                    der.append(l[m.end():].strip())
+                else:
+                    izq.append(l.strip())
+            paginas.append("\n".join(izq) + "\n" + "\n".join(der))
         else:
             paginas.append("\n".join(l.strip() for l in lineas))
     t = "\n\x0c".join(paginas)
