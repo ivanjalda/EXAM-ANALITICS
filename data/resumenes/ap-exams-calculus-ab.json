@@ -83,7 +83,7 @@
     "increasing",
     "decreasing",
     "concave",
-    "relative maximum"
+    "point of inflection"
    ]
   },
   {
@@ -98,8 +98,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "differential equation",
-    "separation of variables",
-    "slope field"
+    "slope field",
+    "separation of variables"
    ]
   },
   {
@@ -813,7 +813,7 @@
    ]
   },
   {
-   "concepto": "separation of variables",
+   "concepto": "initial condition",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
    "de": 4,
@@ -839,7 +839,7 @@
    ]
   },
   {
-   "concepto": "initial condition",
+   "concepto": "separation of variables",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
    "de": 4,
@@ -1069,6 +1069,19 @@
    ]
   },
   {
+   "tema": "Integración y acumulación",
+   "texto": "Write, but do not evaluate, an integral expression that gives the volume of the solid generated when region T is revolved about the y-axis",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
    "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
    "texto": "Find the time t when the instantaneous rate of change of C equals the average rate of change of C over the time interval 0 # t # 4",
    "opciones": {},
@@ -1144,19 +1157,6 @@
    "anios": [
     "2023 Mayo",
     "2025 Mayo"
-   ]
-  },
-  {
-   "tema": "Integración y acumulación",
-   "texto": "Write, but do not evaluate, an integral expression that gives the volume of the solid",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "anios": [
-    "2024 Mayo",
-    "2026 Mayo"
    ]
   },
   {
@@ -1334,6 +1334,19 @@
    ]
   },
   {
+   "tema": "Integración y acumulación",
+   "texto": "Write, but do not evaluate, an integral expression that gives the volume of the solid generated when region T is revolved about the y-axis",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
    "tema": "Derivadas en contexto (tasas relacionadas, movimiento)",
    "texto": "Find the time t when the instantaneous rate of change of C equals the average rate of change of C over the time interval 0 # t # 4",
    "opciones": {},
@@ -1409,19 +1422,6 @@
    "anios": [
     "2023 Mayo",
     "2025 Mayo"
-   ]
-  },
-  {
-   "tema": "Integración y acumulación",
-   "texto": "Write, but do not evaluate, an integral expression that gives the volume of the solid",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "anios": [
-    "2024 Mayo",
-    "2026 Mayo"
    ]
   },
   {
@@ -1747,7 +1747,7 @@
   },
   {
    "dias": "Días 21-23",
-   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, slope field, separation of variables) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

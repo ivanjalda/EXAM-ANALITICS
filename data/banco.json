@@ -3,14 +3,34 @@
  "pruebas": 90,
  "hechas": [
   {
+   "id": "mir",
+   "convocatorias": 1,
+   "preguntas": 22
+  },
+  {
    "id": "eir",
    "convocatorias": 3,
-   "preguntas": 13
+   "preguntas": 118
+  },
+  {
+   "id": "pir",
+   "convocatorias": 1,
+   "preguntas": 106
+  },
+  {
+   "id": "fir",
+   "convocatorias": 1,
+   "preguntas": 84
   },
   {
    "id": "bir",
    "convocatorias": 3,
-   "preguntas": 12
+   "preguntas": 215
+  },
+  {
+   "id": "rfir",
+   "convocatorias": 1,
+   "preguntas": 23
   },
   {
    "id": "ope-sanidad-madrid-tcae",
@@ -20,7 +40,7 @@
   {
    "id": "ope-sanidad-sacyl-enfermeria",
    "convocatorias": 1,
-   "preguntas": 89
+   "preguntas": 99
   },
   {
    "id": "pau-madrid-historia-espana",
@@ -220,12 +240,12 @@
   {
    "id": "administrativo-estado",
    "convocatorias": 9,
-   "preguntas": 551
+   "preguntas": 563
   },
   {
    "id": "guardia-civil",
    "convocatorias": 2,
-   "preguntas": 192
+   "preguntas": 200
   },
   {
    "id": "eoi-euskadi-ingles",
@@ -346,58 +366,21 @@
    "id": "gr-pegp",
    "convocatorias": 4,
    "preguntas": 162
+  },
+  {
+   "id": "lv-naturalizacija",
+   "convocatorias": 1,
+   "preguntas": 10
   }
  ],
  "pendientes": [
-  {
-   "id": "mir",
-   "error": "sin exámenes descargados todavía",
-   "detalle": [
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found",
-    "texto 136235 letras, 4 preguntas"
-   ]
-  },
-  {
-   "id": "pir",
-   "error": "sin exámenes descargados todavía",
-   "detalle": [
-    "error HTTP Error 404: Not Found",
-    "texto 81117 letras, 4 preguntas",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found"
-   ]
-  },
-  {
-   "id": "fir",
-   "error": "sin exámenes descargados todavía",
-   "detalle": [
-    "texto 56807 letras, 4 preguntas",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found",
-    "error HTTP Error 404: Not Found"
-   ]
-  },
   {
    "id": "qir",
    "error": "sin exámenes descargados todavía",
    "detalle": [
     "error HTTP Error 404: Not Found",
     "error HTTP Error 404: Not Found",
-    "texto 61226 letras, 3 preguntas"
-   ]
-  },
-  {
-   "id": "rfir",
-   "error": "sin exámenes descargados todavía",
-   "detalle": [
-    "error HTTP Error 404: Not Found",
-    "texto 65730 letras, 6 preguntas"
+    "texto 61226 letras, 4 preguntas"
    ]
   },
   {
@@ -421,7 +404,7 @@
     "no es PDF (149867 bytes)",
     "no es PDF (151359 bytes)",
     "no es PDF (149867 bytes)",
-    "no es PDF (149868 bytes)"
+    "no es PDF (149867 bytes)"
    ]
   },
   {
@@ -432,7 +415,7 @@
    "id": "ccse-nacionalidad",
    "error": "sin exámenes descargados todavía",
    "detalle": [
-    "texto 163663 letras, 2 preguntas"
+    "texto 163663 letras, 3 preguntas"
    ]
   },
   {
@@ -487,13 +470,6 @@
    "detalle": [
     "error HTTP Error 404: Not Found",
     "error HTTP Error 404: Not Found"
-   ]
-  },
-  {
-   "id": "lv-naturalizacija",
-   "error": "sin exámenes descargados todavía",
-   "detalle": [
-    "texto 6046 letras, 9 preguntas"
    ]
   },
   {
@@ -719,78 +695,6 @@
    "'c) Ahora estará en la oficina.'",
    "'d) Todos los días estudiaba durante seis horas.'",
    "'5. Desarrolle el siguiente tema: El español de América.'"
-  ],
-  "ccse-nacionalidad": [
-   "'los españoles el 6 de diciembre de 1978.'",
-   "'La Constitución es la «ley de leyes» o ley fundamental de'",
-   "'España, a partir de la cual se establece el ordenamiento de'",
-   "'todo el sistema jurídico español.'",
-   "'Los principios en los que se basa la Constitución española'",
-   "'son:'",
-   "'El respeto a los derechos humanos y las leyes.'",
-   "'La protección de las diferencias de los pueblos de España.'",
-   "'El desarrollo de un sistema social y económico para una'",
-   "'vida digna.'",
-   "'La colaboración y cooperación entre todos los pueblos de'",
-   "'la Tierra.'",
-   "'El Reino de España es un Estado social y democrático de'",
-   "'Derecho con la forma política de monarquía parlamentaria.'",
-   "'Tiene como valores superiores la libertad, la justicia, la igualdad y el pluralismo políti'",
-   "'poderes del Estado.'",
-   "'España es una patria común e indivisible, y la Constitución'",
-   "'reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la com'",
-   "'todas ellas.'",
-   "'La bandera de España tiene tres franjas (roja, amarilla y roja).'",
-   "'Cada comunidad autónoma tiene su propia bandera y debe'",
-   "'Instituto Cervantes'",
-   "'El Reino de España'",
-   "'es un Estado social'",
-   "'y democrático de'",
-   "'Derecho con la forma'",
-   "'política de monarquía'",
-   "'parlamentaria.'",
-   "'Tiene como valores'",
-   "'superiores la libertad,'",
-   "'la justicia, la igualdad y'",
-   "'el pluralismo político.'",
-   "'En España, la soberanía'",
-   "'nacional corresponde'",
-   "'al pueblo español y de'",
-   "'él derivan todos los'",
-   "'poderes del Estado.'",
-   "'Manual de preparación de la prueba CCSE'",
-   "'El rey de España es el jefe del Estado, tiene la máxima representación. Su papel consiste '",
-   "'garantizar el buen funcionamiento de las instituciones. Además, entre otras funciones, apr'",
-   "'oficial de las leyes, nombra a los miembros del Gobierno, a'",
-   "'propuesta de su presidente, y tiene el mando supremo de las'",
-   "'Fuerzas Armadas de España. La Corona es el símbolo de la'",
-   "'unidad de España.'",
-   "'2027'",
-   "'El rey de España es'",
-   "'el jefe del Estado,'",
-   "'tiene la máxima'",
-   "'representación. Su'",
-   "'papel consiste en'",
-   "'actuar como mediador'",
-   "'y garantizar el buen'",
-   "'funcionamiento de las'",
-   "'instituciones.'",
-   "'En España se permite reinar tanto a hombres como a mujeres.'",
-   "'La Corona de España es hereditaria, y el heredero o heredera'",
-   "'de la Corona tiene el título de Príncipe o Princesa de Asturias.'",
-   "'El rey tiene su residencia oficial en el Palacio Real, pero vive en'",
-   "'el Palacio de la Zarzuela.'",
-   "'Juan Carlos I fue rey de España desde el 22 de noviembre de'",
-   "'1975 hasta el 18 de junio de 2014. Durante su reinado, apoyó e'",
-   "'impulsó el proceso hacia la democracia y el país se integró en'",
-   "'la Unión Europea.'",
-   "'El 19 junio del año 2014, fue proclamado rey su hijo, Felipe VI.'",
-   "'Figura 2. Su Majestad el'",
-   "'rey Felipe VI'",
-   "'Representación de España en organismos internacionales'",
-   "'España se unió a la Comunidad Económica Europea (hoy'",
-   "'Unión Europea) el 1 de enero de 1986. Desde entonces,'",
-   "'España ha desarrollado siempre un papel activo en la construcción del proyecto europeo. Es'"
   ],
   "psat-nmsqt": [
    "'southern United States, became the first artist to'",

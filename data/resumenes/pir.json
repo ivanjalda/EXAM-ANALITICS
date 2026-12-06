@@ -1,0 +1,968 @@
+{
+ "id": "pir",
+ "examen": "pir",
+ "institucion": "Ministerio de Sanidad",
+ "pais": "ES",
+ "prueba_es": "PIR – Psicología Clínica",
+ "prueba_en": "PIR – Clinical Psychology (Spanish residency exam)",
+ "asignatura_es": "PIR – Psicología Clínica",
+ "asignatura_en": "PIR – Clinical Psychology (Spanish residency exam)",
+ "fase": "unica",
+ "fuente": "https://fse.sanidad.gob.es/fseweb/",
+ "tipo": "test",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+ ],
+ "estructura_es": "Unas 106 preguntas tipo test por examen (media de 1 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Psicopatología",
+   "tema_en": "Psicopatología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 20.8,
+   "preguntas": 22,
+   "media_por_examen": 22.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "trastorno obsesivo-compulsivo",
+    "alucinacion",
+    "esquizofrenia",
+    "ansiedad generalizada"
+   ]
+  },
+  {
+   "tema_es": "Psicobiología y neuropsicología",
+   "tema_en": "Psicobiología y neuropsicología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 12.3,
+   "preguntas": 13,
+   "media_por_examen": 13.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "neurona",
+    "sueño",
+    "corteza prefrontal",
+    "amnesia"
+   ]
+  },
+  {
+   "tema_es": "Psicología básica: aprendizaje, memoria, motivación, emoción",
+   "tema_en": "Psicología básica: aprendizaje, memoria, motivación, emoción",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 10.4,
+   "preguntas": 11,
+   "media_por_examen": 11.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "pensamiento",
+    "atencion",
+    "memoria",
+    "extincion"
+   ]
+  },
+  {
+   "tema_es": "Evaluación psicológica y psicometría",
+   "tema_en": "Evaluación psicológica y psicometría",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 6.6,
+   "preguntas": 7,
+   "media_por_examen": 7.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "evaluacion",
+    "entrevista",
+    "escala",
+    "test"
+   ]
+  },
+  {
+   "tema_es": "Psicología evolutiva",
+   "tema_en": "Psicología evolutiva",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 5.7,
+   "preguntas": 6,
+   "media_por_examen": 6.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "desarrollo",
+    "apego",
+    "ainsworth",
+    "estadio"
+   ]
+  },
+  {
+   "tema_es": "Metodología y estadística",
+   "tema_en": "Metodología y estadística",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 4.7,
+   "preguntas": 5,
+   "media_por_examen": 5.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "estadistico",
+    "diseño",
+    "experimental",
+    "muestreo"
+   ]
+  },
+  {
+   "tema_es": "Psicología de la personalidad",
+   "tema_en": "Psicología de la personalidad",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 4.7,
+   "preguntas": 5,
+   "media_por_examen": 5.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "personalidad",
+    "neuroticismo",
+    "cinco grandes",
+    "rasgo"
+   ]
+  },
+  {
+   "tema_es": "Psicología infantojuvenil",
+   "tema_en": "Psicología infantojuvenil",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 2.8,
+   "preguntas": 3,
+   "media_por_examen": 3.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "tics",
+    "infancia",
+    "adolescencia",
+    "discapacidad intelectual"
+   ]
+  },
+  {
+   "tema_es": "Sexualidad y adicciones",
+   "tema_en": "Sexualidad y adicciones",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 2.8,
+   "preguntas": 3,
+   "media_por_examen": 3.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "alcohol",
+    "abstinencia",
+    "opiaceos",
+    "disforia de genero"
+   ]
+  },
+  {
+   "tema_es": "Psicología social",
+   "tema_en": "Psicología social",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 1.9,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "atribucion",
+    "estereotipo",
+    "grupo"
+   ]
+  },
+  {
+   "tema_es": "Psicología de la salud",
+   "tema_en": "Psicología de la salud",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 0.9,
+   "preguntas": 1,
+   "media_por_examen": 1.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "calidad de vida"
+   ]
+  },
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 26.4,
+   "preguntas": 28,
+   "media_por_examen": 28.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 5,
+   "tema": "Metodología y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 6,
+   "tema": "Metodología y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 7,
+   "tema": "Metodología y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 8,
+   "tema": "Metodología y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 10,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 12,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 16,
+   "tema": "Psicología de la personalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 18,
+   "tema": "Psicología social"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 19,
+   "tema": "Psicología social"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 20,
+   "tema": "Psicología evolutiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 21,
+   "tema": "Psicología evolutiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 22,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 23,
+   "tema": "Psicología evolutiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 24,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 25,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 26,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 27,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 29,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 30,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 31,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 33,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 34,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 36,
+   "tema": "Psicología evolutiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 37,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 38,
+   "tema": "Psicología infantojuvenil"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 39,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 41,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 42,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 43,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 44,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 45,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 46,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 47,
+   "tema": "Psicología infantojuvenil"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 49,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 50,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 51,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 52,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 53,
+   "tema": "Psicología de la personalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 54,
+   "tema": "Sexualidad y adicciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 55,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 56,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 57,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 58,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 59,
+   "tema": "Sexualidad y adicciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 60,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 61,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 62,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 63,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 64,
+   "tema": "Evaluación psicológica y psicometría"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 65,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 66,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 67,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 68,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 69,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 70,
+   "tema": "Psicología de la salud"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 71,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 72,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 73,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 74,
+   "tema": "Psicología infantojuvenil"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 75,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 76,
+   "tema": "Evaluación psicológica y psicometría"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 78,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 79,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 80,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 81,
+   "tema": "Sexualidad y adicciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 82,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 83,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 85,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 86,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 87,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 88,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 89,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 90,
+   "tema": "Psicología evolutiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 91,
+   "tema": "Psicología evolutiva"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 92,
+   "tema": "Psicobiología y neuropsicología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 93,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 94,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 95,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 96,
+   "tema": "Psicopatología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 97,
+   "tema": "Psicología básica: aprendizaje, memoria, motivación, emoción"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 98,
+   "tema": "Evaluación psicológica y psicometría"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 99,
+   "tema": "Psicología de la personalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 100,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 101,
+   "tema": "Psicología de la personalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 102,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 103,
+   "tema": "Psicología de la personalidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 104,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 105,
+   "tema": "Evaluación psicológica y psicometría"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 106,
+   "tema": "Evaluación psicológica y psicometría"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 107,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 108,
+   "tema": "Metodología y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 109,
+   "tema": "Evaluación psicológica y psicometría"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 110,
+   "tema": "Evaluación psicológica y psicometría"
+  }
+ ],
+ "subtemas": [],
+ "repetidas": [],
+ "simulacro": [],
+ "oficiales": [
+  {
+   "anio": 2019,
+   "conv": "Convocatoria 2019/2020 (examen enero 2020)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/PSICOLOGIA%202%281%29.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Convocatoria 2020/2021 (examen marzo 2021)",
+   "examen": "https://www.consalud.es/uploads/s1/15/58/93/4/cuaderno-2020-psicologia-2-c.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Convocatoria 2021/2022 (examen enero 2022)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/Cuaderno_2021_PSICOLOG%C3%8DA_3_C.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Convocatoria 2022/2023 (examen enero 2023)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/Cuaderno_2022_PSICOLOG%C3%8DA_2_C.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Convocatoria 2023/2024 (examen enero 2024)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/Cuaderno_2023_PSICOLOG%C3%8DA_3_C.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 106,
+ "datos": {
+  "negativas_pct": 4,
+  "reparto_correctas": {},
+  "media_preguntas": 106,
+  "cobertura_conceptos_60": 0
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Psicopatología, Psicobiología y neuropsicología, Psicología básica: aprendizaje, memoria, motivación, emoción, Evaluación psicológica y psicometría, Psicología evolutiva) suman el 56 % de todas las preguntas: empieza por ellos."
+ ],
+ "trampas_es": [
+  "El 4 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-5",
+   "tarea": "Psicopatología: conceptos que más salen (trastorno obsesivo-compulsivo, alucinacion, esquizofrenia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 6-8",
+   "tarea": "Psicobiología y neuropsicología: conceptos que más salen (neurona, sueño, corteza prefrontal) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-10",
+   "tarea": "Psicología básica: aprendizaje, memoria, motivación, emoción: conceptos que más salen (pensamiento, atencion, memoria) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-12",
+   "tarea": "Evaluación psicológica y psicometría: conceptos que más salen (evaluacion, entrevista, escala) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 13",
+   "tarea": "Psicología evolutiva: conceptos que más salen (desarrollo, apego, ainsworth) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 14",
+   "tarea": "Metodología y estadística: conceptos que más salen (estadistico, diseño, experimental) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 15",
+   "tarea": "Psicología de la personalidad: conceptos que más salen (personalidad, neuroticismo, cinco grandes) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 16",
+   "tarea": "Psicología infantojuvenil: conceptos que más salen (tics, infancia, adolescencia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 17",
+   "tarea": "Sexualidad y adicciones: conceptos que más salen (alcohol, abstinencia, opiaceos) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 18",
+   "tarea": "Psicología social: conceptos que más salen (atribucion, estereotipo, grupo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Psicología de la salud: conceptos que más salen (calidad de vida) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-24",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "Cuadernos oficiales del Ministerio de Sanidad copiados sin cambios por prensa sanitaria (redaccionmedica.com, consalud.es), sindicato (satse.es) o, si no habia otra copia, academias que alojan el PDF oficial intacto (grupocto.es). El año del campo 'anio' es el de la cabecera del cuaderno (convocatoria); el examen se celebra en enero del año siguiente (2020: marzo de 2021). Preguntas numeradas, 4 opciones numeradas 1-4; las 10 ultimas son de reserva. Las versiones (0-4) tienen las mismas preguntas en distinto orden, por eso la plantilla solo vale para su misma version. Las imagenes van en un cuadernillo aparte (o al final). Las plantillas oficiales (provisional y definitiva, con anuladas) se publican por version en fse.sanidad.gob.es, que no permite descarga directa sin navegador. PIR: 200 preguntas + 10 de reserva (antes 225+10). Faltan 2012-2018 y las convocatorias 2024 y 2025."
+}

@@ -1,0 +1,477 @@
+{
+ "id": "mir",
+ "examen": "mir",
+ "institucion": "Ministerio de Sanidad",
+ "pais": "ES",
+ "prueba_es": "MIR – Medicina",
+ "prueba_en": "MIR – Medicine (Spanish medical residency exam)",
+ "asignatura_es": "MIR – Medicina",
+ "asignatura_en": "MIR – Medicine (Spanish medical residency exam)",
+ "fase": "unica",
+ "fuente": "https://fse.sanidad.gob.es/fseweb/",
+ "tipo": "test",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2024 Convocatoria 2024/2025 (examen enero 2025)"
+ ],
+ "estructura_es": "Unas 22 preguntas tipo test por examen (media de 1 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Traumatología",
+   "tema_en": "Traumatología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 13.6,
+   "preguntas": 3,
+   "media_por_examen": 3.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "hombro",
+    "perthes",
+    "osteomielitis",
+    "epifisiolisis"
+   ]
+  },
+  {
+   "tema_es": "Ginecología y Obstetricia",
+   "tema_en": "Ginecología y Obstetricia",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "embarazo",
+    "aborto",
+    "gestacion"
+   ]
+  },
+  {
+   "tema_es": "Neurología",
+   "tema_en": "Neurología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "cefalea",
+    "parkinson",
+    "hemorragia subaracnoidea",
+    "alzheimer"
+   ]
+  },
+  {
+   "tema_es": "Radiología y Medicina Nuclear",
+   "tema_en": "Radiología y Medicina Nuclear",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "ecografia",
+    "radiografia",
+    "ecografia doppler"
+   ]
+  },
+  {
+   "tema_es": "Cardiología",
+   "tema_en": "Cardiología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "infarto",
+    "fibrilacion auricular",
+    "hipertension arterial",
+    "sincope"
+   ]
+  },
+  {
+   "tema_es": "Neumología",
+   "tema_en": "Neumología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "neumotorax",
+    "enfermedad pulmonar intersticial",
+    "neumonia",
+    "insuficiencia respiratoria"
+   ]
+  },
+  {
+   "tema_es": "Nefrología",
+   "tema_en": "Nefrología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "dialisis",
+    "creatinina",
+    "fracaso renal agudo",
+    "enfermedad renal cronica"
+   ]
+  },
+  {
+   "tema_es": "Digestivo",
+   "tema_en": "Digestivo",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 9.1,
+   "preguntas": 2,
+   "media_por_examen": 2.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "colitis ulcerosa",
+    "colangitis"
+   ]
+  },
+  {
+   "tema_es": "Urología",
+   "tema_en": "Urología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 4.5,
+   "preguntas": 1,
+   "media_por_examen": 1.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "incontinencia urinaria"
+   ]
+  },
+  {
+   "tema_es": "Cirugía general",
+   "tema_en": "Cirugía general",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 4.5,
+   "preguntas": 1,
+   "media_por_examen": 1.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "diverticulitis"
+   ]
+  },
+  {
+   "tema_es": "Anatomía patológica",
+   "tema_en": "Anatomía patológica",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 4.5,
+   "preguntas": 1,
+   "media_por_examen": 1.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "granuloma",
+    "necrosis"
+   ]
+  },
+  {
+   "tema_es": "Enfermedades infecciosas",
+   "tema_en": "Enfermedades infecciosas",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 4.5,
+   "preguntas": 1,
+   "media_por_examen": 1.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "vih",
+    "sifilis"
+   ]
+  },
+  {
+   "tema_es": "Farmacología",
+   "tema_en": "Farmacología",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 100,
+   "peso": 4.5,
+   "preguntas": 1,
+   "media_por_examen": 1.0,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "receptor"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 5,
+   "tema": "Ginecología y Obstetricia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 6,
+   "tema": "Neurología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 7,
+   "tema": "Urología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 8,
+   "tema": "Radiología y Medicina Nuclear"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 9,
+   "tema": "Traumatología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 10,
+   "tema": "Traumatología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 11,
+   "tema": "Traumatología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 12,
+   "tema": "Cardiología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 13,
+   "tema": "Cardiología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 14,
+   "tema": "Neumología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 15,
+   "tema": "Nefrología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 16,
+   "tema": "Neumología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 17,
+   "tema": "Radiología y Medicina Nuclear"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 18,
+   "tema": "Digestivo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 19,
+   "tema": "Cirugía general"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 20,
+   "tema": "Anatomía patológica"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 21,
+   "tema": "Nefrología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 22,
+   "tema": "Ginecología y Obstetricia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 23,
+   "tema": "Neurología"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 24,
+   "tema": "Digestivo"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 25,
+   "tema": "Enfermedades infecciosas"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 26,
+   "tema": "Farmacología"
+  }
+ ],
+ "subtemas": [],
+ "repetidas": [],
+ "simulacro": [],
+ "oficiales": [
+  {
+   "anio": 2019,
+   "conv": "Convocatoria 2019/2020 (examen enero 2020)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/VERSI%C3%93N_1_MEDICINA.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Convocatoria 2020/2021 (examen marzo 2021)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/Cuaderno_2020_MEDICINA_2_C.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Convocatoria 2021/2022 (examen enero 2022)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/Cuaderno_2021_MEDICINA_2_C.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Convocatoria 2022/2023 (examen enero 2023)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/Cuaderno_2022_MEDICINA_2_C.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Convocatoria 2023/2024 (examen enero 2024)",
+   "examen": "https://www.redaccionmedica.com/contenido/images/Cuaderno_2023_MEDICINA_3_C%281%29.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Convocatoria 2024/2025 (examen enero 2025)",
+   "examen": "https://grupocto.es/wp-content/uploads/2025/01/Cuaderno_2024_MEDICINA_2_C.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 22,
+ "datos": {
+  "negativas_pct": 0,
+  "reparto_correctas": {},
+  "media_preguntas": 22,
+  "cobertura_conceptos_60": 0
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Traumatología, Ginecología y Obstetricia, Neurología, Radiología y Medicina Nuclear, Cardiología) suman el 50 % de todas las preguntas: empieza por ellos."
+ ],
+ "trampas_es": [],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Traumatología: conceptos que más salen (hombro, perthes, osteomielitis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 4-5",
+   "tarea": "Ginecología y Obstetricia: conceptos que más salen (embarazo, aborto, gestacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 6-7",
+   "tarea": "Neurología: conceptos que más salen (cefalea, parkinson, hemorragia subaracnoidea) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 8-9",
+   "tarea": "Radiología y Medicina Nuclear: conceptos que más salen (ecografia, radiografia, ecografia doppler) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 10-11",
+   "tarea": "Cardiología: conceptos que más salen (infarto, fibrilacion auricular, hipertension arterial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-13",
+   "tarea": "Neumología: conceptos que más salen (neumotorax, enfermedad pulmonar intersticial, neumonia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-15",
+   "tarea": "Nefrología: conceptos que más salen (dialisis, creatinina, fracaso renal agudo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Digestivo: conceptos que más salen (colitis ulcerosa, colangitis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 18",
+   "tarea": "Urología: conceptos que más salen (incontinencia urinaria) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Cirugía general: conceptos que más salen (diverticulitis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Anatomía patológica: conceptos que más salen (granuloma, necrosis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Enfermedades infecciosas: conceptos que más salen (vih, sifilis) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "Cuadernos oficiales del Ministerio de Sanidad copiados sin cambios por prensa sanitaria (redaccionmedica.com, consalud.es), sindicato (satse.es) o, si no habia otra copia, academias que alojan el PDF oficial intacto (grupocto.es). El año del campo 'anio' es el de la cabecera del cuaderno (convocatoria); el examen se celebra en enero del año siguiente (2020: marzo de 2021). Preguntas numeradas, 4 opciones numeradas 1-4; las 10 ultimas son de reserva. Las versiones (0-4) tienen las mismas preguntas en distinto orden, por eso la plantilla solo vale para su misma version. Las imagenes van en un cuadernillo aparte (o al final). Las plantillas oficiales (provisional y definitiva, con anuladas) se publican por version en fse.sanidad.gob.es, que no permite descarga directa sin navegador. MIR: 210 preguntas + 10 de reserva (200+10 desde 2024/25, con bloques medicos y quirurgicos separados desde 2025/26). Faltan en descarga directa los cuadernos de 2012-2018 y de las convocatorias 2025 (examen enero 2026); redaccionmedica los publica solo como texto en articulos HTML. Plantilla provisional suelta encontrada pero no usada por no coincidir version/año: https://www.redaccionmedica.com/contenido/images/respuestasCorrectas%281%29.pdf (Medicina, version 0, provisional, año sin indicar, epoca 2018-2019)."
+}

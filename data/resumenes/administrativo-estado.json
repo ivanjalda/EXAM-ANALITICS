@@ -23,14 +23,14 @@
   "2026 OEP 2025 – ejercicio único – Modelo A",
   "2026 OEP 2025 – llamamiento extraordinario"
  ],
- "estructura_es": "Unas 61 preguntas tipo test por examen (media de 9 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 63 preguntas tipo test por examen (media de 9 convocatorias oficiales analizadas).",
  "temas": [
   {
    "tema_es": "Informatica y ofimatica",
    "tema_en": "Informatica y ofimatica",
    "convocatorias_con_tema": 8,
    "porcentaje": 89,
-   "peso": 34.5,
+   "peso": 33.7,
    "preguntas": 190,
    "media_por_examen": 21.1,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
@@ -47,7 +47,7 @@
    "tema_en": "Gobierno y Administracion General del Estado",
    "convocatorias_con_tema": 8,
    "porcentaje": 89,
-   "peso": 12.9,
+   "peso": 12.6,
    "preguntas": 71,
    "media_por_examen": 7.9,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
@@ -64,7 +64,7 @@
    "tema_en": "Empleo publico (TREBEP)",
    "convocatorias_con_tema": 9,
    "porcentaje": 100,
-   "peso": 8.0,
+   "peso": 7.8,
    "preguntas": 44,
    "media_por_examen": 4.9,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
@@ -81,9 +81,9 @@
    "tema_en": "Cortes Generales",
    "convocatorias_con_tema": 7,
    "porcentaje": 78,
-   "peso": 6.5,
-   "preguntas": 36,
-   "media_por_examen": 4.0,
+   "peso": 6.7,
+   "preguntas": 38,
+   "media_por_examen": 4.2,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
    "tendencia": "sube",
    "ejemplos_es": [
@@ -98,7 +98,7 @@
    "tema_en": "Procedimiento administrativo (Ley 39/2015)",
    "convocatorias_con_tema": 9,
    "porcentaje": 100,
-   "peso": 5.8,
+   "peso": 5.7,
    "preguntas": 32,
    "media_por_examen": 3.6,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
@@ -115,7 +115,7 @@
    "tema_en": "Gestion presupuestaria y financiera",
    "convocatorias_con_tema": 8,
    "porcentaje": 89,
-   "peso": 5.8,
+   "peso": 5.7,
    "preguntas": 32,
    "media_por_examen": 3.6,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
@@ -130,18 +130,18 @@
   {
    "tema_es": "Constitucion Espanola",
    "tema_en": "Constitucion Espanola",
-   "convocatorias_con_tema": 7,
-   "porcentaje": 78,
-   "peso": 3.8,
-   "preguntas": 21,
-   "media_por_examen": 2.3,
+   "convocatorias_con_tema": 8,
+   "porcentaje": 89,
+   "peso": 3.9,
+   "preguntas": 22,
+   "media_por_examen": 2.4,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
    "tendencia": "sube",
    "ejemplos_es": [
     "constitucion",
     "titulo i",
     "libertades publicas",
-    "derechos fundamentales"
+    "tribunal constitucional"
    ]
   },
   {
@@ -149,33 +149,50 @@
    "tema_en": "Igualdad, transparencia y proteccion de datos",
    "convocatorias_con_tema": 7,
    "porcentaje": 78,
-   "peso": 3.4,
-   "preguntas": 19,
-   "media_por_examen": 2.1,
+   "peso": 3.9,
+   "preguntas": 22,
+   "media_por_examen": 2.4,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
-   "tendencia": "estable",
+   "tendencia": "baja",
    "ejemplos_es": [
     "proteccion de datos",
-    "igualdad",
-    "ley organica 3/2007",
-    "buen gobierno"
+    "buen gobierno",
+    "transparencia",
+    "igualdad"
    ]
   },
   {
    "tema_es": "Union Europea",
    "tema_en": "Union Europea",
-   "convocatorias_con_tema": 7,
-   "porcentaje": 78,
-   "peso": 3.1,
-   "preguntas": 17,
-   "media_por_examen": 1.9,
+   "convocatorias_con_tema": 8,
+   "porcentaje": 89,
+   "peso": 3.2,
+   "preguntas": 18,
+   "media_por_examen": 2.0,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
-   "tendencia": "sube",
+   "tendencia": "estable",
    "ejemplos_es": [
     "union europea",
     "parlamento europeo",
     "comision europea",
     "consejo europeo"
+   ]
+  },
+  {
+   "tema_es": "Poder Judicial",
+   "tema_en": "Poder Judicial",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 78,
+   "peso": 2.1,
+   "preguntas": 12,
+   "media_por_examen": 1.3,
+   "ultima": "2026 OEP 2025 – llamamiento extraordinario",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "poder judicial",
+    "consejo general del poder judicial",
+    "ministerio fiscal",
+    "jueces"
    ]
   },
   {
@@ -190,26 +207,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "comunidades autonomas",
-    "municipio",
     "ayuntamiento",
-    "provincia"
-   ]
-  },
-  {
-   "tema_es": "Poder Judicial",
-   "tema_en": "Poder Judicial",
-   "convocatorias_con_tema": 6,
-   "porcentaje": 67,
-   "peso": 1.8,
-   "preguntas": 10,
-   "media_por_examen": 1.1,
-   "ultima": "2026 OEP 2025 – llamamiento extraordinario",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "poder judicial",
-    "consejo general del poder judicial",
-    "ministerio fiscal",
-    "jueces"
+    "provincia",
+    "municipio"
    ]
   },
   {
@@ -217,7 +217,7 @@
    "tema_en": "Atencion al ciudadano y administracion electronica",
    "convocatorias_con_tema": 5,
    "porcentaje": 56,
-   "peso": 1.5,
+   "peso": 1.4,
    "preguntas": 8,
    "media_por_examen": 0.9,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
@@ -225,8 +225,8 @@
    "ejemplos_es": [
     "sede electronica",
     "atencion al ciudadano",
-    "firma electronica",
-    "administracion electronica"
+    "administracion electronica",
+    "cl@ve"
    ]
   },
   {
@@ -249,15 +249,16 @@
   {
    "tema_es": "Corona",
    "tema_en": "Corona",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 11,
-   "peso": 0.2,
-   "preguntas": 1,
-   "media_por_examen": 0.1,
+   "convocatorias_con_tema": 2,
+   "porcentaje": 22,
+   "peso": 0.4,
+   "preguntas": 2,
+   "media_por_examen": 0.2,
    "ultima": "2022 OEP 2019-2020 – llamamiento extraordinario",
-   "tendencia": "estable",
+   "tendencia": "baja",
    "ejemplos_es": [
     "regencia",
+    "tutela",
     "rey"
    ]
   },
@@ -280,9 +281,9 @@
    "tema_en": "Otros",
    "convocatorias_con_tema": 8,
    "porcentaje": 89,
-   "peso": 10.0,
-   "preguntas": 55,
-   "media_por_examen": 6.1,
+   "peso": 10.1,
+   "preguntas": 57,
+   "media_por_examen": 6.3,
    "ultima": "2026 OEP 2025 – llamamiento extraordinario",
    "tendencia": "sube",
    "ejemplos_es": []
@@ -322,8 +323,44 @@
   {
    "anio": 2022,
    "conv": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
-   "n": 7,
+   "n": 1,
    "tema": "Constitucion Espanola"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+   "n": 2,
+   "tema": "Corona"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+   "n": 4,
+   "tema": "Cortes Generales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+   "n": 5,
+   "tema": "Igualdad, transparencia y proteccion de datos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+   "n": 6,
+   "tema": "Cortes Generales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+   "n": 7,
+   "tema": "Union Europea"
   },
   {
    "anio": 2022,
@@ -706,8 +743,44 @@
   {
    "anio": 2022,
    "conv": "2022 OEP 2019-2020 – llamamiento extraordinario",
-   "n": 7,
+   "n": 1,
+   "tema": "Constitucion Espanola"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – llamamiento extraordinario",
+   "n": 2,
    "tema": "Corona"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – llamamiento extraordinario",
+   "n": 3,
+   "tema": "Poder Judicial"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – llamamiento extraordinario",
+   "n": 4,
+   "tema": "Poder Judicial"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – llamamiento extraordinario",
+   "n": 5,
+   "tema": "Igualdad, transparencia y proteccion de datos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – llamamiento extraordinario",
+   "n": 6,
+   "tema": "Igualdad, transparencia y proteccion de datos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 OEP 2019-2020 – llamamiento extraordinario",
+   "n": 7,
+   "tema": "Otros"
   },
   {
    "anio": 2022,
@@ -3762,6 +3835,24 @@
    ]
   },
   {
+   "concepto": "constitucion",
+   "tema": "Constitucion Espanola",
+   "salio": 8,
+   "de": 9,
+   "pct": 89,
+   "preguntas": 21,
+   "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2023 OEP 2021-2022 – 16-17/09/2023",
+    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+    "2024 OEP 2023-2024 – Modelo A",
+    "2025 OEP 2023-2024 – llamamiento extraordinario",
+    "2026 OEP 2025 – ejercicio único – Modelo A",
+    "2026 OEP 2025 – llamamiento extraordinario"
+   ]
+  },
+  {
    "concepto": "carpeta",
    "tema": "Informatica y ofimatica",
    "salio": 8,
@@ -3834,6 +3925,24 @@
    ]
   },
   {
+   "concepto": "union europea",
+   "tema": "Union Europea",
+   "salio": 8,
+   "de": 9,
+   "pct": 89,
+   "preguntas": 15,
+   "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2023 OEP 2021-2022 – 16-17/09/2023",
+    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+    "2024 OEP 2023-2024 – Modelo A",
+    "2025 OEP 2023-2024 – llamamiento extraordinario",
+    "2026 OEP 2025 – ejercicio único – Modelo A",
+    "2026 OEP 2025 – llamamiento extraordinario"
+   ]
+  },
+  {
    "concepto": "contratos del sector publico",
    "tema": "Gestion presupuestaria y financiera",
    "salio": 8,
@@ -3886,14 +3995,14 @@
    ]
   },
   {
-   "concepto": "constitucion",
-   "tema": "Constitucion Espanola",
+   "concepto": "ministros",
+   "tema": "Gobierno y Administracion General del Estado",
    "salio": 7,
    "de": 9,
    "pct": 78,
-   "preguntas": 20,
+   "preguntas": 18,
    "anios": [
-    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
     "2023 OEP 2021-2022 – 16-17/09/2023",
     "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
     "2024 OEP 2023-2024 – Modelo A",
@@ -3903,14 +4012,14 @@
    ]
   },
   {
-   "concepto": "ministros",
-   "tema": "Gobierno y Administracion General del Estado",
+   "concepto": "diputados",
+   "tema": "Cortes Generales",
    "salio": 7,
    "de": 9,
    "pct": 78,
-   "preguntas": 18,
+   "preguntas": 17,
    "anios": [
-    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
     "2023 OEP 2021-2022 – 16-17/09/2023",
     "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
     "2024 OEP 2023-2024 – Modelo A",
@@ -3937,7 +4046,7 @@
    ]
   },
   {
-   "concepto": "diputados",
+   "concepto": "congreso",
    "tema": "Cortes Generales",
    "salio": 7,
    "de": 9,
@@ -3960,40 +4069,6 @@
    "de": 9,
    "pct": 78,
    "preguntas": 16,
-   "anios": [
-    "2022 OEP 2019-2020 – llamamiento extraordinario",
-    "2023 OEP 2021-2022 – 16-17/09/2023",
-    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
-    "2024 OEP 2023-2024 – Modelo A",
-    "2025 OEP 2023-2024 – llamamiento extraordinario",
-    "2026 OEP 2025 – ejercicio único – Modelo A",
-    "2026 OEP 2025 – llamamiento extraordinario"
-   ]
-  },
-  {
-   "concepto": "congreso",
-   "tema": "Cortes Generales",
-   "salio": 7,
-   "de": 9,
-   "pct": 78,
-   "preguntas": 15,
-   "anios": [
-    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
-    "2023 OEP 2021-2022 – 16-17/09/2023",
-    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
-    "2024 OEP 2023-2024 – Modelo A",
-    "2025 OEP 2023-2024 – llamamiento extraordinario",
-    "2026 OEP 2025 – ejercicio único – Modelo A",
-    "2026 OEP 2025 – llamamiento extraordinario"
-   ]
-  },
-  {
-   "concepto": "union europea",
-   "tema": "Union Europea",
-   "salio": 7,
-   "de": 9,
-   "pct": 78,
-   "preguntas": 14,
    "anios": [
     "2022 OEP 2019-2020 – llamamiento extraordinario",
     "2023 OEP 2021-2022 – 16-17/09/2023",
@@ -4039,6 +4114,23 @@
    ]
   },
   {
+   "concepto": "poder judicial",
+   "tema": "Poder Judicial",
+   "salio": 7,
+   "de": 9,
+   "pct": 78,
+   "preguntas": 9,
+   "anios": [
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2023 OEP 2021-2022 – 16-17/09/2023",
+    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+    "2024 OEP 2023-2024 – Modelo A",
+    "2025 OEP 2023-2024 – llamamiento extraordinario",
+    "2026 OEP 2025 – ejercicio único – Modelo A",
+    "2026 OEP 2025 – llamamiento extraordinario"
+   ]
+  },
+  {
    "concepto": "interesados",
    "tema": "Procedimiento administrativo (Ley 39/2015)",
    "salio": 7,
@@ -4061,7 +4153,7 @@
    "salio": 6,
    "de": 9,
    "pct": 67,
-   "preguntas": 17,
+   "preguntas": 18,
    "anios": [
     "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
     "2023 OEP 2021-2022 – 16-17/09/2023",
@@ -4168,14 +4260,30 @@
    ]
   },
   {
-   "concepto": "poder judicial",
+   "concepto": "comision europea",
+   "tema": "Union Europea",
+   "salio": 6,
+   "de": 9,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+    "2024 OEP 2023-2024 – Modelo A",
+    "2025 OEP 2023-2024 – llamamiento extraordinario",
+    "2026 OEP 2025 – ejercicio único – Modelo A"
+   ]
+  },
+  {
+   "concepto": "consejo general del poder judicial",
    "tema": "Poder Judicial",
    "salio": 6,
    "de": 9,
    "pct": 67,
-   "preguntas": 7,
+   "preguntas": 8,
    "anios": [
-    "2023 OEP 2021-2022 – 16-17/09/2023",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
     "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
     "2024 OEP 2023-2024 – Modelo A",
     "2025 OEP 2023-2024 – llamamiento extraordinario",
@@ -4184,12 +4292,27 @@
    ]
   },
   {
+   "concepto": "ley organica",
+   "tema": "Cortes Generales",
+   "salio": 5,
+   "de": 9,
+   "pct": 56,
+   "preguntas": 10,
+   "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2023 OEP 2021-2022 – 16-17/09/2023",
+    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+    "2024 OEP 2023-2024 – Modelo A",
+    "2025 OEP 2023-2024 – llamamiento extraordinario"
+   ]
+  },
+  {
    "concepto": "proteccion de datos",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 5,
    "de": 9,
    "pct": 56,
-   "preguntas": 9,
+   "preguntas": 10,
    "anios": [
     "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
     "2022 OEP 2019-2020 – llamamiento extraordinario",
@@ -4199,15 +4322,30 @@
    ]
   },
   {
-   "concepto": "comision europea",
-   "tema": "Union Europea",
+   "concepto": "transparencia",
+   "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 5,
    "de": 9,
    "pct": 56,
    "preguntas": 7,
    "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
     "2022 OEP 2019-2020 – llamamiento extraordinario",
-    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+    "2024 OEP 2023-2024 – Modelo A",
+    "2025 OEP 2023-2024 – llamamiento extraordinario",
+    "2026 OEP 2025 – ejercicio único – Modelo A"
+   ]
+  },
+  {
+   "concepto": "buen gobierno",
+   "tema": "Igualdad, transparencia y proteccion de datos",
+   "salio": 5,
+   "de": 9,
+   "pct": 56,
+   "preguntas": 7,
+   "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
     "2024 OEP 2023-2024 – Modelo A",
     "2025 OEP 2023-2024 – llamamiento extraordinario",
     "2026 OEP 2025 – ejercicio único – Modelo A"
@@ -4229,18 +4367,33 @@
    ]
   },
   {
-   "concepto": "consejo general del poder judicial",
-   "tema": "Poder Judicial",
+   "concepto": "senado",
+   "tema": "Cortes Generales",
    "salio": 5,
    "de": 9,
    "pct": 56,
    "preguntas": 6,
    "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
     "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
     "2024 OEP 2023-2024 – Modelo A",
     "2025 OEP 2023-2024 – llamamiento extraordinario",
-    "2026 OEP 2025 – ejercicio único – Modelo A",
-    "2026 OEP 2025 – llamamiento extraordinario"
+    "2026 OEP 2025 – ejercicio único – Modelo A"
+   ]
+  },
+  {
+   "concepto": "tribunal de justicia",
+   "tema": "Union Europea",
+   "salio": 5,
+   "de": 9,
+   "pct": 56,
+   "preguntas": 5,
+   "anios": [
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2024 OEP 2023-2024 – Modelo A",
+    "2025 OEP 2023-2024 – llamamiento extraordinario",
+    "2026 OEP 2025 – ejercicio único – Modelo A"
    ]
   },
   {
@@ -4274,17 +4427,17 @@
    ]
   },
   {
-   "concepto": "ley organica",
-   "tema": "Cortes Generales",
+   "concepto": "consejo europeo",
+   "tema": "Union Europea",
    "salio": 4,
    "de": 9,
    "pct": 44,
-   "preguntas": 9,
+   "preguntas": 7,
    "anios": [
-    "2023 OEP 2021-2022 – 16-17/09/2023",
-    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
+    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
     "2024 OEP 2023-2024 – Modelo A",
-    "2025 OEP 2023-2024 – llamamiento extraordinario"
+    "2026 OEP 2025 – llamamiento extraordinario"
    ]
   },
   {
@@ -4316,20 +4469,6 @@
    ]
   },
   {
-   "concepto": "senado",
-   "tema": "Cortes Generales",
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "preguntas": 5,
-   "anios": [
-    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
-    "2024 OEP 2023-2024 – Modelo A",
-    "2025 OEP 2023-2024 – llamamiento extraordinario",
-    "2026 OEP 2025 – ejercicio único – Modelo A"
-   ]
-  },
-  {
    "concepto": "onedrive",
    "tema": "Informatica y ofimatica",
    "salio": 4,
@@ -4358,34 +4497,6 @@
    ]
   },
   {
-   "concepto": "transparencia",
-   "tema": "Igualdad, transparencia y proteccion de datos",
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "preguntas": 4,
-   "anios": [
-    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
-    "2024 OEP 2023-2024 – Modelo A",
-    "2025 OEP 2023-2024 – llamamiento extraordinario",
-    "2026 OEP 2025 – ejercicio único – Modelo A"
-   ]
-  },
-  {
-   "concepto": "buen gobierno",
-   "tema": "Igualdad, transparencia y proteccion de datos",
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "preguntas": 4,
-   "anios": [
-    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
-    "2024 OEP 2023-2024 – Modelo A",
-    "2025 OEP 2023-2024 – llamamiento extraordinario",
-    "2026 OEP 2025 – ejercicio único – Modelo A"
-   ]
-  },
-  {
    "concepto": "comunidades autonomas",
    "tema": "Organizacion territorial",
    "salio": 4,
@@ -4397,20 +4508,6 @@
     "2023 OEP 2021-2022 – 16-17/09/2023",
     "2024 OEP 2023-2024 – Modelo A",
     "2026 OEP 2025 – llamamiento extraordinario"
-   ]
-  },
-  {
-   "concepto": "tribunal de justicia",
-   "tema": "Union Europea",
-   "salio": 4,
-   "de": 9,
-   "pct": 44,
-   "preguntas": 4,
-   "anios": [
-    "2022 OEP 2019-2020 – llamamiento extraordinario",
-    "2024 OEP 2023-2024 – Modelo A",
-    "2025 OEP 2023-2024 – llamamiento extraordinario",
-    "2026 OEP 2025 – ejercicio único – Modelo A"
    ]
   },
   {
@@ -4437,19 +4534,6 @@
     "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
     "2025 OEP 2023-2024 – llamamiento extraordinario",
     "2026 OEP 2025 – ejercicio único – Modelo A"
-   ]
-  },
-  {
-   "concepto": "consejo europeo",
-   "tema": "Union Europea",
-   "salio": 3,
-   "de": 9,
-   "pct": 33,
-   "preguntas": 6,
-   "anios": [
-    "2022 OEP 2019-2020 – llamamiento extraordinario",
-    "2024 OEP 2023-2024 – Modelo A",
-    "2026 OEP 2025 – llamamiento extraordinario"
    ]
   },
   {
@@ -4715,24 +4799,6 @@
    ]
   },
   {
-   "tema": "Constitucion Espanola",
-   "texto": "NO SEPARE EL \"EJEMPLAR PARA EL INTERESADO\" DE LA HOJA DE EXAMEN. EL \"EJEMPLAR PARA EL INTERESADO\" LE SERÁ ENTREGADO POR EL RESPONSABLE UNA VEZ FINALICE EL EJERCICIO. No se permite la reproducción total o parcial de este cuestionario. PRIMERA PARTE 1. ¿La Constitución Española de 1978 (en adelante CE) ha sido reformada?",
-   "opciones": {
-    "A": "No.",
-    "B": "Sí, en dos ocasiones y ambas por el procedimiento ordinario.",
-    "C": "Sí, una sola vez y por el procedimiento ordinario.",
-    "D": "Sí, una sola vez y por el procedimiento agravado. 2. ¿Cuál de los siguientes derechos puede ser suspendido en caso de que se acuerde la declaración del estado de excepción o de sitio? a) El derecho de huelga. b) El derecho de petición individual y colectiva. c) El derecho a obtener la tutela efectiva de Jueces y Tribunales. d) El derecho de creación de centros docentes. 3. Según el artículo 120 de"
-   },
-   "correcta": "B",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "anios": [
-    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
-    "2022 OEP 2019-2020 – llamamiento extraordinario"
-   ]
-  },
-  {
    "tema": "Gestion presupuestaria y financiera",
    "texto": "Según el artículo 44.1 del texto refundido de la Ley General de la Seguridad Social, las prestaciones de la Seguridad Social, así como los beneficios de sus servicios sociales y de la asistencia social, no podrán ser objeto de retención, cesión total o parcial, compensación o descuento, salvo en alguno de estos casos:",
    "opciones": {
@@ -4966,24 +5032,6 @@
    ]
   },
   {
-   "tema": "Poder Judicial",
-   "texto": "¿Quién nombrará al Presidente del Tribunal Supremo de acuerdo con lo previsto en el artículo 123 de la Constitución Española de 1978?",
-   "opciones": {
-    "A": "El Rey, a propuesta del Presidente del Gobierno, en la forma que determine la ley.",
-    "B": "El Presidente del Gobierno, a propuesta del Rey, en la forma que determine la ley.",
-    "C": "El Consejo General del Poder Judicial, a propuesta del Rey, en la forma que determine la ley.",
-    "D": "El Rey, a propuesta del Consejo del Poder Judicial, en la forma que determine la ley."
-   },
-   "correcta": "D",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "anios": [
-    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
-    "2026 OEP 2025 – ejercicio único – Modelo A"
-   ]
-  },
-  {
    "tema": "Gobierno y Administracion General del Estado",
    "texto": "De acuerdo con el artículo 28 de la Ley General Presupuestaria, los escenarios presupuestarios plurianuales serán confeccionados por:",
    "opciones": {
@@ -5088,6 +5136,24 @@
    "anios": [
     "2025 OEP 2023-2024 – llamamiento extraordinario",
     "2026 OEP 2025 – ejercicio único – Modelo A"
+   ]
+  },
+  {
+   "tema": "Poder Judicial",
+   "texto": "El Presidente del Tribunal Supremo será nombrado por:",
+   "opciones": {
+    "A": "El Presidente del Gobierno a propuesta del Congreso.",
+    "B": "El Rey a propuesta del Consejo General del Poder Judicial, en la forma que determine la Ley.",
+    "C": "El Presidente del Gobierno a propuesta del Gobierno.",
+    "D": "El Presidente del Tribunal Constitucional a propuesta del Consejo General del Poder Judicial."
+   },
+   "correcta": "B",
+   "salio": 2,
+   "de": 9,
+   "pct": 22,
+   "anios": [
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)"
    ]
   },
   {
@@ -5280,24 +5346,6 @@
    ]
   },
   {
-   "tema": "Constitucion Espanola",
-   "texto": "NO SEPARE EL \"EJEMPLAR PARA EL INTERESADO\" DE LA HOJA DE EXAMEN. EL \"EJEMPLAR PARA EL INTERESADO\" LE SERÁ ENTREGADO POR EL RESPONSABLE UNA VEZ FINALICE EL EJERCICIO. No se permite la reproducción total o parcial de este cuestionario. PRIMERA PARTE 1. ¿La Constitución Española de 1978 (en adelante CE) ha sido reformada?",
-   "opciones": {
-    "A": "No.",
-    "B": "Sí, en dos ocasiones y ambas por el procedimiento ordinario.",
-    "C": "Sí, una sola vez y por el procedimiento ordinario.",
-    "D": "Sí, una sola vez y por el procedimiento agravado. 2. ¿Cuál de los siguientes derechos puede ser suspendido en caso de que se acuerde la declaración del estado de excepción o de sitio? a) El derecho de huelga. b) El derecho de petición individual y colectiva. c) El derecho a obtener la tutela efectiva de Jueces y Tribunales. d) El derecho de creación de centros docentes. 3. Según el artículo 120 de"
-   },
-   "correcta": "B",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "anios": [
-    "2022 OEP 2019-2020 – ejercicio único 12/02/2022",
-    "2022 OEP 2019-2020 – llamamiento extraordinario"
-   ]
-  },
-  {
    "tema": "Gestion presupuestaria y financiera",
    "texto": "Según el artículo 44.1 del texto refundido de la Ley General de la Seguridad Social, las prestaciones de la Seguridad Social, así como los beneficios de sus servicios sociales y de la asistencia social, no podrán ser objeto de retención, cesión total o parcial, compensación o descuento, salvo en alguno de estos casos:",
    "opciones": {
@@ -5531,24 +5579,6 @@
    ]
   },
   {
-   "tema": "Poder Judicial",
-   "texto": "¿Quién nombrará al Presidente del Tribunal Supremo de acuerdo con lo previsto en el artículo 123 de la Constitución Española de 1978?",
-   "opciones": {
-    "A": "El Rey, a propuesta del Presidente del Gobierno, en la forma que determine la ley.",
-    "B": "El Presidente del Gobierno, a propuesta del Rey, en la forma que determine la ley.",
-    "C": "El Consejo General del Poder Judicial, a propuesta del Rey, en la forma que determine la ley.",
-    "D": "El Rey, a propuesta del Consejo del Poder Judicial, en la forma que determine la ley."
-   },
-   "correcta": "D",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "anios": [
-    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)",
-    "2026 OEP 2025 – ejercicio único – Modelo A"
-   ]
-  },
-  {
    "tema": "Gobierno y Administracion General del Estado",
    "texto": "De acuerdo con el artículo 28 de la Ley General Presupuestaria, los escenarios presupuestarios plurianuales serán confeccionados por:",
    "opciones": {
@@ -5653,6 +5683,24 @@
    "anios": [
     "2025 OEP 2023-2024 – llamamiento extraordinario",
     "2026 OEP 2025 – ejercicio único – Modelo A"
+   ]
+  },
+  {
+   "tema": "Poder Judicial",
+   "texto": "El Presidente del Tribunal Supremo será nombrado por:",
+   "opciones": {
+    "A": "El Presidente del Gobierno a propuesta del Congreso.",
+    "B": "El Rey a propuesta del Consejo General del Poder Judicial, en la forma que determine la Ley.",
+    "C": "El Presidente del Gobierno a propuesta del Gobierno.",
+    "D": "El Presidente del Tribunal Constitucional a propuesta del Consejo General del Poder Judicial."
+   },
+   "correcta": "B",
+   "salio": 2,
+   "de": 9,
+   "pct": 22,
+   "anios": [
+    "2022 OEP 2019-2020 – llamamiento extraordinario",
+    "2023 OEP 2021-2022 – llamamiento extraordinario (octubre)"
    ]
   },
   {
@@ -5926,6 +5974,42 @@
    "concepto": "funcionario"
   },
   {
+   "tema": "Constitucion Espanola",
+   "texto": "De acuerdo con el artículo 167 de la Constitución Española de 1978, los proyectos de reforma constitucional deberán ser aprobados:",
+   "opciones": {
+    "A": "Por mayoría de tres quintos del Congreso.",
+    "B": "Por mayoría absoluta del Congreso.",
+    "C": "Por mayoría absoluta de cada una de las Cámaras.",
+    "D": "Por mayoría de tres quintos de cada una de las Cámaras."
+   },
+   "correcta": "D",
+   "salio": 8,
+   "de": 9,
+   "pct": 89,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único – Modelo A"
+   ],
+   "concepto": "constitucion"
+  },
+  {
+   "tema": "Constitucion Espanola",
+   "texto": "Corresponde al Rey, conforme al artículo 62 de la Constitución Española de 1978:",
+   "opciones": {
+    "A": "Aprobar los Decretos Leyes.",
+    "B": "Aprobar los Reglamentos.",
+    "C": "Aprobar las Leyes.",
+    "D": "Sancionar y promulgar las leyes."
+   },
+   "correcta": "D",
+   "salio": 8,
+   "de": 9,
+   "pct": 89,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único – Modelo A"
+   ],
+   "concepto": "constitucion"
+  },
+  {
    "tema": "Gobierno y Administracion General del Estado",
    "texto": "Las cartas de servicios, reguladas en el artículo 10.4 del Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Administración General del Estado, se actualizarán periódicamente en función de las circunstancias y, en cualquier caso, al menos:",
    "opciones": {
@@ -6176,24 +6260,6 @@
     "2026 OEP 2025 – ejercicio único – Modelo A"
    ],
    "concepto": "excel"
-  },
-  {
-   "tema": "Informatica y ofimatica",
-   "texto": "¿Qué función de Excel 365 se encarga de invertir el valor lógico de su argumento?",
-   "opciones": {
-    "A": "NO",
-    "B": "CAMBIAR",
-    "C": "ESLOGICO",
-    "D": "MINVERSA"
-   },
-   "correcta": "A",
-   "salio": 8,
-   "de": 9,
-   "pct": 89,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único – Modelo A"
-   ],
-   "concepto": "excel"
   }
  ],
  "oficiales": [
@@ -6252,28 +6318,28 @@
    "respuestas": "https://sede.inap.gob.es/sites/sede/files/public/2026-09/Plantilla%20respuestas%20ADVO-L-extraordinario.pdf"
   }
  ],
- "n_preguntas": 551,
+ "n_preguntas": 563,
  "datos": {
   "negativas_pct": 2,
   "reparto_correctas": {
    "A": 26,
-   "B": 27,
+   "B": 26,
    "C": 25,
-   "D": 22
+   "D": 23
   },
-  "media_preguntas": 61,
+  "media_preguntas": 63,
   "cobertura_conceptos_60": 76
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Informatica y ofimatica, Gobierno y Administracion General del Estado, Empleo publico (TREBEP), Cortes Generales, Procedimiento administrativo (Ley 39/2015)) suman el 68 % de todas las preguntas: empieza por ellos.",
-  "34 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 76 % de las preguntas.",
-  "Hemos encontrado 31 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Cortes Generales está subiendo en los últimos años (4.0 preguntas de media por examen).",
+  "Los 5 temas que más pesan (Informatica y ofimatica, Gobierno y Administracion General del Estado, Empleo publico (TREBEP), Cortes Generales, Procedimiento administrativo (Ley 39/2015)) suman el 66 % de todas las preguntas: empieza por ellos.",
+  "36 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 76 % de las preguntas.",
+  "Hemos encontrado 30 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Cortes Generales está subiendo en los últimos años (4.2 preguntas de media por examen).",
   "Gestion presupuestaria y financiera está subiendo en los últimos años (3.6 preguntas de media por examen).",
-  "Constitucion Espanola está subiendo en los últimos años (2.3 preguntas de media por examen)."
+  "Constitucion Espanola está subiendo en los últimos años (2.4 preguntas de media por examen)."
  ],
  "trampas_es": [
-  "Reparto real de respuestas correctas: A → 26 %, B → 27 %, C → 25 %, D → 22 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "Reparto real de respuestas correctas: A → 26 %, B → 26 %, C → 25 %, D → 23 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -6311,7 +6377,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (proteccion de datos, igualdad, ley organica 3/2007) y sus preguntas repetidas."
+   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (proteccion de datos, buen gobierno, transparencia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
@@ -6319,7 +6385,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Organizacion territorial: conceptos que más salen (comunidades autonomas, municipio, ayuntamiento) y sus preguntas repetidas."
+   "tarea": "Poder Judicial: conceptos que más salen (poder judicial, consejo general del poder judicial, ministerio fiscal) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

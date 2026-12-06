@@ -17,38 +17,91 @@
   "2023 Convocatoria 2023/2024 (examen enero 2024)",
   "2024 Convocatoria 2024/2025 (examen enero 2025)"
  ],
- "estructura_es": "Unas 4 preguntas tipo test por examen (media de 3 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 39 preguntas tipo test por examen (media de 3 convocatorias oficiales analizadas).",
  "temas": [
   {
    "tema_es": "Enfermería médico-quirúrgica",
    "tema_en": "Enfermería médico-quirúrgica",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 100,
-   "peso": 38.5,
-   "preguntas": 5,
-   "media_por_examen": 1.7,
-   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 10.2,
+   "preguntas": 12,
+   "media_por_examen": 4.0,
+   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "drenaje",
+    "dolor",
     "sonda",
-    "ostomia",
-    "herida quirurgica"
+    "isquemia",
+    "ostomia"
    ]
   },
   {
    "tema_es": "Investigación y estadística",
    "tema_en": "Investigación y estadística",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 100,
+   "peso": 6.8,
+   "preguntas": 8,
+   "media_por_examen": 2.7,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "estudio",
+    "investigacion",
+    "casos y controles",
+    "muestra"
+   ]
+  },
+  {
+   "tema_es": "Metodología enfermera (NANDA-NIC-NOC)",
+   "tema_en": "Metodología enfermera (NANDA-NIC-NOC)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 6.8,
+   "preguntas": 8,
+   "media_por_examen": 2.7,
+   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "resultado",
+    "intervencion",
+    "valoracion",
+    "evaluacion"
+   ]
+  },
+  {
+   "tema_es": "Gestión, legislación y bioética",
+   "tema_en": "Gestión, legislación y bioética",
    "convocatorias_con_tema": 1,
    "porcentaje": 33,
-   "peso": 15.4,
-   "preguntas": 2,
-   "media_por_examen": 0.7,
+   "peso": 6.8,
+   "preguntas": 8,
+   "media_por_examen": 2.7,
    "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "variable",
-    "muestra"
+    "gestion",
+    "seguridad del paciente",
+    "calidad",
+    "autonomia"
+   ]
+  },
+  {
+   "tema_es": "Enfermería maternal y obstétrica",
+   "tema_en": "Enfermería maternal y obstétrica",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 5.1,
+   "preguntas": 6,
+   "media_por_examen": 2.0,
+   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "parto",
+    "preeclampsia",
+    "embarazo",
+    "menopausia"
    ]
   },
   {
@@ -56,27 +109,145 @@
    "tema_en": "Farmacología y administración de medicamentos",
    "convocatorias_con_tema": 1,
    "porcentaje": 33,
-   "peso": 7.7,
-   "preguntas": 1,
-   "media_por_examen": 0.3,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "peso": 5.1,
+   "preguntas": 6,
+   "media_por_examen": 2.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "digoxina"
+    "farmaco",
+    "dosis",
+    "interaccion",
+    "farmacocinetica"
    ]
   },
   {
-   "tema_es": "Metodología enfermera (NANDA-NIC-NOC)",
-   "tema_en": "Metodología enfermera (NANDA-NIC-NOC)",
+   "tema_es": "Enfermería pediátrica",
+   "tema_en": "Enfermería pediátrica",
    "convocatorias_con_tema": 1,
    "porcentaje": 33,
-   "peso": 7.7,
-   "preguntas": 1,
-   "media_por_examen": 0.3,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "peso": 4.2,
+   "preguntas": 5,
+   "media_por_examen": 1.7,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "resultado"
+    "niño",
+    "lactante",
+    "escolar"
+   ]
+  },
+  {
+   "tema_es": "Enfermería comunitaria y salud pública",
+   "tema_en": "Enfermería comunitaria y salud pública",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 100,
+   "peso": 3.4,
+   "preguntas": 4,
+   "media_por_examen": 1.3,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "comunidad",
+    "indicador",
+    "promocion de la salud",
+    "incidencia"
+   ]
+  },
+  {
+   "tema_es": "Fundamentos y modelos de enfermería",
+   "tema_en": "Fundamentos y modelos de enfermería",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 100,
+   "peso": 3.4,
+   "preguntas": 4,
+   "media_por_examen": 1.3,
+   "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "callista roy",
+    "modelo conceptual",
+    "peplau",
+    "patrones funcionales"
+   ]
+  },
+  {
+   "tema_es": "Nutrición y dietética",
+   "tema_en": "Nutrición y dietética",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 3.4,
+   "preguntas": 4,
+   "media_por_examen": 1.3,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "nutricion",
+    "obesidad",
+    "imc",
+    "nutricion enteral"
+   ]
+  },
+  {
+   "tema_es": "Enfermería geriátrica",
+   "tema_en": "Enfermería geriátrica",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 2.5,
+   "preguntas": 3,
+   "media_por_examen": 1.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "barthel",
+    "anciano",
+    "pfeiffer",
+    "demencia"
+   ]
+  },
+  {
+   "tema_es": "Enfermería familiar y cuidados paliativos",
+   "tema_en": "Enfermería familiar y cuidados paliativos",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 1.7,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "familia",
+    "duelo"
+   ]
+  },
+  {
+   "tema_es": "Enfermería de salud mental",
+   "tema_en": "Enfermería de salud mental",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 1.7,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "esquizofrenia",
+    "trastorno bipolar"
+   ]
+  },
+  {
+   "tema_es": "Urgencias y cuidados críticos",
+   "tema_en": "Urgencias y cuidados críticos",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 33,
+   "peso": 1.7,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "glasgow",
+    "via aerea"
    ]
   },
   {
@@ -84,9 +255,9 @@
    "tema_en": "Otros",
    "convocatorias_con_tema": 3,
    "porcentaje": 100,
-   "peso": 30.8,
-   "preguntas": 4,
-   "media_por_examen": 1.3,
+   "peso": 37.3,
+   "preguntas": 44,
+   "media_por_examen": 14.7,
    "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
    "tendencia": "estable",
    "ejemplos_es": []
@@ -96,123 +267,913 @@
   {
    "anio": 2020,
    "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 1,
-   "tema": "Investigación y estadística"
-  },
-  {
-   "anio": 2020,
-   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 2,
+   "n": 5,
    "tema": "Otros"
   },
   {
    "anio": 2020,
    "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 3,
-   "tema": "Investigación y estadística"
+   "n": 6,
+   "tema": "Enfermería médico-quirúrgica"
   },
   {
    "anio": 2020,
    "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 4,
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 11,
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 12,
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 16,
    "tema": "Enfermería médico-quirúrgica"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "n": 1,
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 17,
+   "tema": "Nutrición y dietética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 19,
+   "tema": "Nutrición y dietética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 20,
+   "tema": "Nutrición y dietética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 23,
    "tema": "Farmacología y administración de medicamentos"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "n": 2,
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 24,
+   "tema": "Farmacología y administración de medicamentos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 25,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 26,
+   "tema": "Enfermería maternal y obstétrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 27,
+   "tema": "Farmacología y administración de medicamentos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 28,
+   "tema": "Enfermería familiar y cuidados paliativos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 29,
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 30,
+   "tema": "Farmacología y administración de medicamentos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 31,
    "tema": "Otros"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "n": 3,
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 32,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 33,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 34,
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 35,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 36,
+   "tema": "Enfermería pediátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 37,
+   "tema": "Investigación y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 38,
+   "tema": "Investigación y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 39,
    "tema": "Enfermería médico-quirúrgica"
   },
   {
-   "anio": 2023,
-   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "n": 4,
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 41,
+   "tema": "Enfermería comunitaria y salud pública"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 42,
+   "tema": "Investigación y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 43,
+   "tema": "Investigación y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 44,
+   "tema": "Investigación y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 45,
+   "tema": "Investigación y estadística"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 46,
+   "tema": "Enfermería pediátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 47,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 49,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 50,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 51,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 52,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 53,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 54,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 55,
+   "tema": "Farmacología y administración de medicamentos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 56,
+   "tema": "Enfermería maternal y obstétrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 57,
+   "tema": "Enfermería maternal y obstétrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 58,
+   "tema": "Enfermería maternal y obstétrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 59,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 60,
+   "tema": "Enfermería comunitaria y salud pública"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 61,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 62,
    "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 63,
+   "tema": "Enfermería pediátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 64,
+   "tema": "Enfermería pediátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 65,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 66,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 67,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 68,
+   "tema": "Nutrición y dietética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 69,
+   "tema": "Enfermería maternal y obstétrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 70,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 71,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 72,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 73,
+   "tema": "Enfermería geriátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 74,
+   "tema": "Enfermería geriátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 75,
+   "tema": "Gestión, legislación y bioética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 77,
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 78,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 79,
+   "tema": "Enfermería pediátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 80,
+   "tema": "Enfermería geriátrica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 81,
+   "tema": "Enfermería de salud mental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 82,
+   "tema": "Fundamentos y modelos de enfermería"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 83,
+   "tema": "Enfermería de salud mental"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 84,
+   "tema": "Enfermería familiar y cuidados paliativos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 85,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 86,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 87,
+   "tema": "Farmacología y administración de medicamentos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 88,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 89,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 90,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 91,
+   "tema": "Urgencias y cuidados críticos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 92,
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 93,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 94,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 95,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 96,
+   "tema": "Urgencias y cuidados críticos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 97,
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)"
   },
   {
    "anio": 2023,
    "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "n": 5,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 6,
+   "tema": "Enfermería comunitaria y salud pública"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 7,
+   "tema": "Enfermería maternal y obstétrica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 9,
    "tema": "Metodología enfermera (NANDA-NIC-NOC)"
   },
   {
-   "anio": 2024,
-   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-   "n": 1,
-   "tema": "Enfermería médico-quirúrgica"
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 12,
+   "tema": "Investigación y estadística"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 18,
+   "tema": "Fundamentos y modelos de enfermería"
   },
   {
    "anio": 2024,
    "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-   "n": 2,
+   "n": 5,
    "tema": "Otros"
   },
   {
    "anio": 2024,
    "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-   "n": 3,
+   "n": 6,
    "tema": "Otros"
   },
   {
    "anio": 2024,
    "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
-   "n": 4,
-   "tema": "Enfermería médico-quirúrgica"
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 10,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 11,
+   "tema": "Fundamentos y modelos de enfermería"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 12,
+   "tema": "Fundamentos y modelos de enfermería"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 13,
+   "tema": "Enfermería comunitaria y salud pública"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Convocatoria 2024/2025 (examen enero 2025)",
+   "n": 15,
+   "tema": "Investigación y estadística"
   }
  ],
- "subtemas": [],
- "repetidas": [
+ "subtemas": [
   {
-   "tema": "Enfermería médico-quirúrgica",
-   "texto": "Pregunta asociada a la imagen 4. La herida quirúrgica que aparece en la imagen se corresponde con:",
-   "opciones": {
-    "1": "Seroma.",
-    "2": "Queloide.",
-    "3": "Dehiscencia.",
-    "4": "Cicatriz hipertrófica.",
-    "5": "Pregunta asociada a la imagen 5. ¿Dónde depositaría el residuo sanitario que aparece en la imagen si está claramente manchado de fluidos buconasales? 1. Debe recogerse en un contenedor de color negro. 2. Debe recogerse en un contenedor de color amarillo. 3. Debe recogerse en un contenedor de color azul. 4. Debe recogerse en un contenedor de color rojo. 6. Pregunta asociada a la imagen 6. Teniendo "
-   },
-   "correcta": "3",
+   "concepto": "resultado",
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)",
    "salio": 2,
    "de": 3,
    "pct": 67,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "investigacion",
+   "tema": "Investigación y estadística",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
    "anios": [
     "2020 Convocatoria 2020/2021 (examen marzo 2021)",
     "2024 Convocatoria 2024/2025 (examen enero 2025)"
    ]
+  },
+  {
+   "concepto": "muestra",
+   "tema": "Investigación y estadística",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "parto",
+   "tema": "Enfermería maternal y obstétrica",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "isquemia",
+   "tema": "Enfermería médico-quirúrgica",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "callista roy",
+   "tema": "Fundamentos y modelos de enfermería",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2024 Convocatoria 2024/2025 (examen enero 2025)"
+   ]
   }
  ],
+ "repetidas": [],
  "simulacro": [
   {
-   "tema": "Enfermería médico-quirúrgica",
-   "texto": "Pregunta asociada a la imagen 4. La herida quirúrgica que aparece en la imagen se corresponde con:",
+   "tema": "Fundamentos y modelos de enfermería",
+   "texto": "Indique la respuesta correcta en relación con los paradigmas enfermeros definidos por Suzanne Kérouac et al:",
    "opciones": {
-    "1": "Seroma.",
-    "2": "Queloide.",
-    "3": "Dehiscencia.",
-    "4": "Cicatriz hipertrófica.",
-    "5": "Pregunta asociada a la imagen 5. ¿Dónde depositaría el residuo sanitario que aparece en la imagen si está claramente manchado de fluidos buconasales? 1. Debe recogerse en un contenedor de color negro. 2. Debe recogerse en un contenedor de color amarillo. 3. Debe recogerse en un contenedor de color azul. 4. Debe recogerse en un contenedor de color rojo. 6. Pregunta asociada a la imagen 6. Teniendo "
+    "1": "El paradigma de transformación se relaciona con la escuela del caring.",
+    "2": "Hildergard Peplau, Dorothea Johnson y Callista Roy, se clasificarían dentro del paradigma de categorización.",
+    "3": "El paradigma de integración representa al positivismo biomédico.",
+    "4": "El paradigma de categorización se orienta hacia la persona."
+   },
+   "correcta": "1",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2024 Convocatoria 2024/2025 (examen enero 2025)"
+   ],
+   "concepto": "callista roy"
+  },
+  {
+   "tema": "Investigación y estadística",
+   "texto": "Un paciente de 17 años de edad, emancipado, cuya capacidad no ha sido modificada judicialmente, y que es plenamente capaz de tomar decisiones según criterio del médico responsable de su asistencia:",
+   "opciones": {
+    "1": "Es plenamente autónomo para prestar el consentimiento.",
+    "2": "El consentimiento lo podrían prestar sus progenitores, una vez oída y tenida en cuenta la opinión de este.",
+    "3": "El consentimiento lo prestará el representante legal del menor, una vez oída y tenida en cuenta la opinión de este, cuando se trate de una actuación de grave riesgo para la vida o salud del menor, según el criterio del facultativo.",
+    "4": "El consentimiento lo prestarán las personas vinculadas a él por razones familiares o de hecho. La Enfermería como profesión científica, moderna y dinámica, tiene una gran implicación y papel en la investigación en el campo sanitario. Indique la respuesta correcta: 1. La investigación en el campo sanitario implica la protección de datos especialmente sensibles y de carácter personal, pudiendo ser e"
    },
    "correcta": "3",
    "salio": 2,
    "de": 3,
    "pct": 67,
    "anios": [
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
     "2024 Convocatoria 2024/2025 (examen enero 2025)"
-   ]
+   ],
+   "concepto": "investigacion"
+  },
+  {
+   "tema": "Enfermería médico-quirúrgica",
+   "texto": "Pregunta asociada a la imagen 5. La imagen mostrada del ventrículo izquierdo (VI), revela un cuadro fisiopatológico de:",
+   "opciones": {
+    "1": "Estenosis mitral.",
+    "2": "Pericarditis aguda.",
+    "3": "Insuficiencia aórtica.",
+    "4": "Isquemia miocárdica aguda."
+   },
+   "correcta": "3",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ],
+   "concepto": "isquemia"
+  },
+  {
+   "tema": "Enfermería maternal y obstétrica",
+   "texto": "Pregunta asociada a la imagen 7. Señale, con la nomenclatura más correcta, qué tipo de presentación se muestra en la siguiente imagen, en relación con la fase de expulsivo de un parto:",
+   "opciones": {
+    "1": "Presentación de frente occipito posterior.",
+    "2": "Presentación de frente occipito anterior.",
+    "3": "Presentación de cara mento-anterior o púbica.",
+    "4": "Presentación de cara mento-posterior o sacra."
+   },
+   "correcta": "3",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ],
+   "concepto": "parto"
+  },
+  {
+   "tema": "Metodología enfermera (NANDA-NIC-NOC)",
+   "texto": "Pregunta asociada a la imagen 9. Teniendo en cuenta la imagen, indique la opción INCORRECTA:",
+   "opciones": {
+    "1": "La espirometría basal muestra una obstrucción leve al flujo aéreo.",
+    "2": "Hay una obstrucción reversible al flujo aéreo.",
+    "3": "La prueba broncodilatadora es positiva.",
+    "4": "Los resultados de la prueba son compatibles con una Enfermedad Pulmonar Obstructiva Crónica."
+   },
+   "correcta": "4",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ],
+   "concepto": "resultado"
+  },
+  {
+   "tema": "Investigación y estadística",
+   "texto": "Pregunta asociada a la imagen 12. ¿Cómo describiría la lesión que muestra la imagen?:",
+   "opciones": {
+    "1": "Fractura diafisaria de fémur.",
+    "2": "Fractura metafisaria de fémur.",
+    "3": "Fractura epifisaria de fémur.",
+    "4": "Fractura fisaria de fémur."
+   },
+   "correcta": "1",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ],
+   "concepto": "muestra"
+  },
+  {
+   "tema": "Fundamentos y modelos de enfermería",
+   "texto": "¿Qué modelo conceptual de enfermería hace 22. referencia a las líneas de resistencia como representación de factores de protección que ayudan al paciente a defenderse de un factor estresante?:",
+   "opciones": {
+    "1": "El modelo de la conservación de Myra Estrine Levine.",
+    "2": "El sistema conceptual de Imogene M. King.",
+    "3": "El modelo de sistemas de Betty Neuman.",
+    "4": "El modelo de adaptación de Callista Roy. 23. 19. Según Patricia Benner y su Teoría de principiante a experto: excelencia y dominio de la práctica de enfermería clínica, cuando la enfermera es capaz de reconocer los aspectos más importantes y posee un dominio intuitivo de la situación a partir de la información previa que conoce, corresponde a la etapa de: 1. Principiante. 2. Principiante avanzado."
+   },
+   "correcta": "3",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ],
+   "concepto": "callista roy"
   }
  ],
  "oficiales": [
@@ -259,24 +1220,25 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 13,
+ "n_preguntas": 118,
  "datos": {
-  "negativas_pct": 0,
+  "negativas_pct": 4,
   "reparto_correctas": {
-   "1": 11,
-   "2": 11,
-   "3": 44,
-   "4": 33
+   "1": 20,
+   "2": 36,
+   "3": 32,
+   "4": 12
   },
-  "media_preguntas": 4,
-  "cobertura_conceptos_60": 0
+  "media_preguntas": 39,
+  "cobertura_conceptos_60": 12
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Enfermería médico-quirúrgica, Investigación y estadística, Farmacología y administración de medicamentos, Metodología enfermera (NANDA-NIC-NOC)) suman el 69 % de todas las preguntas: empieza por ellos.",
-  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
+  "Los 5 temas que más pesan (Enfermería médico-quirúrgica, Investigación y estadística, Metodología enfermera (NANDA-NIC-NOC), Gestión, legislación y bioética, Enfermería maternal y obstétrica) suman el 36 % de todas las preguntas: empieza por ellos.",
+  "6 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 12 % de las preguntas."
  ],
  "trampas_es": [
-  "Reparto real de respuestas correctas: 1 → 11 %, 2 → 11 %, 3 → 44 %, 4 → 33 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "El 4 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: 1 → 20 %, 2 → 36 %, 3 → 32 %, 4 → 12 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -285,24 +1247,52 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-9",
-   "tarea": "Enfermería médico-quirúrgica: conceptos que más salen (drenaje, sonda, ostomia) y sus preguntas repetidas."
+   "dias": "Días 1-4",
+   "tarea": "Enfermería médico-quirúrgica: conceptos que más salen (dolor, sonda, isquemia) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 10-13",
-   "tarea": "Investigación y estadística: conceptos que más salen (variable, muestra) y sus preguntas repetidas."
+   "dias": "Días 5-7",
+   "tarea": "Investigación y estadística: conceptos que más salen (estudio, investigacion, casos y controles) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 8-10",
+   "tarea": "Metodología enfermera (NANDA-NIC-NOC): conceptos que más salen (resultado, intervencion, valoracion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-13",
+   "tarea": "Gestión, legislación y bioética: conceptos que más salen (gestion, seguridad del paciente, calidad) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (digoxina) y sus preguntas repetidas."
+   "tarea": "Enfermería maternal y obstétrica: conceptos que más salen (parto, preeclampsia, embarazo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Metodología enfermera (NANDA-NIC-NOC): conceptos que más salen (resultado) y sus preguntas repetidas."
+   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, interaccion) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 18-24",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+   "dias": "Días 18-19",
+   "tarea": "Enfermería pediátrica: conceptos que más salen (niño, lactante, escolar) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Enfermería comunitaria y salud pública: conceptos que más salen (comunidad, indicador, promocion de la salud) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Fundamentos y modelos de enfermería: conceptos que más salen (callista roy, modelo conceptual, peplau) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Nutrición y dietética: conceptos que más salen (nutricion, obesidad, imc) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Enfermería geriátrica: conceptos que más salen (barthel, anciano, pfeiffer) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Enfermería familiar y cuidados paliativos: conceptos que más salen (familia, duelo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

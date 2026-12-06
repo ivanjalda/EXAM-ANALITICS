@@ -17,38 +17,23 @@
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
   "2023 Convocatoria 2023/2024 (examen enero 2024)"
  ],
- "estructura_es": "Unas 4 preguntas tipo test por examen (media de 3 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 72 preguntas tipo test por examen (media de 3 convocatorias oficiales analizadas).",
  "temas": [
   {
-   "tema_es": "Bioquímica",
-   "tema_en": "Bioquímica",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 100,
-   "peso": 33.3,
-   "preguntas": 4,
-   "media_por_examen": 1.3,
-   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "proteina",
-    "hormona",
-    "aminoacido",
-    "enzima"
-   ]
-  },
-  {
-   "tema_es": "Fisiología",
-   "tema_en": "Fisiología",
+   "tema_es": "Biología molecular y genética",
+   "tema_en": "Biología molecular y genética",
    "convocatorias_con_tema": 2,
    "porcentaje": 67,
-   "peso": 25.0,
-   "preguntas": 3,
-   "media_por_examen": 1.0,
+   "peso": 15.8,
+   "preguntas": 34,
+   "media_por_examen": 11.3,
    "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "musculo",
-    "sinapsis"
+    "adn",
+    "cromosoma",
+    "transcripcion",
+    "mutacion"
    ]
   },
   {
@@ -56,24 +41,154 @@
    "tema_en": "Biología celular e histología",
    "convocatorias_con_tema": 2,
    "porcentaje": 67,
-   "peso": 16.7,
-   "preguntas": 2,
-   "media_por_examen": 0.7,
+   "peso": 13.5,
+   "preguntas": 29,
+   "media_por_examen": 9.7,
    "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
    "tendencia": "estable",
    "ejemplos_es": [
     "celula",
-    "membrana"
+    "tejido",
+    "membrana",
+    "aparato de golgi"
+   ]
+  },
+  {
+   "tema_es": "Bioquímica",
+   "tema_en": "Bioquímica",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 100,
+   "peso": 11.6,
+   "preguntas": 25,
+   "media_por_examen": 8.3,
+   "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "proteina",
+    "hormona",
+    "enzima",
+    "aminoacido"
+   ]
+  },
+  {
+   "tema_es": "Inmunología",
+   "tema_en": "Inmunología",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 7.4,
+   "preguntas": 16,
+   "media_por_examen": 5.3,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "antigeno",
+    "linfocito b",
+    "anticuerpo",
+    "linfocito t"
+   ]
+  },
+  {
+   "tema_es": "Microbiología",
+   "tema_en": "Microbiología",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 7.0,
+   "preguntas": 15,
+   "media_por_examen": 5.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "bacteria",
+    "hongo",
+    "resistencia",
+    "virus"
+   ]
+  },
+  {
+   "tema_es": "Fisiología",
+   "tema_en": "Fisiología",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 6.0,
+   "preguntas": 13,
+   "media_por_examen": 4.3,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "hormona",
+    "hipofisis",
+    "potencial de accion",
+    "filtracion"
+   ]
+  },
+  {
+   "tema_es": "Análisis clínicos y bioquímica clínica",
+   "tema_en": "Análisis clínicos y bioquímica clínica",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 1.9,
+   "preguntas": 4,
+   "media_por_examen": 1.3,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "orina",
+    "electrolitos",
+    "glucosa"
+   ]
+  },
+  {
+   "tema_es": "Bioestadística, epidemiología y legislación",
+   "tema_en": "Bioestadística, epidemiología y legislación",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 1.9,
+   "preguntas": 4,
+   "media_por_examen": 1.3,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "estadistica",
+    "sensibilidad",
+    "especificidad"
+   ]
+  },
+  {
+   "tema_es": "Ecología, botánica y zoología",
+   "tema_en": "Ecología, botánica y zoología",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 1.4,
+   "preguntas": 3,
+   "media_por_examen": 1.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "especie"
+   ]
+  },
+  {
+   "tema_es": "Hematología",
+   "tema_en": "Hematología",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 1.4,
+   "preguntas": 3,
+   "media_por_examen": 1.0,
+   "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "medula osea"
    ]
   },
   {
    "tema_es": "Genética médica y reproducción",
    "tema_en": "Genética médica y reproducción",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 33,
-   "peso": 8.3,
-   "preguntas": 1,
-   "media_por_examen": 0.3,
+   "convocatorias_con_tema": 2,
+   "porcentaje": 67,
+   "peso": 0.9,
+   "preguntas": 2,
+   "media_por_examen": 0.7,
    "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "tendencia": "estable",
    "ejemplos_es": [
@@ -83,11 +198,11 @@
   {
    "tema_es": "Otros",
    "tema_en": "Otros",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 67,
-   "peso": 16.7,
-   "preguntas": 2,
-   "media_por_examen": 0.7,
+   "convocatorias_con_tema": 3,
+   "porcentaje": 100,
+   "peso": 31.2,
+   "preguntas": 67,
+   "media_por_examen": 22.3,
    "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "tendencia": "estable",
    "ejemplos_es": []
@@ -97,50 +212,1268 @@
   {
    "anio": 2019,
    "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-   "n": 1,
-   "tema": "Biología celular e histología"
-  },
-  {
-   "anio": 2019,
-   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-   "n": 2,
+   "n": 5,
    "tema": "Fisiología"
   },
   {
    "anio": 2019,
    "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-   "n": 3,
+   "n": 6,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 8,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 9,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 10,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 11,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 13,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 15,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 16,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 17,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 18,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 21,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 22,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 23,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 24,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 25,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 26,
    "tema": "Bioquímica"
   },
   {
    "anio": 2019,
    "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
-   "n": 4,
+   "n": 28,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 29,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 30,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 31,
    "tema": "Fisiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 32,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 33,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 34,
+   "tema": "Genética médica y reproducción"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 35,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 36,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 37,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 38,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 39,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 40,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 41,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 42,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 43,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 44,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 45,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 46,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 47,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 48,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 49,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 50,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 51,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 52,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 53,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 54,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 55,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 56,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 57,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 58,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 59,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 60,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 61,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 62,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 63,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 64,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 65,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 66,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 67,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 68,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 69,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 70,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 71,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 72,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 73,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 74,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 75,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 76,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 78,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 79,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 80,
+   "tema": "Bioestadística, epidemiología y legislación"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 81,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 82,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 83,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 84,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 85,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 86,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 88,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 89,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 90,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 91,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 92,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 93,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 94,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 95,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 96,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 97,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 98,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 99,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 100,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 101,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 102,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 103,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 104,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 105,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 106,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 107,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 108,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 109,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 110,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 111,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 112,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 113,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 114,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 115,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 116,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 117,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 118,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 119,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 120,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 121,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+   "n": 123,
+   "tema": "Microbiología"
   },
   {
    "anio": 2020,
    "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 1,
-   "tema": "Fisiología"
+   "n": 5,
+   "tema": "Bioquímica"
   },
   {
    "anio": 2020,
    "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 2,
+   "n": 6,
    "tema": "Otros"
   },
   {
    "anio": 2020,
    "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 3,
+   "n": 7,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 8,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 9,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 10,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 11,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 12,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 13,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 14,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 15,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 16,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 17,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 18,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 19,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 20,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 21,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 22,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 23,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 24,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 25,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 26,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 27,
+   "tema": "Fisiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 28,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 29,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 30,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 31,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 32,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 33,
    "tema": "Biología celular e histología"
   },
   {
    "anio": 2020,
    "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-   "n": 4,
+   "n": 34,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 35,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 36,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 37,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 38,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 39,
    "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 40,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 41,
+   "tema": "Análisis clínicos y bioquímica clínica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 42,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 43,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 44,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 45,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 46,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 47,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 48,
+   "tema": "Bioquímica"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 49,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 50,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 51,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 52,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 53,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 54,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 55,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 56,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 57,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 58,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 59,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 60,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 61,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 62,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 63,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 64,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 65,
+   "tema": "Hematología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 66,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 67,
+   "tema": "Ecología, botánica y zoología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 68,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 69,
+   "tema": "Bioestadística, epidemiología y legislación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 70,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 71,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 72,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 73,
+   "tema": "Microbiología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 74,
+   "tema": "Inmunología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 75,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 76,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 77,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 78,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 79,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 80,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 81,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 82,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 83,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 84,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 85,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 86,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 87,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 88,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 89,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 90,
+   "tema": "Biología celular e histología"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 91,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 92,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 93,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 94,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 95,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 96,
+   "tema": "Biología molecular y genética"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 99,
+   "tema": "Bioestadística, epidemiología y legislación"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 100,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+   "n": 101,
+   "tema": "Bioestadística, epidemiología y legislación"
   },
   {
    "anio": 2023,
@@ -174,7 +1507,7 @@
    "salio": 3,
    "de": 3,
    "pct": 100,
-   "preguntas": 3,
+   "preguntas": 14,
    "anios": [
     "2019 Convocatoria 2019/2020 (examen enero 2020)",
     "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -182,8 +1515,321 @@
    ]
   },
   {
-   "concepto": "musculo",
+   "concepto": "hormona",
+   "tema": "Bioquímica",
+   "salio": 3,
+   "de": 3,
+   "pct": 100,
+   "preguntas": 11,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "celula",
+   "tema": "Biología celular e histología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 22,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "adn",
+   "tema": "Biología molecular y genética",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 11,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "cromosoma",
+   "tema": "Biología molecular y genética",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 9,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "transcripcion",
+   "tema": "Biología molecular y genética",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "bacteria",
+   "tema": "Microbiología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 8,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "mutacion",
+   "tema": "Biología molecular y genética",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 7,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "arn",
+   "tema": "Biología molecular y genética",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "enzima",
+   "tema": "Bioquímica",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "antigeno",
+   "tema": "Inmunología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 5,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "tejido",
+   "tema": "Biología celular e histología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 4,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "hipofisis",
    "tema": "Fisiología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "aparato de golgi",
+   "tema": "Biología celular e histología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "membrana",
+   "tema": "Biología celular e histología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "linfocito b",
+   "tema": "Inmunología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "especie",
+   "tema": "Ecología, botánica y zoología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "medula osea",
+   "tema": "Hematología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "linfocito t",
+   "tema": "Inmunología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "traduccion",
+   "tema": "Biología molecular y genética",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "aminoacido",
+   "tema": "Bioquímica",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 3,
+   "anios": [
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "embrion",
+   "tema": "Genética médica y reproducción",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "orina",
+   "tema": "Análisis clínicos y bioquímica clínica",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "inmunoglobulina",
+   "tema": "Inmunología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "inmunodeficiencia",
+   "tema": "Inmunología",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "estadistica",
+   "tema": "Bioestadística, epidemiología y legislación",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "cariotipo",
+   "tema": "Biología molecular y genética",
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "preguntas": 2,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "concepto": "hongo",
+   "tema": "Microbiología",
    "salio": 2,
    "de": 3,
    "pct": 67,
@@ -194,8 +1840,154 @@
    ]
   }
  ],
- "repetidas": [],
- "simulacro": [],
+ "repetidas": [
+  {
+   "tema": "Bioestadística, epidemiología y legislación",
+   "texto": "¿Qué prueba estadística paramétrica se usará para testar la hipótesis de 2 variables categóri- cas de una muestra independiente?:",
+   "opciones": {
+    "1": "T de Student ANOVA.",
+    "2": "Test de Cochran. 106.",
+    "3": "Ro de Spearman.",
+    "4": "Ji-cuadrado."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Inmunología",
+   "texto": "NO se considera una inmunodeficiencia prima- ria asociada a un defecto monogénico que afecta a los linfocitos T:",
+   "opciones": {
+    "1": "Síndrome de DiGeorge.",
+    "2": "Síndrome de Wiskott-Aldrich.",
+    "3": "Síndrome de Good.",
+    "4": "Síndrome de Job o de Hiper IgE."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Cuál de los siguientes órganos linfoides es primario?:",
+   "opciones": {
+    "1": "Amígdalas.",
+    "2": "Timo.",
+    "3": "Placas de Peyer.",
+    "4": "Ganglio linfático."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Biología celular e histología",
+   "texto": "¿Qué células NO son de estirpe mieloide?:",
+   "opciones": {
+    "1": "Basófilos.",
+    "2": "Células NK.",
+    "3": "Eritrocitos.",
+    "4": "Monocitos."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Bioestadística, epidemiología y legislación",
+   "texto": "¿Qué prueba estadística paramétrica se usará para testar la hipótesis de 2 variables categóri- cas de una muestra independiente?:",
+   "opciones": {
+    "1": "T de Student ANOVA.",
+    "2": "Test de Cochran. 106.",
+    "3": "Ro de Spearman.",
+    "4": "Ji-cuadrado."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Inmunología",
+   "texto": "NO se considera una inmunodeficiencia prima- ria asociada a un defecto monogénico que afecta a los linfocitos T:",
+   "opciones": {
+    "1": "Síndrome de DiGeorge.",
+    "2": "Síndrome de Wiskott-Aldrich.",
+    "3": "Síndrome de Good.",
+    "4": "Síndrome de Job o de Hiper IgE."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "¿Cuál de los siguientes órganos linfoides es primario?:",
+   "opciones": {
+    "1": "Amígdalas.",
+    "2": "Timo.",
+    "3": "Placas de Peyer.",
+    "4": "Ganglio linfático."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  },
+  {
+   "tema": "Biología celular e histología",
+   "texto": "¿Qué células NO son de estirpe mieloide?:",
+   "opciones": {
+    "1": "Basófilos.",
+    "2": "Células NK.",
+    "3": "Eritrocitos.",
+    "4": "Monocitos."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 3,
+   "pct": 67,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)"
+   ]
+  }
+ ],
  "oficiales": [
   {
    "anio": 2019,
@@ -216,16 +2008,17 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 12,
+ "n_preguntas": 215,
  "datos": {
-  "negativas_pct": 0,
+  "negativas_pct": 2,
   "reparto_correctas": {},
-  "media_preguntas": 4,
-  "cobertura_conceptos_60": 42
+  "media_preguntas": 72,
+  "cobertura_conceptos_60": 56
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Bioquímica, Fisiología, Biología celular e histología, Genética médica y reproducción) suman el 83 % de todas las preguntas: empieza por ellos.",
-  "2 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 42 % de las preguntas."
+  "Los 5 temas que más pesan (Biología molecular y genética, Biología celular e histología, Bioquímica, Inmunología, Microbiología) suman el 55 % de todas las preguntas: empieza por ellos.",
+  "28 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 56 % de las preguntas.",
+  "Hemos encontrado 4 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
  ],
  "trampas_es": [],
  "tecnica_es": [
@@ -235,19 +2028,47 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-8",
-   "tarea": "Bioquímica: conceptos que más salen (proteina, hormona, aminoacido) y sus preguntas repetidas."
+   "dias": "Días 1-4",
+   "tarea": "Biología molecular y genética: conceptos que más salen (adn, cromosoma, transcripcion) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 9-14",
-   "tarea": "Fisiología: conceptos que más salen (musculo, sinapsis) y sus preguntas repetidas."
+   "dias": "Días 5-7",
+   "tarea": "Biología celular e histología: conceptos que más salen (celula, tejido, membrana) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 15-18",
-   "tarea": "Biología celular e histología: conceptos que más salen (celula, membrana) y sus preguntas repetidas."
+   "dias": "Días 8-10",
+   "tarea": "Bioquímica: conceptos que más salen (proteina, hormona, enzima) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 19-20",
+   "dias": "Días 11-12",
+   "tarea": "Inmunología: conceptos que más salen (antigeno, linfocito b, anticuerpo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-14",
+   "tarea": "Microbiología: conceptos que más salen (bacteria, hongo, resistencia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 15",
+   "tarea": "Fisiología: conceptos que más salen (hormona, hipofisis, potencial de accion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 16",
+   "tarea": "Análisis clínicos y bioquímica clínica: conceptos que más salen (orina, electrolitos, glucosa) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 17",
+   "tarea": "Bioestadística, epidemiología y legislación: conceptos que más salen (estadistica, sensibilidad, especificidad) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 18",
+   "tarea": "Ecología, botánica y zoología: conceptos que más salen (especie) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Hematología: conceptos que más salen (medula osea) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
    "tarea": "Genética médica y reproducción: conceptos que más salen (embrion) y sus preguntas repetidas."
   },
   {
@@ -264,6 +2085,6 @@
   }
  ],
  "dificultad": 3,
- "previsibilidad": 3,
+ "previsibilidad": 4,
  "nota_es": "Cuadernos oficiales del Ministerio de Sanidad copiados sin cambios por prensa sanitaria (redaccionmedica.com, consalud.es), sindicato (satse.es) o, si no habia otra copia, academias que alojan el PDF oficial intacto (grupocto.es). El año del campo 'anio' es el de la cabecera del cuaderno (convocatoria); el examen se celebra en enero del año siguiente (2020: marzo de 2021). Preguntas numeradas, 4 opciones numeradas 1-4; las 10 ultimas son de reserva. Las versiones (0-4) tienen las mismas preguntas en distinto orden, por eso la plantilla solo vale para su misma version. Las imagenes van en un cuadernillo aparte (o al final). Las plantillas oficiales (provisional y definitiva, con anuladas) se publican por version en fse.sanidad.gob.es, que no permite descarga directa sin navegador. BIR: 200+10 preguntas (antes 225+10). Faltan 2012-2018, 2021, 2022, 2024 y 2025."
 }

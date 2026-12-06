@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-06",
- "total": 88,
- "examenes_analizados": 877,
+ "total": 93,
+ "examenes_analizados": 882,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -1225,37 +1225,37 @@
    "n_conv": 3,
    "rango": "2019–2023",
    "dificultad": 3,
-   "previsibilidad": 3,
+   "previsibilidad": 4,
    "top": [
     {
-     "es": "Bioquímica",
-     "en": "Bioquímica",
-     "pct": 100,
-     "peso": 33.3
-    },
-    {
-     "es": "Fisiología",
-     "en": "Fisiología",
+     "es": "Biología molecular y genética",
+     "en": "Biología molecular y genética",
      "pct": 67,
-     "peso": 25.0
+     "peso": 15.8
     },
     {
      "es": "Biología celular e histología",
      "en": "Biología celular e histología",
      "pct": 67,
-     "peso": 16.7
+     "peso": 13.5
     },
     {
-     "es": "Genética médica y reproducción",
-     "en": "Genética médica y reproducción",
-     "pct": 33,
-     "peso": 8.3
+     "es": "Bioquímica",
+     "en": "Bioquímica",
+     "pct": 100,
+     "peso": 11.6
     },
     {
-     "es": "Otros",
-     "en": "Otros",
+     "es": "Inmunología",
+     "en": "Inmunología",
      "pct": 67,
-     "peso": 16.7
+     "peso": 7.4
+    },
+    {
+     "es": "Microbiología",
+     "en": "Microbiología",
+     "pct": 67,
+     "peso": 7.0
     }
    ]
   },
@@ -1364,31 +1364,31 @@
      "es": "Informatica y ofimatica",
      "en": "Informatica y ofimatica",
      "pct": 89,
-     "peso": 34.5
+     "peso": 33.7
     },
     {
      "es": "Gobierno y Administracion General del Estado",
      "en": "Gobierno y Administracion General del Estado",
      "pct": 89,
-     "peso": 12.9
+     "peso": 12.6
     },
     {
      "es": "Empleo publico (TREBEP)",
      "en": "Empleo publico (TREBEP)",
      "pct": 100,
-     "peso": 8.0
+     "peso": 7.8
     },
     {
      "es": "Cortes Generales",
      "en": "Cortes Generales",
      "pct": 78,
-     "peso": 6.5
+     "peso": 6.7
     },
     {
      "es": "Procedimiento administrativo (Ley 39/2015)",
      "en": "Procedimiento administrativo (Ley 39/2015)",
      "pct": 100,
-     "peso": 5.8
+     "peso": 5.7
     }
    ]
   },
@@ -1409,32 +1409,32 @@
     {
      "es": "Enfermería médico-quirúrgica",
      "en": "Enfermería médico-quirúrgica",
-     "pct": 100,
-     "peso": 38.5
+     "pct": 67,
+     "peso": 10.2
     },
     {
      "es": "Investigación y estadística",
      "en": "Investigación y estadística",
-     "pct": 33,
-     "peso": 15.4
-    },
-    {
-     "es": "Farmacología y administración de medicamentos",
-     "en": "Farmacología y administración de medicamentos",
-     "pct": 33,
-     "peso": 7.7
+     "pct": 100,
+     "peso": 6.8
     },
     {
      "es": "Metodología enfermera (NANDA-NIC-NOC)",
      "en": "Metodología enfermera (NANDA-NIC-NOC)",
-     "pct": 33,
-     "peso": 7.7
+     "pct": 67,
+     "peso": 6.8
     },
     {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 100,
-     "peso": 30.8
+     "es": "Gestión, legislación y bioética",
+     "en": "Gestión, legislación y bioética",
+     "pct": 33,
+     "peso": 6.8
+    },
+    {
+     "es": "Enfermería maternal y obstétrica",
+     "en": "Enfermería maternal y obstétrica",
+     "pct": 67,
+     "peso": 5.1
     }
    ]
   },
@@ -1739,6 +1739,52 @@
    ]
   },
   {
+   "id": "fir",
+   "examen": "fir",
+   "institucion": "Ministerio de Sanidad",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "FIR – Farmacia",
+   "asignatura_en": "FIR – Pharmacy (Spanish residency exam)",
+   "n_conv": 1,
+   "rango": "2019–2019",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Farmacología",
+     "en": "Farmacología",
+     "pct": 100,
+     "peso": 19.0
+    },
+    {
+     "es": "Microbiología y parasitología",
+     "en": "Microbiología y parasitología",
+     "pct": 100,
+     "peso": 10.7
+    },
+    {
+     "es": "Bioquímica y biología molecular",
+     "en": "Bioquímica y biología molecular",
+     "pct": 100,
+     "peso": 8.3
+    },
+    {
+     "es": "Farmacocinética y biofarmacia",
+     "en": "Farmacocinética y biofarmacia",
+     "pct": 100,
+     "peso": 7.1
+    },
+    {
+     "es": "Tecnología farmacéutica",
+     "en": "Tecnología farmacéutica",
+     "pct": 100,
+     "peso": 7.1
+    }
+   ]
+  },
+  {
    "id": "uned-m25-filosofia",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -1971,31 +2017,31 @@
      "es": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
      "en": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
      "pct": 100,
-     "peso": 22.4
+     "peso": 22.5
     },
     {
      "es": "Derecho constitucional",
      "en": "Derecho constitucional",
      "pct": 100,
-     "peso": 13.5
+     "peso": 13.0
+    },
+    {
+     "es": "Ingles",
+     "en": "Ingles",
+     "pct": 100,
+     "peso": 7.5
     },
     {
      "es": "Derecho procesal penal",
      "en": "Derecho procesal penal",
      "pct": 100,
-     "peso": 6.8
+     "peso": 6.5
     },
     {
      "es": "Derecho penal",
      "en": "Derecho penal",
      "pct": 100,
-     "peso": 6.2
-    },
-    {
-     "es": "Proteccion de datos y seguridad ciudadana",
-     "en": "Proteccion de datos y seguridad ciudadana",
-     "pct": 100,
-     "peso": 6.2
+     "peso": 6.0
     }
    ]
   },
@@ -2256,6 +2302,52 @@
    ]
   },
   {
+   "id": "mir",
+   "examen": "mir",
+   "institucion": "Ministerio de Sanidad",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "MIR – Medicina",
+   "asignatura_en": "MIR – Medicine (Spanish medical residency exam)",
+   "n_conv": 1,
+   "rango": "2024–2024",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Traumatología",
+     "en": "Traumatología",
+     "pct": 100,
+     "peso": 13.6
+    },
+    {
+     "es": "Ginecología y Obstetricia",
+     "en": "Ginecología y Obstetricia",
+     "pct": 100,
+     "peso": 9.1
+    },
+    {
+     "es": "Neurología",
+     "en": "Neurología",
+     "pct": 100,
+     "peso": 9.1
+    },
+    {
+     "es": "Radiología y Medicina Nuclear",
+     "en": "Radiología y Medicina Nuclear",
+     "pct": 100,
+     "peso": 9.1
+    },
+    {
+     "es": "Cardiología",
+     "en": "Cardiología",
+     "pct": 100,
+     "peso": 9.1
+    }
+   ]
+  },
+  {
    "id": "mpre",
    "examen": "mpre",
    "institucion": "National Conference of Bar Examiners (NCBE)",
@@ -2426,34 +2518,34 @@
    "previsibilidad": 2,
    "top": [
     {
-     "es": "Atención de enfermería especializada",
-     "en": "Atención de enfermería especializada",
-     "pct": 100,
-     "peso": 13.5
-    },
-    {
      "es": "Legislación sanitaria y estatutaria",
      "en": "Legislación sanitaria y estatutaria",
      "pct": 100,
-     "peso": 7.9
+     "peso": 12.1
     },
     {
-     "es": "Cuidados de enfermería y TCAE",
-     "en": "Cuidados de enfermería y TCAE",
+     "es": "Atención de enfermería especializada",
+     "en": "Atención de enfermería especializada",
      "pct": 100,
-     "peso": 7.9
+     "peso": 12.1
     },
     {
      "es": "Calidad, gestión y documentación",
      "en": "Calidad, gestión y documentación",
      "pct": 100,
-     "peso": 6.7
+     "peso": 8.1
+    },
+    {
+     "es": "Cuidados de enfermería y TCAE",
+     "en": "Cuidados de enfermería y TCAE",
+     "pct": 100,
+     "peso": 7.1
     },
     {
      "es": "Higiene, esterilización y prevención de infecciones",
      "en": "Higiene, esterilización y prevención de infecciones",
      "pct": 100,
-     "peso": 3.4
+     "peso": 3.0
     }
    ]
   },
@@ -3700,6 +3792,52 @@
    ]
   },
   {
+   "id": "pir",
+   "examen": "pir",
+   "institucion": "Ministerio de Sanidad",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "PIR – Psicología Clínica",
+   "asignatura_en": "PIR – Clinical Psychology (Spanish residency exam)",
+   "n_conv": 1,
+   "rango": "2020–2020",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Psicopatología",
+     "en": "Psicopatología",
+     "pct": 100,
+     "peso": 20.8
+    },
+    {
+     "es": "Psicobiología y neuropsicología",
+     "en": "Psicobiología y neuropsicología",
+     "pct": 100,
+     "peso": 12.3
+    },
+    {
+     "es": "Psicología básica: aprendizaje, memoria, motivación, emoción",
+     "en": "Psicología básica: aprendizaje, memoria, motivación, emoción",
+     "pct": 100,
+     "peso": 10.4
+    },
+    {
+     "es": "Evaluación psicológica y psicometría",
+     "en": "Evaluación psicológica y psicometría",
+     "pct": 100,
+     "peso": 6.6
+    },
+    {
+     "es": "Psicología evolutiva",
+     "en": "Psicología evolutiva",
+     "pct": 100,
+     "peso": 5.7
+    }
+   ]
+  },
+  {
    "id": "uned-m25-politica-y-sociedad",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -3737,6 +3875,52 @@
      "es": "La sociología como ciencia: microsociología y macrosociología",
      "en": "Sociology as a science: micro- and macrosociology",
      "pct": 60
+    }
+   ]
+  },
+  {
+   "id": "lv-naturalizacija",
+   "examen": "lv-naturalizacija",
+   "institucion": "Pilsonības un migrācijas lietu pārvalde (PMLP)",
+   "pais": "LV",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "Pruebas de naturalización de Letonia (conocimientos)",
+   "asignatura_en": "Latvian naturalisation knowledge test",
+   "n_conv": 1,
+   "rango": "",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Himno nacional",
+     "en": "Himno nacional",
+     "pct": 100,
+     "peso": 20.0
+    },
+    {
+     "es": "Historia: independencia 1918-1940",
+     "en": "Historia: independencia 1918-1940",
+     "pct": 100,
+     "peso": 10.0
+    },
+    {
+     "es": "Historia: restauración de la independencia",
+     "en": "Historia: restauración de la independencia",
+     "pct": 100,
+     "peso": 10.0
+    },
+    {
+     "es": "Constitución (Satversme) y Estado",
+     "en": "Constitución (Satversme) y Estado",
+     "pct": 100,
+     "peso": 10.0
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 50.0
     }
    ]
   },
@@ -3819,6 +4003,40 @@
      "es": "Química orgánica: formulación, grupos funcionales y reacciones",
      "en": "Organic chemistry: nomenclature, functional groups and reactions",
      "pct": 44
+    }
+   ]
+  },
+  {
+   "id": "rfir",
+   "examen": "bir-qir",
+   "institucion": "Ministerio de Sanidad",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "RFIR – Radiofísica Hospitalaria",
+   "asignatura_en": "RFIR – Hospital Radiophysics (Spanish residency exam)",
+   "n_conv": 1,
+   "rango": "2023–2023",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Física general y matemáticas",
+     "en": "Física general y matemáticas",
+     "pct": 100,
+     "peso": 13.0
+    },
+    {
+     "es": "Física de radiaciones e interacción con la materia",
+     "en": "Física de radiaciones e interacción con la materia",
+     "pct": 100,
+     "peso": 4.3
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 82.6
     }
    ]
   },

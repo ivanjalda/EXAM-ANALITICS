@@ -16,16 +16,16 @@
   "2022 Prueba de conocimientos – ejercicio 2A",
   "2022 Prueba de conocimientos – ejercicio 3B"
  ],
- "estructura_es": "Unas 96 preguntas tipo test por examen (media de 2 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 100 preguntas tipo test por examen (media de 2 convocatorias oficiales analizadas).",
  "temas": [
   {
    "tema_es": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
    "tema_en": "Fuerzas y Cuerpos de Seguridad y Guardia Civil",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 22.4,
-   "preguntas": 43,
-   "media_por_examen": 21.5,
+   "peso": 22.5,
+   "preguntas": 45,
+   "media_por_examen": 22.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
    "tendencia": "estable",
    "ejemplos_es": [
@@ -40,7 +40,7 @@
    "tema_en": "Derecho constitucional",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 13.5,
+   "peso": 13.0,
    "preguntas": 26,
    "media_por_examen": 13.0,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -53,11 +53,26 @@
    ]
   },
   {
+   "tema_es": "Ingles",
+   "tema_en": "Ingles",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "peso": 7.5,
+   "preguntas": 15,
+   "media_por_examen": 7.5,
+   "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "correct",
+    "complete"
+   ]
+  },
+  {
    "tema_es": "Derecho procesal penal",
    "tema_en": "Derecho procesal penal",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 6.8,
+   "peso": 6.5,
    "preguntas": 13,
    "media_por_examen": 6.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -74,7 +89,7 @@
    "tema_en": "Derecho penal",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 6.2,
+   "peso": 6.0,
    "preguntas": 12,
    "media_por_examen": 6.0,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -91,7 +106,7 @@
    "tema_en": "Proteccion de datos y seguridad ciudadana",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 6.2,
+   "peso": 6.0,
    "preguntas": 12,
    "media_por_examen": 6.0,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -107,7 +122,7 @@
    "tema_en": "Derechos humanos y proteccion civil",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 5.7,
+   "peso": 5.5,
    "preguntas": 11,
    "media_por_examen": 5.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -124,7 +139,7 @@
    "tema_en": "Union Europea y organizacion territorial",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 4.7,
+   "peso": 4.5,
    "preguntas": 9,
    "media_por_examen": 4.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -135,34 +150,19 @@
    ]
   },
   {
-   "tema_es": "Ingles",
-   "tema_en": "Ingles",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 100,
-   "peso": 4.7,
-   "preguntas": 9,
-   "media_por_examen": 4.5,
-   "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "correct",
-    "complete"
-   ]
-  },
-  {
    "tema_es": "Derecho administrativo",
    "tema_en": "Derecho administrativo",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 3.6,
+   "peso": 3.5,
    "preguntas": 7,
    "media_por_examen": 3.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
    "tendencia": "estable",
    "ejemplos_es": [
     "procedimiento administrativo",
-    "responsabilidad patrimonial",
-    "recursos"
+    "recursos",
+    "responsabilidad patrimonial"
    ]
   },
   {
@@ -170,7 +170,7 @@
    "tema_en": "Igualdad y violencia de genero",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 2.6,
+   "peso": 2.5,
    "preguntas": 5,
    "media_por_examen": 2.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -184,15 +184,15 @@
    "tema_en": "Extranjeria",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 1.6,
+   "peso": 1.5,
    "preguntas": 3,
    "media_por_examen": 1.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
    "tendencia": "estable",
    "ejemplos_es": [
     "extranjeros",
-    "visado",
-    "extranjeria"
+    "extranjeria",
+    "visado"
    ]
   },
   {
@@ -200,7 +200,7 @@
    "tema_en": "Sociologia, tecnologia y cultura general",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 1.6,
+   "peso": 1.5,
    "preguntas": 3,
    "media_por_examen": 1.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -215,7 +215,7 @@
    "tema_en": "Topografia",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 1.6,
+   "peso": 1.5,
    "preguntas": 3,
    "media_por_examen": 1.5,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -236,8 +236,7 @@
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "gramatica",
-    "ortografia"
+    "gramatica"
    ]
   },
   {
@@ -245,7 +244,7 @@
    "tema_en": "Otros",
    "convocatorias_con_tema": 2,
    "porcentaje": 100,
-   "peso": 17.7,
+   "peso": 17.0,
    "preguntas": 34,
    "media_por_examen": 17.0,
    "ultima": "2022 Prueba de conocimientos – ejercicio 3B",
@@ -257,8 +256,32 @@
   {
    "anio": 2022,
    "conv": "2022 Prueba de conocimientos – ejercicio 2A",
-   "n": 5,
+   "n": 1,
    "tema": "Ortografia y gramatica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 2A",
+   "n": 2,
+   "tema": "Ingles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 2A",
+   "n": 3,
+   "tema": "Ingles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 2A",
+   "n": 4,
+   "tema": "Ingles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 2A",
+   "n": 5,
+   "tema": "Fuerzas y Cuerpos de Seguridad y Guardia Civil"
   },
   {
    "anio": 2022,
@@ -833,8 +856,32 @@
   {
    "anio": 2022,
    "conv": "2022 Prueba de conocimientos – ejercicio 3B",
-   "n": 5,
+   "n": 1,
    "tema": "Ortografia y gramatica"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 3B",
+   "n": 2,
+   "tema": "Ingles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 3B",
+   "n": 3,
+   "tema": "Ingles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 3B",
+   "n": 4,
+   "tema": "Ingles"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Prueba de conocimientos – ejercicio 3B",
+   "n": 5,
+   "tema": "Fuerzas y Cuerpos de Seguridad y Guardia Civil"
   },
   {
    "anio": 2022,
@@ -1414,7 +1461,7 @@
    "salio": 2,
    "de": 2,
    "pct": 100,
-   "preguntas": 26,
+   "preguntas": 28,
    "anios": [
     "2022 Prueba de conocimientos – ejercicio 2A",
     "2022 Prueba de conocimientos – ejercicio 3B"
@@ -1427,6 +1474,18 @@
    "de": 2,
    "pct": 100,
    "preguntas": 19,
+   "anios": [
+    "2022 Prueba de conocimientos – ejercicio 2A",
+    "2022 Prueba de conocimientos – ejercicio 3B"
+   ]
+  },
+  {
+   "concepto": "correct",
+   "tema": "Ingles",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 15,
    "anios": [
     "2022 Prueba de conocimientos – ejercicio 2A",
     "2022 Prueba de conocimientos – ejercicio 3B"
@@ -1471,18 +1530,6 @@
   {
    "concepto": "proteccion de datos",
    "tema": "Proteccion de datos y seguridad ciudadana",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 9,
-   "anios": [
-    "2022 Prueba de conocimientos – ejercicio 2A",
-    "2022 Prueba de conocimientos – ejercicio 3B"
-   ]
-  },
-  {
-   "concepto": "correct",
-   "tema": "Ingles",
    "salio": 2,
    "de": 2,
    "pct": 100,
@@ -1698,18 +1745,6 @@
   },
   {
    "concepto": "gramatica",
-   "tema": "Ortografia y gramatica",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2022 Prueba de conocimientos – ejercicio 2A",
-    "2022 Prueba de conocimientos – ejercicio 3B"
-   ]
-  },
-  {
-   "concepto": "ortografia",
    "tema": "Ortografia y gramatica",
    "salio": 2,
    "de": 2,
@@ -2035,6 +2070,24 @@
    ]
   },
   {
+   "tema": "Ortografia y gramatica",
+   "texto": "El javalí usmeaba buscando bellotas A B C D PRUEBA DE GRAMÁTICA 1) Señale las opciones incorrectas",
+   "opciones": {
+    "A": "No quiso que nos acercáramos.",
+    "B": "Ayer conducimos durante diez horas.",
+    "C": "Eso habría que haberlo hecho antes.",
+    "D": "Si no se habría acercado tanto, no se hubiera caído."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2022 Prueba de conocimientos – ejercicio 2A",
+    "2022 Prueba de conocimientos – ejercicio 3B"
+   ]
+  },
+  {
    "tema": "Derecho procesal penal",
    "texto": "Ley Orgánica reguladora del Procedimiento de Habeas Corpus. Señale la opción INCORRECTA.",
    "opciones": {
@@ -2325,6 +2378,24 @@
    ]
   },
   {
+   "tema": "Ortografia y gramatica",
+   "texto": "El javalí usmeaba buscando bellotas A B C D PRUEBA DE GRAMÁTICA 1) Señale las opciones incorrectas",
+   "opciones": {
+    "A": "No quiso que nos acercáramos.",
+    "B": "Ayer conducimos durante diez horas.",
+    "C": "Eso habría que haberlo hecho antes.",
+    "D": "Si no se habría acercado tanto, no se hubiera caído."
+   },
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2022 Prueba de conocimientos – ejercicio 2A",
+    "2022 Prueba de conocimientos – ejercicio 3B"
+   ]
+  },
+  {
    "tema": "Derecho procesal penal",
    "texto": "Ley Orgánica reguladora del Procedimiento de Habeas Corpus. Señale la opción INCORRECTA.",
    "opciones": {
@@ -2375,17 +2446,17 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 192,
+ "n_preguntas": 200,
  "datos": {
   "negativas_pct": 7,
   "reparto_correctas": {},
-  "media_preguntas": 96,
+  "media_preguntas": 100,
   "cobertura_conceptos_60": 80
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Fuerzas y Cuerpos de Seguridad y Guardia Civil, Derecho constitucional, Derecho procesal penal, Derecho penal, Proteccion de datos y seguridad ciudadana) suman el 55 % de todas las preguntas: empieza por ellos.",
-  "31 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 80 % de las preguntas.",
-  "Hemos encontrado 16 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
+  "Los 5 temas que más pesan (Fuerzas y Cuerpos de Seguridad y Guardia Civil, Derecho constitucional, Ingles, Derecho procesal penal, Derecho penal) suman el 56 % de todas las preguntas: empieza por ellos.",
+  "30 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 80 % de las preguntas.",
+  "Hemos encontrado 17 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
  ],
  "trampas_es": [
   "El 7 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
@@ -2406,39 +2477,35 @@
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Derecho procesal penal: conceptos que más salen (ley de enjuiciamiento criminal, habeas corpus, policia judicial) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 14-15",
-   "tarea": "Derecho penal: conceptos que más salen (codigo penal, delito, penas) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 16-17",
-   "tarea": "Proteccion de datos y seguridad ciudadana: conceptos que más salen (proteccion de datos, seguridad ciudadana, infracciones) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 18-19",
-   "tarea": "Derechos humanos y proteccion civil: conceptos que más salen (derechos humanos, proteccion civil, emergencias) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Día 20",
-   "tarea": "Union Europea y organizacion territorial: conceptos que más salen (union europea, municipio) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Día 21",
    "tarea": "Ingles: conceptos que más salen (correct, complete) y sus preguntas repetidas."
   },
   {
+   "dias": "Días 14-15",
+   "tarea": "Derecho procesal penal: conceptos que más salen (ley de enjuiciamiento criminal, habeas corpus, policia judicial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Derecho penal: conceptos que más salen (codigo penal, delito, penas) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Proteccion de datos y seguridad ciudadana: conceptos que más salen (proteccion de datos, seguridad ciudadana, infracciones) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 20-21",
+   "tarea": "Derechos humanos y proteccion civil: conceptos que más salen (derechos humanos, proteccion civil, emergencias) y sus preguntas repetidas."
+  },
+  {
    "dias": "Día 22",
-   "tarea": "Derecho administrativo: conceptos que más salen (procedimiento administrativo, responsabilidad patrimonial, recursos) y sus preguntas repetidas."
+   "tarea": "Union Europea y organizacion territorial: conceptos que más salen (union europea, municipio) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Igualdad y violencia de genero: conceptos que más salen (igualdad) y sus preguntas repetidas."
+   "tarea": "Derecho administrativo: conceptos que más salen (procedimiento administrativo, recursos, responsabilidad patrimonial) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Extranjeria: conceptos que más salen (extranjeros, visado, extranjeria) y sus preguntas repetidas."
+   "tarea": "Igualdad y violencia de genero: conceptos que más salen (igualdad) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
