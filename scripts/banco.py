@@ -32,6 +32,7 @@ CACHE = os.path.join(RAIZ, ".cache_examenes", "bancos")
 UA = "Mozilla/5.0 (compatible; StudyAnalyticBot/1.0; +https://studyanalytic.com/)"
 HOY = dt.date.today().isoformat()
 DIAG = {}
+MUESTRAS = {}
 INICIO = time.time()
 LIMITE_DESCARGA = 14 * 60     # segundos de descargas por pasada (lo que falte, mañana)
 MAX_REPETIDAS = 80
@@ -255,6 +256,9 @@ def analizar(b):
         desarrollo = b.get("tipo") == "desarrollo" or formato in ("ninguna", None, "")
         pregs = items_desarrollo(tx, clasif) if desarrollo else separar(tx, formato)
         DIAG[c["examen"]] = "texto %d letras, %d preguntas" % (len(tx), len(pregs))
+        if len(pregs) < 3 and b["id"] not in MUESTRAS:
+            lim = limpiar_lineas(tx)
+            MUESTRAS[b["id"]] = [repr(l[:90]) for l in lim[40:110]]
         if len(pregs) < 3:
             continue
         resp = {}
@@ -479,7 +483,7 @@ def main():
         resumidor.indexar()
     except Exception as e:
         print("índice:", e)
-    guardar(os.path.join(DATA, "banco.json"), {"fecha": HOY, "pruebas": len(fuentes), "hechas": hechos, "pendientes": sin_datos})
+    guardar(os.path.join(DATA, "banco.json"), {"fecha": HOY, "pruebas": len(fuentes), "hechas": hechos, "pendientes": sin_datos, "muestras": MUESTRAS})
     st = leer(os.path.join(DATA, "status.json"), {"motores": [], "avisos": []})
     st["motores"] = [m for m in st.get("motores", []) if m.get("es") != "Motor de bancos de exámenes"]
     npreg = sum(h["preguntas"] for h in hechos)
