@@ -136,7 +136,7 @@ def texto_columnas(pdf):
             corte = votos.most_common(1)[0][0]
             izq, der = [], []
             for l in lineas:
-                if not l[:max(0, corte - 10)].strip():
+                if not l[:max(0, corte - 10)].strip() or (not l[:max(0, corte - 30)].strip() and re.match(r"\s*\d{1,3}\.(\s|$)", l)):
                     der.append(l.strip())
                     continue
                 cand = [m for m in re.finditer(r" {3,}", l) if l[:m.start()].strip() and m.start() <= corte and
