@@ -17,8 +17,20 @@ jobs:
           restore-keys: examenes-
       - name: Muestra de texto
         run: |
-          for d in mir eir ccse-nacionalidad sat einbuergerungstest; do
-            f=$(ls .cache_examenes/bancos/$d/*.pdf 2>/dev/null | grep -v _r.pdf | tail -1)
-            echo "=================== $d $f"
-            [ -n "$f" ] && pdftotext -layout -f 3 -l 3 "$f" - | head -70 | cut -c1-170
-          done
+          python3 - <<'PY' || true
+          import glob, sys, os
+          sys.path.insert(0, "scripts")
+          import banco
+          for d in ["mir", "pir", "ccse-nacionalidad"]:
+              fs = [f for f in sorted(glob.glob(".cache_examenes/bancos/%s/*.pdf" % d)) if not f.endswith("_r.pdf")]
+              print("=========", d, len(fs))
+              for f in fs[-1:]:
+                  for c in glob.glob(f[:-4] + "_col*.txt"):
+                      os.remove(c)
+                  t = banco.texto_columnas(f)
+                  ps = banco.separar(t, "1-4" if d != "ccse-nacionalidad" else "a-c")
+                  print("PREGUNTAS:", len(ps))
+                  lin = banco.limpiar_lineas(t)
+                  for l in lin[30:110]:
+                      print("|", l[:110])
+          PY
