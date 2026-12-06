@@ -226,6 +226,7 @@ def indexar():
                       "asignatura_en": d.get("asignatura_en", ""), "n_conv": len(convs),
                       "rango": "%s–%s" % (anios[0], anios[-1]) if anios else "",
                       "dificultad": d.get("dificultad", 3), "previsibilidad": d.get("previsibilidad", 3),
+                      "n_preguntas": d.get("n_preguntas") or len(d.get("preguntas", [])),
                       "top": [dict({"es": t.get("tema_es", ""), "en": t.get("tema_en", ""), "pct": t.get("porcentaje", 0)},
                                    **({"peso": t.get("peso", 0)} if banco else {})) for t in d["temas"][:5]]})
         if banco:
@@ -246,6 +247,7 @@ def indexar():
     asigs.sort(key=lambda a: (a["fase"] != "general", a["asignatura_es"]))
     guardar(os.path.join(RES, "index.json"), {"actualizado": HOY, "total": len(asigs),
                                                "examenes_analizados": sum(a["n_conv"] for a in asigs),
+                                               "preguntas_total": sum(a.get("n_preguntas", 0) for a in asigs),
                                                "asignaturas": asigs})
     return asigs
 

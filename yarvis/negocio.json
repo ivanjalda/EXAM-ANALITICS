@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "EXAM-ANALITICS",
-  "url": "https://ivanjalda.github.io/EXAM-ANALITICS/",
+  "url": "https://studyanalytic.com/",
   "nombre": "Study Analytic",
   "marca": {
     "nombre": "Study Analytic",
@@ -15,9 +15,18 @@
     ]
   },
   "tipo": "contenido",
-  "descripcion": "Ofrece información, buscadores de exámenes oficiales, guías profesionales y plantillas de CV para estudiantes y profesionales de España y EE. UU.",
-  "productos": [],
-  "enlaces_pago": [],
+  "descripcion": "Resúmenes de exámenes oficiales de España y EE. UU. con el porcentaje de cada tema, preguntas repetidas, simulacros y exámenes oficiales para descargar. Plan gratis y Premium.",
+  "productos": [
+    {
+      "nombre": "Study Analytic Premium",
+      "precio": "5 €/mes",
+      "tipo": "suscripcion",
+      "incluye": "lista completa de probabilidades, preguntas repetidas con respuesta oficial, simulacro en PDF, exámenes oficiales, técnica y plan de 30 días"
+    }
+  ],
+  "enlaces_pago": [
+    "https://buy.stripe.com/3cI00kdrubGQ1MadKS1gZ2J"
+  ],
   "idiomas": [
     "es",
     "en"
@@ -27,7 +36,7 @@
     "Estados Unidos"
   ],
   "publico": "Estudiantes y profesionales de sanidad, idiomas y oposiciones en España y EE. UU.",
-  "llamada_a_la_accion": "Mi espacio",
+  "llamada_a_la_accion": "Ver resúmenes gratis / Premium 5 €/mes",
   "objetivo_mensual_eur": null,
   "stripe": {
     "productos": [],
@@ -43,8 +52,18 @@
   },
   "motores_propios": [
     "exam_update.yml",
-    "mantenimiento_mejora.yml"
+    "mantenimiento_mejora.yml",
+    "director-yarvis.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "correos": {
+    "contacto": "contacto@studyanalytic.com",
+    "redes": "redes@studyanalytic.com"
+  },
+  "telegram_personal": {
+    "estado": "preparado",
+    "worker": "cloudflare/telegram-worker.js",
+    "falta": "crear bot con @BotFather y desplegar el worker (ver noche/autorizaciones.md de YARVIS)"
+  }
 }
