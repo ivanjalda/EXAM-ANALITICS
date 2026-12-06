@@ -1,0 +1,1012 @@
+{
+ "id": "pau-canarias-matematicas-ii",
+ "examen": "pau-canarias",
+ "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+ "pais": "ES",
+ "prueba_es": "PAU Canarias – Matemáticas II",
+ "prueba_en": "University Entrance Exam Canary Islands – Mathematics II",
+ "asignatura_es": "PAU Canarias – Matemáticas II",
+ "asignatura_en": "University Entrance Exam Canary Islands – Mathematics II",
+ "fase": "unica",
+ "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2017 Julio",
+  "2017 Junio",
+  "2018 Julio",
+  "2018 Junio",
+  "2019 Julio",
+  "2019 Junio",
+  "2020 Julio",
+  "2020 Septiembre",
+  "2026 Julio",
+  "2026 Junio"
+ ],
+ "estructura_es": "Unas 4 preguntas por examen (media de 10 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Geometria: vectores, rectas y planos",
+   "tema_en": "Geometria: vectores, rectas y planos",
+   "convocatorias_con_tema": 9,
+   "porcentaje": 90,
+   "peso": 26.3,
+   "preguntas": 10,
+   "media_por_examen": 1.0,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "recta",
+    "plano",
+    "perpendicular",
+    "posicion relativa"
+   ]
+  },
+  {
+   "tema_es": "Matrices y determinantes",
+   "tema_en": "Matrices y determinantes",
+   "convocatorias_con_tema": 8,
+   "porcentaje": 80,
+   "peso": 21.1,
+   "preguntas": 8,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "matriz",
+    "matrices",
+    "inversa",
+    "identidad"
+   ]
+  },
+  {
+   "tema_es": "Derivadas y aplicaciones",
+   "tema_en": "Derivadas y aplicaciones",
+   "convocatorias_con_tema": 7,
+   "porcentaje": 70,
+   "peso": 21.1,
+   "preguntas": 8,
+   "media_por_examen": 0.8,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "crecimiento",
+    "decrecimiento",
+    "derivable",
+    "extremos"
+   ]
+  },
+  {
+   "tema_es": "Probabilidad",
+   "tema_en": "Probabilidad",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 30,
+   "peso": 7.9,
+   "preguntas": 3,
+   "media_por_examen": 0.3,
+   "ultima": "2020 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "probabilidad",
+    "probabilidad total"
+   ]
+  },
+  {
+   "tema_es": "Geometria metrica",
+   "tema_en": "Geometria metrica",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 20,
+   "peso": 5.3,
+   "preguntas": 2,
+   "media_por_examen": 0.2,
+   "ultima": "2018 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "area"
+   ]
+  },
+  {
+   "tema_es": "Sistemas de ecuaciones lineales",
+   "tema_en": "Sistemas de ecuaciones lineales",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 20,
+   "peso": 5.3,
+   "preguntas": 2,
+   "media_por_examen": 0.2,
+   "ultima": "2019 Julio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "parametro",
+    "discutir",
+    "determinado",
+    "incompatible"
+   ]
+  },
+  {
+   "tema_es": "Limites y continuidad",
+   "tema_en": "Limites y continuidad",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 20,
+   "peso": 5.3,
+   "preguntas": 2,
+   "media_por_examen": 0.2,
+   "ultima": "2020 Septiembre",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "asintota"
+   ]
+  },
+  {
+   "tema_es": "Distribuciones de probabilidad",
+   "tema_en": "Distribuciones de probabilidad",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 20,
+   "peso": 5.3,
+   "preguntas": 2,
+   "media_por_examen": 0.2,
+   "ultima": "2020 Julio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "desviacion tipica",
+    "distribucion"
+   ]
+  },
+  {
+   "tema_es": "Integrales",
+   "tema_en": "Integrales",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 10,
+   "peso": 2.6,
+   "preguntas": 1,
+   "media_por_examen": 0.1,
+   "ultima": "2017 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "integral"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 2,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 3,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Julio",
+   "n": 4,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 2,
+   "tema": "Integrales"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 3,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2017,
+   "conv": "2017 Junio",
+   "n": 4,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 2,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 1,
+   "tema": "Geometria metrica"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 2,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2018,
+   "conv": "2018 Junio",
+   "n": 4,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 2,
+   "tema": "Sistemas de ecuaciones lineales"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Julio",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 1,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 2,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2019,
+   "conv": "2019 Junio",
+   "n": 4,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 2,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio",
+   "n": 4,
+   "tema": "Distribuciones de probabilidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 1,
+   "tema": "Limites y continuidad"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 2,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre",
+   "n": 4,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 2,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Julio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 1,
+   "tema": "Derivadas y aplicaciones"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 2,
+   "tema": "Matrices y determinantes"
+  },
+  {
+   "anio": 2026,
+   "conv": "2026 Junio",
+   "n": 3,
+   "tema": "Geometria: vectores, rectas y planos"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "plano",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 9,
+   "de": 10,
+   "pct": 90,
+   "preguntas": 9,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "recta",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 8,
+   "de": 10,
+   "pct": 80,
+   "preguntas": 9,
+   "anios": [
+    "2017 Julio",
+    "2018 Junio",
+    "2019 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "matriz",
+   "tema": "Matrices y determinantes",
+   "salio": 8,
+   "de": 10,
+   "pct": 80,
+   "preguntas": 8,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Junio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "matrices",
+   "tema": "Matrices y determinantes",
+   "salio": 5,
+   "de": 10,
+   "pct": 50,
+   "preguntas": 5,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio",
+    "2019 Junio",
+    "2020 Septiembre",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "perpendicular",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 4,
+   "de": 10,
+   "pct": 40,
+   "preguntas": 4,
+   "anios": [
+    "2017 Julio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "posicion relativa",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 4,
+   "de": 10,
+   "pct": 40,
+   "preguntas": 4,
+   "anios": [
+    "2018 Julio",
+    "2020 Julio",
+    "2020 Septiembre",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "identidad",
+   "tema": "Matrices y determinantes",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio",
+    "2020 Julio"
+   ]
+  },
+  {
+   "concepto": "crecimiento",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2017 Junio",
+    "2020 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "decrecimiento",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2017 Junio",
+    "2020 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "probabilidad",
+   "tema": "Probabilidad",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "concepto": "inversa",
+   "tema": "Matrices y determinantes",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2020 Julio",
+    "2026 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "derivable",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "area",
+   "tema": "Geometria metrica",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2018 Junio"
+   ]
+  },
+  {
+   "concepto": "paralelo",
+   "tema": "Geometria: vectores, rectas y planos",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2018 Junio"
+   ]
+  },
+  {
+   "concepto": "ecuacion matricial",
+   "tema": "Matrices y determinantes",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2017 Junio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "concepto": "maximo",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2017 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
+   "concepto": "minimo",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2017 Junio",
+    "2018 Julio"
+   ]
+  },
+  {
+   "concepto": "sistema",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio"
+   ]
+  },
+  {
+   "concepto": "parametro",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio"
+   ]
+  },
+  {
+   "concepto": "discutir",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio"
+   ]
+  },
+  {
+   "concepto": "asintota",
+   "tema": "Limites y continuidad",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2018 Junio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "concepto": "extremos",
+   "tema": "Derivadas y aplicaciones",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2019 Julio",
+    "2020 Julio"
+   ]
+  },
+  {
+   "concepto": "desviacion tipica",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2019 Junio",
+    "2020 Julio"
+   ]
+  },
+  {
+   "concepto": "distribucion",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2019 Junio",
+    "2020 Julio"
+   ]
+  },
+  {
+   "concepto": "normal",
+   "tema": "Distribuciones de probabilidad",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 2,
+   "anios": [
+    "2019 Junio",
+    "2020 Julio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "En un banco se sabe que el tiempo de devolución de un préstamo de 18000€ sigue una distribución normal de media 60 meses y desviación típica 8 meses. Se elige al azar un préstamo de 18000€ realizado en dicho banco: a) Calcular la probabilidad de que dicho préstamo se devuelva como mucho en 70 meses. (0,75 ptos) b) ¿Cuál es la probabilidad de que fuera devuelto, al menos en 4 años? (0,75 ptos) c) ¿Qué porcentaje de préstamos de 18000€ del mismo banco se formalizan para ser devueltos entre los 4 y los 6 años? (1 pto) EVALUACIÓN DE BACHILLERATO PARA EL ACCESO A LA UNIVERSIDAD (EBAU) FASE GENERAL CURSO 2018–2019 MATERIA: MATEMÁTICAS II (1) Convocatoria: Instrucciones: . Elija una de las opciones A o B, y conteste a las cuatro cuestiones que componen la opción elegida. Si mezcla preguntas de las dos opciones el tribunal podrá anular su examen. . En el desarrollo de cada problema, detalle y ex",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 10,
+   "pct": 40,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Dadas las rectas siguientes 𝑟: { 1 pto 1.5 ptos 𝑥+𝑦−𝑧=4 𝑥=2 , 𝑠: { 𝑥 + 2𝑦 = 7 𝑦+5=0 a. Estudie la posición relativa de 𝑟 y 𝑠. b. Halle la ecuación del plano perpendicular a la recta 𝑟, y que contiene el punto 𝐴 (11, −2, 5) 1.5 ptos 1 pto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2020 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Dadas las matrices: 𝐴 0 1 y sea 𝐼 la matriz identidad de orden 2 1 1 y 𝐵 a) Calcular el valor de x de modo que se verifique la igualdad: 𝐵 b) Calcular el valor de x para que 𝐴 c) Calcular el valor de x para que 𝐴 ∙ 𝐵",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Distribuciones de probabilidad",
+   "texto": "En un banco se sabe que el tiempo de devolución de un préstamo de 18000€ sigue una distribución normal de media 60 meses y desviación típica 8 meses. Se elige al azar un préstamo de 18000€ realizado en dicho banco: a) Calcular la probabilidad de que dicho préstamo se devuelva como mucho en 70 meses. (0,75 ptos) b) ¿Cuál es la probabilidad de que fuera devuelto, al menos en 4 años? (0,75 ptos) c) ¿Qué porcentaje de préstamos de 18000€ del mismo banco se formalizan para ser devueltos entre los 4 y los 6 años? (1 pto) EVALUACIÓN DE BACHILLERATO PARA EL ACCESO A LA UNIVERSIDAD (EBAU) FASE GENERAL CURSO 2018–2019 MATERIA: MATEMÁTICAS II (1) Convocatoria: Instrucciones: . Elija una de las opciones A o B, y conteste a las cuatro cuestiones que componen la opción elegida. Si mezcla preguntas de las dos opciones el tribunal podrá anular su examen. . En el desarrollo de cada problema, detalle y ex",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 10,
+   "pct": 40,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2018 Junio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "tema": "Geometria: vectores, rectas y planos",
+   "texto": "Dadas las rectas siguientes 𝑟: { 1 pto 1.5 ptos 𝑥+𝑦−𝑧=4 𝑥=2 , 𝑠: { 𝑥 + 2𝑦 = 7 𝑦+5=0 a. Estudie la posición relativa de 𝑟 y 𝑠. b. Halle la ecuación del plano perpendicular a la recta 𝑟, y que contiene el punto 𝐴 (11, −2, 5) 1.5 ptos 1 pto",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2020 Julio",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Dadas las matrices: 𝐴 0 1 y sea 𝐼 la matriz identidad de orden 2 1 1 y 𝐵 a) Calcular el valor de x de modo que se verifique la igualdad: 𝐵 b) Calcular el valor de x para que 𝐴 c) Calcular el valor de x para que 𝐴 ∙ 𝐵",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2017 Junio",
+    "2019 Junio"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2017,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-julio-2017/matematicas_ii_julio_17.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2017,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-junio-2017/matematicas_ii_jun_17.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2018,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-julio-2018/examen_matematicas_julio_18.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2018,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau/examenes/examenes-junio-2018/examen_matematicas_ebau_junio_2018.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2019,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-19/examen-resuelto_matematicas_ebau-julio-2019.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2019,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-19/examen_matematicas_ii_ebau_2019.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau_20/examenes-ebau-julio-2020/matematicas-julio-2020.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau_20/examenes-ebau-septiembre-2020/matematicas-ebau-sep-2020.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-21/examenes-ebau-julio-2021/exemen-matematicas-ii-ebau-julio-21.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-21/examenes-ebau-junio-2021/examen-ebau-matematicas-ii-ciencias-junio-21.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-22/examenes-ebau-julio-2022/examen-matematicas-ii-ebau-julio-22.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-22/examenes-ebau-junio-2022/examen-matematicas-ii-ebau-junio-2022.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-23/examenes-ebau-julio-2023/examen-matematicas-ii-ebau-julio-23.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/ebau-23/examenes-ebau-junio-2023/examen-matematicas-ii-ciencias-ebau-junio.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2025/20241105_prueba-matematicas-ii-julio-2024.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2024/examenes-pau-junio/20240607_matematicas-II_pau_ordinaria_junio_2024.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2025/examenes-pau-julio-2025/examen-matematicas-ii-pau-julio-25.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2025/examenes-PAU-junio-2025/examen-matematicas-ii-pau-junio-25.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Julio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2026/examenes-pau-julio-2026/examen-matematicas-ii-pau-julio-26.pdf",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/bachillerato/_galerias/descargas/pau-2026/examenes-PAU-junio-2026/examen-matematicas-ii-pau-junio-26.pdf",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 38,
+ "datos": {
+  "negativas_pct": 3,
+  "reparto_correctas": {},
+  "media_preguntas": 4,
+  "cobertura_conceptos_60": 47
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Geometria: vectores, rectas y planos, Matrices y determinantes, Derivadas y aplicaciones, Probabilidad, Geometria metrica) suman el 82 % de todas las preguntas: empieza por ellos.",
+  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 47 % de las preguntas.",
+  "Hemos encontrado 3 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Matrices y determinantes está subiendo en los últimos años (0.8 preguntas de media por examen).",
+  "Distribuciones de probabilidad está subiendo en los últimos años (0.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 3 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-6",
+   "tarea": "Geometria: vectores, rectas y planos: conceptos que más salen (recta, plano, perpendicular) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 7-11",
+   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, matrices, inversa) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 12-16",
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (crecimiento, decrecimiento, derivable) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-18",
+   "tarea": "Probabilidad: conceptos que más salen (probabilidad, probabilidad total) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 19",
+   "tarea": "Geometria metrica: conceptos que más salen (area) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (parametro, discutir, determinado) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Limites y continuidad: conceptos que más salen (asintota) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Distribuciones de probabilidad: conceptos que más salen (desviacion tipica, distribucion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 23",
+   "tarea": "Integrales: conceptos que más salen (integral) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "Enlaces sacados de la página oficial de cada materia (sección Exámenes). El verificador automático no pudo abrir los PDF (robots.txt), por eso figuran como no verificados; el motor debe probarlos. En junio puede haber dos exámenes (modalidad Ciencias y modalidad HCCSS/Artes/General). 2017-2019 EBAU (LOMCE), 2020 julio+septiembre por la pandemia."
+}

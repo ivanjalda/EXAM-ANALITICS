@@ -74,8 +74,8 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "paleolitico",
     "neolitico",
+    "paleolitico",
     "fenicios",
     "colonizaciones"
    ]
@@ -92,9 +92,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "colon",
-    "reyes catolicos",
+    "america",
     "union dinastica",
-    "america"
+    "reyes catolicos"
    ]
   },
   {
@@ -108,8 +108,8 @@
    "ultima": "2024 Junio (día 4)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "constitucion de 1876",
     "alfonso xii",
+    "constitucion de 1876",
     "cuba",
     "restauracion"
    ]
@@ -145,7 +145,7 @@
     "granada",
     "califato",
     "musulman",
-    "nazari"
+    "taifas"
    ]
   },
   {
@@ -160,8 +160,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "constitucion de 1978",
-    "estado de las autonomias",
-    "union europea"
+    "union europea",
+    "estado de las autonomias"
    ]
   },
   {
@@ -175,10 +175,10 @@
    "ultima": "2023 Junio (día 6)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "utrecht",
     "guerra de sucesion",
-    "ilustracion",
-    "despotismo ilustrado"
+    "utrecht",
+    "despotismo ilustrado",
+    "ilustracion"
    ]
   },
   {
@@ -192,8 +192,8 @@
    "ultima": "2023 Junio (día 6)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "corona de aragon",
     "castilla",
+    "corona de aragon",
     "reconquista"
    ]
   },
@@ -208,8 +208,8 @@
    "ultima": "2024 Junio (día 4)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "primo de rivera",
-    "alfonso xiii"
+    "alfonso xiii",
+    "primo de rivera"
    ]
   },
   {
@@ -223,8 +223,8 @@
    "ultima": "2024 Junio (día 4)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "constitucion de 1931",
-    "segunda republica"
+    "segunda republica",
+    "constitucion de 1931"
    ]
   },
   {
@@ -252,8 +252,8 @@
    "ultima": "2024 Junio (día 3)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "constitucion de 1812",
-    "guerra de la independencia"
+    "guerra de la independencia",
+    "constitucion de 1812"
    ]
   },
   {
@@ -1125,7 +1125,7 @@
    ]
   },
   {
-   "concepto": "corona de aragon",
+   "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 5,
    "de": 18,
@@ -1170,7 +1170,7 @@
    ]
   },
   {
-   "concepto": "aragon",
+   "concepto": "corona de aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 5,
    "de": 18,
@@ -1214,6 +1214,20 @@
    ]
   },
   {
+   "concepto": "colonizaciones",
+   "tema": "Prehistoria y Hispania romana",
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "preguntas": 4,
+   "anios": [
+    "2020 Julio (ordinaria, día 7)",
+    "2022 Julio",
+    "2022 Junio (día 7)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
    "concepto": "fenicios",
    "tema": "Prehistoria y Hispania romana",
    "salio": 4,
@@ -1229,20 +1243,6 @@
   },
   {
    "concepto": "griegos",
-   "tema": "Prehistoria y Hispania romana",
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "preguntas": 4,
-   "anios": [
-    "2020 Julio (ordinaria, día 7)",
-    "2022 Julio",
-    "2022 Junio (día 7)",
-    "2023 Junio (día 5)"
-   ]
-  },
-  {
-   "concepto": "colonizaciones",
    "tema": "Prehistoria y Hispania romana",
    "salio": 4,
    "de": 18,
@@ -1312,7 +1312,7 @@
    ]
   },
   {
-   "concepto": "primo de rivera",
+   "concepto": "alfonso xiii",
    "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 4,
    "de": 18,
@@ -1326,7 +1326,7 @@
    ]
   },
   {
-   "concepto": "alfonso xiii",
+   "concepto": "primo de rivera",
    "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 4,
    "de": 18,
@@ -1459,6 +1459,19 @@
    ]
   },
   {
+   "concepto": "bienio reformista",
+   "tema": "Segunda Republica",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
    "concepto": "segunda republica",
    "tema": "Segunda Republica",
    "salio": 3,
@@ -1473,19 +1486,6 @@
   },
   {
    "concepto": "ceda",
-   "tema": "Segunda Republica",
-   "salio": 3,
-   "de": 18,
-   "pct": 17,
-   "preguntas": 3,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)"
-   ]
-  },
-  {
-   "concepto": "bienio reformista",
    "tema": "Segunda Republica",
    "salio": 3,
    "de": 18,
@@ -1524,6 +1524,19 @@
    ]
   },
   {
+   "concepto": "represion",
+   "tema": "Franquismo",
+   "salio": 3,
+   "de": 18,
+   "pct": 17,
+   "preguntas": 3,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)"
+   ]
+  },
+  {
    "concepto": "dictadura",
    "tema": "Franquismo",
    "salio": 3,
@@ -1538,19 +1551,6 @@
   },
   {
    "concepto": "exilio",
-   "tema": "Franquismo",
-   "salio": 3,
-   "de": 18,
-   "pct": 17,
-   "preguntas": 3,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)"
-   ]
-  },
-  {
-   "concepto": "represion",
    "tema": "Franquismo",
    "salio": 3,
    "de": 18,
@@ -1602,7 +1602,7 @@
    ]
   },
   {
-   "concepto": "carlos iii",
+   "concepto": "despotismo ilustrado",
    "tema": "Siglo XVIII: Borbones e Ilustracion",
    "salio": 2,
    "de": 18,
@@ -1626,7 +1626,7 @@
    ]
   },
   {
-   "concepto": "despotismo ilustrado",
+   "concepto": "carlos iii",
    "tema": "Siglo XVIII: Borbones e Ilustracion",
    "salio": 2,
    "de": 18,
@@ -1686,7 +1686,7 @@
    ]
   },
   {
-   "concepto": "cordoba",
+   "concepto": "musulman",
    "tema": "Al-Andalus",
    "salio": 2,
    "de": 18,
@@ -1710,7 +1710,7 @@
    ]
   },
   {
-   "concepto": "musulman",
+   "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 2,
    "de": 18,
@@ -1722,7 +1722,7 @@
    ]
   },
   {
-   "concepto": "constitucion de 1812",
+   "concepto": "cortes de cadiz",
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "salio": 2,
    "de": 18,
@@ -1734,7 +1734,7 @@
    ]
   },
   {
-   "concepto": "cortes de cadiz",
+   "concepto": "fernando vii",
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "salio": 2,
    "de": 18,
@@ -1758,8 +1758,44 @@
    ]
   },
   {
-   "concepto": "fernando vii",
+   "concepto": "constitucion de 1812",
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "isabel ii",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "regencia",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 2,
+   "de": 18,
+   "pct": 11,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1869",
+   "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 2,
    "de": 18,
    "pct": 11,
@@ -1794,43 +1830,7 @@
    ]
   },
   {
-   "concepto": "constitucion de 1869",
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "preguntas": 2,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)"
-   ]
-  },
-  {
    "concepto": "guerras carlistas",
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "preguntas": 2,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)"
-   ]
-  },
-  {
-   "concepto": "isabel ii",
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "salio": 2,
-   "de": 18,
-   "pct": 11,
-   "preguntas": 2,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)"
-   ]
-  },
-  {
-   "concepto": "regencia",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 2,
    "de": 18,
@@ -2771,15 +2771,15 @@
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (paleolitico, neolitico, fenicios) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (neolitico, paleolitico, fenicios) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (colon, reyes catolicos, union dinastica) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (colon, america, union dinastica) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (constitucion de 1876, alfonso xii, cuba) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (alfonso xii, constitucion de 1876, cuba) y sus preguntas repetidas."
   },
   {
    "dias": "Día 18",
@@ -2791,23 +2791,23 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Transicion y democracia: conceptos que más salen (constitucion de 1978, estado de las autonomias, union europea) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (constitucion de 1978, union europea, estado de las autonomias) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (utrecht, guerra de sucesion, ilustracion) y sus preguntas repetidas."
+   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (guerra de sucesion, utrecht, despotismo ilustrado) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (corona de aragon, castilla, reconquista) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, corona de aragon, reconquista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Alfonso XIII y dictadura de Primo de Rivera: conceptos que más salen (primo de rivera, alfonso xiii) y sus preguntas repetidas."
+   "tarea": "Alfonso XIII y dictadura de Primo de Rivera: conceptos que más salen (alfonso xiii, primo de rivera) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Segunda Republica: conceptos que más salen (constitucion de 1931, segunda republica) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, constitucion de 1931) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

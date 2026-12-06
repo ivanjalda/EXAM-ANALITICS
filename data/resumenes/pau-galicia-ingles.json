@@ -13,51 +13,53 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Ordinaria y extraordinaria (mismo PDF)",
   "2021 Ordinaria y extraordinaria (mismo PDF)",
+  "2022 Ordinaria y extraordinaria (mismo PDF)",
+  "2023 Ordinaria y extraordinaria (mismo PDF)",
   "2024 Ordinaria y extraordinaria (mismo PDF)",
   "2025 Julio (extraordinaria)",
   "2025 Junio (ordinaria)"
  ],
- "estructura_es": "Unas 7 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 6 preguntas por examen (media de 7 convocatorias oficiales analizadas).",
  "temas": [
+  {
+   "tema_es": "Reading comprehension",
+   "tema_en": "Reading comprehension",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 22.7,
+   "preguntas": 10,
+   "media_por_examen": 1.4,
+   "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "according to the text",
+    "true or false"
+   ]
+  },
   {
    "tema_es": "Otros",
    "tema_en": "Otros",
    "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 31.0,
+   "porcentaje": 29,
+   "peso": 20.5,
    "preguntas": 9,
-   "media_por_examen": 2.2,
+   "media_por_examen": 1.3,
    "ultima": "2025 Junio (ordinaria)",
    "tendencia": "sube",
    "ejemplos_es": []
   },
   {
-   "tema_es": "Modal verbs",
-   "tema_en": "Modal verbs",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 75,
-   "peso": 13.8,
-   "preguntas": 4,
-   "media_por_examen": 1.0,
-   "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "could",
-    "need",
-    "might"
-   ]
-  },
-  {
    "tema_es": "Writing: opinion essay",
    "tema_en": "Writing: opinion essay",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 75,
-   "peso": 10.3,
-   "preguntas": 3,
-   "media_por_examen": 0.8,
+   "convocatorias_con_tema": 5,
+   "porcentaje": 71,
+   "peso": 13.6,
+   "preguntas": 6,
+   "media_por_examen": 0.9,
    "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "sube",
+   "tendencia": "baja",
    "ejemplos_es": [
     "words",
     "composition",
@@ -67,71 +69,89 @@
   {
    "tema_es": "Pronunciation and phonetics",
    "tema_en": "Pronunciation and phonetics",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 10.3,
-   "preguntas": 3,
-   "media_por_examen": 0.8,
+   "convocatorias_con_tema": 4,
+   "porcentaje": 57,
+   "peso": 13.6,
+   "preguntas": 6,
+   "media_por_examen": 0.9,
    "ultima": "2024 Ordinaria y extraordinaria (mismo PDF)",
    "tendencia": "baja",
    "ejemplos_es": [
     "pronunciation",
-    "sound"
+    "sound",
+    "stress"
    ]
   },
   {
-   "tema_es": "Reading comprehension",
-   "tema_en": "Reading comprehension",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 10.3,
-   "preguntas": 3,
-   "media_por_examen": 0.8,
-   "ultima": "2021 Ordinaria y extraordinaria (mismo PDF)",
-   "tendencia": "baja",
+   "tema_es": "Modal verbs",
+   "tema_en": "Modal verbs",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 9.1,
+   "preguntas": 4,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
    "ejemplos_es": [
-    "according to the text",
-    "true or false"
+    "could",
+    "need",
+    "might"
+   ]
+  },
+  {
+   "tema_es": "Relative clauses",
+   "tema_en": "Relative clauses",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 43,
+   "peso": 6.8,
+   "preguntas": 3,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "which",
+    "who"
+   ]
+  },
+  {
+   "tema_es": "Rewriting and transformation",
+   "tema_en": "Rewriting and transformation",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 29,
+   "peso": 4.5,
+   "preguntas": 2,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Junio (ordinaria)",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "too",
+    "so that"
    ]
   },
   {
    "tema_es": "Verb tenses",
    "tema_en": "Verb tenses",
    "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 6.9,
+   "porcentaje": 29,
+   "peso": 4.5,
    "preguntas": 2,
-   "media_por_examen": 0.5,
-   "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "would",
-    "used to",
-    "future"
-   ]
-  },
-  {
-   "tema_es": "Relative clauses",
-   "tema_en": "Relative clauses",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 6.9,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
+   "media_por_examen": 0.3,
    "ultima": "2025 Junio (ordinaria)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "which"
+    "used to",
+    "would",
+    "future"
    ]
   },
   {
    "tema_es": "Vocabulary and word formation",
    "tema_en": "Vocabulary and word formation",
    "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.4,
+   "porcentaje": 14,
+   "peso": 2.3,
    "preguntas": 1,
-   "media_por_examen": 0.2,
+   "media_por_examen": 0.1,
    "ultima": "2025 Julio (extraordinaria)",
    "tendencia": "sube",
    "ejemplos_es": [
@@ -139,27 +159,13 @@
    ]
   },
   {
-   "tema_es": "Rewriting and transformation",
-   "tema_en": "Rewriting and transformation",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.4,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Junio (ordinaria)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "too"
-   ]
-  },
-  {
    "tema_es": "Gerunds, infinitives and linking words",
    "tema_en": "Gerunds, infinitives and linking words",
    "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.4,
+   "porcentaje": 14,
+   "peso": 2.3,
    "preguntas": 1,
-   "media_por_examen": 0.2,
+   "media_por_examen": 0.1,
    "ultima": "2025 Junio (ordinaria)",
    "tendencia": "sube",
    "ejemplos_es": [
@@ -168,6 +174,42 @@
   }
  ],
  "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Rewriting and transformation"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Reading comprehension"
+  },
   {
    "anio": 2021,
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -203,6 +245,60 @@
    "conv": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "n": 6,
    "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 4,
+   "tema": "Pronunciation and phonetics"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 5,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 6,
+   "tema": "Writing: opinion essay"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 1,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 2,
+   "tema": "Reading comprehension"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Ordinaria y extraordinaria (mismo PDF)",
+   "n": 3,
+   "tema": "Relative clauses"
   },
   {
    "anio": 2024,
@@ -347,58 +443,134 @@
   {
    "concepto": "words",
    "tema": "Writing: opinion essay",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 3,
+   "salio": 5,
+   "de": 7,
+   "pct": 71,
+   "preguntas": 6,
    "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Julio (extraordinaria)",
     "2025 Junio (ordinaria)"
    ]
   },
   {
-   "concepto": "pronunciation",
-   "tema": "Pronunciation and phonetics",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 3,
+   "concepto": "according to the text",
+   "tema": "Reading comprehension",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 10,
    "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
-   "concepto": "sound",
-   "tema": "Pronunciation and phonetics",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 3,
+   "concepto": "true or false",
+   "tema": "Reading comprehension",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 10,
    "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2024 Ordinaria y extraordinaria (mismo PDF)"
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "find words",
+   "tema": "Reading comprehension",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 8,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
    ]
   },
   {
    "concepto": "vowel",
    "tema": "Pronunciation and phonetics",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 3,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "pronunciation",
+   "tema": "Pronunciation and phonetics",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 6,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "composition",
+   "tema": "Writing: opinion essay",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 5,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "sound",
+   "tema": "Pronunciation and phonetics",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 4,
    "anios": [
     "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2024 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "concepto": "which",
+   "tema": "Relative clauses",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "preguntas": 3,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
    ]
   },
   {
    "concepto": "could",
    "tema": "Modal verbs",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 7,
+   "pct": 29,
    "preguntas": 3,
    "anios": [
     "2025 Julio (extraordinaria)",
@@ -406,71 +578,281 @@
    ]
   },
   {
-   "concepto": "composition",
-   "tema": "Writing: opinion essay",
+   "concepto": "too",
+   "tema": "Rewriting and transformation",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 7,
+   "pct": 29,
    "preguntas": 2,
    "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Junio (ordinaria)"
    ]
   },
   {
-   "concepto": "which",
-   "tema": "Relative clauses",
+   "concepto": "stress",
+   "tema": "Pronunciation and phonetics",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 7,
+   "pct": 29,
    "preguntas": 2,
    "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
    ]
   }
  ],
  "repetidas": [
   {
-   "tema": "Relative clauses",
-   "texto": "Answer both subsections in this question. (2.5 points) 1.1. Indicate whether the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the part of the text which justifies your answer. (1.5 points) 1. Soaring summer temperatures across southern Europe could prompt a lasting shift in tourist habits.",
+   "tema": "Reading comprehension",
+   "texto": "READ TEXT A AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 1.1. Write a summary of the text in English, including the most important points, using your own words. (approximately 50 words; 0.75 points). 1.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point) Johnson has a large reputation as a scientist Even before his success with Micropacers, Johnson always found it easy to make a living as an inventor. Johnson considers inventing as a very reliable activity. Johnson´s natural gift is based on using technology in an ingenious way. 1.3. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (0.75 points) a. lately b. terrific c. give up TEXT A Willie Johnson, one of Britain´s most successful inventors, is the man w",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "WRITE A COMPOSITION ANSWERING THIS QUESTION: Why is racism so difficult to eradicate? (Approximately 120 words) (2.5 points) Proba de Avaliación do Bacharelato para o Acceso á Universidade CONVOCATORIA EXTRAORDINARIA 2021 Código: 11 INGLÉS Read the instructions to the questions very carefully and write all your answers in English. Answer ONLY 4 OF THE 6 QUESTIONS BELOW. If you answer more than four questions, only the first FOUR will be marked. QUESTION 1. READ TEXT A AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 1.1. Write a summary of the text in English, including the most important points, using your own words. (approximately 50 words; 0.75 points). 1.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point) Women comedians are becoming more important. People ",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 7,
+   "pct": 29,
    "anios": [
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
    ]
-  }
- ],
- "simulacro": [
+  },
   {
    "tema": "Relative clauses",
    "texto": "Answer both subsections in this question. (2.5 points) 1.1. Indicate whether the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the part of the text which justifies your answer. (1.5 points) 1. Soaring summer temperatures across southern Europe could prompt a lasting shift in tourist habits.",
    "opciones": {},
    "correcta": null,
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 7,
+   "pct": 29,
    "anios": [
     "2025 Julio (extraordinaria)",
     "2025 Junio (ordinaria)"
    ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "WRITE A COMPOSITION ANSWERING THESE QUESTIONS: Would you agree to not using your mobile phone for a whole day every week? Why/ Why not? (Approximately 120 words) (2.5 points)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Reading comprehension",
+   "texto": "READ TEXT A AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 1.1. Write a summary of the text in English, including the most important points, using your own words. (approximately 50 words; 0.75 points). 1.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point) Johnson has a large reputation as a scientist Even before his success with Micropacers, Johnson always found it easy to make a living as an inventor. Johnson considers inventing as a very reliable activity. Johnson´s natural gift is based on using technology in an ingenious way. 1.3. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (0.75 points) a. lately b. terrific c. give up TEXT A Willie Johnson, one of Britain´s most successful inventors, is the man w",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 7,
+   "pct": 43,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "WRITE A COMPOSITION ANSWERING THIS QUESTION: Why is racism so difficult to eradicate? (Approximately 120 words) (2.5 points) Proba de Avaliación do Bacharelato para o Acceso á Universidade CONVOCATORIA EXTRAORDINARIA 2021 Código: 11 INGLÉS Read the instructions to the questions very carefully and write all your answers in English. Answer ONLY 4 OF THE 6 QUESTIONS BELOW. If you answer more than four questions, only the first FOUR will be marked. QUESTION 1. READ TEXT A AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 1.1. Write a summary of the text in English, including the most important points, using your own words. (approximately 50 words; 0.75 points). 1.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point) Women comedians are becoming more important. People ",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Relative clauses",
+   "texto": "Answer both subsections in this question. (2.5 points) 1.1. Indicate whether the following statements are True, False or the information is Not Given in the text (T/F/NG). In true and false cases, copy the part of the text which justifies your answer. (1.5 points) 1. Soaring summer temperatures across southern Europe could prompt a lasting shift in tourist habits.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "WRITE A COMPOSITION ANSWERING THESE QUESTIONS: Would you agree to not using your mobile phone for a whole day every week? Why/ Why not? (Approximately 120 words) (2.5 points)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)",
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ]
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "(5 points) 1.1. READ TEXT A AND ANSWER THE QUESTIONS BELOW (2.5 points) 1.1.1. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1.5 points) a. The oceans show an improving climatic situation. b. Human activities are responsible for the greenhouse gasses emitted. c. Microwave ovens are one of the causes of ocean heating. d. More natural disasters are likely to happen because of the heating of the world’s oceans. e. The world’s warming rate is commonly calculated by measuring the air temperature at Earth's outer layer. f. Planet Earth has been seriously damaged at a speed that has been especially high in the last four and a half years. 1.1.2. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (1 point) a. crisis b. dry seas",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "according to the text"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "(5 points) 2.1. READ TEXT B AND ANSWER THE QUESTIONS BELOW (2.5 points) 2.1.1. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1.5 points) a. Some people like cats’ independent behaviour. b. The author suggests that dogs traditionally form a closer attachment to their owners than cats, even though cat owners don’t agree. c. Cats are very popular because they aren’t a lot of work for their owners. d. Cats’ sociability is developed in the first fortnight of their life with their owners. e. Body language is not as important as sounds when it comes to cats’ communication with humans. f. According to the author some people hate cats because they don’t really know enough about them. 2.1.2. Find words or phrases in the text that correspond in meaning to the words and definition",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2023 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "according to the text"
+  },
+  {
+   "tema": "Pronunciation and phonetics",
+   "texto": "ANSWER THE TWO BLOCKS OF QUESTIONS: 2.1. Block 1. Pronunciation: (0.90 points) a. In which word is the underlined vowel pronounced differently? Asia, pharmacist, vegetable, character b. Which word has the stress on the second syllable? expert, veritably, create, promise c. In which two words are the underlined letters pronounced like the “u” in “put”? food, move, foot, spook, bosom, boot, mood, fool d. In which two words is the letter “s” pronounced /s/ as in “past? windows, rose, laughs, bees, horse, lose, is, blues, eggs 2.2. Block 2. Complete the second sentence of each pair so that it has the same meaning as the first one. You must use the word or expression in italics. (1.60 points) a. We will tell you the exact time of your exam tomorrow. You… b. Nowadays we usually copy and paste; don´t get used to it. Nowadays we usually copy and paste, let´s… c. It was raining cats and dogs. Tha",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "pronunciation"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "READ TEXT B AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 3.1. Write a summary of the text in English, including the most important points, using your own words. (Approximately 50 words; 0.75 points). 3.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point) a. The Wilcoxes sold parts of their land to people sharing their ideology. b. The main reason why film makers chose Hollywood was the year‐round pleasant weather c. Edison’s technological advances were needed by film makers d. Thanks to Edison’s way of doing business, which was very advantageous for film makers, the film industry moved to LA. 3.3. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (0.75 points) a. bought b. working people c. cruel TEXT B Whe",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "according to the text"
+  },
+  {
+   "tema": "Writing: opinion essay",
+   "texto": "WRITE A COMPOSITION ANSWERING THIS QUESTION: People need qualities to make a success of “do‐it‐yourself”. Do you agree? (Approximately 120 words) (2.5 points)",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2022 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "composition"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "READ TEXT A AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 1.1. Write a summary of the text in English, including the most important points, using your own words. (approximately 50 words; 0.75 points). 1.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point) a. In 1955, only white people could be in public places. b. During the protest buses lost money because 75% of bus passengers were black. c. After having walked for more than 12 months Montgomery´s black citizens were allowed to mix with white people on buses. d. Mrs. Park’s bravery hindered civil rights movement 1.3. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (0.75 points) a. dressmaker b. triggered c. bravery TEXT A Imagine it is 1955 and you live ",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "according to the text"
   },
   {
    "tema": "Pronunciation and phonetics",
    "texto": "ANSWER THE TWO BLOCKS OF QUESTIONS: 2.1. Block 1. Pronunciation: (0.90 points) a. Which word has the same vowel sound as the letter underlined in the word “rude”? put, lose, bull, look b. In which word is the underlined vowel pronounced differently from the others? black, standing , separate, African. c. In which two words is the underlined letter pronounced /z/ as in “trees? respect, fees, abolished, consider seamstress, pose, sort, keeps d. In which two words are the underlined letters pronounced “i” / ɪ / as in “pick”? pink, women, file, meet, fibre, feel, cider, peer 2.2. Block 2. Complete the second sentence of each pair so that it has the same meaning as the first one. You must use the word or expression in italics. (1.60 points) a. She began talking on the phone an hour ago. … for … b. Were it not for that quiet moment of courage by Mrs. Parks I would not be president”, said Obama",
    "opciones": {},
    "correcta": "A",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
    "anios": [
     "2021 Ordinaria y extraordinaria (mismo PDF)"
    ],
    "concepto": "pronunciation"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "READ TEXT B AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 3.1. Write a summary of the text in English, including the most important points, using your own words. (Approximately 50 words; 0.75 points). 3.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point) a. Students take many technological devices to school. b. Some parents call their children to know where they are. c. At a certain school in Wales it is now optional for the students to hand in their phones on Fridays. d. The text concludes that students feel uneasy without their phones. 3.3. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (0.75 points) a. overwhelming b. appear c. rather TEXT B Just under half of UK parents think their child's school sho",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "according to the text"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "READ THE TEXT 1 AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 1.1. Write a summary of the text in English, including the most important points, using your own words. (Approximately 50 words; 0.75 points). 1.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point; 0.25 each) a. Nowadays Zodiac signs are not popular any more in any part of the world. b. One of the reasons why astrology is important is because people very often say there’s some truth in it. c. One cannot write the horoscope report for a newspaper if one is not an astrologist. d. Human beings have a preference for mysterious things involving magic and the supernatural. 1.3. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (0.75 points; 0.25 each) a",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "according to the text"
+  },
+  {
+   "tema": "Reading comprehension",
+   "texto": "READ THE TEXT 2 AND ANSWER THE THREE QUESTIONS BELOW: (2.5 points) 2.1. Write a summary of the text in English, including the most important points, using your own words. (approximately 50 words; 0.75 points). 2.2. Indicate whether the following statements are true or false (T/F) according to the text. Copy that part (and ONLY that part) of the text which justifies your answer. (1 point; 0.25 each) a. No harm was caused to passengers. b. The man was going on holiday when he was involved in this incident. c. The man admits he got confused when he found himself alone. d. The alarm went off after he walked into an area reserved for the crew. 2.3. Find words or phrases in the text that correspond in meaning to the words and definitions given here: (0.75 points; 0.25 each) a. harmless b. called off c. finally TEXT 2 Some mistakes may seem innocuous yet they can carry a high price. On Tuesday ",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "according to the text"
+  },
+  {
+   "tema": "Rewriting and transformation",
+   "texto": "ANSWER THE TWO BLOCKS OF QUESTIONS: 3.1. Block 1. Pronunciation: (1 point; 0.25 each) a. In which word are the underlined letters pronounced differently? word, bored, lord, sword b. In which word is the ending \"ed\" pronounced /d / as in “filed”? wanted, divided, folded, framed c. In which word is the letter “u” silent? suite, quick, guilty, suit d. Which pair of words does not rhyme? 1. break, cake; 2. mean, great; 3. blood, flood; 4. dear, fear. 3.2. Block 2. Complete the second sentence of each pair so that it has the same meaning as the first one. You must use the word or expression in italics. (1.5 points; 0.5 points each) a. I must apologise to the woman. I took her phone by mistake. …whose…. b. Sue hurt her back when she lifted a heavy table on her own. If only… c. Many people said his ideas were outrageous It…",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "anios": [
+    "2020 Ordinaria y extraordinaria (mismo PDF)"
+   ],
+   "concepto": "too"
   }
  ],
  "oficiales": [
@@ -517,28 +899,28 @@
    "respuestas": "https://www.ciug.gal/link/TqcfUMUTkX44mGKm"
   }
  ],
- "n_preguntas": 29,
+ "n_preguntas": 44,
  "datos": {
-  "negativas_pct": 28,
+  "negativas_pct": 32,
   "reparto_correctas": {
-   "A": 100
+   "A": 92,
+   "E": 8
   },
-  "media_preguntas": 7,
-  "cobertura_conceptos_60": 10
+  "media_preguntas": 6,
+  "cobertura_conceptos_60": 14
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Otros, Modal verbs, Writing: opinion essay, Pronunciation and phonetics, Reading comprehension) suman el 76 % de todas las preguntas: empieza por ellos.",
-  "1 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 10 % de las preguntas.",
-  "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
-  "Otros está subiendo en los últimos años (2.2 preguntas de media por examen).",
-  "Modal verbs está subiendo en los últimos años (1.0 preguntas de media por examen).",
-  "Writing: opinion essay está subiendo en los últimos años (0.8 preguntas de media por examen).",
-  "Relative clauses está subiendo en los últimos años (0.5 preguntas de media por examen).",
-  "Vocabulary and word formation está subiendo en los últimos años (0.2 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Reading comprehension, Otros, Writing: opinion essay, Pronunciation and phonetics, Modal verbs) suman el 80 % de todas las preguntas: empieza por ellos.",
+  "1 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 14 % de las preguntas.",
+  "Hemos encontrado 4 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Otros está subiendo en los últimos años (1.3 preguntas de media por examen).",
+  "Modal verbs está subiendo en los últimos años (0.6 preguntas de media por examen).",
+  "Relative clauses está subiendo en los últimos años (0.4 preguntas de media por examen).",
+  "Verb tenses está subiendo en los últimos años (0.3 preguntas de media por examen)."
  ],
  "trampas_es": [
-  "El 28 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
-  "Reparto real de respuestas correctas: A → 100 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "El 32 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: A → 92 %, E → 8 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -547,43 +929,43 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-7",
-   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 8-10",
-   "tarea": "Modal verbs: conceptos que más salen (could, need, might) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 11-12",
-   "tarea": "Writing: opinion essay: conceptos que más salen (words, composition, opinion) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 13-14",
-   "tarea": "Pronunciation and phonetics: conceptos que más salen (pronunciation, sound) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 15-16",
+   "dias": "Días 1-5",
    "tarea": "Reading comprehension: conceptos que más salen (according to the text, true or false) y sus preguntas repetidas."
   },
   {
+   "dias": "Días 6-10",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 11-13",
+   "tarea": "Writing: opinion essay: conceptos que más salen (words, composition, opinion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 14-16",
+   "tarea": "Pronunciation and phonetics: conceptos que más salen (pronunciation, sound, stress) y sus preguntas repetidas."
+  },
+  {
    "dias": "Días 17-18",
-   "tarea": "Verb tenses: conceptos que más salen (would, used to, future) y sus preguntas repetidas."
+   "tarea": "Modal verbs: conceptos que más salen (could, need, might) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Relative clauses: conceptos que más salen (which) y sus preguntas repetidas."
+   "tarea": "Relative clauses: conceptos que más salen (which, who) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Vocabulary and word formation: conceptos que más salen (meaning) y sus preguntas repetidas."
+   "tarea": "Rewriting and transformation: conceptos que más salen (too, so that) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Rewriting and transformation: conceptos que más salen (too) y sus preguntas repetidas."
+   "tarea": "Verb tenses: conceptos que más salen (used to, would, future) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
+   "tarea": "Vocabulary and word formation: conceptos que más salen (meaning) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
    "tarea": "Gerunds, infinitives and linking words: conceptos que más salen (in spite of) y sus preguntas repetidas."
   },
   {

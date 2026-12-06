@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-06",
- "total": 36,
- "examenes_analizados": 378,
+ "total": 42,
+ "examenes_analizados": 445,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -706,6 +706,190 @@
    ]
   },
   {
+   "id": "pau-canarias-historia-espana",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Historia de España",
+   "asignatura_en": "University Entrance Exam Canary Islands – History of Spain",
+   "n_conv": 9,
+   "rango": "2017–2025",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Restauracion (1874-1902)",
+     "en": "Restauracion (1874-1902)",
+     "pct": 89,
+     "peso": 18.2
+    },
+    {
+     "es": "Crisis del Antiguo Regimen (1808-1833)",
+     "en": "Crisis del Antiguo Regimen (1808-1833)",
+     "pct": 67,
+     "peso": 12.1
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 56,
+     "peso": 12.1
+    },
+    {
+     "es": "Guerra Civil",
+     "en": "Guerra Civil",
+     "pct": 56,
+     "peso": 10.6
+    },
+    {
+     "es": "Reyes Catolicos y descubrimiento",
+     "en": "Reyes Catolicos y descubrimiento",
+     "pct": 56,
+     "peso": 9.1
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-ingles",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Inglés (Lengua Extranjera II)",
+   "asignatura_en": "University Entrance Exam Canary Islands – English (Foreign Language II)",
+   "n_conv": 6,
+   "rango": "2022–2025",
+   "dificultad": 3,
+   "previsibilidad": 3,
+   "top": [
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 30.6
+    },
+    {
+     "es": "Verb tenses",
+     "en": "Verb tenses",
+     "pct": 83,
+     "peso": 19.4
+    },
+    {
+     "es": "Writing: opinion essay",
+     "en": "Writing: opinion essay",
+     "pct": 83,
+     "peso": 19.4
+    },
+    {
+     "es": "Modal verbs",
+     "en": "Modal verbs",
+     "pct": 50,
+     "peso": 11.1
+    },
+    {
+     "es": "Reading comprehension",
+     "en": "Reading comprehension",
+     "pct": 50,
+     "peso": 8.3
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-lengua",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Lengua Castellana y Literatura II",
+   "asignatura_en": "University Entrance Exam Canary Islands – Spanish Language and Literature II",
+   "n_conv": 5,
+   "rango": "2025–2026",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 32.3
+    },
+    {
+     "es": "Modalidad y subjetividad",
+     "en": "Modalidad y subjetividad",
+     "pct": 80,
+     "peso": 19.4
+    },
+    {
+     "es": "Coherencia, cohesion y adecuacion",
+     "en": "Coherencia, cohesion y adecuacion",
+     "pct": 40,
+     "peso": 9.7
+    },
+    {
+     "es": "Variedades del espanol",
+     "en": "Variedades del espanol",
+     "pct": 40,
+     "peso": 6.5
+    },
+    {
+     "es": "Literatura hispanoamericana y actual",
+     "en": "Literatura hispanoamericana y actual",
+     "pct": 40,
+     "peso": 6.5
+    }
+   ]
+  },
+  {
+   "id": "pau-canarias-matematicas-ii",
+   "examen": "pau-canarias",
+   "institucion": "Gobierno de Canarias – Consejería de Educación (ULL y ULPGC)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Canarias – Matemáticas II",
+   "asignatura_en": "University Entrance Exam Canary Islands – Mathematics II",
+   "n_conv": 10,
+   "rango": "2017–2026",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Geometria: vectores, rectas y planos",
+     "en": "Geometria: vectores, rectas y planos",
+     "pct": 90,
+     "peso": 26.3
+    },
+    {
+     "es": "Matrices y determinantes",
+     "en": "Matrices y determinantes",
+     "pct": 80,
+     "peso": 21.1
+    },
+    {
+     "es": "Derivadas y aplicaciones",
+     "en": "Derivadas y aplicaciones",
+     "pct": 70,
+     "peso": 21.1
+    },
+    {
+     "es": "Probabilidad",
+     "en": "Probabilidad",
+     "pct": 30,
+     "peso": 7.9
+    },
+    {
+     "es": "Geometria metrica",
+     "en": "Geometria metrica",
+     "pct": 20,
+     "peso": 5.3
+    }
+   ]
+  },
+  {
    "id": "pau-madrid-biologia",
    "examen": "pau-madrid",
    "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
@@ -714,40 +898,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Biología",
    "asignatura_en": "University Entrance Exam Madrid – Biology",
-   "n_conv": 4,
-   "rango": "2025–2026",
+   "n_conv": 14,
+   "rango": "2020–2026",
    "dificultad": 3,
    "previsibilidad": 2,
    "top": [
     {
-     "es": "Genetica molecular",
-     "en": "Genetica molecular",
-     "pct": 100,
-     "peso": 15.4
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 64,
+     "peso": 27.2
     },
     {
-     "es": "Metabolismo: catabolismo",
-     "en": "Metabolismo: catabolismo",
-     "pct": 75,
-     "peso": 15.4
+     "es": "Ciclo celular, mitosis y meiosis",
+     "en": "Ciclo celular, mitosis y meiosis",
+     "pct": 29,
+     "peso": 13.6
+    },
+    {
+     "es": "Genetica molecular",
+     "en": "Genetica molecular",
+     "pct": 50,
+     "peso": 8.6
     },
     {
      "es": "Inmunologia",
      "en": "Inmunologia",
-     "pct": 75,
-     "peso": 11.5
+     "pct": 43,
+     "peso": 7.4
     },
     {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 50,
-     "peso": 11.5
-    },
-    {
-     "es": "Glucidos",
-     "en": "Glucidos",
-     "pct": 50,
-     "peso": 7.7
+     "es": "Celula y membrana",
+     "en": "Celula y membrana",
+     "pct": 29,
+     "peso": 6.2
     }
    ]
   },
@@ -840,6 +1024,52 @@
      "en": "Restauracion (1874-1902)",
      "pct": 28,
      "peso": 6.2
+    }
+   ]
+  },
+  {
+   "id": "pau-madrid-filosofia",
+   "examen": "pau-madrid",
+   "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Comunidad de Madrid – Historia de la Filosofía",
+   "asignatura_en": "University Entrance Exam Madrid – History of Philosophy",
+   "n_conv": 5,
+   "rango": "2021–2025",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 80,
+     "peso": 35.3
+    },
+    {
+     "es": "Empirismo: Hume y Locke",
+     "en": "Empirismo: Hume y Locke",
+     "pct": 60,
+     "peso": 17.6
+    },
+    {
+     "es": "Aristoteles",
+     "en": "Aristoteles",
+     "pct": 40,
+     "peso": 17.6
+    },
+    {
+     "es": "Racionalismo: Descartes",
+     "en": "Racionalismo: Descartes",
+     "pct": 40,
+     "peso": 11.8
+    },
+    {
+     "es": "Platon",
+     "en": "Platon",
+     "pct": 20,
+     "peso": 5.9
     }
    ]
   },
@@ -944,40 +1174,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Comunidad de Madrid – Matemáticas Aplicadas a las CCSS II",
    "asignatura_en": "University Entrance Exam Madrid – Mathematics Applied to Social Sciences II",
-   "n_conv": 4,
-   "rango": "2025–2026",
+   "n_conv": 8,
+   "rango": "2023–2026",
    "dificultad": 3,
    "previsibilidad": 4,
    "top": [
     {
-     "es": "Probabilidad",
-     "en": "Probabilidad",
-     "pct": 100,
-     "peso": 31.2
-    },
-    {
-     "es": "Programacion lineal",
-     "en": "Programacion lineal",
-     "pct": 75,
-     "peso": 18.8
-    },
-    {
      "es": "Inferencia: muestreo e intervalos",
      "en": "Inferencia: muestreo e intervalos",
+     "pct": 88,
+     "peso": 15.2
+    },
+    {
+     "es": "Probabilidad",
+     "en": "Probabilidad",
      "pct": 75,
-     "peso": 18.8
+     "peso": 15.2
     },
     {
      "es": "Funciones y limites",
      "en": "Funciones y limites",
-     "pct": 50,
-     "peso": 12.5
+     "pct": 62,
+     "peso": 15.2
     },
     {
      "es": "Derivadas y optimizacion",
      "en": "Derivadas y optimizacion",
+     "pct": 75,
+     "peso": 13.0
+    },
+    {
+     "es": "Sistemas de ecuaciones",
+     "en": "Sistemas de ecuaciones",
      "pct": 50,
-     "peso": 12.5
+     "peso": 13.0
     }
    ]
   },
@@ -1024,6 +1254,40 @@
      "en": "Matrices y determinantes",
      "pct": 50,
      "peso": 11.8
+    }
+   ]
+  },
+  {
+   "id": "pau-madrid-quimica",
+   "examen": "pau-madrid",
+   "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+   "pais": "ES",
+   "tipo": "desarrollo",
+   "fase": "unica",
+   "asignatura_es": "PAU Comunidad de Madrid – Química",
+   "asignatura_en": "University Entrance Exam Madrid – Chemistry",
+   "n_conv": 10,
+   "rango": "2020–2024",
+   "dificultad": 3,
+   "previsibilidad": 2,
+   "top": [
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 100,
+     "peso": 74.0
+    },
+    {
+     "es": "Formulacion y estequiometria",
+     "en": "Formulacion y estequiometria",
+     "pct": 100,
+     "peso": 20.0
+    },
+    {
+     "es": "Sistema periodico y propiedades",
+     "en": "Sistema periodico y propiedades",
+     "pct": 30,
+     "peso": 6.0
     }
    ]
   },
@@ -1220,40 +1484,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Galicia – Inglés (Lengua Extranjera II)",
    "asignatura_en": "University Entrance Exam Galicia – English (Foreign Language II)",
-   "n_conv": 4,
-   "rango": "2021–2025",
+   "n_conv": 7,
+   "rango": "2020–2025",
    "dificultad": 3,
    "previsibilidad": 2,
    "top": [
     {
-     "es": "Otros",
-     "en": "Otros",
-     "pct": 50,
-     "peso": 31.0
+     "es": "Reading comprehension",
+     "en": "Reading comprehension",
+     "pct": 57,
+     "peso": 22.7
     },
     {
-     "es": "Modal verbs",
-     "en": "Modal verbs",
-     "pct": 75,
-     "peso": 13.8
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 29,
+     "peso": 20.5
     },
     {
      "es": "Writing: opinion essay",
      "en": "Writing: opinion essay",
-     "pct": 75,
-     "peso": 10.3
+     "pct": 71,
+     "peso": 13.6
     },
     {
      "es": "Pronunciation and phonetics",
      "en": "Pronunciation and phonetics",
-     "pct": 50,
-     "peso": 10.3
+     "pct": 57,
+     "peso": 13.6
     },
     {
-     "es": "Reading comprehension",
-     "en": "Reading comprehension",
-     "pct": 25,
-     "peso": 10.3
+     "es": "Modal verbs",
+     "en": "Modal verbs",
+     "pct": 43,
+     "peso": 9.1
     }
    ]
   },
@@ -1266,40 +1530,40 @@
    "fase": "unica",
    "asignatura_es": "PAU Galicia – Lengua Castellana y Literatura II",
    "asignatura_en": "University Entrance Exam Galicia – Spanish Language and Literature II",
-   "n_conv": 2,
-   "rango": "2020–2021",
+   "n_conv": 7,
+   "rango": "2020–2025",
    "dificultad": 3,
-   "previsibilidad": 3,
+   "previsibilidad": 2,
    "top": [
     {
      "es": "Comprension y comentario de texto",
      "en": "Comprension y comentario de texto",
      "pct": 100,
-     "peso": 31.2
+     "peso": 25.0
     },
     {
      "es": "Otros",
      "en": "Otros",
-     "pct": 100,
-     "peso": 31.2
-    },
-    {
-     "es": "Literatura: poesia del siglo XX",
-     "en": "Literatura: poesia del siglo XX",
-     "pct": 100,
-     "peso": 12.5
-    },
-    {
-     "es": "Literatura: novela del siglo XX",
-     "en": "Literatura: novela del siglo XX",
-     "pct": 50,
-     "peso": 12.5
+     "pct": 86,
+     "peso": 25.0
     },
     {
      "es": "Literatura hispanoamericana y actual",
      "en": "Literatura hispanoamericana y actual",
-     "pct": 50,
-     "peso": 6.2
+     "pct": 71,
+     "peso": 10.4
+    },
+    {
+     "es": "Literatura: poesia del siglo XX",
+     "en": "Literatura: poesia del siglo XX",
+     "pct": 57,
+     "peso": 8.3
+    },
+    {
+     "es": "Oracion compuesta y subordinacion",
+     "en": "Oracion compuesta y subordinacion",
+     "pct": 57,
+     "peso": 8.3
     }
    ]
   },

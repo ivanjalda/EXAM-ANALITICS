@@ -1,0 +1,761 @@
+{
+ "id": "pau-madrid-quimica",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Química",
+ "prueba_en": "University Entrance Exam Madrid – Chemistry",
+ "asignatura_es": "PAU Comunidad de Madrid – Química",
+ "asignatura_en": "University Entrance Exam Madrid – Chemistry",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2020 Julio (ordinaria)",
+  "2020 Septiembre (extraordinaria)",
+  "2021 Julio",
+  "2021 Junio",
+  "2022 Julio",
+  "2022 Junio",
+  "2023 Julio",
+  "2023 Junio",
+  "2024 Julio",
+  "2024 Junio"
+ ],
+ "estructura_es": "Unas 5 preguntas por examen (media de 10 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 100,
+   "peso": 74.0,
+   "preguntas": 37,
+   "media_por_examen": 3.7,
+   "ultima": "2024 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": []
+  },
+  {
+   "tema_es": "Formulacion y estequiometria",
+   "tema_en": "Formulacion y estequiometria",
+   "convocatorias_con_tema": 10,
+   "porcentaje": 100,
+   "peso": 20.0,
+   "preguntas": 10,
+   "media_por_examen": 1.0,
+   "ultima": "2024 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "nomenclatura",
+    "formulacion"
+   ]
+  },
+  {
+   "tema_es": "Sistema periodico y propiedades",
+   "tema_en": "Sistema periodico y propiedades",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 30,
+   "peso": 6.0,
+   "preguntas": 3,
+   "media_por_examen": 0.3,
+   "ultima": "2023 Julio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "energia de ionizacion"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Sistema periodico y propiedades"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 2,
+   "tema": "Formulacion y estequiometria"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 5,
+   "tema": "Otros"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "nomenclatura",
+   "tema": "Formulacion y estequiometria",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "formulacion",
+   "tema": "Formulacion y estequiometria",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "preguntas": 10,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "energia de ionizacion",
+   "tema": "Sistema periodico y propiedades",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "preguntas": 3,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Otros",
+   "texto": "- Desarrollo de la resolución de forma coherente y uso correcto de unidades.",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Formulacion y estequiometria",
+   "texto": "- Uso correcto de formulación, nomenclatura y lenguaje químico.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "- Claridad de comprensión y exposición de conceptos.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio A.1.- 0,5 puntos por apartado. A.2.- 0,5 puntos por apartado. A.3.- 0,5 puntos por apartado. A.4.- 0,5 puntos por apartado. A.5.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.1.- 0,5 puntos por apartado. B.2.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.3.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 0,5 puntos. a) A (Z = 17): 1s22s22p63s23p5; cloro, Cl, grupo 17, tercer periodo. B (Z = 12): 1s22s22p63s2; magnesio, Mg, grupo 2, tercer periodo. b) El elemento de mayor energía de ionización es el cloro, A. La energía de ionización es la energía necesaria para arrancar ",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 9,
+   "de": 10,
+   "pct": 90,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Otros",
+   "texto": "- Desarrollo de la resolución de forma coherente y uso correcto de unidades.",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Formulacion y estequiometria",
+   "texto": "- Uso correcto de formulación, nomenclatura y lenguaje químico.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "- Claridad de comprensión y exposición de conceptos.",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 10,
+   "de": 10,
+   "pct": 100,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Julio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio A.1.- 0,5 puntos por apartado. A.2.- 0,5 puntos por apartado. A.3.- 0,5 puntos por apartado. A.4.- 0,5 puntos por apartado. A.5.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.1.- 0,5 puntos por apartado. B.2.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.3.- 0,75 puntos apartados a) y b); 0,5 puntos apartado c). B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 0,5 puntos. a) A (Z = 17): 1s22s22p63s23p5; cloro, Cl, grupo 17, tercer periodo. B (Z = 12): 1s22s22p63s2; magnesio, Mg, grupo 2, tercer periodo. b) El elemento de mayor energía de ionización es el cloro, A. La energía de ionización es la energía necesaria para arrancar ",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 9,
+   "de": 10,
+   "pct": 90,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2022 Junio",
+    "2023 Julio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio: A.1.- 1 punto por apartado. A.2.- 0,5 puntos por apartado. A.3.- 0,5 puntos apartado a); 0,75 puntos apartados b) y c). A.4.- 0,75 puntos apartados a) y c); 0,5 puntos apartado b). A.5.- 1 punto por apartado. B.1.- 1 punto por apartado. B.2.- 0,5 puntos por apartado. B.3.- 1 punto apartado a); 0,5 puntos apartados b) y c). B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 1 punto a) A: Cloro, Cl, 1s22s22p63s23p5; B: Magnesio, Mg, 1s22s22p63s2; C: Azufre, S, 1s22s22p63s23p4. b) b.1. Falsa. La energía de ionización es la energía que se necesita para arrancar un electrón a un átomo en estado gaseoso y nivel fundamental. En un periodo aumenta a medida qu",
+   "opciones": {},
+   "correcta": "E",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "energia de ionizacion"
+  },
+  {
+   "tema": "Sistema periodico y propiedades",
+   "texto": "- Aplicación y exposición correcta de conceptos en el planteamiento de las preguntas. Distribución de puntuaciones máximas para este ejercicio A.1.- 0,5 puntos por apartado. A.2.- 1 punto por apartado. A.3.- 0,5 puntos apartados a) y c); 1 punto apartado b). A.4.- 0,5 puntos por apartado. A.5.- 0,5 puntos apartado a); 0,75 puntos apartados b) y c). B.1.- 0,5 puntos apartados a) y b); 1 punto apartado c). B.2.- 0,5 puntos por apartado. B.3.- 0,5 puntos por apartado. B.4.- 1 punto por apartado. B.5.- 1 punto por apartado. QUÍMICA SOLUCIONES (Documento de trabajo orientativo) A.1.- Puntuación máxima por apartado: 0,5 puntos. a) A (Z = 9): 1s22s22p5; B (Z = 13): 1s22s22p63s23p1. b) A (Z = 9): Flúor, F, grupo 17, segundo periodo; B (Z = 13): Aluminio, Al, grupo 13, tercer periodo. c) El elemento de menor energía de ionización es el aluminio, B (Z = 13). La energía de ionización es la energía ",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 3,
+   "de": 10,
+   "pct": 30,
+   "anios": [
+    "2022 Junio"
+   ],
+   "concepto": "energia de ionizacion"
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/quimica-julio2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/quimica-julio2020.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/quimica_sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/quimica_sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/quimica-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/quimica-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/quimica_-_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/quimica_-_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/quimica_extra-julio-22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/quimica_extra-julio-22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/quimica-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/quimica-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/quimica-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/quimica-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/quimica-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/quimica-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/quimica-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/quimica-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/quimica-junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/quimica-junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/qu%C3%8Dmica-22",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/qu%C3%8Dmica-19",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (coincidentes)",
+   "examen": "https://www.ucm.es/file/qu%C3%8Dmica-21",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/qu%C3%8Dmica-27",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 50,
+ "datos": {
+  "negativas_pct": 2,
+  "reparto_correctas": {
+   "A": 41,
+   "B": 28,
+   "C": 9,
+   "E": 22
+  },
+  "media_preguntas": 5,
+  "cobertura_conceptos_60": 20
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Otros, Formulacion y estequiometria, Sistema periodico y propiedades) suman el 100 % de todas las preguntas: empieza por ellos.",
+  "2 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 20 % de las preguntas.",
+  "Hemos encontrado 4 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
+ ],
+ "trampas_es": [
+  "El 2 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: A → 41 %, B → 28 %, C → 9 %, E → 22 %. No hay una letra «favorita»: no contestes al azar por patrón."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-18",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 19-23",
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (nomenclatura, formulacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 24",
+   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}

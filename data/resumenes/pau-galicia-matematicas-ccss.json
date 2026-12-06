@@ -34,8 +34,8 @@
    "ultima": "2025 Junio (ordinaria)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "matriz",
     "matrices",
+    "matriz",
     "inversa",
     "ecuacion matricial"
    ]
@@ -67,10 +67,10 @@
    "ultima": "2025 Junio (ordinaria)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "decrecimiento",
     "crecimiento",
-    "minimo",
-    "maximo"
+    "decrecimiento",
+    "maximo",
+    "minimo"
    ]
   },
   {
@@ -85,8 +85,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "region factible",
-    "beneficio",
     "inecuaciones",
+    "beneficio",
     "maximizar"
    ]
   },
@@ -146,8 +146,8 @@
    "ultima": "2021 Ordinaria y extraordinaria (mismo PDF)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "incompatible",
-    "compatible"
+    "compatible",
+    "incompatible"
    ]
   }
  ],
@@ -491,7 +491,7 @@
    ]
   },
   {
-   "concepto": "decrecimiento",
+   "concepto": "crecimiento",
    "tema": "Derivadas y optimizacion",
    "salio": 4,
    "de": 7,
@@ -505,7 +505,7 @@
    ]
   },
   {
-   "concepto": "crecimiento",
+   "concepto": "decrecimiento",
    "tema": "Derivadas y optimizacion",
    "salio": 4,
    "de": 7,
@@ -533,20 +533,6 @@
    ]
   },
   {
-   "concepto": "minimo",
-   "tema": "Derivadas y optimizacion",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 4,
-   "anios": [
-    "2021 Ordinaria y extraordinaria (mismo PDF)",
-    "2022 Ordinaria y extraordinaria (mismo PDF)",
-    "2025 Julio (extraordinaria)",
-    "2025 Junio (ordinaria)"
-   ]
-  },
-  {
    "concepto": "maximo",
    "tema": "Derivadas y optimizacion",
    "salio": 4,
@@ -556,6 +542,20 @@
    "anios": [
     "2021 Ordinaria y extraordinaria (mismo PDF)",
     "2023 Ordinaria y extraordinaria (mismo PDF)",
+    "2025 Julio (extraordinaria)",
+    "2025 Junio (ordinaria)"
+   ]
+  },
+  {
+   "concepto": "minimo",
+   "tema": "Derivadas y optimizacion",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 4,
+   "anios": [
+    "2021 Ordinaria y extraordinaria (mismo PDF)",
+    "2022 Ordinaria y extraordinaria (mismo PDF)",
     "2025 Julio (extraordinaria)",
     "2025 Junio (ordinaria)"
    ]
@@ -588,7 +588,7 @@
    ]
   },
   {
-   "concepto": "media",
+   "concepto": "desviacion tipica",
    "tema": "Distribuciones binomial y normal",
    "salio": 3,
    "de": 7,
@@ -601,7 +601,7 @@
    ]
   },
   {
-   "concepto": "desviacion tipica",
+   "concepto": "media",
    "tema": "Distribuciones binomial y normal",
    "salio": 3,
    "de": 7,
@@ -653,7 +653,7 @@
    ]
   },
   {
-   "concepto": "error maximo",
+   "concepto": "intervalo de confianza",
    "tema": "Inferencia: muestreo e intervalos",
    "salio": 3,
    "de": 7,
@@ -666,7 +666,7 @@
    ]
   },
   {
-   "concepto": "intervalo de confianza",
+   "concepto": "error maximo",
    "tema": "Inferencia: muestreo e intervalos",
    "salio": 3,
    "de": 7,
@@ -1158,7 +1158,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Matrices: conceptos que más salen (matriz, matrices, inversa) y sus preguntas repetidas."
+   "tarea": "Matrices: conceptos que más salen (matrices, matriz, inversa) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-8",
@@ -1166,11 +1166,11 @@
   },
   {
    "dias": "Días 9-12",
-   "tarea": "Derivadas y optimizacion: conceptos que más salen (decrecimiento, crecimiento, minimo) y sus preguntas repetidas."
+   "tarea": "Derivadas y optimizacion: conceptos que más salen (crecimiento, decrecimiento, maximo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-15",
-   "tarea": "Programacion lineal: conceptos que más salen (region factible, beneficio, inecuaciones) y sus preguntas repetidas."
+   "tarea": "Programacion lineal: conceptos que más salen (region factible, inecuaciones, beneficio) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-18",
@@ -1186,7 +1186,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistemas de ecuaciones: conceptos que más salen (incompatible, compatible) y sus preguntas repetidas."
+   "tarea": "Sistemas de ecuaciones: conceptos que más salen (compatible, incompatible) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

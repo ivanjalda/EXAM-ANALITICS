@@ -29,18 +29,28 @@
   },
   {
    "id": "pau-madrid-matematicas-ccss",
-   "convocatorias": 4,
-   "preguntas": 16
+   "convocatorias": 8,
+   "preguntas": 46
   },
   {
    "id": "pau-madrid-biologia",
-   "convocatorias": 4,
-   "preguntas": 26
+   "convocatorias": 14,
+   "preguntas": 81
+  },
+  {
+   "id": "pau-madrid-quimica",
+   "convocatorias": 10,
+   "preguntas": 50
   },
   {
    "id": "pau-madrid-fisica",
    "convocatorias": 4,
    "preguntas": 16
+  },
+  {
+   "id": "pau-madrid-filosofia",
+   "convocatorias": 5,
+   "preguntas": 17
   },
   {
    "id": "pau-galicia-historia-espana",
@@ -49,13 +59,13 @@
   },
   {
    "id": "pau-galicia-lengua",
-   "convocatorias": 2,
-   "preguntas": 16
+   "convocatorias": 7,
+   "preguntas": 48
   },
   {
    "id": "pau-galicia-ingles",
-   "convocatorias": 4,
-   "preguntas": 29
+   "convocatorias": 7,
+   "preguntas": 44
   },
   {
    "id": "pau-galicia-matematicas-ii",
@@ -86,148 +96,340 @@
    "id": "pau-galicia-filosofia",
    "convocatorias": 7,
    "preguntas": 28
+  },
+  {
+   "id": "pau-canarias-historia-espana",
+   "convocatorias": 9,
+   "preguntas": 66
+  },
+  {
+   "id": "pau-canarias-matematicas-ii",
+   "convocatorias": 10,
+   "preguntas": 38
+  },
+  {
+   "id": "pau-canarias-lengua",
+   "convocatorias": 5,
+   "preguntas": 31
+  },
+  {
+   "id": "pau-canarias-ingles",
+   "convocatorias": 6,
+   "preguntas": 36
   }
  ],
  "pendientes": [
   {
    "id": "mir",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "texto 136235 letras, 2 preguntas"
+   ]
   },
   {
    "id": "eir",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-",
+    "error HTTP Error 404: Not Found",
+    "texto 89530 letras, 0 preguntas",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "texto 102985 letras, 0 preguntas"
+   ]
   },
   {
    "id": "pir",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "error HTTP Error 404: Not Found",
+    "texto 81117 letras, 0 preguntas",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found"
+   ]
   },
   {
    "id": "fir",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 56807 letras, 0 preguntas",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found"
+   ]
   },
   {
    "id": "bir",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 40709 letras, 0 preguntas",
+    "texto 50427 letras, 4 preguntas",
+    "texto 56950 letras, 0 preguntas"
+   ]
   },
   {
    "id": "qir",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "error HTTP Error 404: Not Found",
+    "error HTTP Error 404: Not Found",
+    "texto 61226 letras, 1 preguntas"
+   ]
   },
   {
    "id": "rfir",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "error HTTP Error 404: Not Found",
+    "texto 65730 letras, 4 preguntas"
+   ]
   },
   {
    "id": "ope-sanidad-madrid-tcae",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 34509 letras, 0 preguntas",
+    "texto 30720 letras, 0 preguntas"
+   ]
   },
   {
    "id": "ope-sanidad-sas-enfermeria",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 79158 letras, 0 preguntas"
+   ]
   },
   {
    "id": "ope-sanidad-sas-celador",
-   "error": "sin exámenes descargados todavía"
-  },
-  {
-   "id": "pau-madrid-quimica",
-   "error": "sin exámenes descargados todavía"
-  },
-  {
-   "id": "pau-madrid-filosofia",
-   "error": "sin exámenes descargados todavía"
-  },
-  {
-   "id": "pau-canarias-historia-espana",
-   "error": "sin exámenes descargados todavía"
-  },
-  {
-   "id": "pau-canarias-matematicas-ii",
-   "error": "sin exámenes descargados todavía"
-  },
-  {
-   "id": "pau-canarias-lengua",
-   "error": "sin exámenes descargados todavía"
-  },
-  {
-   "id": "pau-canarias-ingles",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "texto 26768 letras, 0 preguntas"
+   ]
   },
   {
    "id": "pau-canarias-matematicas-ccss",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "pau-canarias-biologia",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "pau-canarias-quimica",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "pau-canarias-fisica",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "pau-canarias-filosofia",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-comentario",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-lengua",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-ingles",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-historia-espana",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-filosofia",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-matematicas",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-matematicas-ccss",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-fisica",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-quimica",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-biologia",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mayores25-uc3m-geografia",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "auxiliar-estado",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "administrativo-estado",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "justicia-tramitacion",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "justicia-auxilio",
@@ -235,11 +437,19 @@
   },
   {
    "id": "guardia-civil",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "pendiente"
+   ]
   },
   {
    "id": "ccse-nacionalidad",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "dele-muestras",
@@ -251,7 +461,12 @@
   },
   {
    "id": "eoi-euskadi-ingles",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "sat",
@@ -259,51 +474,131 @@
   },
   {
    "id": "psat-nmsqt",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "act",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-calculus-ab",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-calculus-bc",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-biology",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-chemistry",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-statistics",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-us-history",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-psychology",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-english-language",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-physics-1",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ap-exams-macroeconomics",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "hiset",
@@ -311,51 +606,105 @@
   },
   {
    "id": "gre",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "gre-subject",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "lsat",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "usmle",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ube",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ube-mee",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "mpre",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "toefl",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "ielts",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "praxis",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "faa-private-pilot",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "us-naturalization-test",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "einbuergerungstest",
@@ -363,23 +712,48 @@
   },
   {
    "id": "indfodsretsproven",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "gr-pegp",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "cz-zkouska-obcanstvi",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada",
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "lv-naturalizacija",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   },
   {
    "id": "examen-civique-naturalisation",
-   "error": "sin exámenes descargados todavía"
+   "error": "sin exámenes descargados todavía",
+   "detalle": [
+    "sin tiempo en esta pasada"
+   ]
   }
  ]
 }

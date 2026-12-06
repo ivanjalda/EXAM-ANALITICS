@@ -13,212 +13,600 @@
  "generado": "motor-banco",
  "actualizado": "2026-12-06",
  "convocatorias": [
+  "2020 Julio (ordinaria)",
+  "2020 Septiembre (extraordinaria)",
+  "2021 Julio",
+  "2021 Junio",
+  "2022 Julio",
+  "2022 Junio",
+  "2023 Julio",
+  "2023 Junio",
+  "2024 Julio",
+  "2024 Junio",
   "2025 Julio",
   "2025 Junio",
   "2025 Junio (coincidentes)",
   "2026 Junio"
  ],
- "estructura_es": "Unas 6 preguntas por examen (media de 4 convocatorias oficiales analizadas).",
+ "estructura_es": "Unas 6 preguntas por examen (media de 14 convocatorias oficiales analizadas).",
  "temas": [
-  {
-   "tema_es": "Genetica molecular",
-   "tema_en": "Genetica molecular",
-   "convocatorias_con_tema": 4,
-   "porcentaje": 100,
-   "peso": 15.4,
-   "preguntas": 4,
-   "media_por_examen": 1.0,
-   "ultima": "2026 Junio",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "replicacion",
-    "traduccion",
-    "codigo genetico",
-    "transcripcion"
-   ]
-  },
-  {
-   "tema_es": "Metabolismo: catabolismo",
-   "tema_en": "Metabolismo: catabolismo",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 75,
-   "peso": 15.4,
-   "preguntas": 4,
-   "media_por_examen": 1.0,
-   "ultima": "2026 Junio",
-   "tendencia": "estable",
-   "ejemplos_es": [
-    "atp",
-    "metabolismo",
-    "fermentacion",
-    "beta-oxidacion"
-   ]
-  },
-  {
-   "tema_es": "Inmunologia",
-   "tema_en": "Inmunologia",
-   "convocatorias_con_tema": 3,
-   "porcentaje": 75,
-   "peso": 11.5,
-   "preguntas": 3,
-   "media_por_examen": 0.8,
-   "ultima": "2026 Junio",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "sistema inmunitario",
-    "linfocitos"
-   ]
-  },
   {
    "tema_es": "Otros",
    "tema_en": "Otros",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 11.5,
-   "preguntas": 3,
-   "media_por_examen": 0.8,
+   "convocatorias_con_tema": 9,
+   "porcentaje": 64,
+   "peso": 27.2,
+   "preguntas": 22,
+   "media_por_examen": 1.6,
    "ultima": "2026 Junio",
    "tendencia": "sube",
    "ejemplos_es": []
   },
   {
-   "tema_es": "Glucidos",
-   "tema_en": "Glucidos",
-   "convocatorias_con_tema": 2,
+   "tema_es": "Ciclo celular, mitosis y meiosis",
+   "tema_en": "Ciclo celular, mitosis y meiosis",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 29,
+   "peso": 13.6,
+   "preguntas": 11,
+   "media_por_examen": 0.8,
+   "ultima": "2025 Julio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "cromosomas",
+    "mitosis",
+    "meiosis",
+    "ciclo celular"
+   ]
+  },
+  {
+   "tema_es": "Genetica molecular",
+   "tema_en": "Genetica molecular",
+   "convocatorias_con_tema": 7,
    "porcentaje": 50,
-   "peso": 7.7,
-   "preguntas": 2,
+   "peso": 8.6,
+   "preguntas": 7,
    "media_por_examen": 0.5,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "gen",
+    "replicacion",
+    "codigo genetico",
+    "codon"
+   ]
+  },
+  {
+   "tema_es": "Inmunologia",
+   "tema_en": "Inmunologia",
+   "convocatorias_con_tema": 6,
+   "porcentaje": 43,
+   "peso": 7.4,
+   "preguntas": 6,
+   "media_por_examen": 0.4,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "sistema inmunitario",
+    "antigeno",
+    "anticuerpo",
+    "linfocitos"
+   ]
+  },
+  {
+   "tema_es": "Celula y membrana",
+   "tema_en": "Celula y membrana",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 29,
+   "peso": 6.2,
+   "preguntas": 5,
+   "media_por_examen": 0.4,
    "ultima": "2025 Junio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "almidon",
-    "glucidos",
-    "glucosa"
+    "celula",
+    "eucariota",
+    "transporte"
+   ]
+  },
+  {
+   "tema_es": "Metabolismo: catabolismo",
+   "tema_en": "Metabolismo: catabolismo",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 29,
+   "peso": 6.2,
+   "preguntas": 5,
+   "media_por_examen": 0.4,
+   "ultima": "2026 Junio",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "atp",
+    "fermentacion",
+    "metabolismo",
+    "ciclo de krebs"
    ]
   },
   {
    "tema_es": "Lipidos",
    "tema_en": "Lipidos",
-   "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 7.7,
-   "preguntas": 2,
-   "media_por_examen": 0.5,
+   "convocatorias_con_tema": 4,
+   "porcentaje": 29,
+   "peso": 4.9,
+   "preguntas": 4,
+   "media_por_examen": 0.3,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "acidos grasos",
+    "lipidos",
+    "trigliceridos",
+    "anfipatico"
+   ]
+  },
+  {
+   "tema_es": "Microbiologia",
+   "tema_en": "Microbiologia",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 21,
+   "peso": 3.7,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "lipidos",
-    "trigliceridos",
-    "acidos grasos"
+    "bacterias",
+    "microorganismos",
+    "ciclo litico",
+    "priones"
+   ]
+  },
+  {
+   "tema_es": "Proteinas y enzimas",
+   "tema_en": "Proteinas y enzimas",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 21,
+   "peso": 3.7,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
+   "ultima": "2023 Julio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "enzima",
+    "proteinas",
+    "inhibicion",
+    "aminoacidos"
+   ]
+  },
+  {
+   "tema_es": "Acidos nucleicos",
+   "tema_en": "Acidos nucleicos",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 21,
+   "peso": 3.7,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Julio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "adn",
+    "acidos nucleicos",
+    "nucleotido",
+    "bases nitrogenadas"
+   ]
+  },
+  {
+   "tema_es": "Glucidos",
+   "tema_en": "Glucidos",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 21,
+   "peso": 3.7,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "glucosa",
+    "glucidos",
+    "almidon"
+   ]
+  },
+  {
+   "tema_es": "Genetica mendeliana",
+   "tema_en": "Genetica mendeliana",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 14,
+   "peso": 3.7,
+   "preguntas": 3,
+   "media_por_examen": 0.2,
+   "ultima": "2022 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "dominante",
+    "genotipo",
+    "codominancia",
+    "alelos"
+   ]
+  },
+  {
+   "tema_es": "Bioelementos, agua y sales",
+   "tema_en": "Bioelementos, agua y sales",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 14,
+   "peso": 2.5,
+   "preguntas": 2,
+   "media_por_examen": 0.1,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "tampon",
+    "agua"
+   ]
+  },
+  {
+   "tema_es": "Organulos celulares",
+   "tema_en": "Organulos celulares",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 14,
+   "peso": 2.5,
+   "preguntas": 2,
+   "media_por_examen": 0.1,
+   "ultima": "2026 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "mitocondria",
+    "reticulo endoplasmatico",
+    "lisosoma",
+    "aparato de golgi"
    ]
   },
   {
    "tema_es": "Biotecnologia e ingenieria genetica",
    "tema_en": "Biotecnologia e ingenieria genetica",
    "convocatorias_con_tema": 2,
-   "porcentaje": 50,
-   "peso": 7.7,
+   "porcentaje": 14,
+   "peso": 2.5,
    "preguntas": 2,
-   "media_por_examen": 0.5,
+   "media_por_examen": 0.1,
    "ultima": "2026 Junio",
-   "tendencia": "estable",
+   "tendencia": "sube",
    "ejemplos_es": [
     "adn recombinante",
-    "ingenieria genetica",
-    "clonacion"
-   ]
-  },
-  {
-   "tema_es": "Acidos nucleicos",
-   "tema_en": "Acidos nucleicos",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.8,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Julio",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "bases nitrogenadas",
-    "adn"
-   ]
-  },
-  {
-   "tema_es": "Ciclo celular, mitosis y meiosis",
-   "tema_en": "Ciclo celular, mitosis y meiosis",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.8,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Julio",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "ciclo celular",
-    "meiosis"
-   ]
-  },
-  {
-   "tema_es": "Celula y membrana",
-   "tema_en": "Celula y membrana",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.8,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Junio",
-   "tendencia": "baja",
-   "ejemplos_es": [
-    "celula"
-   ]
-  },
-  {
-   "tema_es": "Microbiologia",
-   "tema_en": "Microbiologia",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.8,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2025 Junio (coincidentes)",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "microorganismos",
-    "bacterias"
-   ]
-  },
-  {
-   "tema_es": "Bioelementos, agua y sales",
-   "tema_en": "Bioelementos, agua y sales",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.8,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "tampon"
-   ]
-  },
-  {
-   "tema_es": "Organulos celulares",
-   "tema_en": "Organulos celulares",
-   "convocatorias_con_tema": 1,
-   "porcentaje": 25,
-   "peso": 3.8,
-   "preguntas": 1,
-   "media_por_examen": 0.2,
-   "ultima": "2026 Junio",
-   "tendencia": "sube",
-   "ejemplos_es": [
-    "lisosoma",
-    "mitocondria"
+    "clonacion",
+    "ingenieria genetica"
    ]
   }
  ],
  "preguntas": [
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Julio (ordinaria)",
+   "n": 5,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 1,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 3,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 4,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 5,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 6,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 7,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2020,
+   "conv": "2020 Septiembre (extraordinaria)",
+   "n": 8,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 5,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 6,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Celula y membrana"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 4,
+   "tema": "Microbiologia"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 5,
+   "tema": "Bioelementos, agua y sales"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 1,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 2,
+   "tema": "Ciclo celular, mitosis y meiosis"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 3,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 4,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Julio",
+   "n": 5,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 1,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 2,
+   "tema": "Genetica mendeliana"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 3,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 4,
+   "tema": "Acidos nucleicos"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 5,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2022,
+   "conv": "2022 Junio",
+   "n": 6,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 1,
+   "tema": "Glucidos"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 3,
+   "tema": "Metabolismo: catabolismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 4,
+   "tema": "Proteinas y enzimas"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Julio",
+   "n": 5,
+   "tema": "Organulos celulares"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Junio",
+   "n": 5,
+   "tema": "Genetica molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 1,
+   "tema": "Lipidos"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Julio",
+   "n": 5,
+   "tema": "Inmunologia"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 4,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2024,
+   "conv": "2024 Junio",
+   "n": 5,
+   "tema": "Genetica molecular"
+  },
   {
    "anio": 2025,
    "conv": "2025 Julio",
@@ -380,11 +768,14 @@
   {
    "concepto": "gen",
    "tema": "Genetica molecular",
-   "salio": 4,
-   "de": 4,
-   "pct": 100,
-   "preguntas": 4,
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 7,
    "anios": [
+    "2022 Junio",
+    "2023 Junio",
+    "2024 Junio",
     "2025 Julio",
     "2025 Junio",
     "2025 Junio (coincidentes)",
@@ -392,11 +783,77 @@
    ]
   },
   {
+   "concepto": "celula",
+   "tema": "Celula y membrana",
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "preguntas": 5,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "atp",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 4,
+   "anios": [
+    "2023 Julio",
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "acidos grasos",
+   "tema": "Lipidos",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "lipidos",
+   "tema": "Lipidos",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "antigeno",
+   "tema": "Inmunologia",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "preguntas": 3,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
    "concepto": "sistema inmunitario",
    "tema": "Inmunologia",
    "salio": 3,
-   "de": 4,
-   "pct": 75,
+   "de": 14,
+   "pct": 21,
    "preguntas": 3,
    "anios": [
     "2025 Julio",
@@ -408,8 +865,8 @@
    "concepto": "replicacion",
    "tema": "Genetica molecular",
    "salio": 3,
-   "de": 4,
-   "pct": 75,
+   "de": 14,
+   "pct": 21,
    "preguntas": 3,
    "anios": [
     "2025 Julio",
@@ -418,12 +875,168 @@
    ]
   },
   {
-   "concepto": "atp",
-   "tema": "Metabolismo: catabolismo",
+   "concepto": "cromosomas",
+   "tema": "Ciclo celular, mitosis y meiosis",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 3,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 8,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "concepto": "virus",
+   "tema": "Microbiologia",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2021 Junio"
+   ]
+  },
+  {
+   "concepto": "proteinas",
+   "tema": "Proteinas y enzimas",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "adn",
+   "tema": "Acidos nucleicos",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2021 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "mitosis",
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2021 Julio",
+    "2022 Julio"
+   ]
+  },
+  {
+   "concepto": "bacterias",
+   "tema": "Microbiologia",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "microorganismos",
+   "tema": "Microbiologia",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "concepto": "meiosis",
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "enzima",
+   "tema": "Proteinas y enzimas",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "anticuerpo",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2022 Julio",
+    "2022 Junio"
+   ]
+  },
+  {
+   "concepto": "glucosa",
+   "tema": "Glucidos",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2023 Julio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "mitocondria",
+   "tema": "Organulos celulares",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2023 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "linfocitos",
+   "tema": "Inmunologia",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2024 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
+   "concepto": "splicing",
+   "tema": "Genetica molecular",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
    "anios": [
     "2025 Julio",
     "2026 Junio"
@@ -433,8 +1046,8 @@
    "concepto": "codigo genetico",
    "tema": "Genetica molecular",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
    "anios": [
     "2025 Julio",
@@ -442,35 +1055,11 @@
    ]
   },
   {
-   "concepto": "transcripcion",
-   "tema": "Genetica molecular",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "splicing",
-   "tema": "Genetica molecular",
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "preguntas": 2,
-   "anios": [
-    "2025 Julio",
-    "2026 Junio"
-   ]
-  },
-  {
    "concepto": "codon",
    "tema": "Genetica molecular",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
    "anios": [
     "2025 Julio",
@@ -478,11 +1067,11 @@
    ]
   },
   {
-   "concepto": "metabolismo",
-   "tema": "Metabolismo: catabolismo",
+   "concepto": "transcripcion",
+   "tema": "Genetica molecular",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
    "anios": [
     "2025 Julio",
@@ -493,8 +1082,8 @@
    "concepto": "fermentacion",
    "tema": "Metabolismo: catabolismo",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
    "anios": [
     "2025 Julio",
@@ -502,11 +1091,23 @@
    ]
   },
   {
+   "concepto": "metabolismo",
+   "tema": "Metabolismo: catabolismo",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 2,
+   "anios": [
+    "2025 Julio",
+    "2026 Junio"
+   ]
+  },
+  {
    "concepto": "traduccion",
    "tema": "Genetica molecular",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
    "anios": [
     "2025 Junio",
@@ -517,8 +1118,8 @@
    "concepto": "adn recombinante",
    "tema": "Biotecnologia e ingenieria genetica",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
    "anios": [
     "2025 Junio",
@@ -529,8 +1130,8 @@
    "concepto": "crispr",
    "tema": "Biotecnologia e ingenieria genetica",
    "salio": 2,
-   "de": 4,
-   "pct": 50,
+   "de": 14,
+   "pct": 14,
    "preguntas": 2,
    "anios": [
     "2025 Junio",
@@ -538,8 +1139,245 @@
    ]
   }
  ],
- "repetidas": [],
- "simulacro": [],
+ "repetidas": [
+  {
+   "tema": "Otros",
+   "texto": "El contenido de las respuestas, así como la forma de expresarlo deberá ajustarse estrictamente al texto formulado. Por este motivo, se valorará positivamente el uso correcto del lenguaje biológico, la claridad y concreción en las respuestas, así como la presentación y pulcritud del ejercicio.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Cada pregunta será evaluada de forma independiente y se calificará de cero a dos puntos. Se puntuarán obligatoriamente todos los apartados, cada uno de los cuales será puntuado, con intervalos de 0,25 puntos, con la valoración indicada en cada uno de ellos en las cuestiones del examen.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "La calificación final del examen será la suma de las calificaciones obtenidas en las cinco preguntas.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Cada una de las cinco preguntas podrá tener dos, tres o cuatro apartados.",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "De acuerdo con las normas generales establecidas, los errores sintácticos y ortográficos se valorarán negativamente.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "cromosomas dispuestos en el plano ecuatorial",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Otros",
+   "texto": "El contenido de las respuestas, así como la forma de expresarlo deberá ajustarse estrictamente al texto formulado. Por este motivo, se valorará positivamente el uso correcto del lenguaje biológico, la claridad y concreción en las respuestas, así como la presentación y pulcritud del ejercicio.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Cada pregunta será evaluada de forma independiente y se calificará de cero a dos puntos. Se puntuarán obligatoriamente todos los apartados, cada uno de los cuales será puntuado, con intervalos de 0,25 puntos, con la valoración indicada en cada uno de ellos en las cuestiones del examen.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "La calificación final del examen será la suma de las calificaciones obtenidas en las cinco preguntas.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 14,
+   "pct": 29,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Cada una de las cinco preguntas podrá tener dos, tres o cuatro apartados.",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 3,
+   "de": 14,
+   "pct": 21,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Genetica molecular",
+   "texto": "De acuerdo con las normas generales establecidas, los errores sintácticos y ortográficos se valorarán negativamente.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Junio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "cromosomas dispuestos en el plano ecuatorial",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio"
+   ]
+  },
+  {
+   "tema": "Proteinas y enzimas",
+   "texto": "Piruvato + NADH → Etanol + CO2 + NAD+ b) Indique cómo se denomina la ruta de degradación de los ácidos grasos. Cite los productos de esta ruta y en qué compartimento subcelular ocurre (1 punto). B.4.- En relación con las proteínas: a) Nombre el enlace entre aminoácidos para formar una cadena de proteína e indique los grupos implicados en su formación (0,75 puntos). b) ¿Cómo se llama el proceso que sufre una proteína con función enzimática sometida a altas temperaturas? ¿Es este un proceso reversible? (0,5 puntos). c) Indique cuál o cuáles de las siguientes características se verán afectadas por el proceso del apartado b) y cuál o cuáles no se verán afectadas: estructura tridimensional, secuencia de aminoácidos, actividad enzimática (0,75 puntos). B.5.- En relación con la Microbiología: a) Señale dos enfermedades causadas por bacterias y dos causadas por virus e indique la vía de contagio",
+   "opciones": {},
+   "correcta": "C",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "proteinas"
+  },
+  {
+   "tema": "Organulos celulares",
+   "texto": "De acuerdo con las normas generales establecidas, los errores sintácticos y ortográficos se valorarán negativamente. BIOLOGÍA SOLUCIONES (Documento de trabajo orientativo) A.1.a) Se asignarán 0,25 puntos por cada par de respuestas correctas, tales como: 1) aparato de Golgi / dictiosoma; 2) retículo endoplasmático rugoso / ribosoma; 3) nucléolo; 4) mitocondria; 5) centriolos / centrosoma; 6) membrana celular / plasmática. b) Se adjudicarán 0,25 puntos por cada par de respuestas correctas: a–5; b–1; c–3; d–6; e–1; f–4. c) Se otorgarán hasta 0,5 puntos por explicaciones similares a que se trata de una célula eucariota animal, ya que posee centriolos (y carece de vacuola de gran tamaño, de pared celular y de cloroplastos). A.2.-. a) Asignar 0,25 puntos por escribir el genotipo HhMm. Asignar otros 0,25 puntos más por escribir los cuatro posibles gametos: HM, Hm, hM, hm. b) Asignar 0,25 puntos",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2023 Julio"
+   ],
+   "concepto": "mitocondria"
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "Mitosis C. Variabilidad por mutación",
+   "opciones": {},
+   "correcta": "A",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "mitosis"
+  },
+  {
+   "tema": "Inmunologia",
+   "texto": "De acuerdo con las normas generales establecidas, los errores sintácticos y ortográficos se valorarán negativamente. BIOLOGÍA SOLUCIONES (Documento de trabajo orientativo) A.1.a) Asignar hasta 0,5 puntos por respuestas similares a: es el individuo del grupo 0, porque no presenta antígeno A ni antígeno B en sus eritrocitos, por lo que no reaccionan con anticuerpos anti-A ni anti-B que pudiera tener el receptor (lo puede recibir cualquier individuo de otro grupo sanguíneo, aunque tenga anticuerpos anti-A o anti-B). b) Asignar 0,25 puntos por indicar los antígenos A y B. Asignar hasta 0,25 puntos más por indicar que son tres alelos (IA, IB, i / A, B, 0). c) Asignar 0,25 puntos por cada respuesta: 1-B; 2-AB; 3-0; 4-A. A.2.a) Asignar 0,25 puntos por cada definición semejante a las siguientes. Epidemia: enfermedad infecciosa que afecta a un número elevado de personas en un área concreta y en u",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2022 Julio"
+   ],
+   "concepto": "anticuerpo"
+  },
+  {
+   "tema": "Ciclo celular, mitosis y meiosis",
+   "texto": "Se separan dos juegos de 24 cromosomas de una cromátida.",
+   "opciones": {},
+   "correcta": "B",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)"
+   ],
+   "concepto": "cromosomas"
+  }
+ ],
  "oficiales": [
   {
    "anio": 2020,
@@ -626,21 +1464,29 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 26,
+ "n_preguntas": 81,
  "datos": {
-  "negativas_pct": 4,
-  "reparto_correctas": {},
+  "negativas_pct": 1,
+  "reparto_correctas": {
+   "A": 33,
+   "B": 50,
+   "C": 17
+  },
   "media_preguntas": 6,
-  "cobertura_conceptos_60": 27
+  "cobertura_conceptos_60": 0
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Genetica molecular, Metabolismo: catabolismo, Inmunologia, Otros, Glucidos) suman el 62 % de todas las preguntas: empieza por ellos.",
-  "3 conceptos han salido en el 60 % o más de los exámenes; dominándolos cubres en torno al 27 % de las preguntas.",
-  "Inmunologia está subiendo en los últimos años (0.8 preguntas de media por examen).",
-  "Otros está subiendo en los últimos años (0.8 preguntas de media por examen)."
+  "Los 5 temas que más pesan (Otros, Ciclo celular, mitosis y meiosis, Genetica molecular, Inmunologia, Celula y membrana) suman el 63 % de todas las preguntas: empieza por ellos.",
+  "Hemos encontrado 6 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Otros está subiendo en los últimos años (1.6 preguntas de media por examen).",
+  "Genetica molecular está subiendo en los últimos años (0.5 preguntas de media por examen).",
+  "Inmunologia está subiendo en los últimos años (0.4 preguntas de media por examen).",
+  "Metabolismo: catabolismo está subiendo en los últimos años (0.4 preguntas de media por examen).",
+  "Lipidos está subiendo en los últimos años (0.3 preguntas de media por examen)."
  ],
  "trampas_es": [
-  "El 4 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+  "El 1 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones.",
+  "Reparto real de respuestas correctas: A → 33 %, B → 50 %, C → 17 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -649,48 +1495,48 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-4",
-   "tarea": "Genetica molecular: conceptos que más salen (replicacion, traduccion, codigo genetico) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 5-8",
-   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, metabolismo, fermentacion) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 9-11",
-   "tarea": "Inmunologia: conceptos que más salen (sistema inmunitario, linfocitos) y sus preguntas repetidas."
-  },
-  {
-   "dias": "Días 12-14",
+   "dias": "Días 1-7",
    "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 15-16",
-   "tarea": "Glucidos: conceptos que más salen (almidon, glucidos, glucosa) y sus preguntas repetidas."
+   "dias": "Días 8-11",
+   "tarea": "Ciclo celular, mitosis y meiosis: conceptos que más salen (cromosomas, mitosis, meiosis) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 17-18",
-   "tarea": "Lipidos: conceptos que más salen (lipidos, trigliceridos, acidos grasos) y sus preguntas repetidas."
+   "dias": "Días 12-13",
+   "tarea": "Genetica molecular: conceptos que más salen (gen, replicacion, codigo genetico) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 19-20",
-   "tarea": "Biotecnologia e ingenieria genetica: conceptos que más salen (adn recombinante, ingenieria genetica, clonacion) y sus preguntas repetidas."
+   "dias": "Días 14-15",
+   "tarea": "Inmunologia: conceptos que más salen (sistema inmunitario, antigeno, anticuerpo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 16-17",
+   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, transporte) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 18-19",
+   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, fermentacion, metabolismo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Lipidos: conceptos que más salen (acidos grasos, lipidos, trigliceridos) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Acidos nucleicos: conceptos que más salen (bases nitrogenadas, adn) y sus preguntas repetidas."
+   "tarea": "Microbiologia: conceptos que más salen (bacterias, microorganismos, ciclo litico) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Ciclo celular, mitosis y meiosis: conceptos que más salen (ciclo celular, meiosis) y sus preguntas repetidas."
+   "tarea": "Proteinas y enzimas: conceptos que más salen (enzima, proteinas, inhibicion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Celula y membrana: conceptos que más salen (celula) y sus preguntas repetidas."
+   "tarea": "Acidos nucleicos: conceptos que más salen (adn, acidos nucleicos, nucleotido) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Microbiologia: conceptos que más salen (microorganismos, bacterias) y sus preguntas repetidas."
+   "tarea": "Glucidos: conceptos que más salen (glucosa, glucidos, almidon) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

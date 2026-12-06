@@ -1,0 +1,566 @@
+{
+ "id": "pau-madrid-filosofia",
+ "examen": "pau-madrid",
+ "institucion": "Universidades públicas de Madrid / Comunidad de Madrid (UCM desde 2025)",
+ "pais": "ES",
+ "prueba_es": "PAU Comunidad de Madrid – Historia de la Filosofía",
+ "prueba_en": "University Entrance Exam Madrid – History of Philosophy",
+ "asignatura_es": "PAU Comunidad de Madrid – Historia de la Filosofía",
+ "asignatura_en": "University Entrance Exam Madrid – History of Philosophy",
+ "fase": "unica",
+ "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
+ "tipo": "desarrollo",
+ "generado": "motor-banco",
+ "actualizado": "2026-12-06",
+ "convocatorias": [
+  "2021 Julio",
+  "2021 Junio",
+  "2025 Julio",
+  "2025 Junio",
+  "2025 Junio (coincidentes)"
+ ],
+ "estructura_es": "Unas 3 preguntas por examen (media de 5 convocatorias oficiales analizadas).",
+ "temas": [
+  {
+   "tema_es": "Otros",
+   "tema_en": "Otros",
+   "convocatorias_con_tema": 4,
+   "porcentaje": 80,
+   "peso": 35.3,
+   "preguntas": 6,
+   "media_por_examen": 1.2,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "sube",
+   "ejemplos_es": []
+  },
+  {
+   "tema_es": "Empirismo: Hume y Locke",
+   "tema_en": "Empirismo: Hume y Locke",
+   "convocatorias_con_tema": 3,
+   "porcentaje": 60,
+   "peso": 17.6,
+   "preguntas": 3,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Junio (coincidentes)",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "ideas",
+    "locke",
+    "empirismo"
+   ]
+  },
+  {
+   "tema_es": "Aristoteles",
+   "tema_en": "Aristoteles",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 40,
+   "peso": 17.6,
+   "preguntas": 3,
+   "media_por_examen": 0.6,
+   "ultima": "2025 Junio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "politica",
+    "felicidad"
+   ]
+  },
+  {
+   "tema_es": "Racionalismo: Descartes",
+   "tema_en": "Racionalismo: Descartes",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 40,
+   "peso": 11.8,
+   "preguntas": 2,
+   "media_por_examen": 0.4,
+   "ultima": "2025 Julio",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "descartes",
+    "res extensa",
+    "res cogitans"
+   ]
+  },
+  {
+   "tema_es": "Platon",
+   "tema_en": "Platon",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 20,
+   "peso": 5.9,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2021 Julio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "republica"
+   ]
+  },
+  {
+   "tema_es": "Filosofia medieval",
+   "tema_en": "Filosofia medieval",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 20,
+   "peso": 5.9,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2021 Julio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "existencia de dios"
+   ]
+  },
+  {
+   "tema_es": "Marx",
+   "tema_en": "Marx",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 20,
+   "peso": 5.9,
+   "preguntas": 1,
+   "media_por_examen": 0.2,
+   "ultima": "2021 Junio",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "marx",
+    "ideologia"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 1,
+   "tema": "Platon"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 2,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 3,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Julio",
+   "n": 4,
+   "tema": "Filosofia medieval"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 1,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 2,
+   "tema": "Empirismo: Hume y Locke"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 3,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2021,
+   "conv": "2021 Junio",
+   "n": 4,
+   "tema": "Marx"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Julio",
+   "n": 3,
+   "tema": "Racionalismo: Descartes"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 2,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio",
+   "n": 3,
+   "tema": "Aristoteles"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 1,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 2,
+   "tema": "Otros"
+  },
+  {
+   "anio": 2025,
+   "conv": "2025 Junio (coincidentes)",
+   "n": 3,
+   "tema": "Empirismo: Hume y Locke"
+  }
+ ],
+ "subtemas": [
+  {
+   "concepto": "ideas",
+   "tema": "Empirismo: Hume y Locke",
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "preguntas": 2,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "concepto": "descartes",
+   "tema": "Racionalismo: Descartes",
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "preguntas": 2,
+   "anios": [
+    "2021 Junio",
+    "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "politica",
+   "tema": "Aristoteles",
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "preguntas": 2,
+   "anios": [
+    "2021 Junio",
+    "2025 Junio"
+   ]
+  }
+ ],
+ "repetidas": [
+  {
+   "tema": "Otros",
+   "texto": "Mediante un pequeño texto justificativo ponga en diálogo con algún otro autor, autora o corriente filosófica perteneciente a la misma o diferente época la cuestión discutida en el texto. 2: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época antigua o medieval. B. Exponga el problema de Dios en un autor, autora o corriente filosófica de la época antigua o medieval. 3: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema del ser humano en un autor, autora o corriente filosófica de la época moderna. B. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época moderna. 4: Responda solamente a una de las dos preguntas que se le plantean a continua",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 5,
+   "pct": 60,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Identifique y explique la tesis principal defendida en el texto propuesto.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 5,
+   "pct": 60,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Empirismo: Hume y Locke",
+   "texto": "Exponga el problema del ser humano en un autor o corriente filosófica de la época medieval. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del ser humano en un autor o una corriente filosófica de la época medieval. ASPECTOS LINGÜÍSTICOS Desde el punto de vista lingüístico, el corrector tendrá en cuenta las capacidades demostradas por el alumno en su escritura, atendiendo a tres aspectos: la cohesión, la coherencia y la adecuación del texto. A saber: a) La cohesión, entendida como la capacidad de mantener la conexión entre una proposición y la siguiente. b) La coherencia, entendida en tres niveles b.1) coherencia general y comprensibilidad del texto: que el corrector como lector del escrito perciba que el alumno sabe qué está diciendo con el texto y demuestre una comprensión de las ideas que maneja. b.2) coherencia secuencial de las pa",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Filosofia medieval",
+   "texto": "Exponga el problema de la ética y/o moral en un autor o corriente filosófica de la época contemporánea. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema de la ética y/o moral en un autor o una corriente filosófica que pertenezca a la época contemporánea. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2. TEXTO B «Toda demostración […] nos encontramos» 1. Exponga las ideas fundamentales del texto propuesto y la relación que existe entre ellas. Una primera idea del texto es que la existencia de Dios no es evidente para nosotros [“no se nos presenta como evidente”]. Esto plantea, entonces, la necesidad de demostrar que Dios existe, lo que estaría de más si su existencia fuera evidente de suyo para el ser humano. Ahora bien, la necesidad de demostrar que Dios existe p",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Exponga el problema del conocimiento y/o realidad en un autor o corriente filosófica de la época moderna. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del conocimiento y/o realidad en un autor o una corriente filosófica de la época moderna. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  }
+ ],
+ "simulacro": [
+  {
+   "tema": "Otros",
+   "texto": "Mediante un pequeño texto justificativo ponga en diálogo con algún otro autor, autora o corriente filosófica perteneciente a la misma o diferente época la cuestión discutida en el texto. 2: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época antigua o medieval. B. Exponga el problema de Dios en un autor, autora o corriente filosófica de la época antigua o medieval. 3: Responda solamente a una de las dos preguntas que se le plantean a continuación (2’5 puntos) A. Exponga el problema del ser humano en un autor, autora o corriente filosófica de la época moderna. B. Exponga el problema de la ética y/o la moral en un autor, autora o corriente filosófica de la época moderna. 4: Responda solamente a una de las dos preguntas que se le plantean a continua",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 5,
+   "pct": 60,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Identifique y explique la tesis principal defendida en el texto propuesto.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 5,
+   "pct": 60,
+   "anios": [
+    "2025 Julio",
+    "2025 Junio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
+   "tema": "Empirismo: Hume y Locke",
+   "texto": "Exponga el problema del ser humano en un autor o corriente filosófica de la época medieval. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del ser humano en un autor o una corriente filosófica de la época medieval. ASPECTOS LINGÜÍSTICOS Desde el punto de vista lingüístico, el corrector tendrá en cuenta las capacidades demostradas por el alumno en su escritura, atendiendo a tres aspectos: la cohesión, la coherencia y la adecuación del texto. A saber: a) La cohesión, entendida como la capacidad de mantener la conexión entre una proposición y la siguiente. b) La coherencia, entendida en tres niveles b.1) coherencia general y comprensibilidad del texto: que el corrector como lector del escrito perciba que el alumno sabe qué está diciendo con el texto y demuestre una comprensión de las ideas que maneja. b.2) coherencia secuencial de las pa",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Filosofia medieval",
+   "texto": "Exponga el problema de la ética y/o moral en un autor o corriente filosófica de la época contemporánea. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema de la ética y/o moral en un autor o una corriente filosófica que pertenezca a la época contemporánea. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2. TEXTO B «Toda demostración […] nos encontramos» 1. Exponga las ideas fundamentales del texto propuesto y la relación que existe entre ellas. Una primera idea del texto es que la existencia de Dios no es evidente para nosotros [“no se nos presenta como evidente”]. Esto plantea, entonces, la necesidad de demostrar que Dios existe, lo que estaría de más si su existencia fuera evidente de suyo para el ser humano. Ahora bien, la necesidad de demostrar que Dios existe p",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  },
+  {
+   "tema": "Otros",
+   "texto": "Exponga el problema del conocimiento y/o realidad en un autor o corriente filosófica de la época moderna. ASPECTOS DE CONTENIDO El corrector tendrá en cuenta la destreza del alumno para explicar el problema del conocimiento y/o realidad en un autor o una corriente filosófica de la época moderna. ASPECTOS LINGÜÍSTICOS El corrector tendrá en cuenta en esta pregunta los criterios expuestos en la solución a la pregunta 2.",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 5,
+   "pct": 40,
+   "anios": [
+    "2021 Julio",
+    "2021 Junio"
+   ]
+  }
+ ],
+ "oficiales": [
+  {
+   "anio": 2020,
+   "conv": "Julio (ordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-la-filosofia-julio2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-la-filosofia-julio2020.pdf"
+  },
+  {
+   "anio": 2020,
+   "conv": "Septiembre (extraordinaria)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-la-filosofia_sept_2020.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2020/09/18/historia-de-la-filosofia_sept_2020.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-la-filosofia-julio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-la-filosofia-julio_21.pdf"
+  },
+  {
+   "anio": 2021,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-la-filosofia_-_junio_21.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2021/09/20/historia-de-la-filosofia_-_junio_21.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-la-filosofia_extra-julio-22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-la-filosofia_extra-julio-22.pdf"
+  },
+  {
+   "anio": 2022,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-la-filosofia-junio_22.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2022/09/13/historia-de-la-filosofia-junio_22.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/03/18/historia-de-la-filosofia-jul23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/03/18/historia-de-la-filosofia-jul23.pdf"
+  },
+  {
+   "anio": 2023,
+   "conv": "Junio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2023/07/04/historia-de-la-filosofia-junio23.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2023/07/04/historia-de-la-filosofia-junio23.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Julio",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/08/20/historia-de-la-filosofia-julio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/08/20/historia-de-la-filosofia-julio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 3)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-la-filosofia-3_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-la-filosofia-3_junio_24.pdf"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio (día 4)",
+   "examen": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-la-filosofia-4_junio_24.pdf",
+   "respuestas": "https://www.comunidad.madrid/docs/assets/2024/06/20/historia-de-la-filosofia-4_junio_24.pdf"
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio",
+   "examen": "https://www.ucm.es/file/historia-de-la-filosof%C3%8Da-20",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Julio (coincidentes)",
+   "examen": "https://www.ucm.es/file/h-de-la-filosof%C3%8Da-2",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/historia-de-la-filosof%C3%8Da-18",
+   "respuestas": null
+  },
+  {
+   "anio": 2025,
+   "conv": "Junio (coincidentes)",
+   "examen": "https://www.ucm.es/file/historia-de-la-filosof%C3%8Da-19",
+   "respuestas": null
+  },
+  {
+   "anio": 2026,
+   "conv": "Junio",
+   "examen": "https://www.ucm.es/file/historia-de-la-filosof%C3%8Da-25",
+   "respuestas": null
+  }
+ ],
+ "n_preguntas": 17,
+ "datos": {
+  "negativas_pct": 12,
+  "reparto_correctas": {},
+  "media_preguntas": 3,
+  "cobertura_conceptos_60": 0
+ },
+ "claves_es": [
+  "Los 5 temas que más pesan (Otros, Empirismo: Hume y Locke, Aristoteles, Racionalismo: Descartes, Platon) suman el 88 % de todas las preguntas: empieza por ellos.",
+  "Hemos encontrado 5 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial.",
+  "Otros está subiendo en los últimos años (1.2 preguntas de media por examen)."
+ ],
+ "trampas_es": [
+  "El 12 % de las preguntas van en negativo («señale la FALSA», «NO es», «EXCEPTO»): subraya esa palabra antes de leer las opciones."
+ ],
+ "tecnica_es": [
+  "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
+  "Repasa primero los conceptos con 70 % o más de probabilidad: es donde más puntos hay por hora de estudio.",
+  "Haz el simulacro de preguntas más repetidas cronometrado y corrige con la plantilla oficial."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-8",
+   "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 9-12",
+   "tarea": "Empirismo: Hume y Locke: conceptos que más salen (ideas, locke, empirismo) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 13-16",
+   "tarea": "Aristoteles: conceptos que más salen (politica, felicidad) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 17-19",
+   "tarea": "Racionalismo: Descartes: conceptos que más salen (descartes, res extensa, res cogitans) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 20",
+   "tarea": "Platon: conceptos que más salen (republica) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 21",
+   "tarea": "Filosofia medieval: conceptos que más salen (existencia de dios) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Día 22",
+   "tarea": "Marx: conceptos que más salen (marx, ideologia) y sus preguntas repetidas."
+  },
+  {
+   "dias": "Días 25-28",
+   "tarea": "Simulacro de preguntas más probables + repaso de fallos."
+  },
+  {
+   "dias": "Días 29-30",
+   "tarea": "Último examen oficial completo cronometrado y repaso de trampas."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 2,
+ "nota_es": "2020-2024: PDFs de comunidad.madrid con examen + criterios. 2025-2026: archivos de la UCM (enlaces sin .pdf; descargar con cabecera de navegador). En junio hay dos turnos/días y 'coincidentes' (examen alternativo)."
+}
