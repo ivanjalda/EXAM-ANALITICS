@@ -3117,6 +3117,121 @@
     }
    ]
   },
+  "bir": {
+   "nombre": "BIR – Biología",
+   "examen": "bir-qir",
+   "fuente": "https://fse.sanidad.gob.es/fseweb/",
+   "convocatorias": [
+    2019,
+    2020,
+    2023
+   ],
+   "preguntas": 12,
+   "temas": 5,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Bioquímica",
+     "preguntas": 4,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 3,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 2
+      },
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 1
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      }
+     ],
+     "acumulado": 33.33,
+     "rango": 1
+    },
+    {
+     "tema": "Fisiología",
+     "preguntas": 3,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 2
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      }
+     ],
+     "acumulado": 58.33,
+     "rango": 2
+    },
+    {
+     "tema": "Biología celular e histología",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2019 Convocatoria 2019/2020 (examen enero 2020)",
+       "n": 1
+      },
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      }
+     ],
+     "acumulado": 75.0,
+     "rango": 3
+    },
+    {
+     "tema": "Otros",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+       "n": 1
+      },
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 91.67,
+     "rango": 4
+    },
+    {
+     "tema": "Genética médica y reproducción",
+     "preguntas": 1,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 5
+    }
+   ]
+  },
   "eir": {
    "nombre": "EIR – Enfermería",
    "examen": "eir",
@@ -3126,18 +3241,22 @@
     2023,
     2024
    ],
-   "preguntas": 12,
+   "preguntas": 13,
    "temas": 5,
    "pareto_temas": 3,
    "ranking": [
     {
-     "tema": "Otros",
-     "preguntas": 4,
-     "porcentaje": 33.33,
-     "porcentaje_recientes": 33.33,
+     "tema": "Enfermería médico-quirúrgica",
+     "preguntas": 5,
+     "porcentaje": 38.46,
+     "porcentaje_recientes": 38.46,
      "aparece_en": 3,
      "tendencia": "estable",
      "subtemas": [
+      {
+       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+       "n": 2
+      },
       {
        "s": "2024 Convocatoria 2024/2025 (examen enero 2025)",
        "n": 2
@@ -3145,20 +3264,16 @@
       {
        "s": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
        "n": 1
-      },
-      {
-       "s": "2023 Convocatoria 2023/2024 (examen enero 2024)",
-       "n": 1
       }
      ],
-     "acumulado": 33.33,
+     "acumulado": 38.46,
      "rango": 1
     },
     {
-     "tema": "Enfermería médico-quirúrgica",
+     "tema": "Otros",
      "preguntas": 4,
-     "porcentaje": 33.33,
-     "porcentaje_recientes": 33.33,
+     "porcentaje": 30.77,
+     "porcentaje_recientes": 30.77,
      "aparece_en": 3,
      "tendencia": "estable",
      "subtemas": [
@@ -3175,14 +3290,14 @@
        "n": 1
       }
      ],
-     "acumulado": 66.66,
+     "acumulado": 69.23,
      "rango": 2
     },
     {
      "tema": "Investigación y estadística",
      "preguntas": 2,
-     "porcentaje": 16.67,
-     "porcentaje_recientes": 16.67,
+     "porcentaje": 15.38,
+     "porcentaje_recientes": 15.38,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -3191,14 +3306,14 @@
        "n": 2
       }
      ],
-     "acumulado": 83.33,
+     "acumulado": 84.61,
      "rango": 3
     },
     {
      "tema": "Farmacología y administración de medicamentos",
      "preguntas": 1,
-     "porcentaje": 8.33,
-     "porcentaje_recientes": 8.33,
+     "porcentaje": 7.69,
+     "porcentaje_recientes": 7.69,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -3207,14 +3322,14 @@
        "n": 1
       }
      ],
-     "acumulado": 91.66,
+     "acumulado": 92.3,
      "rango": 4
     },
     {
      "tema": "Metodología enfermera (NANDA-NIC-NOC)",
      "preguntas": 1,
-     "porcentaje": 8.33,
-     "porcentaje_recientes": 8.33,
+     "porcentaje": 7.69,
+     "porcentaje_recientes": 7.69,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -3653,63 +3768,75 @@
    "convocatorias": [
     null
    ],
-   "preguntas": 66,
-   "temas": 6,
-   "pareto_temas": 3,
+   "preguntas": 81,
+   "temas": 12,
+   "pareto_temas": 5,
    "ranking": [
     {
      "tema": "Otros",
-     "preguntas": 40,
-     "porcentaje": 60.61,
-     "porcentaje_recientes": 60.61,
+     "preguntas": 41,
+     "porcentaje": 50.62,
+     "porcentaje_recientes": 50.62,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
        "n": 40
+      },
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 1
       }
      ],
-     "acumulado": 60.61,
+     "acumulado": 50.62,
      "rango": 1
     },
     {
-     "tema": "Matemáticas: cálculo",
-     "preguntas": 7,
-     "porcentaje": 10.61,
-     "porcentaje_recientes": 10.61,
+     "tema": "Matemáticas: álgebra abstracta y teoría de números",
+     "preguntas": 8,
+     "porcentaje": 9.88,
+     "porcentaje_recientes": 9.88,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
        "n": 7
+      },
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 1
       }
      ],
-     "acumulado": 71.22,
+     "acumulado": 60.5,
      "rango": 2
     },
     {
-     "tema": "Matemáticas: álgebra abstracta y teoría de números",
-     "preguntas": 7,
-     "porcentaje": 10.61,
-     "porcentaje_recientes": 10.61,
+     "tema": "Matemáticas: cálculo",
+     "preguntas": 8,
+     "porcentaje": 9.88,
+     "porcentaje_recientes": 9.88,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
       {
        "s": "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)",
        "n": 7
+      },
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 1
       }
      ],
-     "acumulado": 81.83,
+     "acumulado": 70.38,
      "rango": 3
     },
     {
      "tema": "Matemáticas: análisis, topología y otros",
      "preguntas": 6,
-     "porcentaje": 9.09,
-     "porcentaje_recientes": 9.09,
+     "porcentaje": 7.41,
+     "porcentaje_recientes": 7.41,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -3718,14 +3845,14 @@
        "n": 6
       }
      ],
-     "acumulado": 90.92,
+     "acumulado": 77.79,
      "rango": 4
     },
     {
      "tema": "Matemáticas: álgebra lineal",
      "preguntas": 5,
-     "porcentaje": 7.58,
-     "porcentaje_recientes": 7.58,
+     "porcentaje": 6.17,
+     "porcentaje_recientes": 6.17,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -3734,14 +3861,110 @@
        "n": 5
       }
      ],
-     "acumulado": 98.5,
+     "acumulado": 83.96,
      "rango": 5
+    },
+    {
+     "tema": "Física: termodinámica y mecánica estadística",
+     "preguntas": 3,
+     "porcentaje": 3.7,
+     "porcentaje_recientes": 3.7,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 3
+      }
+     ],
+     "acumulado": 87.66,
+     "rango": 6
+    },
+    {
+     "tema": "Física: mecánica clásica",
+     "preguntas": 3,
+     "porcentaje": 3.7,
+     "porcentaje_recientes": 3.7,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 3
+      }
+     ],
+     "acumulado": 91.36,
+     "rango": 7
+    },
+    {
+     "tema": "Física: electromagnetismo",
+     "preguntas": 2,
+     "porcentaje": 2.47,
+     "porcentaje_recientes": 2.47,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 93.83,
+     "rango": 8
+    },
+    {
+     "tema": "Física: óptica y ondas",
+     "preguntas": 2,
+     "porcentaje": 2.47,
+     "porcentaje_recientes": 2.47,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 2
+      }
+     ],
+     "acumulado": 96.3,
+     "rango": 9
+    },
+    {
+     "tema": "Física: mecánica cuántica y física atómica",
+     "preguntas": 1,
+     "porcentaje": 1.23,
+     "porcentaje_recientes": 1.23,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 97.53,
+     "rango": 10
+    },
+    {
+     "tema": "Física: relatividad y física nuclear/partículas",
+     "preguntas": 1,
+     "porcentaje": 1.23,
+     "porcentaje_recientes": 1.23,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "None Física – Practice Book (Form GR1775, 70 preguntas)",
+       "n": 1
+      }
+     ],
+     "acumulado": 98.76,
+     "rango": 11
     },
     {
      "tema": "Psicología: medición, métodos e historia",
      "preguntas": 1,
-     "porcentaje": 1.52,
-     "porcentaje_recientes": 1.52,
+     "porcentaje": 1.23,
+     "porcentaje_recientes": 1.23,
      "aparece_en": 1,
      "tendencia": "estable",
      "subtemas": [
@@ -3750,8 +3973,8 @@
        "n": 1
       }
      ],
-     "acumulado": 100.02,
-     "rango": 6
+     "acumulado": 99.99,
+     "rango": 12
     }
    ]
   },

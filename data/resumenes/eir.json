@@ -24,16 +24,16 @@
    "tema_en": "Enfermería médico-quirúrgica",
    "convocatorias_con_tema": 3,
    "porcentaje": 100,
-   "peso": 33.3,
-   "preguntas": 4,
-   "media_por_examen": 1.3,
+   "peso": 38.5,
+   "preguntas": 5,
+   "media_por_examen": 1.7,
    "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
    "tendencia": "estable",
    "ejemplos_es": [
+    "drenaje",
     "sonda",
-    "herida quirurgica",
     "ostomia",
-    "cateter"
+    "herida quirurgica"
    ]
   },
   {
@@ -41,14 +41,14 @@
    "tema_en": "Investigación y estadística",
    "convocatorias_con_tema": 1,
    "porcentaje": 33,
-   "peso": 16.7,
+   "peso": 15.4,
    "preguntas": 2,
    "media_por_examen": 0.7,
    "ultima": "2020 Convocatoria 2020/2021 (examen marzo 2021)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "muestra",
-    "variable"
+    "variable",
+    "muestra"
    ]
   },
   {
@@ -56,7 +56,7 @@
    "tema_en": "Farmacología y administración de medicamentos",
    "convocatorias_con_tema": 1,
    "porcentaje": 33,
-   "peso": 8.3,
+   "peso": 7.7,
    "preguntas": 1,
    "media_por_examen": 0.3,
    "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
@@ -70,7 +70,7 @@
    "tema_en": "Metodología enfermera (NANDA-NIC-NOC)",
    "convocatorias_con_tema": 1,
    "porcentaje": 33,
-   "peso": 8.3,
+   "peso": 7.7,
    "preguntas": 1,
    "media_por_examen": 0.3,
    "ultima": "2023 Convocatoria 2023/2024 (examen enero 2024)",
@@ -84,7 +84,7 @@
    "tema_en": "Otros",
    "convocatorias_con_tema": 3,
    "porcentaje": 100,
-   "peso": 33.3,
+   "peso": 30.8,
    "preguntas": 4,
    "media_por_examen": 1.3,
    "ultima": "2024 Convocatoria 2024/2025 (examen enero 2025)",
@@ -132,6 +132,12 @@
   {
    "anio": 2023,
    "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
+   "n": 3,
+   "tema": "Enfermería médico-quirúrgica"
+  },
+  {
+   "anio": 2023,
+   "conv": "2023 Convocatoria 2023/2024 (examen enero 2024)",
    "n": 4,
    "tema": "Enfermería médico-quirúrgica"
   },
@@ -170,13 +176,13 @@
  "repetidas": [
   {
    "tema": "Enfermería médico-quirúrgica",
-   "texto": "Pregunta asociada a la imagen 4. La herida quirúrgica que aparece en la imagen se corresponde con: 10.",
+   "texto": "Pregunta asociada a la imagen 4. La herida quirúrgica que aparece en la imagen se corresponde con:",
    "opciones": {
     "1": "Seroma.",
     "2": "Queloide.",
     "3": "Dehiscencia.",
     "4": "Cicatriz hipertrófica.",
-    "5": "Pregunta asociada a la imagen 5. ¿Dónde depositaría el residuo sanitario que 11. aparece en la imagen si está claramente manchado de fluidos buconasales? 1. Debe recogerse en un contenedor de color negro. 2. Debe recogerse en un contenedor de color amarillo. 3. Debe recogerse en un contenedor de color azul. 4. Debe recogerse en un contenedor de color rojo. Pregunta asociada a la imagen 6. Teniendo"
+    "5": "Pregunta asociada a la imagen 5. ¿Dónde depositaría el residuo sanitario que aparece en la imagen si está claramente manchado de fluidos buconasales? 1. Debe recogerse en un contenedor de color negro. 2. Debe recogerse en un contenedor de color amarillo. 3. Debe recogerse en un contenedor de color azul. 4. Debe recogerse en un contenedor de color rojo. 6. Pregunta asociada a la imagen 6. Teniendo "
    },
    "correcta": "3",
    "salio": 2,
@@ -191,13 +197,13 @@
  "simulacro": [
   {
    "tema": "Enfermería médico-quirúrgica",
-   "texto": "Pregunta asociada a la imagen 4. La herida quirúrgica que aparece en la imagen se corresponde con: 10.",
+   "texto": "Pregunta asociada a la imagen 4. La herida quirúrgica que aparece en la imagen se corresponde con:",
    "opciones": {
     "1": "Seroma.",
     "2": "Queloide.",
     "3": "Dehiscencia.",
     "4": "Cicatriz hipertrófica.",
-    "5": "Pregunta asociada a la imagen 5. ¿Dónde depositaría el residuo sanitario que 11. aparece en la imagen si está claramente manchado de fluidos buconasales? 1. Debe recogerse en un contenedor de color negro. 2. Debe recogerse en un contenedor de color amarillo. 3. Debe recogerse en un contenedor de color azul. 4. Debe recogerse en un contenedor de color rojo. Pregunta asociada a la imagen 6. Teniendo"
+    "5": "Pregunta asociada a la imagen 5. ¿Dónde depositaría el residuo sanitario que aparece en la imagen si está claramente manchado de fluidos buconasales? 1. Debe recogerse en un contenedor de color negro. 2. Debe recogerse en un contenedor de color amarillo. 3. Debe recogerse en un contenedor de color azul. 4. Debe recogerse en un contenedor de color rojo. 6. Pregunta asociada a la imagen 6. Teniendo "
    },
    "correcta": "3",
    "salio": 2,
@@ -253,23 +259,24 @@
    "respuestas": null
   }
  ],
- "n_preguntas": 12,
+ "n_preguntas": 13,
  "datos": {
   "negativas_pct": 0,
   "reparto_correctas": {
-   "1": 12,
-   "3": 50,
-   "4": 38
+   "1": 11,
+   "2": 11,
+   "3": 44,
+   "4": 33
   },
   "media_preguntas": 4,
   "cobertura_conceptos_60": 0
  },
  "claves_es": [
-  "Los 5 temas que más pesan (Enfermería médico-quirúrgica, Investigación y estadística, Farmacología y administración de medicamentos, Metodología enfermera (NANDA-NIC-NOC)) suman el 67 % de todas las preguntas: empieza por ellos.",
+  "Los 5 temas que más pesan (Enfermería médico-quirúrgica, Investigación y estadística, Farmacología y administración de medicamentos, Metodología enfermera (NANDA-NIC-NOC)) suman el 69 % de todas las preguntas: empieza por ellos.",
   "Hemos encontrado 1 preguntas que se repiten casi iguales entre años: apréndelas con su respuesta oficial."
  ],
  "trampas_es": [
-  "Reparto real de respuestas correctas: 1 → 12 %, 3 → 50 %, 4 → 38 %. No hay una letra «favorita»: no contestes al azar por patrón."
+  "Reparto real de respuestas correctas: 1 → 11 %, 2 → 11 %, 3 → 44 %, 4 → 33 %. No hay una letra «favorita»: no contestes al azar por patrón."
  ],
  "tecnica_es": [
   "Primera vuelta: contesta solo lo que sabes seguro; segunda vuelta: las dudosas entre dos opciones.",
@@ -278,23 +285,23 @@
  ],
  "plan_es": [
   {
-   "dias": "Días 1-8",
-   "tarea": "Enfermería médico-quirúrgica: conceptos que más salen (sonda, herida quirurgica, ostomia) y sus preguntas repetidas."
+   "dias": "Días 1-9",
+   "tarea": "Enfermería médico-quirúrgica: conceptos que más salen (drenaje, sonda, ostomia) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 9-12",
-   "tarea": "Investigación y estadística: conceptos que más salen (muestra, variable) y sus preguntas repetidas."
+   "dias": "Días 10-13",
+   "tarea": "Investigación y estadística: conceptos que más salen (variable, muestra) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 13-14",
+   "dias": "Días 14-15",
    "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (digoxina) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 15-16",
+   "dias": "Días 16-17",
    "tarea": "Metodología enfermera (NANDA-NIC-NOC): conceptos que más salen (resultado) y sus preguntas repetidas."
   },
   {
-   "dias": "Días 17-24",
+   "dias": "Días 18-24",
    "tarea": "Otros: conceptos que más salen (temario oficial) y sus preguntas repetidas."
   },
   {

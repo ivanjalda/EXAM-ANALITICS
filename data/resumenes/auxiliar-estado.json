@@ -47,8 +47,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "gobierno",
-    "ministros",
     "presidente del gobierno",
+    "ministros",
     "consejo de ministros"
    ]
   },
@@ -64,8 +64,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "decreto legislativo",
-    "diputados",
-    "cortes generales"
+    "cortes generales",
+    "diputados"
    ]
   },
   {
@@ -80,8 +80,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "constitucion",
-    "tribunal constitucional",
-    "reforma constitucional"
+    "reforma constitucional",
+    "tribunal constitucional"
    ]
   },
   {
@@ -96,8 +96,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "estatuto basico",
-    "funcionario",
-    "retribuciones"
+    "retribuciones",
+    "funcionario"
    ]
   },
   {
@@ -128,8 +128,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "ley 39/2015",
     "procedimiento administrativo",
+    "ley 39/2015",
     "silencio administrativo"
    ]
   },
@@ -173,8 +173,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "tribunal supremo",
-    "consejo general del poder judicial"
+    "consejo general del poder judicial",
+    "tribunal supremo"
    ]
   },
   {
@@ -986,18 +986,6 @@
    ]
   },
   {
-   "concepto": "ley 39/2015",
-   "tema": "Procedimiento administrativo (Ley 39/2015)",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 6,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
    "concepto": "procedimiento administrativo",
    "tema": "Procedimiento administrativo (Ley 39/2015)",
    "salio": 2,
@@ -1010,8 +998,8 @@
    ]
   },
   {
-   "concepto": "funcionario",
-   "tema": "Empleo publico (TREBEP)",
+   "concepto": "ley 39/2015",
+   "tema": "Procedimiento administrativo (Ley 39/2015)",
    "salio": 2,
    "de": 2,
    "pct": 100,
@@ -1023,6 +1011,18 @@
   },
   {
    "concepto": "retribuciones",
+   "tema": "Empleo publico (TREBEP)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
+   "concepto": "funcionario",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1166,7 +1166,7 @@
    ]
   },
   {
-   "concepto": "congreso",
+   "concepto": "cortes generales",
    "tema": "Cortes Generales",
    "salio": 2,
    "de": 2,
@@ -1190,7 +1190,7 @@
    ]
   },
   {
-   "concepto": "cortes generales",
+   "concepto": "congreso",
    "tema": "Cortes Generales",
    "salio": 2,
    "de": 2,
@@ -1214,6 +1214,18 @@
    ]
   },
   {
+   "concepto": "consejo general del poder judicial",
+   "tema": "Poder Judicial",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
    "concepto": "poder judicial",
    "tema": "Poder Judicial",
    "salio": 2,
@@ -1227,18 +1239,6 @@
   },
   {
    "concepto": "tribunal supremo",
-   "tema": "Poder Judicial",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
-   "concepto": "consejo general del poder judicial",
    "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
@@ -1310,7 +1310,7 @@
    ]
   },
   {
-   "concepto": "ley organica 3/2007",
+   "concepto": "igualdad",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1322,7 +1322,7 @@
    ]
   },
   {
-   "concepto": "igualdad",
+   "concepto": "ley organica 3/2007",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -2211,19 +2211,19 @@
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Gobierno y Administracion General del Estado: conceptos que más salen (gobierno, ministros, presidente del gobierno) y sus preguntas repetidas."
+   "tarea": "Gobierno y Administracion General del Estado: conceptos que más salen (gobierno, presidente del gobierno, ministros) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Cortes Generales: conceptos que más salen (decreto legislativo, diputados, cortes generales) y sus preguntas repetidas."
+   "tarea": "Cortes Generales: conceptos que más salen (decreto legislativo, cortes generales, diputados) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
-   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, tribunal constitucional, reforma constitucional) y sus preguntas repetidas."
+   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, reforma constitucional, tribunal constitucional) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, funcionario, retribuciones) y sus preguntas repetidas."
+   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, retribuciones, funcionario) y sus preguntas repetidas."
   },
   {
    "dias": "Día 14",
@@ -2231,7 +2231,7 @@
   },
   {
    "dias": "Día 15",
-   "tarea": "Procedimiento administrativo (Ley 39/2015): conceptos que más salen (ley 39/2015, procedimiento administrativo, silencio administrativo) y sus preguntas repetidas."
+   "tarea": "Procedimiento administrativo (Ley 39/2015): conceptos que más salen (procedimiento administrativo, ley 39/2015, silencio administrativo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 16",
@@ -2243,7 +2243,7 @@
   },
   {
    "dias": "Día 18",
-   "tarea": "Poder Judicial: conceptos que más salen (tribunal supremo, consejo general del poder judicial) y sus preguntas repetidas."
+   "tarea": "Poder Judicial: conceptos que más salen (consejo general del poder judicial, tribunal supremo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-24",

@@ -47,9 +47,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "abdominal pain",
+    "colon",
     "liver",
-    "diarrhea",
-    "colon"
+    "diarrhea"
    ]
   },
   {
@@ -81,8 +81,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "diabetes",
-    "thyroid",
     "insulin",
+    "thyroid",
     "parathyroid"
    ]
   },
@@ -99,8 +99,8 @@
    "ejemplos_es": [
     "gestation",
     "labor",
-    "pregnancy",
-    "prenatal"
+    "prenatal",
+    "pregnancy"
    ]
   },
   {
@@ -133,8 +133,8 @@
    "ejemplos_es": [
     "breast",
     "menstrual",
-    "prostate",
-    "estrogen"
+    "estrogen",
+    "prostate"
    ]
   },
   {
@@ -167,8 +167,8 @@
    "ejemplos_es": [
     "rash",
     "fracture",
-    "melanoma",
-    "gout"
+    "gout",
+    "melanoma"
    ]
   },
   {
@@ -201,8 +201,8 @@
    "ejemplos_es": [
     "seizure",
     "headache",
-    "meningitis",
-    "parkinson"
+    "vision",
+    "meningitis"
    ]
   },
   {
@@ -218,8 +218,8 @@
    "ejemplos_es": [
     "dose",
     "inhibitor",
-    "receptor",
-    "adverse effect"
+    "adverse effect",
+    "receptor"
    ]
   },
   {
@@ -248,8 +248,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "child",
-    "vaccination",
-    "developmental milestone"
+    "developmental milestone",
+    "vaccination"
    ]
   },
   {
@@ -280,9 +280,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "enzyme",
+    "amino acid",
     "deficiency",
-    "lipid",
-    "amino acid"
+    "lipid"
    ]
   },
   {
@@ -312,8 +312,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "antibody",
-    "hypersensitivity",
-    "complement"
+    "complement",
+    "hypersensitivity"
    ]
   },
   {
@@ -2164,7 +2164,7 @@
    ]
   },
   {
-   "concepto": "seizure",
+   "concepto": "headache",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2176,7 +2176,7 @@
    ]
   },
   {
-   "concepto": "headache",
+   "concepto": "seizure",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2354,7 +2354,7 @@
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, liver, diarrhea) y sus preguntas repetidas."
+   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, colon, liver) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-10",
@@ -2362,11 +2362,11 @@
   },
   {
    "dias": "Días 11-13",
-   "tarea": "Sistema endocrino: conceptos que más salen (diabetes, thyroid, insulin) y sus preguntas repetidas."
+   "tarea": "Sistema endocrino: conceptos que más salen (diabetes, insulin, thyroid) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, labor, pregnancy) y sus preguntas repetidas."
+   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, labor, prenatal) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
@@ -2374,7 +2374,7 @@
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, prostate) y sus preguntas repetidas."
+   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, estrogen) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
@@ -2382,7 +2382,7 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, melanoma) y sus preguntas repetidas."
+   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, gout) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -2390,11 +2390,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (seizure, headache, meningitis) y sus preguntas repetidas."
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (seizure, headache, vision) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Farmacología: conceptos que más salen (dose, inhibitor, receptor) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (dose, inhibitor, adverse effect) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

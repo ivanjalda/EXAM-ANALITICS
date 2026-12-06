@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-06",
- "total": 87,
- "examenes_analizados": 873,
+ "total": 88,
+ "examenes_analizados": 877,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -1214,6 +1214,52 @@
    ]
   },
   {
+   "id": "bir",
+   "examen": "bir-qir",
+   "institucion": "Ministerio de Sanidad",
+   "pais": "ES",
+   "tipo": "test",
+   "fase": "unica",
+   "asignatura_es": "BIR – Biología",
+   "asignatura_en": "BIR – Biology (Spanish residency exam)",
+   "n_conv": 3,
+   "rango": "2019–2023",
+   "dificultad": 3,
+   "previsibilidad": 3,
+   "top": [
+    {
+     "es": "Bioquímica",
+     "en": "Bioquímica",
+     "pct": 100,
+     "peso": 33.3
+    },
+    {
+     "es": "Fisiología",
+     "en": "Fisiología",
+     "pct": 67,
+     "peso": 25.0
+    },
+    {
+     "es": "Biología celular e histología",
+     "en": "Biología celular e histología",
+     "pct": 67,
+     "peso": 16.7
+    },
+    {
+     "es": "Genética médica y reproducción",
+     "en": "Genética médica y reproducción",
+     "pct": 33,
+     "peso": 8.3
+    },
+    {
+     "es": "Otros",
+     "en": "Otros",
+     "pct": 67,
+     "peso": 16.7
+    }
+   ]
+  },
+  {
    "id": "uned-m25-biologia",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -1364,31 +1410,31 @@
      "es": "Enfermería médico-quirúrgica",
      "en": "Enfermería médico-quirúrgica",
      "pct": 100,
-     "peso": 33.3
+     "peso": 38.5
     },
     {
      "es": "Investigación y estadística",
      "en": "Investigación y estadística",
      "pct": 33,
-     "peso": 16.7
+     "peso": 15.4
     },
     {
      "es": "Farmacología y administración de medicamentos",
      "en": "Farmacología y administración de medicamentos",
      "pct": 33,
-     "peso": 8.3
+     "peso": 7.7
     },
     {
      "es": "Metodología enfermera (NANDA-NIC-NOC)",
      "en": "Metodología enfermera (NANDA-NIC-NOC)",
      "pct": 33,
-     "peso": 8.3
+     "peso": 7.7
     },
     {
      "es": "Otros",
      "en": "Otros",
      "pct": 100,
-     "peso": 33.3
+     "peso": 30.8
     }
    ]
   },
@@ -1829,40 +1875,40 @@
    "fase": "unica",
    "asignatura_es": "GRE Subject Tests (Matemáticas, Física, Psicología)",
    "asignatura_en": "GRE Subject Tests (Mathematics, Physics, Psychology)",
-   "n_conv": 1,
-   "rango": "3768–3768",
+   "n_conv": 2,
+   "rango": "1775–3768",
    "dificultad": 3,
    "previsibilidad": 2,
    "top": [
     {
-     "es": "Matemáticas: cálculo",
-     "en": "Matemáticas: cálculo",
-     "pct": 100,
-     "peso": 10.6
-    },
-    {
      "es": "Matemáticas: álgebra abstracta y teoría de números",
      "en": "Matemáticas: álgebra abstracta y teoría de números",
      "pct": 100,
-     "peso": 10.6
+     "peso": 9.9
+    },
+    {
+     "es": "Matemáticas: cálculo",
+     "en": "Matemáticas: cálculo",
+     "pct": 100,
+     "peso": 9.9
     },
     {
      "es": "Matemáticas: análisis, topología y otros",
      "en": "Matemáticas: análisis, topología y otros",
-     "pct": 100,
-     "peso": 9.1
+     "pct": 50,
+     "peso": 7.4
     },
     {
      "es": "Matemáticas: álgebra lineal",
      "en": "Matemáticas: álgebra lineal",
-     "pct": 100,
-     "peso": 7.6
+     "pct": 50,
+     "peso": 6.2
     },
     {
-     "es": "Psicología: medición, métodos e historia",
-     "en": "Psicología: medición, métodos e historia",
-     "pct": 100,
-     "peso": 1.5
+     "es": "Física: termodinámica y mecánica estadística",
+     "en": "Física: termodinámica y mecánica estadística",
+     "pct": 50,
+     "peso": 3.7
     }
    ]
   },
