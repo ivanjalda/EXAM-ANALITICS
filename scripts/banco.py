@@ -511,7 +511,7 @@ def resumir(b, convs, todas, oficiales):
                   "cobertura_conceptos_60": cobertura},
         "claves_es": claves, "trampas_es": trampas, "tecnica_es": tecnica, "plan_es": plan,
         "dificultad": 4 if media_preg >= 150 else 3, "previsibilidad": previs,
-        "nota_es": b.get("notas", ""),
+        "nota_es": "",
     }
 
 
