@@ -101,7 +101,7 @@
     "sistema",
     "parametro",
     "determinado",
-    "compatible"
+    "discutir"
    ]
   },
   {
@@ -117,8 +117,8 @@
    "ejemplos_es": [
     "crecimiento",
     "maximo",
-    "derivada",
-    "decrecimiento"
+    "decrecimiento",
+    "derivada"
    ]
   },
   {
@@ -182,8 +182,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "asintota",
-    "limite",
-    "continua"
+    "continua",
+    "limite"
    ]
   },
   {
@@ -197,9 +197,9 @@
    "ultima": "2024 Julio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "representar",
+    "grafica",
     "dominio",
-    "grafica"
+    "representar"
    ]
   }
  ],
@@ -3022,23 +3022,6 @@
    ]
   },
   {
-   "tema": "Matrices y determinantes",
-   "texto": "Averiguar los valores de 𝑘 para los que la matriz 𝐴 tiene inversa",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 20,
-   "pct": 30,
-   "anios": [
-    "2018 Junio",
-    "2019 Julio",
-    "2020 Julio",
-    "2022 Julio",
-    "2023 Junio",
-    "2026 Julio"
-   ]
-  },
-  {
    "tema": "Geometria: vectores, rectas y planos",
    "texto": "Estudiar la posición relativa de la recta 𝑠: { con el plano 𝜋",
    "opciones": {},
@@ -3053,6 +3036,23 @@
     "2024 Julio",
     "2024 Junio",
     "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Calcular la matriz inversa de 𝐴, cuando 𝑘 = 1 Bloque",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio",
+    "2020 Julio",
+    "2022 Julio",
+    "2023 Junio",
+    "2026 Julio"
    ]
   },
   {
@@ -3106,7 +3106,7 @@
   },
   {
    "tema": "Matrices y determinantes",
-   "texto": "Averiguar la matriz 𝑋 que cumple la siguiente 2 1 3 ecuación matricial: 𝐷 · 𝑋 = −30 ( 0 1 4 2B",
+   "texto": "Calcular el valor de la matriz 𝑀 = 𝑋 2 − 𝑌 2 , siendo 𝑋 e 𝑌 las matrices que son solución del siguiente sistema:",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -3466,23 +3466,6 @@
    ]
   },
   {
-   "tema": "Matrices y determinantes",
-   "texto": "Averiguar los valores de 𝑘 para los que la matriz 𝐴 tiene inversa",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 20,
-   "pct": 30,
-   "anios": [
-    "2018 Junio",
-    "2019 Julio",
-    "2020 Julio",
-    "2022 Julio",
-    "2023 Junio",
-    "2026 Julio"
-   ]
-  },
-  {
    "tema": "Geometria: vectores, rectas y planos",
    "texto": "Estudiar la posición relativa de la recta 𝑠: { con el plano 𝜋",
    "opciones": {},
@@ -3497,6 +3480,23 @@
     "2024 Julio",
     "2024 Junio",
     "2026 Junio"
+   ]
+  },
+  {
+   "tema": "Matrices y determinantes",
+   "texto": "Calcular la matriz inversa de 𝐴, cuando 𝑘 = 1 Bloque",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio",
+    "2020 Julio",
+    "2022 Julio",
+    "2023 Junio",
+    "2026 Julio"
    ]
   },
   {
@@ -3550,7 +3550,7 @@
   },
   {
    "tema": "Matrices y determinantes",
-   "texto": "Averiguar la matriz 𝑋 que cumple la siguiente 2 1 3 ecuación matricial: 𝐷 · 𝑋 = −30 ( 0 1 4 2B",
+   "texto": "Calcular el valor de la matriz 𝑀 = 𝑋 2 − 𝑌 2 , siendo 𝑋 e 𝑌 las matrices que son solución del siguiente sistema:",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -3985,7 +3985,7 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Derivadas y aplicaciones: conceptos que más salen (crecimiento, maximo, derivada) y sus preguntas repetidas."
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (crecimiento, maximo, decrecimiento) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",

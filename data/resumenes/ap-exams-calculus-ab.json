@@ -83,7 +83,7 @@
     "increasing",
     "decreasing",
     "concave",
-    "relative minimum"
+    "point of inflection"
    ]
   },
   {
@@ -98,8 +98,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "differential equation",
-    "slope field",
-    "separation of variables"
+    "separation of variables",
+    "slope field"
    ]
   },
   {
@@ -813,6 +813,19 @@
    ]
   },
   {
+   "concepto": "separation of variables",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
    "concepto": "particular solution",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
@@ -827,19 +840,6 @@
   },
   {
    "concepto": "initial condition",
-   "tema": "Ecuaciones diferenciales",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 3,
-   "anios": [
-    "2023 Mayo",
-    "2024 Mayo",
-    "2026 Mayo"
-   ]
-  },
-  {
-   "concepto": "separation of variables",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
    "de": 4,
@@ -1747,7 +1747,7 @@
   },
   {
    "dias": "Días 21-23",
-   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, slope field, separation of variables) y sus preguntas repetidas."
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

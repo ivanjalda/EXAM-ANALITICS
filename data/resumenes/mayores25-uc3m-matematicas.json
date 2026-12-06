@@ -90,7 +90,7 @@
     "integral",
     "primitiva",
     "integracion por partes",
-    "area encerrada"
+    "barrow"
    ]
   },
   {
@@ -106,8 +106,8 @@
    "ejemplos_es": [
     "sistema",
     "discutir",
-    "determinado",
-    "gauss"
+    "gauss",
+    "incompatible"
    ]
   },
   {
@@ -1893,7 +1893,7 @@
    ]
   },
   {
-   "concepto": "punto de inflexion",
+   "concepto": "concavidad",
    "tema": "Derivadas y aplicaciones",
    "salio": 3,
    "de": 9,
@@ -1906,7 +1906,7 @@
    ]
   },
   {
-   "concepto": "concavidad",
+   "concepto": "punto de inflexion",
    "tema": "Derivadas y aplicaciones",
    "salio": 3,
    "de": 9,
@@ -2054,6 +2054,18 @@
    ]
   },
   {
+   "concepto": "incompatible",
+   "tema": "Sistemas de ecuaciones lineales",
+   "salio": 2,
+   "de": 9,
+   "pct": 22,
+   "preguntas": 2,
+   "anios": [
+    "2021 Convocatoria anual",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
    "concepto": "compatible",
    "tema": "Sistemas de ecuaciones lineales",
    "salio": 2,
@@ -2067,18 +2079,6 @@
   },
   {
    "concepto": "determinado",
-   "tema": "Sistemas de ecuaciones lineales",
-   "salio": 2,
-   "de": 9,
-   "pct": 22,
-   "preguntas": 2,
-   "anios": [
-    "2021 Convocatoria anual",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
-   "concepto": "incompatible",
    "tema": "Sistemas de ecuaciones lineales",
    "salio": 2,
    "de": 9,
@@ -2961,7 +2961,7 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, determinado) y sus preguntas repetidas."
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, gauss) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",

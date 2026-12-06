@@ -72,7 +72,7 @@
     "farmaco",
     "dosis",
     "via intravenosa",
-    "perfusion"
+    "antibiotico"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "soporte vital",
     "via aerea",
+    "soporte vital",
     "parada cardiorrespiratoria",
     "hemorragia"
    ]
@@ -173,8 +173,8 @@
    "ejemplos_es": [
     "estudio",
     "investigacion",
-    "variable",
-    "muestra"
+    "muestra",
+    "variable"
    ]
   },
   {
@@ -205,10 +205,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "depresion",
     "ansiedad",
-    "trastorno bipolar",
-    "alucinacion"
+    "depresion",
+    "esquizofrenia",
+    "trastorno bipolar"
    ]
   },
   {
@@ -222,8 +222,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "fragilidad",
     "caidas",
+    "fragilidad",
     "demencia",
     "anciano"
    ]
@@ -242,7 +242,7 @@
     "familia",
     "cuidados paliativos",
     "apgar familiar",
-    "final de la vida"
+    "sedacion paliativa"
    ]
   },
   {
@@ -258,8 +258,8 @@
    "ejemplos_es": [
     "callista roy",
     "peplau",
-    "virginia henderson",
-    "marjory gordon"
+    "marjory gordon",
+    "virginia henderson"
    ]
   },
   {
@@ -274,8 +274,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "prevencion de riesgos",
-    "vigilancia de la salud",
-    "salud laboral"
+    "salud laboral",
+    "vigilancia de la salud"
    ]
   },
   {
@@ -6339,21 +6339,6 @@
    ]
   },
   {
-   "concepto": "variable",
-   "tema": "Investigación y estadística",
-   "salio": 5,
-   "de": 8,
-   "pct": 62,
-   "preguntas": 7,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-    "2021 Convocatoria 2021/2022 (examen enero 2022)",
-    "2022 Convocatoria 2022/2023 (examen enero 2023)",
-    "2025 Convocatoria 2025/2026"
-   ]
-  },
-  {
    "concepto": "muestra",
    "tema": "Investigación y estadística",
    "salio": 5,
@@ -6366,6 +6351,21 @@
     "2021 Convocatoria 2021/2022 (examen enero 2022)",
     "2022 Convocatoria 2022/2023 (examen enero 2023)",
     "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "variable",
+   "tema": "Investigación y estadística",
+   "salio": 5,
+   "de": 8,
+   "pct": 62,
+   "preguntas": 7,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022 (examen enero 2022)",
+    "2022 Convocatoria 2022/2023 (examen enero 2023)",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
@@ -8164,11 +8164,11 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, parada cardiorrespiratoria) y sus preguntas repetidas."
+   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (via aerea, soporte vital, parada cardiorrespiratoria) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Investigación y estadística: conceptos que más salen (estudio, investigacion, variable) y sus preguntas repetidas."
+   "tarea": "Investigación y estadística: conceptos que más salen (estudio, investigacion, muestra) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -8176,11 +8176,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Enfermería de salud mental: conceptos que más salen (depresion, ansiedad, trastorno bipolar) y sus preguntas repetidas."
+   "tarea": "Enfermería de salud mental: conceptos que más salen (ansiedad, depresion, esquizofrenia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Enfermería geriátrica: conceptos que más salen (fragilidad, caidas, demencia) y sus preguntas repetidas."
+   "tarea": "Enfermería geriátrica: conceptos que más salen (caidas, fragilidad, demencia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

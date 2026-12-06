@@ -66,8 +66,8 @@
    "ejemplos_es": [
     "satelite",
     "orbita",
-    "campo gravitatorio",
-    "gravitatorio"
+    "gravitatorio",
+    "campo gravitatorio"
    ]
   },
   {
@@ -183,8 +183,8 @@
    "ultima": "2024 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "lenz",
     "faraday",
+    "lenz",
     "flujo magnetico",
     "fuerza electromotriz"
    ]
@@ -4101,7 +4101,7 @@
    ]
   },
   {
-   "concepto": "gravitatorio",
+   "concepto": "campo gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4123,7 +4123,7 @@
    ]
   },
   {
-   "concepto": "campo gravitatorio",
+   "concepto": "gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4442,19 +4442,6 @@
    ]
   },
   {
-   "concepto": "newton",
-   "tema": "Interaccion gravitatoria",
-   "salio": 3,
-   "de": 20,
-   "pct": 15,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2018 Julio",
-    "2022 Julio"
-   ]
-  },
-  {
    "concepto": "gravitacion",
    "tema": "Interaccion gravitatoria",
    "salio": 3,
@@ -4465,6 +4452,19 @@
     "2017 Julio",
     "2018 Julio",
     "2018 Junio"
+   ]
+  },
+  {
+   "concepto": "newton",
+   "tema": "Interaccion gravitatoria",
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2022 Julio"
    ]
   },
   {
@@ -4494,19 +4494,6 @@
    ]
   },
   {
-   "concepto": "flujo magnetico",
-   "tema": "Induccion electromagnetica",
-   "salio": 3,
-   "de": 20,
-   "pct": 15,
-   "preguntas": 3,
-   "anios": [
-    "2021 Junio",
-    "2022 Julio",
-    "2023 Julio"
-   ]
-  },
-  {
    "concepto": "fuerza electromotriz",
    "tema": "Induccion electromagnetica",
    "salio": 3,
@@ -4517,6 +4504,19 @@
     "2021 Junio",
     "2023 Julio",
     "2024 Junio"
+   ]
+  },
+  {
+   "concepto": "flujo magnetico",
+   "tema": "Induccion electromagnetica",
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
+   "anios": [
+    "2021 Junio",
+    "2022 Julio",
+    "2023 Julio"
    ]
   },
   {
@@ -4798,21 +4798,6 @@
   },
   {
    "tema": "Optica geometrica",
-   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -4824,6 +4809,21 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
    ]
   },
   {
@@ -5902,21 +5902,6 @@
   },
   {
    "tema": "Optica geometrica",
-   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -5928,6 +5913,21 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
    ]
   },
   {
@@ -6971,7 +6971,7 @@
   },
   {
    "dias": "Días 6-10",
-   "tarea": "Interaccion gravitatoria: conceptos que más salen (satelite, orbita, campo gravitatorio) y sus preguntas repetidas."
+   "tarea": "Interaccion gravitatoria: conceptos que más salen (satelite, orbita, gravitatorio) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-15",
