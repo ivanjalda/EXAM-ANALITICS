@@ -360,7 +360,7 @@ function rsExtra(d, prem, bloqueo) {
     const vis = prem ? sub : sub.slice(0, 8);
     h += `<section class="sec panel" style="border-color:var(--teal)"><h2 style="margin-top:0">🎯 ${t("rs_prob")}</h2><p class="sub">${t("rs_prob_sub")}</p>
      <div style="overflow:auto"><table class="t"><thead><tr><th>#</th><th>${t("tema")}</th><th>%</th><th>${t("rs_preg")}</th></tr></thead><tbody>
-     ${vis.map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(x.concepto)}</b><br><small style="color:var(--mut)">${esc(x.tema)}</small></td><td style="min-width:170px"><div class="barra"><i style="width:${x.pct}%"></i></div><small><b>${x.pct}%</b> · ${t("rs_salio")} ${x.salio} ${t("rs_de")} ${x.de} ${t("rs_anios")}</small></td><td>${x.preguntas}</td></tr>`).join("")}
+     ${vis.map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(x.concepto.charAt(0).toUpperCase() + x.concepto.slice(1))}</b><br><small style="color:var(--mut)">${esc(x.tema)}</small></td><td style="min-width:170px"><div class="barra"><i style="width:${x.pct}%"></i></div><small><b>${x.pct}%</b> · ${t("rs_salio")} ${x.salio} ${t("rs_de")} ${x.de} ${t("rs_anios")}</small></td><td>${x.preguntas}</td></tr>`).join("")}
      </tbody></table></div>${prem || sub.length <= 8 ? "" : `<p style="text-align:center"><a class="btn gold" href="#/planes">⭐ ${t("rs_ver_todo")} (${sub.length})</a></p>`}</section>`;
   }
   const rep = d.repetidas || [];
