@@ -15,7 +15,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
 
@@ -35,6 +35,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 -u scripts/resumidor.py || echo "resumidor con avisos"
+
+      - name: Motor de bancos de exámenes (preguntas oficiales, probabilidades y simulacros)
+        timeout-minutes: 35
+        continue-on-error: true
+        run: python3 -u scripts/banco.py || echo "banco con avisos"
 
       - name: Motor de examenes, enlaces, estadisticas y publicacion diaria
         run: python3 -u scripts/exam_engine.py
