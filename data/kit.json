@@ -1,0 +1,20 @@
+{
+ "marca": "Study Analytic",
+ "web": "https://studyanalytic.com/",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "tg_token_env": [
+  "TELEGRAM_TOKEN"
+ ],
+ "tg_owner_env": [
+  "OWNER_CHAT_ID"
+ ],
+ "tg_canales_env": {
+  "es": "TELEGRAM_CHAT_ES",
+  "en": "TELEGRAM_CHAT_EN"
+ },
+ "analitica_url_env": "ANALITICA_URL",
+ "analitica_clave_env": "ANALITICA_CLAVE"
+}
