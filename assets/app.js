@@ -364,6 +364,7 @@ V.resumen = id => {
     ${(d.temas || []).map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(temaT(x.tema_es, x.tema_en))}</b>${(x.ejemplos_es || []).length && !en() ? `<br><small style="color:var(--mut)">${esc(x.ejemplos_es.join(" · "))}</small>` : ""}</td>
      <td style="min-width:150px">${x.peso != null ? `<div class="barra"><i style="width:${Math.min(100, x.peso * 3)}%"></i></div><small><b>${x.peso}%</b> ${t("rs_peso")} · ${t("rs_pct")} ${x.porcentaje}% ${t("rs_dexam")}</small>` : `<div class="barra"><i style="width:${x.porcentaje}%"></i></div><small>${t("rs_pct")} <b>${x.porcentaje}%</b> ${t("rs_dexam")}</small>`}</td><td>${x.preguntas}</td><td>${t(x.tendencia)}</td><td>${esc(convTxt(x.ultima || ""))}</td></tr>`).join("")}
     </tbody></table></div></section>
+   ${preguntasOrales(d).length >= 12 ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--gold)"><div style="font-size:30px">🇺🇸</div><div style="flex:1;min-width:220px"><h3 style="margin:0">${en() ? "Citizenship interview simulator — free" : "Simulacro gratis de la entrevista de ciudadanía"}</h3><p class="sub" style="margin:4px 0 0">${en() ? "Up to 20 official questions, pass with 12, like the real 2025 test." : "Hasta 20 preguntas oficiales, apruebas con 12, como la prueba real de 2025."}</p></div><a class="btn gold" href="#/entrevista/${id}">${en() ? "Start the interview" : "Empezar la entrevista"} →</a></section>` : ""}
    ${preguntasPractica(d).length ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--teal)"><div style="font-size:30px">🎯</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pr_t")}</b><br><span style="color:var(--mut)">${t("pr_sub")}</span></div><a class="btn pri" href="#/practica/${d.id}">${t("pr_btn")} (${prem ? preguntasPractica(d).length : Math.min(LIBRES, preguntasPractica(d).length)})</a></section>` : ""}
    ${rsExtra(d, prem, bloqueo)}
    <div class="grid g2 sec">
@@ -437,6 +438,46 @@ V.practica = id => {
    ${PRACT.resp ? `<p class="${PRACT.resp === g.correcta ? "bien" : "malmsg"}">${PRACT.resp === g.correcta ? "✅ " + t("pr_bien") : "❌ " + t("pr_mal") + " <b>" + esc(g.correcta) + "</b>."}</p><button class="btn pri" data-pr-sig="1">${t("pr_sig")} →</button>` : ""}
    <p><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))} · ${t("rs_fuente")}: ${esc(instT(d.institucion))}</small></p></section>`;
 };
+// Simulacro de la entrevista oral de ciudadanía (regla oficial 2025: hasta 20 preguntas; aprueba con 12 aciertos, para con 9 fallos)
+const ENT = { id: null, qs: [], i: 0, ok: 0, mal: 0, ver: false };
+function preguntasOrales(d) {
+  const vistos = new Set();
+  return (d.simulacro || []).concat(d.repetidas || []).filter(g => String(g.texto || "").includes(" • ") && !vistos.has(g.texto) && vistos.add(g.texto))
+    .map(g => { const p = String(g.texto).split(" • "); return { q: p[0].trim(), r: p.slice(1).map(x => x.trim()).filter(Boolean), tema: g.tema, anios: g.anios || [] }; });
+}
+V.entrevista = id => {
+  if (!RS.det[id]) { fetch("data/resumenes/" + id + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { RS.det[id] = d; render(); }).catch(() => { RS.det[id] = { error: 1 }; render(); }); return `<div class="empty">…</div>`; }
+  const d = RS.det[id]; if (d.error) return V.nf();
+  if (ENT.id !== id) { const qs = preguntasOrales(d).sort(() => Math.random() - .5).slice(0, 20); Object.assign(ENT, { id, qs, i: 0, ok: 0, mal: 0, ver: false }); }
+  const E = en();
+  const cab = `<p><a href="#/resumen/${id}">← ${esc(E ? d.asignatura_en : d.asignatura_es)}</a></p><h1>🇺🇸 ${E ? "Citizenship interview simulator" : "Simulacro de la entrevista de ciudadanía"}</h1>
+   <p class="sub">${E ? "Like the real 2025 civics test: the officer asks up to 20 questions out loud; you pass with 12 correct and the test stops at 9 wrong. Answer out loud, then check the official answer." : "Como la prueba oficial de 2025: el oficial hace hasta 20 preguntas en voz alta; apruebas con 12 aciertos y la prueba se para con 9 fallos. Responde en voz alta (en inglés, como en la entrevista) y mira la respuesta oficial."}</p>`;
+  if (!ENT.qs.length) return cab + `<div class="empty">—</div>`;
+  const fin = ENT.ok >= 12 || ENT.mal >= 9 || ENT.i >= ENT.qs.length;
+  if (fin) {
+    const aprobado = ENT.ok >= 12 || (ENT.i >= ENT.qs.length && ENT.ok / Math.max(1, ENT.i) >= .6);
+    return cab + `<section class="panel" style="text-align:center;border-color:${aprobado ? "var(--teal)" : "var(--gold)"}"><div style="font-size:40px">${aprobado ? "🎉" : "📚"}</div>
+     <h2>${aprobado ? (E ? "You would pass!" : "¡Aprobarías!") : (E ? "Not yet — keep practising" : "Todavía no — sigue practicando")}</h2>
+     <p><b>${ENT.ok}</b> ${E ? "correct" : "aciertos"} · <b>${ENT.mal}</b> ${E ? "wrong" : "fallos"}</p>
+     <p class="sub">${E ? "Premium gives you the full list of most likely questions with official answers and a printable PDF mock test." : "Con Premium tienes la lista completa de preguntas más probables con su respuesta oficial y un simulacro en PDF para imprimir."}</p>
+     ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : ""}
+     <p><button class="btn" data-ent-reset="1">↺ ${E ? "New interview" : "Otra entrevista"}</button> <a class="btn" href="#/resumen/${id}">📑 ${E ? "Topic summary" : "Resumen por temas"}</a></p>
+     <p><small style="color:var(--mut)">${E ? "Practice only. Official questions and answers from USCIS; check uscis.gov for your version (2008 or 2025)." : "Solo práctica. Preguntas y respuestas oficiales de USCIS; confirma en uscis.gov qué versión te toca (2008 o 2025)."}</small></p></section>`;
+  }
+  const g = ENT.qs[ENT.i];
+  return cab + `<section class="panel"><div class="meta"><span class="tag">${E ? "Question" : "Pregunta"} ${ENT.i + 1}</span><span class="tag ok">✅ ${ENT.ok} / 12</span><span class="tag">❌ ${ENT.mal} / 9</span><span class="tag">${esc(temaT(g.tema))}</span></div>
+   <p style="font-size:20px;margin:16px 0" lang="en"><b>${esc(g.q)}</b></p>
+   ${ENT.ver ? `<div class="sec note info"><b>${E ? "Official answers (any one is valid unless the question asks for more):" : "Respuestas oficiales (vale cualquiera, salvo que la pregunta pida más de una):"}</b><ul lang="en">${g.r.slice(0, 12).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+     <p>${E ? "Did you get it right?" : "¿La acertaste?"}</p><div class="cta" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn pri" data-ent-ok="1">✅ ${E ? "Yes" : "Sí"}</button><button class="btn" data-ent-mal="1">❌ ${E ? "No" : "No"}</button></div>`
+     : `<button class="btn pri" data-ent-ver="1">👀 ${E ? "Show official answer" : "Ver respuesta oficial"}</button>`}
+   <p><small style="color:var(--mut)">${esc(g.anios.map(convTxt).join(" · "))} · ${t("rs_fuente")}: USCIS</small></p></section>`;
+};
+document.addEventListener("click", ev => {
+  const c = s => ev.target.closest && ev.target.closest(s);
+  if (c("[data-ent-ver]")) { ENT.ver = true; render(); return; }
+  if (c("[data-ent-ok]") || c("[data-ent-mal]")) { if (c("[data-ent-ok]")) ENT.ok++; else ENT.mal++; ENT.i++; ENT.ver = false; render(); scrollTo(0, 0); return; }
+  if (c("[data-ent-reset]")) { ENT.id = null; render(); }
+});
 document.addEventListener("click", ev => {
   const op = ev.target.closest && ev.target.closest("[data-pr-op]");
   if (op && !PRACT.resp) { const d = RS.det[PRACT.id]; const g = preguntasPractica(d)[PRACT.i]; PRACT.resp = op.dataset.prOp; if (PRACT.resp === g.correcta) PRACT.ok++; render(); return; }
@@ -640,7 +681,7 @@ function render() {
   $("#pie-txt").textContent = t("pie");
   $("#bot-i").placeholder = t("buscar");
   const fn = V[ruta];
-  $("#app").innerHTML = ruta === "practica" ? V.practica(h[1]) : ruta === "simulacro" ? V.simulacro(h[1]) : ruta === "resumen" ? V.resumen(h[1]) : ruta === "examen" ? V.examen(h[1]) : ruta === "panel" ? (P.isOwner() ? `<section class="panel"><h1 style="margin-top:0">👑 ${t("pan_t")}</h1>${panelHTML()}</section>` : V["mi-espacio"]()) : fn ? fn() : V.nf();
+  $("#app").innerHTML = ruta === "practica" ? V.practica(h[1]) : ruta === "entrevista" ? V.entrevista(h[1]) : ruta === "simulacro" ? V.simulacro(h[1]) : ruta === "resumen" ? V.resumen(h[1]) : ruta === "examen" ? V.examen(h[1]) : ruta === "panel" ? (P.isOwner() ? `<section class="panel"><h1 style="margin-top:0">👑 ${t("pan_t")}</h1>${panelHTML()}</section>` : V["mi-espacio"]()) : fn ? fn() : V.nf();
   const titulo = { inicio: "", examen: (exById(h[1]) ? exName(exById(h[1])) : "") }[ruta];
   document.title = (titulo !== undefined && titulo !== "" ? titulo : ruta !== "inicio" ? t("m_" + ruta) : "") + (ruta !== "inicio" ? " · " : "") + "Study Analytic" + (ruta === "inicio" ? (en() ? " · Official exams, careers & courses" : " · Exámenes oficiales, carreras y cursos") : "");
   bind();
