@@ -1,0 +1,43 @@
+name: Diagnostico lector de examenes
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache_examenes
+          key: examenes-none
+          restore-keys: examenes-
+      - name: Muestra de texto
+        run: |
+          python3 - <<'PY' || true
+          import glob, sys, os
+          sys.path.insert(0, "scripts")
+          import banco
+          for d in ["mir", "pir", "ccse-nacionalidad"]:
+              fs = [f for f in sorted(glob.glob(".cache_examenes/bancos/%s/*.pdf" % d)) if not f.endswith("_r.pdf")]
+              print("=========", d, len(fs))
+              for f in fs[-1:]:
+                  for c in glob.glob(f[:-4] + "_col*.txt"):
+                      os.remove(c)
+                  t = banco.texto_columnas(f)
+                  ps = banco.separar(t, "1-4" if d != "ccse-nacionalidad" else "a-c")
+                  print("PREGUNTAS:", len(ps))
+                  lin = banco.limpiar_lineas(t)
+                  import re
+                  ult = ps[-1]["n"] if ps else 0
+                  print("ULTIMA:", ult, ps[-1]["opciones"] if ps else "")
+                  k = [i for i, l in enumerate(lin) if re.match(r"^%d\s*\." % (ult + 1), l)]
+                  j = [i for i, l in enumerate(lin) if re.match(r"^%d\s*\." % ult, l)]
+                  print("POS", ult, j[:5], "POS", ult + 1, k[:5])
+                  ini = j[-1] if j else 0
+                  for l in lin[ini:ini + 45]:
+                      print("|", l[:90])
+          PY

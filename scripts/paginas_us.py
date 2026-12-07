@@ -70,7 +70,7 @@ def pagina(ruta, idioma, gemela, titulo, desc, cuerpo, faq):
 <meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld}</script>
 <style>.art{{max-width:none}}.art h2{{margin-top:28px}}.art p,.art li{{color:#cbd5e1;font-size:16px}}.cta{{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}}</style></head>
 <body><header class="top"><div class="wrap bar"><a class="brand" href="{n}#/inicio"><img src="{n}img/logo.svg" alt="Study Analytic" width="36" height="36"><span>STUDY ANALYTIC</span></a>
-<nav class="menu" style="display:flex">{menu}</nav><a class="btn sm gold" href="{pago}" rel="noopener">⭐ Premium</a></div></header>
+<nav class="menu simple" style="display:flex">{menu}</nav><a class="btn sm gold" href="{pago}" rel="noopener">⭐ Premium</a></div></header>
 <main class="wrap"><article class="panel art">{c}</article></main>
 <footer><div class="wrap">© {anio} Community16 LLC · Study Analytic · <a href="{n}legal.html">Legal</a> · contacto@studyanalytic.com</div></footer></body></html>
 """.format(lang=idioma, t=e(titulo), d=e(desc), w=WEB, r=ruta, alt=alt, n=nivel, ld=json.dumps(ld, ensure_ascii=False), menu=menu,
@@ -145,12 +145,18 @@ def hub(idioma, items):
     EN = idioma == "en"
     ruta = ("us/" if EN else "es-us/") + "index.html"
     tit = "U.S. exam summaries: most tested topics from official exams" if EN else "Exámenes de EE. UU.: temas que más salen, en español"
-    desc = ("USMLE, LSAT, AP, ACT, GRE, TOEFL, bar exam and U.S. citizenship test: topics ranked by how often they appear in official exams."
-            if EN else "USMLE, LSAT, AP, ACT, GRE, TOEFL, examen de abogacía y examen de ciudadanía americana: temas ordenados por lo que más sale en exámenes oficiales.")
+    desc = ("SAT, USMLE, LSAT, AP, ACT, GRE, TOEFL, bar exam and U.S. citizenship test: topics ranked by how often they appear in official exams."
+            if EN else "SAT, USMLE, LSAT, AP, ACT, GRE, TOEFL, examen de abogacía y examen de ciudadanía americana: temas ordenados por lo que más sale en exámenes oficiales.")
     lista = "".join("<a class='card' href='%s' style='text-decoration:none;color:inherit'><h3>%s</h3><p>%s</p></a>" % (
         os.path.basename(r), e(t), e(s)) for r, t, s in items)
     c = "<div class='kicker'>Study Analytic</div><h1>%s</h1><p class='lead'>%s</p><div class='grid g3'>%s</div>" % (e(tit), e(desc), lista)
     return ruta, pagina(ruta, idioma, ("es-us/index.html" if EN else "us/index.html"), tit, desc, c, [])
+
+
+FIJAS = [
+    ("us/sat-question-breakdown.html", "SAT: questions per topic (official College Board specs)", "Official specifications",
+     "es-us/sat-que-entra-preguntas-por-tema.html", "SAT: qué entra y cuántas preguntas hay de cada tema", "Especificaciones oficiales"),
+]
 
 
 def main():
@@ -176,6 +182,12 @@ def main():
             rutas.append(ruta)
         items_en.append((r_en, t_en, "%d official sources" % len(d.get("convocatorias", []))))
         items_es.append((r_es, t_es, "%d fuentes oficiales" % len(d.get("convocatorias", []))))
+    # páginas hechas a mano (no salen de los datos): van primero en los índices si existen
+    for r_en, t_en, s_en, r_es, t_es, s_es in FIJAS:
+        if os.path.exists(os.path.join(RAIZ, r_es)):
+            items_es.insert(0, (r_es, t_es, s_es))
+        if os.path.exists(os.path.join(RAIZ, r_en)):
+            items_en.insert(0, (r_en, t_en, s_en))
     for idioma, items in (("en", items_en), ("es", items_es)):
         ruta, contenido = hub(idioma, items)
         with open(os.path.join(RAIZ, ruta), "w", encoding="utf-8") as f:
