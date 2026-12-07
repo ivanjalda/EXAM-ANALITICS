@@ -11,7 +11,7 @@
  "fuente": "https://www.usmle.org/exam-resources",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
   "2026 Step 1 – Sample Test Questions (119 preguntas)"
@@ -99,8 +99,8 @@
    "ejemplos_es": [
     "gestation",
     "pregnancy",
-    "prenatal",
-    "labor"
+    "labor",
+    "prenatal"
    ]
   },
   {
@@ -115,9 +115,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "lung",
-    "asthma",
     "pneumonia",
-    "pleural effusion"
+    "asthma",
+    "tuberculosis"
    ]
   },
   {
@@ -149,8 +149,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "kidney",
-    "urinary tract infection",
     "creatinine",
+    "urinary tract infection",
     "dialysis"
    ]
   },
@@ -167,8 +167,8 @@
    "ejemplos_es": [
     "rash",
     "fracture",
-    "osteoporosis",
-    "melanoma"
+    "gout",
+    "osteoporosis"
    ]
   },
   {
@@ -199,10 +199,10 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "headache",
     "seizure",
-    "parkinson",
-    "vision"
+    "headache",
+    "vision",
+    "parkinson"
    ]
   },
   {
@@ -216,8 +216,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "inhibitor",
     "dose",
+    "inhibitor",
     "adverse effect",
     "receptor"
    ]
@@ -264,8 +264,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "edema",
-    "atrophy",
-    "biopsy"
+    "biopsy",
+    "atrophy"
    ]
   },
   {
@@ -311,9 +311,9 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
+    "complement",
     "antibody",
-    "hypersensitivity",
-    "complement"
+    "hypersensitivity"
    ]
   },
   {
@@ -327,8 +327,8 @@
    "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "antibiotic",
-    "bacteria"
+    "bacteria",
+    "antibiotic"
    ]
   },
   {
@@ -370,8 +370,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "interpreter",
-    "ethics"
+    "ethics",
+    "interpreter"
    ]
   },
   {
@@ -385,8 +385,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "genetic",
-    "mutation"
+    "mutation",
+    "genetic"
    ]
   },
   {
@@ -2164,7 +2164,7 @@
    ]
   },
   {
-   "concepto": "seizure",
+   "concepto": "headache",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2176,7 +2176,7 @@
    ]
   },
   {
-   "concepto": "headache",
+   "concepto": "seizure",
    "tema": "Sistema nervioso y sentidos",
    "salio": 2,
    "de": 2,
@@ -2366,11 +2366,11 @@
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, pregnancy, prenatal) y sus preguntas repetidas."
+   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, pregnancy, labor) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Sistema respiratorio: conceptos que más salen (lung, asthma, pneumonia) y sus preguntas repetidas."
+   "tarea": "Sistema respiratorio: conceptos que más salen (lung, pneumonia, asthma) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -2378,11 +2378,11 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, urinary tract infection, creatinine) y sus preguntas repetidas."
+   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, creatinine, urinary tract infection) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, osteoporosis) y sus preguntas repetidas."
+   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, gout) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -2390,11 +2390,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, parkinson) y sus preguntas repetidas."
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (seizure, headache, vision) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Farmacología: conceptos que más salen (inhibitor, dose, adverse effect) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (dose, inhibitor, adverse effect) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -52,8 +52,8 @@
    "ejemplos_es": [
     "mol",
     "estequiometria",
-    "formulacion",
-    "nomenclatura"
+    "nomenclatura",
+    "formulacion"
    ]
   },
   {
@@ -70,7 +70,7 @@
     "acido",
     "base",
     "neutralizacion",
-    "hidrolisis"
+    "poh"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "metalico"
+    "polaridad"
    ]
   },
   {
@@ -171,8 +171,8 @@
    "ejemplos_es": [
     "organica",
     "grupo funcional",
-    "aldehido",
-    "cetona"
+    "ester",
+    "aldehido"
    ]
   },
   {
@@ -1832,7 +1832,7 @@
    ]
   },
   {
-   "concepto": "formulacion",
+   "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
@@ -1844,7 +1844,7 @@
    ]
   },
   {
-   "concepto": "nomenclatura",
+   "concepto": "formulacion",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
@@ -1868,7 +1868,7 @@
    ]
   },
   {
-   "concepto": "aldehido",
+   "concepto": "cetona",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -1880,7 +1880,7 @@
    ]
   },
   {
-   "concepto": "cetona",
+   "concepto": "aldehido",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2551,7 +2551,7 @@
   },
   {
    "dias": "Días 6-9",
-   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, formulacion) y sus preguntas repetidas."
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, nomenclatura) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -2579,7 +2579,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, aldehido) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, ester) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",

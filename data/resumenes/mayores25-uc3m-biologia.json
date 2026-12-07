@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2026 Prueba (examen 1)",
   "2026 Prueba (examen 2)"
@@ -29,10 +29,10 @@
    "ultima": "2026 Prueba (examen 2)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "atp",
     "ciclo de krebs",
-    "fermentacion",
-    "metabolismo"
+    "atp",
+    "fosforilacion oxidativa",
+    "fermentacion"
    ]
   },
   {
@@ -48,8 +48,8 @@
    "ejemplos_es": [
     "celula",
     "eucariota",
-    "pared celular",
-    "procariota"
+    "procariota",
+    "pared celular"
    ]
   },
   {
@@ -98,9 +98,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "antigeno",
-    "anticuerpo",
     "inmunidad",
-    "sistema inmunitario"
+    "anticuerpo",
+    "inmunidad humoral"
    ]
   },
   {
@@ -116,8 +116,8 @@
    "ejemplos_es": [
     "gen",
     "codigo genetico",
-    "transcripcion",
-    "codon"
+    "codon",
+    "traduccion"
    ]
   },
   {
@@ -151,7 +151,7 @@
     "lipidos",
     "acidos grasos",
     "fosfolipidos",
-    "trigliceridos"
+    "esteroides"
    ]
   },
   {
@@ -213,8 +213,8 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "ciclo de calvin",
-    "fotosintesis"
+    "fotosintesis",
+    "ciclo de calvin"
    ]
   },
   {
@@ -1273,11 +1273,11 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, ciclo de krebs, fermentacion) y sus preguntas repetidas."
+   "tarea": "Metabolismo: catabolismo: conceptos que más salen (ciclo de krebs, atp, fosforilacion oxidativa) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
-   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, pared celular) y sus preguntas repetidas."
+   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, procariota) y sus preguntas repetidas."
   },
   {
    "dias": "Días 7-8",
@@ -1289,11 +1289,11 @@
   },
   {
    "dias": "Días 11-12",
-   "tarea": "Inmunologia: conceptos que más salen (antigeno, anticuerpo, inmunidad) y sus preguntas repetidas."
+   "tarea": "Inmunologia: conceptos que más salen (antigeno, inmunidad, anticuerpo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
-   "tarea": "Genetica molecular: conceptos que más salen (gen, codigo genetico, transcripcion) y sus preguntas repetidas."
+   "tarea": "Genetica molecular: conceptos que más salen (gen, codigo genetico, codon) y sus preguntas repetidas."
   },
   {
    "dias": "Días 15-16",
@@ -1317,7 +1317,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Metabolismo: anabolismo y fotosintesis: conceptos que más salen (ciclo de calvin, fotosintesis) y sus preguntas repetidas."
+   "tarea": "Metabolismo: anabolismo y fotosintesis: conceptos que más salen (fotosintesis, ciclo de calvin) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -82,8 +82,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "matriz",
-    "inversa",
     "matrices",
+    "inversa",
     "identidad"
    ]
   },
@@ -197,9 +197,9 @@
    "ultima": "2024 Julio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "grafica",
+    "representar",
     "dominio",
-    "representar"
+    "grafica"
    ]
   }
  ],
@@ -3022,6 +3022,23 @@
    ]
   },
   {
+   "tema": "Matrices y determinantes",
+   "texto": "Averiguar los valores de 𝑘 para los que la matriz 𝐴 tiene inversa",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio",
+    "2020 Julio",
+    "2022 Julio",
+    "2023 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
    "tema": "Geometria: vectores, rectas y planos",
    "texto": "Estudiar la posición relativa de la recta 𝑠: { con el plano 𝜋",
    "opciones": {},
@@ -3036,23 +3053,6 @@
     "2024 Julio",
     "2024 Junio",
     "2026 Junio"
-   ]
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Calcular la matriz inversa de 𝐴, cuando 𝑘 = 1 Bloque",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 20,
-   "pct": 30,
-   "anios": [
-    "2018 Junio",
-    "2019 Julio",
-    "2020 Julio",
-    "2022 Julio",
-    "2023 Junio",
-    "2026 Julio"
    ]
   },
   {
@@ -3106,7 +3106,7 @@
   },
   {
    "tema": "Matrices y determinantes",
-   "texto": "Calcular el valor de la matriz 𝑀 = 𝑋 2 − 𝑌 2 , siendo 𝑋 e 𝑌 las matrices que son solución del siguiente sistema:",
+   "texto": "Averiguar la matriz 𝑋 que cumple la siguiente 2 1 3 ecuación matricial: 𝐷 · 𝑋 = −30 ( 0 1 4 2B",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -3466,6 +3466,23 @@
    ]
   },
   {
+   "tema": "Matrices y determinantes",
+   "texto": "Averiguar los valores de 𝑘 para los que la matriz 𝐴 tiene inversa",
+   "opciones": {},
+   "correcta": null,
+   "salio": 6,
+   "de": 20,
+   "pct": 30,
+   "anios": [
+    "2018 Junio",
+    "2019 Julio",
+    "2020 Julio",
+    "2022 Julio",
+    "2023 Junio",
+    "2026 Julio"
+   ]
+  },
+  {
    "tema": "Geometria: vectores, rectas y planos",
    "texto": "Estudiar la posición relativa de la recta 𝑠: { con el plano 𝜋",
    "opciones": {},
@@ -3480,23 +3497,6 @@
     "2024 Julio",
     "2024 Junio",
     "2026 Junio"
-   ]
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Calcular la matriz inversa de 𝐴, cuando 𝑘 = 1 Bloque",
-   "opciones": {},
-   "correcta": null,
-   "salio": 6,
-   "de": 20,
-   "pct": 30,
-   "anios": [
-    "2018 Junio",
-    "2019 Julio",
-    "2020 Julio",
-    "2022 Julio",
-    "2023 Junio",
-    "2026 Julio"
    ]
   },
   {
@@ -3550,7 +3550,7 @@
   },
   {
    "tema": "Matrices y determinantes",
-   "texto": "Calcular el valor de la matriz 𝑀 = 𝑋 2 − 𝑌 2 , siendo 𝑋 e 𝑌 las matrices que son solución del siguiente sistema:",
+   "texto": "Averiguar la matriz 𝑋 que cumple la siguiente 2 1 3 ecuación matricial: 𝐷 · 𝑋 = −30 ( 0 1 4 2B",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -3977,7 +3977,7 @@
   },
   {
    "dias": "Días 14-17",
-   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, inversa, matrices) y sus preguntas repetidas."
+   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, matrices, inversa) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-20",

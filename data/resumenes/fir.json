@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -138,8 +138,8 @@
    "ejemplos_es": [
     "disolucion",
     "capsula",
-    "comprimido",
-    "estabilidad"
+    "estabilidad",
+    "comprimido"
    ]
   },
   {
@@ -156,7 +156,7 @@
     "anemia",
     "glucosa",
     "orina",
-    "marcador"
+    "coagulacion"
    ]
   },
   {
@@ -173,7 +173,7 @@
     "equilibrio",
     "cromatografia",
     "solubilidad",
-    "tampon"
+    "valoracion"
    ]
   },
   {
@@ -189,8 +189,8 @@
    "ejemplos_es": [
     "musculo",
     "filtracion glomerular",
-    "gasto cardiaco",
-    "neurona"
+    "neurona",
+    "gasto cardiaco"
    ]
   },
   {
@@ -223,8 +223,8 @@
    "ejemplos_es": [
     "ensayo clinico",
     "prevalencia",
-    "receta",
-    "incidencia"
+    "estadistica",
+    "receta"
    ]
   },
   {
@@ -240,8 +240,8 @@
    "ejemplos_es": [
     "intoxicacion",
     "metales pesados",
-    "antidoto",
-    "paracetamol"
+    "paracetamol",
+    "antidoto"
    ]
   },
   {
@@ -255,9 +255,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "mutacion",
     "cromosoma",
-    "herencia",
+    "mutacion",
+    "polimorfismo",
     "clonacion"
    ]
   },
@@ -273,9 +273,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "farmacia hospitalaria",
-    "atencion farmaceutica",
     "nutricion parenteral",
-    "farmacovigilancia"
+    "farmacovigilancia",
+    "atencion farmaceutica"
    ]
   },
   {
@@ -8222,20 +8222,6 @@
    ]
   },
   {
-   "concepto": "escherichia",
-   "tema": "Microbiología y parasitología",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 6,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2022 Convocatoria 2022/2023 (examen enero 2023)",
-    "2023 Convocatoria 2023/2024 (examen enero 2024)",
-    "2025 Convocatoria 2025/2026"
-   ]
-  },
-  {
    "concepto": "mycobacterium",
    "tema": "Microbiología y parasitología",
    "salio": 4,
@@ -8247,6 +8233,20 @@
     "2020 Convocatoria 2020/2021 (examen marzo 2021)",
     "2022 Convocatoria 2022/2023 (examen enero 2023)",
     "2024 Convocatoria 2024/2025"
+   ]
+  },
+  {
+   "concepto": "escherichia",
+   "tema": "Microbiología y parasitología",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2022 Convocatoria 2022/2023 (examen enero 2023)",
+    "2023 Convocatoria 2023/2024 (examen enero 2024)",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
@@ -9627,7 +9627,7 @@
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Tecnología farmacéutica: conceptos que más salen (disolucion, capsula, comprimido) y sus preguntas repetidas."
+   "tarea": "Tecnología farmacéutica: conceptos que más salen (disolucion, capsula, estabilidad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -9639,7 +9639,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Fisiología y fisiopatología: conceptos que más salen (musculo, filtracion glomerular, gasto cardiaco) y sus preguntas repetidas."
+   "tarea": "Fisiología y fisiopatología: conceptos que más salen (musculo, filtracion glomerular, neurona) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

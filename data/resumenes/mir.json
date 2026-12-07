@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -35,8 +35,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "infarto",
-    "electrocardiograma",
     "hipertension arterial",
+    "electrocardiograma",
     "fibrilacion auricular"
    ]
   },
@@ -68,8 +68,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "gestacion",
     "embarazo",
+    "gestacion",
     "parto",
     "cancer de mama"
    ]
@@ -88,7 +88,7 @@
     "creatinina",
     "filtrado glomerular",
     "hematuria",
-    "proteinuria"
+    "glomerulonefritis"
    ]
   },
   {
@@ -105,7 +105,7 @@
     "endoscopia",
     "cirrosis",
     "colonoscopia",
-    "colitis ulcerosa"
+    "colangitis"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "ejemplos_es": [
     "fractura",
     "cadera",
-    "luxacion",
-    "rodilla"
+    "rodilla",
+    "luxacion"
    ]
   },
   {
@@ -170,8 +170,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "baja",
    "ejemplos_es": [
-    "parkinson",
     "demencia",
+    "parkinson",
     "cefalea",
     "alzheimer"
    ]
@@ -188,8 +188,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "dosis",
-    "receptor",
     "agonista",
+    "receptor",
     "inhibidor"
    ]
   },
@@ -256,9 +256,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "linfoma",
-    "leucemia",
     "anemia hemolitica",
-    "purpura"
+    "leucemia",
+    "transfusion"
    ]
   },
   {
@@ -326,7 +326,7 @@
     "metastasis",
     "radioterapia",
     "quimioterapia",
-    "inmunoterapia"
+    "terapia dirigida"
    ]
   },
   {
@@ -377,7 +377,7 @@
     "linfocitos t",
     "linfocitos b",
     "interleucina",
-    "hla"
+    "inmunoglobulina"
    ]
   },
   {
@@ -392,8 +392,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "hipoacusia",
-    "acufenos",
     "vertigo",
+    "acufenos",
     "laringe"
    ]
   },
@@ -410,7 +410,7 @@
    "ejemplos_es": [
     "mutacion",
     "cromosoma",
-    "expansion de tripletes",
+    "cariotipo",
     "herencia autosomica dominante"
    ]
   },
@@ -426,8 +426,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "shock",
-    "ventilacion mecanica",
     "intubacion",
+    "ventilacion mecanica",
     "shock septico"
    ]
   },
@@ -445,7 +445,7 @@
     "sensibilidad",
     "especificidad",
     "valor predictivo",
-    "correlacion"
+    "tamaño muestral"
    ]
   },
   {
@@ -461,8 +461,8 @@
    "ejemplos_es": [
     "apendicitis",
     "colecistitis",
-    "diverticulitis",
-    "obstruccion intestinal"
+    "obstruccion intestinal",
+    "peritonitis"
    ]
   },
   {
@@ -479,7 +479,7 @@
     "atencion primaria",
     "opioides",
     "riesgo cardiovascular",
-    "tabaquismo"
+    "morfina"
    ]
   },
   {
@@ -494,9 +494,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "hormona",
-    "potencial de accion",
     "filtracion glomerular",
-    "vitamina"
+    "vitamina",
+    "potencial de accion"
    ]
   },
   {
@@ -529,8 +529,8 @@
    "ejemplos_es": [
     "cancer de prostata",
     "psa",
-    "reflujo vesicoureteral",
-    "hiperplasia benigna de prostata"
+    "hiperplasia benigna de prostata",
+    "reflujo vesicoureteral"
    ]
   },
   {
@@ -545,8 +545,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "carcinoma basocelular",
+    "dermatitis atopica",
     "psoriasis",
-    "liquen plano",
     "stevens-johnson"
    ]
   },
@@ -562,9 +562,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "traumatismo craneoencefalico",
-    "hematoma subdural",
     "glasgow",
-    "traumatismo toracico"
+    "traumatismo toracico",
+    "hematoma subdural"
    ]
   },
   {
@@ -579,9 +579,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "eutanasia",
-    "seguridad del paciente",
     "secreto profesional",
-    "instrucciones previas"
+    "confidencialidad",
+    "historia clinica"
    ]
   },
   {
@@ -596,9 +596,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "trombosis venosa profunda",
+    "embolia arterial",
     "sindrome de leriche",
-    "aneurisma de aorta abdominal",
-    "embolia arterial"
+    "aneurisma de aorta abdominal"
    ]
   },
   {
@@ -8309,7 +8309,7 @@
    ]
   },
   {
-   "concepto": "antipsicotico",
+   "concepto": "litio",
    "tema": "Psiquiatría",
    "salio": 6,
    "de": 7,
@@ -8325,7 +8325,7 @@
    ]
   },
   {
-   "concepto": "litio",
+   "concepto": "antipsicotico",
    "tema": "Psiquiatría",
    "salio": 6,
    "de": 7,
@@ -10094,7 +10094,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cardiología: conceptos que más salen (infarto, electrocardiograma, hipertension arterial) y sus preguntas repetidas."
+   "tarea": "Cardiología: conceptos que más salen (infarto, hipertension arterial, electrocardiograma) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -10102,7 +10102,7 @@
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Ginecología y Obstetricia: conceptos que más salen (gestacion, embarazo, parto) y sus preguntas repetidas."
+   "tarea": "Ginecología y Obstetricia: conceptos que más salen (embarazo, gestacion, parto) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
@@ -10118,7 +10118,7 @@
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, luxacion) y sus preguntas repetidas."
+   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, rodilla) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -10126,11 +10126,11 @@
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Neurología: conceptos que más salen (parkinson, demencia, cefalea) y sus preguntas repetidas."
+   "tarea": "Neurología: conceptos que más salen (demencia, parkinson, cefalea) y sus preguntas repetidas."
   },
   {
    "dias": "Días 22-23",
-   "tarea": "Farmacología: conceptos que más salen (dosis, receptor, agonista) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (dosis, agonista, receptor) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

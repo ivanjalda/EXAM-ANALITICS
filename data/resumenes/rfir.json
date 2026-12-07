@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021",
@@ -103,8 +103,8 @@
    "ejemplos_es": [
     "detector",
     "rayos x",
-    "ultrasonidos",
-    "resolucion espacial"
+    "ruido",
+    "tubo de rayos x"
    ]
   },
   {
@@ -120,8 +120,8 @@
    "ejemplos_es": [
     "camara de ionizacion",
     "dosis absorbida",
-    "dosimetro",
-    "exposicion"
+    "exposicion",
+    "dosimetro"
    ]
   },
   {
@@ -6921,11 +6921,11 @@
   },
   {
    "dias": "Día 11",
-   "tarea": "Radiodiagnóstico e imagen: conceptos que más salen (detector, rayos x, ultrasonidos) y sus preguntas repetidas."
+   "tarea": "Radiodiagnóstico e imagen: conceptos que más salen (detector, rayos x, ruido) y sus preguntas repetidas."
   },
   {
    "dias": "Día 12",
-   "tarea": "Dosimetría: conceptos que más salen (camara de ionizacion, dosis absorbida, dosimetro) y sus preguntas repetidas."
+   "tarea": "Dosimetría: conceptos que más salen (camara de ionizacion, dosis absorbida, exposicion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 13",

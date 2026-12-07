@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2020 Julio (ordinaria, día 6)",
   "2020 Julio (ordinaria, día 7)",
@@ -47,8 +47,8 @@
    "ejemplos_es": [
     "granada",
     "al-andalus",
-    "taifas",
-    "nazari"
+    "nazari",
+    "taifas"
    ]
   },
   {
@@ -64,8 +64,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "reyes catolicos",
-    "union dinastica"
+    "union dinastica",
+    "reyes catolicos"
    ]
   },
   {
@@ -99,7 +99,7 @@
     "colonizaciones",
     "neolitico",
     "paleolitico",
-    "fenicios"
+    "reino visigodo"
    ]
   },
   {
@@ -200,8 +200,8 @@
    "ejemplos_es": [
     "union europea",
     "transicion",
-    "estado de las autonomias",
-    "constitucion de 1978"
+    "constitucion de 1978",
+    "estado de las autonomias"
    ]
   },
   {
@@ -218,7 +218,7 @@
     "isabel ii",
     "constitucion de 1869",
     "desamortizacion",
-    "regencia"
+    "guerras carlistas"
    ]
   },
   {
@@ -234,8 +234,8 @@
    "ejemplos_es": [
     "guerra de la independencia",
     "fernando vii",
-    "cortes de cadiz",
-    "constitucion de 1812"
+    "constitucion de 1812",
+    "cortes de cadiz"
    ]
   },
   {
@@ -3321,6 +3321,29 @@
    ]
   },
   {
+   "concepto": "aragon",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 13,
+   "de": 18,
+   "pct": 72,
+   "preguntas": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
    "concepto": "navarra",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
@@ -3345,29 +3368,6 @@
   },
   {
    "concepto": "castilla",
-   "tema": "Reinos cristianos y Reconquista",
-   "salio": 13,
-   "de": 18,
-   "pct": 72,
-   "preguntas": 14,
-   "anios": [
-    "2020 Septiembre (extraordinaria)",
-    "2021 Julio",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)",
-    "2022 Junio (día 6)",
-    "2022 Junio (día 7)",
-    "2023 Julio",
-    "2023 Junio (día 6)",
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2025 Junio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3820,7 +3820,7 @@
    ]
   },
   {
-   "concepto": "califato",
+   "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3854,7 +3854,7 @@
    ]
   },
   {
-   "concepto": "cordoba",
+   "concepto": "califato",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -6051,11 +6051,11 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Al-Andalus: conceptos que más salen (granada, al-andalus, taifas) y sus preguntas repetidas."
+   "tarea": "Al-Andalus: conceptos que más salen (granada, al-andalus, nazari) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
   },
   {
    "dias": "Días 7-8",
@@ -6087,7 +6087,7 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, estado de las autonomias) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, constitucion de 1978) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -6095,7 +6095,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (guerra de la independencia, fernando vii, cortes de cadiz) y sus preguntas repetidas."
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (guerra de la independencia, fernando vii, constitucion de 1812) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

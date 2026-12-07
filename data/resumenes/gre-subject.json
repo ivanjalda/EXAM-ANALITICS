@@ -11,7 +11,7 @@
  "fuente": "https://www.ets.org/gre/test-takers/subject-tests/prepare/practice-books.html",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "None Física – Practice Book (Form GR1775, 70 preguntas)",
   "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)"
@@ -30,9 +30,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "group",
+    "prime",
     "ring",
-    "modulo",
-    "prime"
+    "modulo"
    ]
   },
   {
@@ -128,9 +128,9 @@
    "ultima": "None Física – Practice Book (Form GR1775, 70 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
+    "circuit",
     "electromagnetic wave",
-    "electric field",
-    "circuit"
+    "electric field"
    ]
   },
   {
@@ -742,7 +742,7 @@
  "plan_es": [
   {
    "dias": "Días 1-2",
-   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, ring, modulo) y sus preguntas repetidas."
+   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, prime, ring) y sus preguntas repetidas."
   },
   {
    "dias": "Días 3-4",
@@ -766,7 +766,7 @@
   },
   {
    "dias": "Día 10",
-   "tarea": "Física: electromagnetismo: conceptos que más salen (electromagnetic wave, electric field, circuit) y sus preguntas repetidas."
+   "tarea": "Física: electromagnetismo: conceptos que más salen (circuit, electromagnetic wave, electric field) y sus preguntas repetidas."
   },
   {
    "dias": "Día 11",

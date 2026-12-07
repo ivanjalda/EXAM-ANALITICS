@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2020 Julio (ordinaria)",
   "2020 Septiembre (extraordinaria)",
@@ -61,7 +61,7 @@
     "probabilidad",
     "suceso",
     "bayes",
-    "urna"
+    "independientes"
    ]
   },
   {
@@ -5557,18 +5557,6 @@
    ]
   },
   {
-   "concepto": "modulo",
-   "tema": "Geometria metrica",
-   "salio": 2,
-   "de": 14,
-   "pct": 14,
-   "preguntas": 3,
-   "anios": [
-    "2021 Julio",
-    "2025 Junio (coincidentes)"
-   ]
-  },
-  {
    "concepto": "proyeccion",
    "tema": "Geometria metrica",
    "salio": 2,
@@ -5578,6 +5566,18 @@
    "anios": [
     "2021 Julio",
     "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "modulo",
+   "tema": "Geometria metrica",
+   "salio": 2,
+   "de": 14,
+   "pct": 14,
+   "preguntas": 3,
+   "anios": [
+    "2021 Julio",
+    "2025 Junio (coincidentes)"
    ]
   },
   {

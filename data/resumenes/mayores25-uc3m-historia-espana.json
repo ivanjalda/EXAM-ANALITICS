@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -38,8 +38,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "cortes",
-    "castilla",
     "repoblacion",
+    "castilla",
     "navarra"
    ]
   },
@@ -90,8 +90,8 @@
    "ejemplos_es": [
     "isabel ii",
     "regencia",
-    "constitucion de 1869",
-    "desamortizacion"
+    "desamortizacion",
+    "constitucion de 1869"
    ]
   },
   {
@@ -190,7 +190,7 @@
     "america",
     "colon",
     "conquista",
-    "reyes catolicos"
+    "union dinastica"
    ]
   },
   {
@@ -207,7 +207,7 @@
     "hispania",
     "neolitico",
     "paleolitico",
-    "municipio"
+    "colonizaciones"
    ]
   },
   {
@@ -222,9 +222,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "decretos de nueva planta",
-    "utrecht",
+    "borbones",
     "guerra de sucesion",
-    "borbones"
+    "utrecht"
    ]
   },
   {
@@ -270,8 +270,8 @@
    "ultima": "2026 Prueba (examen 2)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "alfonso xiii",
     "primo de rivera",
+    "alfonso xiii",
     "marruecos"
    ]
   }
@@ -2146,18 +2146,6 @@
    ]
   },
   {
-   "concepto": "navarra",
-   "tema": "Reinos cristianos y Reconquista",
-   "salio": 2,
-   "de": 10,
-   "pct": 20,
-   "preguntas": 3,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
    "concepto": "castilla",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 2,
@@ -2171,6 +2159,18 @@
   },
   {
    "concepto": "aragon",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "navarra",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 2,
    "de": 10,
@@ -2218,7 +2218,7 @@
    ]
   },
   {
-   "concepto": "alfonso xiii",
+   "concepto": "primo de rivera",
    "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 2,
    "de": 10,
@@ -2230,7 +2230,7 @@
    ]
   },
   {
-   "concepto": "primo de rivera",
+   "concepto": "alfonso xiii",
    "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 2,
    "de": 10,
@@ -3419,7 +3419,7 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (cortes, castilla, repoblacion) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (cortes, repoblacion, castilla) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
@@ -3431,7 +3431,7 @@
   },
   {
    "dias": "Días 9-10",
-   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (isabel ii, regencia, constitucion de 1869) y sus preguntas repetidas."
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (isabel ii, regencia, desamortizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-12",
@@ -3463,7 +3463,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (decretos de nueva planta, utrecht, guerra de sucesion) y sus preguntas repetidas."
+   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (decretos de nueva planta, borbones, guerra de sucesion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

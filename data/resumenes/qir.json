@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -35,8 +35,8 @@
    "ejemplos_es": [
     "molecula",
     "acido",
-    "enlace",
-    "atomo"
+    "atomo",
+    "enlace"
    ]
   },
   {
@@ -53,7 +53,7 @@
     "cromatografia",
     "espectrometria de masas",
     "electrodo",
-    "cromatografia de gases"
+    "exactitud"
    ]
   },
   {
@@ -118,10 +118,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "baja",
    "ejemplos_es": [
-    "mutacion",
-    "cromosoma",
     "virus",
-    "bacteria"
+    "cromosoma",
+    "gram",
+    "mutacion"
    ]
   },
   {
@@ -153,8 +153,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "electrolitos",
-    "inmunoensayo",
-    "valor de referencia"
+    "valor de referencia",
+    "inmunoensayo"
    ]
   },
   {
@@ -5394,7 +5394,7 @@
    ]
   },
   {
-   "concepto": "mutacion",
+   "concepto": "gram",
    "tema": "Microbiología y genética",
    "salio": 2,
    "de": 6,
@@ -5406,7 +5406,7 @@
    ]
   },
   {
-   "concepto": "gram",
+   "concepto": "mutacion",
    "tema": "Microbiología y genética",
    "salio": 2,
    "de": 6,
@@ -6112,7 +6112,7 @@
  "plan_es": [
   {
    "dias": "Días 1-7",
-   "tarea": "Química general e inorgánica: conceptos que más salen (molecula, acido, enlace) y sus preguntas repetidas."
+   "tarea": "Química general e inorgánica: conceptos que más salen (molecula, acido, atomo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-9",
@@ -6132,7 +6132,7 @@
   },
   {
    "dias": "Día 15",
-   "tarea": "Microbiología y genética: conceptos que más salen (mutacion, cromosoma, virus) y sus preguntas repetidas."
+   "tarea": "Microbiología y genética: conceptos que más salen (virus, cromosoma, gram) y sus preguntas repetidas."
   },
   {
    "dias": "Día 16",
@@ -6140,7 +6140,7 @@
   },
   {
    "dias": "Día 17",
-   "tarea": "Análisis clínicos y bioquímica clínica: conceptos que más salen (electrolitos, inmunoensayo, valor de referencia) y sus preguntas repetidas."
+   "tarea": "Análisis clínicos y bioquímica clínica: conceptos que más salen (electrolitos, valor de referencia, inmunoensayo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 18",

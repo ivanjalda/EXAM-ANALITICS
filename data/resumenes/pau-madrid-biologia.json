@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "convocatorias": [
   "2020 Julio (ordinaria)",
   "2020 Septiembre (extraordinaria)",
@@ -76,8 +76,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "gen",
-    "transcripcion",
     "traduccion",
+    "transcripcion",
     "replicacion"
    ]
   },
@@ -112,7 +112,7 @@
     "fermentacion",
     "atp",
     "glucolisis",
-    "metabolismo"
+    "fosforilacion oxidativa"
    ]
   },
   {
@@ -146,7 +146,7 @@
     "enzima",
     "proteinas",
     "centro activo",
-    "desnaturalizacion"
+    "aminoacidos"
    ]
   },
   {
@@ -161,8 +161,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "antigeno",
-    "anticuerpo",
     "linfocitos",
+    "anticuerpo",
     "sistema inmunitario"
    ]
   },
@@ -197,7 +197,7 @@
     "glucosa",
     "glucidos",
     "monosacaridos",
-    "almidon"
+    "glucogeno"
    ]
   },
   {
@@ -247,8 +247,8 @@
    "ejemplos_es": [
     "mutacion",
     "mutaciones",
-    "evolucion",
-    "agentes mutagenicos"
+    "agentes mutagenicos",
+    "evolucion"
    ]
   },
   {
@@ -262,10 +262,10 @@
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "adn recombinante",
     "biotecnologia",
-    "clonacion",
-    "ingenieria genetica"
+    "adn recombinante",
+    "ingenieria genetica",
+    "clonacion"
    ]
   },
   {
@@ -281,7 +281,7 @@
    "ejemplos_es": [
     "agua",
     "puente de hidrogeno",
-    "sales minerales",
+    "osmosis",
     "tampon"
    ]
   },
@@ -3796,23 +3796,6 @@
    ]
   },
   {
-   "concepto": "transcripcion",
-   "tema": "Genetica molecular",
-   "salio": 7,
-   "de": 14,
-   "pct": 50,
-   "preguntas": 8,
-   "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Junio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio",
-    "2025 Julio"
-   ]
-  },
-  {
    "concepto": "traduccion",
    "tema": "Genetica molecular",
    "salio": 7,
@@ -3827,6 +3810,23 @@
     "2024 Junio",
     "2025 Julio",
     "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "transcripcion",
+   "tema": "Genetica molecular",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 8,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
    ]
   },
   {
@@ -4456,8 +4456,8 @@
    ]
   },
   {
-   "tema": "Metabolismo: catabolismo",
-   "texto": "B.- Respecto al metabolismo de los seres vivos:",
+   "tema": "Genetica molecular",
+   "texto": "A.- En relación con la información genética de los seres vivos:",
    "opciones": {},
    "correcta": null,
    "salio": 3,
@@ -4607,8 +4607,8 @@
    ]
   },
   {
-   "tema": "Metabolismo: catabolismo",
-   "texto": "B.- Respecto al metabolismo de los seres vivos:",
+   "tema": "Genetica molecular",
+   "texto": "A.- En relación con la información genética de los seres vivos:",
    "opciones": {},
    "correcta": null,
    "salio": 3,
@@ -4932,7 +4932,7 @@
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Genetica molecular: conceptos que más salen (gen, transcripcion, traduccion) y sus preguntas repetidas."
+   "tarea": "Genetica molecular: conceptos que más salen (gen, traduccion, transcripcion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
@@ -4952,7 +4952,7 @@
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Inmunologia: conceptos que más salen (antigeno, anticuerpo, linfocitos) y sus preguntas repetidas."
+   "tarea": "Inmunologia: conceptos que más salen (antigeno, linfocitos, anticuerpo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 20-21",
