@@ -190,7 +190,7 @@ def xmls():
         try:
             ET.parse(p)
         except Exception:
-            ee.PAGINAS[:] = ["", "legal.html"] + ee.leer("paginas.json", [])
+            ee.PAGINAS[:] = ["", "legal.html"] + ee.leer("paginas.json", []) + [x for x in ee.PAGINAS if x.startswith(("us/", "es-us/"))]
             ee.sitemap()
             ee.feed(ee.leer("publicaciones.json", []))
             rep("%s estaba mal formado y se ha regenerado" % nombre)
