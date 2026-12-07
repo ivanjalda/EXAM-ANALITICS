@@ -8,7 +8,7 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
-let PAIS = store.get("ea_pais", "");
+let PAIS = store.get("ea_pais", (navigator.language || "") === "en-US" ? "US" : "");
 let L = store.get("ea_lang", (navigator.language || "es").slice(0, 2) === "en" ? "en" : "es");
 const D = { config: {}, catalogo: { categorias: [], examenes: [], carreras: [], cursos: [] }, status: null, publicacion: null, frecuencias: { examenes: {} }, proximas: { fechas: [] }, enlaces: {} };
 
@@ -77,7 +77,7 @@ const T = {
   explorar:"Explore",cuenta:"Your account",privacidad:"Privacy",terminos:"Terms of use",cookies:"Cookies",aviso:"Legal notice",asistente:"Assistant",bot_sub:"Exams, careers and courses instantly",
   pie:"Analytics platform for official exams in Spain and the USA. Data from official sources; anything not verified is clearly marked.",
   hero_k:"Official exam summaries with statistics · Spain & USA",hero_t:"Pass knowing <em>what will come up</em>.",
-  hero_p:"We analyse official past exams (USMLE, SAT, LSAT, MIR, civil service, university access…) and show which topics come up most, how often, and which questions repeat. Start free; Premium for €5/month with mock exams and official answers.",hero_cta1:"See free summaries",hero_cta2:"Premium · €5/month",hero_n1:"tests analysed",hero_n2:"official exams analysed",hero_n4:"exams in the catalog",hero_n3:"questions classified",hero_conf:"Data taken only from officially published exams · Cancel anytime · Secure payment with Stripe",
+  hero_p:"We analyse official past exams (USMLE, SAT, LSAT, MIR, civil service, university access…) and show which topics come up most, how often, and which questions repeat. Start free; Premium for €5/month with mock exams and official answers.",hero_cta1:"See free summaries",hero_cta2:"Premium · €5/month",hero_n1:"tests analysed",hero_n2:"official exams analysed",hero_n4:"exams in the catalog",hero_n3:"questions classified",hero_conf:"Data taken only from officially published exams · Cancel anytime · Secure payment with Stripe (billed in euros; your card converts it to dollars automatically)",
   buscar:"Search an exam, career or course: USMLE, psychology, nursing, TOEFL…",ir:"Search",
   k_ex:"official exams",k_car:"career paths",k_cur:"linked courses",k_free:"free courses",
   hoy:"Today on Study Analytic",ex_dia:"Exam of the day",cu_dia:"Course of the day",ca_dia:"Career of the day",
@@ -205,7 +205,7 @@ V.inicio = () => {
     <p style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0"><a class="btn pri" href="#/resumenes">📑 ${t("hero_cta1")}</a>${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("hero_cta2")}</a>` : `<a class="btn gold" href="#/planes">⭐ ${t("hero_cta2")}</a>`}</p>
     <p><small style="color:var(--mut)">🔒 ${t("hero_conf")}</small></p>
     <form class="search" id="home-s"><input id="home-q" placeholder="${esc(t("buscar"))}" aria-label="${esc(t("buscar"))}"><button class="btn pri">${t("ir")}</button></form>
-    <div class="chips">${["MIR","EIR","PIR","USMLE","SAT","LSAT","Selectividad","Oposiciones"].map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
+    <div class="chips">${(en() || PAIS === "US" ? ["USMLE","SAT","ACT","LSAT","AP","GRE","TOEFL","Citizenship"] : ["MIR","EIR","PIR","USMLE","SAT","LSAT","Selectividad","Oposiciones"]).map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
    <div class="panel"><div class="kpis">
     <div class="kpi"><b>${ri.total || "…"}</b><span>${t("hero_n1")}</span></div><div class="kpi"><b>${ri.examenes_analizados || "…"}</b><span>${t("hero_n2")}</span></div>
     ${ri.preguntas_total ? `<div class="kpi"><b>${ri.preguntas_total.toLocaleString(en() ? "en-US" : "es-ES")}</b><span>${t("hero_n3")}</span></div>` : `<div class="kpi"><b>${(D.catalogo.universidades || []).length}</b><span>${t("m_universidades")}</span></div>`}<div class="kpi"><b>${ex.length}</b><span>${t("hero_n4")}</span></div></div>
@@ -281,7 +281,7 @@ function resumenesDe(id) {
   if (!xs.length) return "";
   return `<section class="sec panel" style="border-color:var(--teal)"><h2 style="margin-top:0">📑 ${t("rs_t")}</h2><p class="sub">${t("rs_sub")}</p><div class="grid g3">${xs.map(rsCard).join("")}</div></section>`;
 }
-const convTxt = c => en() ? String(c).replace("Junio", "June").replace("Septiembre", "September").replace("Febrero", "February").replace("Mayo", "May") : c;
+const convTxt = c => en() ? String(c).replace("Junio", "June").replace("Septiembre", "September").replace("Febrero", "February").replace("Mayo", "May").replace(/ preguntas\)/g, " questions)") : c;
 function extraHTML(e) {
   const ex = ((D.extra || {})[e.id] || {}).enlaces || [];
   const conv = (D.convocatorias || []).filter(c => (c.examenes || []).includes(e.id)).slice(0, 6);
@@ -302,16 +302,21 @@ V.convocatorias = () => {
    ${lista.length ? `<p class="sub" style="color:var(--mut)">${lista.length} ${t("resultados")}</p><div class="grid g3">${lista.map(convItem).join("")}</div>` : `<div class="empty">${t("cv2_vacio")}</div>`}`;
 };
 const RS = { idx: null, det: {}, est: null };
+let TEMAS_EN = {};
+const instT = x => en() ? String(x || "").replace(/ y /g, " and ") : (x || "");
+const estrEN = x => { const m = String(x || "").match(/(\d+) convocatorias?.*?(\d+) puntos/); return m ? `${m[1]} official exams analysed; on average each one covers ${m[2]} points of the syllabus.` : (x || ""); };
+const temaT = (es, enTxt) => !en() ? es : (enTxt && enTxt !== es ? enTxt : (TEMAS_EN[es] || es));
 async function cargaRS() {
+  if (!Object.keys(TEMAS_EN).length) { try { TEMAS_EN = await (await fetch("data/temas_en.json", { cache: "no-cache" })).json(); } catch (e) { TEMAS_EN = { _: 1 }; } }
   if (!RS.idx) { try { RS.idx = await (await fetch("data/resumenes/index.json", { cache: "no-cache" })).json(); } catch (e) { RS.idx = { asignaturas: [] }; } }
   if (!RS.est) { try { RS.est = await (await fetch("data/resumenes/uned-m25-estructura.json", { cache: "no-cache" })).json(); } catch (e) { RS.est = {}; } }
 }
 const esPrem = () => { const p = P.cur(); return !!(p && (p.plan === "premium" || P.isOwner())); };
 const estrellas = n => "★".repeat(n || 0) + "☆".repeat(5 - (n || 0));
 function rsCard(a) {
-  return `<article class="card"><div class="meta"><span class="tag">${esc(a.institucion)}</span>${a.fase === "general" || a.fase === "especifica" ? `<span class="tag">${a.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
+  return `<article class="card"><div class="meta"><span class="tag">${esc(instT(a.institucion))}</span>${a.pais !== "US" && (a.fase === "general" || a.fase === "especifica") ? `<span class="tag">${a.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
    <h3><a href="#/resumen/${a.id}">${esc(en() ? a.asignatura_en : a.asignatura_es)}</a></h3><p>${a.n_conv} ${t("rs_conv")} · ${esc(a.rango)}</p>
-   ${(a.top || []).slice(0, 3).map(x => `<div style="margin:2px 0"><small>${esc(en() ? x.en : x.es)}</small><div class="barra"><i style="width:${x.peso != null ? Math.min(100, x.peso * 3) : x.pct}%"></i></div><small style="color:var(--teal)">${x.peso != null ? x.peso + "% " + t("rs_peso") : x.pct + "% " + t("rs_dexam")}</small></div>`).join("")}
+   ${(a.top || []).slice(0, 3).map(x => `<div style="margin:2px 0"><small>${esc(temaT(x.es, x.en))}</small><div class="barra"><i style="width:${x.peso != null ? Math.min(100, x.peso * 3) : x.pct}%"></i></div><small style="color:var(--teal)">${x.peso != null ? x.peso + "% " + t("rs_peso") : x.pct + "% " + t("rs_dexam")}</small></div>`).join("")}
    <p style="margin-top:6px"><small>${t("rs_dif")}: <span style="color:var(--gold)">${estrellas(a.dificultad)}</span> · ${t("rs_prev")}: <span style="color:var(--teal)">${estrellas(a.previsibilidad)}</span></small></p>
    <div style="margin-top:auto"><a class="btn sm pri" href="#/resumen/${a.id}">${t("ver")} →</a></div></article>`;
 }
@@ -326,8 +331,7 @@ V.resumenes = () => {
   const casa = (m, a) => { const x = ALIAS[norma(m)] || norma(m), y = norma(a.asignatura_es); return x.includes(y) || y.includes(x); };
   const reco = r ? xs.filter(a => a.fase !== "general" && (r.materias || []).some(m => casa(m, a))).sort((a, b) => (b.previsibilidad - b.dificultad) - (a.previsibilidad - a.dificultad)) : [];
   const sinRes = r ? (r.materias || []).filter(m => !xs.some(a => a.fase !== "general" && casa(m, a))) : [];
-  return `<h1>📑 ${t("rs_t")}</h1><p class="sub" style="color:var(--mut)">${t("rs_sub")}</p>
-   <section class="panel"><h2 style="margin-top:0">🎓 UNED · ${en() ? "University access for over-25s" : "Acceso a la universidad para mayores de 25 años"}</h2>
+  const UNEDB = !xs.some(a => a.examen === "mayores-uned") ? "" : `   <section class="panel"><h2 style="margin-top:0">🎓 UNED · ${en() ? "University access for over-25s" : "Acceso a la universidad para mayores de 25 años"}</h2>
     ${est.fase_general_es ? `<p>${esc(en() ? (est.fase_general_en || est.fase_general_es) : est.fase_general_es)}</p><p>${esc(en() ? (est.fase_especifica_en || est.fase_especifica_es) : est.fase_especifica_es)}</p>` : ""}
     ${est.fuente ? `<p><small>${t("rs_fuente")}: <a href="${esc(est.fuente)}" target="_blank" rel="noopener">UNED ↗</a></small></p>` : ""}</section>
    ${ramas.length ? `<section class="sec panel"><h2 style="margin-top:0">🧭 ${t("rs_elegir")}</h2><p class="sub">${t("rs_elegir_sub")}</p>
@@ -336,9 +340,12 @@ V.resumenes = () => {
      ${r.opcion ? `<p><span class="tag">${en() ? "Option" : "Opción"} ${esc(r.opcion)}</span> ${esc(en() ? (r.regla_en || r.regla_es || "") : (r.regla_es || ""))}</p>` : ""}
      <h3>${t("rs_reco")}</h3><p class="sub">${en() ? "Ordered by best chance of a top mark (most predictable and least difficult first)." : "Ordenadas por más opciones de nota alta (las más previsibles y menos difíciles primero)."}</p>${reco.length ? `<div class="grid g3">${reco.map(rsCard).join("")}</div>` : ""}
      ${sinRes.length ? `<p><small style="color:var(--mut)">${en() ? "Also in this option (summary coming soon)" : "También en esta opción (resumen próximamente)"}: ${esc(sinRes.join(" · "))}</small></p>` : ""}
-     ${est.consejo_eleccion_es ? `<div class="note info" style="margin-top:12px">${esc(est.consejo_eleccion_es)}</div>` : ""}` : ""}</section>` : ""}
-   ${[...new Set(xs.map(a => a.institucion))].map(inst => { const g = xs.filter(a => a.institucion === inst && a.fase === "general"), f = xs.filter(a => a.institucion === inst && a.fase !== "general");
-     return `<section class="sec"><h2>🏛 ${esc(inst)}</h2>${g.length ? `<h3>${t("rs_fg")}</h3><div class="grid g3">${g.map(rsCard).join("")}</div>` : ""}${f.length ? `<h3>${t("rs_fe")}</h3><div class="grid g3">${f.map(rsCard).join("")}</div>` : ""}</section>`; }).join("")}
+     ${est.consejo_eleccion_es ? `<div class="note info" style="margin-top:12px">${esc(est.consejo_eleccion_es)}</div>` : ""}` : ""}</section>` : ""}`;
+  return `<h1>📑 ${t("rs_t")}</h1><p class="sub" style="color:var(--mut)">${t("rs_sub")}</p>
+   ${en() || PAIS === "US" ? "" : UNEDB}
+   ${[...new Set(xs.slice().sort((p, q) => ((q.pais === "US") - (p.pais === "US")) * (en() || PAIS === "US" ? 1 : -1)).map(a => a.institucion))].map(inst => { const g = xs.filter(a => a.institucion === inst && a.fase === "general"), f = xs.filter(a => a.institucion === inst && a.fase !== "general");
+     return `<section class="sec"><h2>🏛 ${esc(instT(inst))}</h2>${g.length ? `<h3>${t("rs_fg")}</h3><div class="grid g3">${g.map(rsCard).join("")}</div>` : ""}${f.length ? `${f.some(a => a.pais !== "US") && g.length ? `<h3>${t("rs_fe")}</h3>` : ""}<div class="grid g3">${f.map(rsCard).join("")}</div>` : ""}</section>`; }).join("")}
+   ${en() || PAIS === "US" ? UNEDB : ""}
    <p><small style="color:var(--mut)">${t("rs_aviso")}</small></p>`;
 };
 V.resumen = id => {
@@ -348,13 +355,13 @@ V.resumen = id => {
   const lista = (arr, icono) => `<ul>${(arr || []).map(x => `<li>${icono || ""} ${esc(x)}</li>`).join("")}</ul>`;
   const bloqueo = `<div class="panel" style="border-color:var(--gold);text-align:center"><div style="font-size:30px">🔒</div><h3>⭐ ${t("rs_prem")}</h3><p class="sub">${t("rs_prem_sub")}</p><a class="btn gold" href="#/planes">${t("pl_btn_prem")}</a></div>`;
   return `<p><a href="#/resumenes">← ${t("rs_t")}</a></p>
-   <section class="panel"><div class="meta"><span class="tag">${esc(d.institucion)}</span><span class="tag">${esc(en() ? d.prueba_en : d.prueba_es)}</span>${d.fase === "general" || d.fase === "especifica" ? `<span class="tag">${d.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
+   <section class="panel"><div class="meta"><span class="tag">${esc(instT(d.institucion))}</span><span class="tag">${esc(en() ? d.prueba_en : d.prueba_es)}</span>${d.pais !== "US" && (d.fase === "general" || d.fase === "especifica") ? `<span class="tag">${d.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
     <h1 style="margin:8px 0">${esc(en() ? d.asignatura_en : d.asignatura_es)}</h1>
     <p>${(d.convocatorias || []).length} ${t("rs_conv")}: <small style="color:var(--mut)">${esc((d.convocatorias || []).map(convTxt).join(" · "))}</small></p>
     <p>${t("rs_dif")}: <span style="color:var(--gold)">${estrellas(d.dificultad)}</span> · ${t("rs_prev")}: <span style="color:var(--teal)">${estrellas(d.previsibilidad)}</span></p>
-    <h3>📋 ${t("rs_estr")}</h3><p>${esc(en() ? (d.estructura_en || d.estructura_es) : d.estructura_es)}</p></section>
+    <h3>📋 ${t("rs_estr")}</h3><p>${esc(en() ? (d.estructura_en || estrEN(d.estructura_es)) : d.estructura_es)}</p></section>
    <section class="sec panel"><h2 style="margin-top:0">📊 ${t("rs_temas")}</h2><div style="overflow:auto"><table class="t"><thead><tr><th>#</th><th>${t("tema")}</th><th>%</th><th>${t("rs_preg")}</th><th>${t("tend")}</th><th>${t("rs_ult")}</th></tr></thead><tbody>
-    ${(d.temas || []).map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(en() ? (x.tema_en || x.tema_es) : x.tema_es)}</b>${(x.ejemplos_es || []).length && !en() ? `<br><small style="color:var(--mut)">${esc(x.ejemplos_es.join(" · "))}</small>` : ""}</td>
+    ${(d.temas || []).map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(temaT(x.tema_es, x.tema_en))}</b>${(x.ejemplos_es || []).length && !en() ? `<br><small style="color:var(--mut)">${esc(x.ejemplos_es.join(" · "))}</small>` : ""}</td>
      <td style="min-width:150px">${x.peso != null ? `<div class="barra"><i style="width:${Math.min(100, x.peso * 3)}%"></i></div><small><b>${x.peso}%</b> ${t("rs_peso")} · ${t("rs_pct")} ${x.porcentaje}% ${t("rs_dexam")}</small>` : `<div class="barra"><i style="width:${x.porcentaje}%"></i></div><small>${t("rs_pct")} <b>${x.porcentaje}%</b> ${t("rs_dexam")}</small>`}</td><td>${x.preguntas}</td><td>${t(x.tendencia)}</td><td>${esc(convTxt(x.ultima || ""))}</td></tr>`).join("")}
     </tbody></table></div></section>
    ${preguntasPractica(d).length ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--teal)"><div style="font-size:30px">🎯</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pr_t")}</b><br><span style="color:var(--mut)">${t("pr_sub")}</span></div><a class="btn pri" href="#/practica/${d.id}">${t("pr_btn")} (${prem ? preguntasPractica(d).length : Math.min(LIBRES, preguntasPractica(d).length)})</a></section>` : ""}
@@ -367,7 +374,7 @@ V.resumen = id => {
 };
 function rsPreg(g, i, prem, conResp) {
   const ops = Object.entries(g.opciones || {});
-  return `<div class="preg"><div class="meta"><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(g.tema)}</span><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))}</small></div>
+  return `<div class="preg"><div class="meta"><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(temaT(g.tema))}</span><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))}</small></div>
    <p><b>${i + 1}.</b> ${esc(unir(g.texto))}</p>${ops.length ? `<ol class="ops">${ops.map(([k, v]) => `<li class="${conResp && prem && g.correcta === k ? "ok" : ""}"><b>${esc(k)}.</b> ${esc(unir(v))}</li>`).join("")}</ol>` : ""}
    ${conResp && g.correcta ? (prem ? `<small>✅ ${t("rs_resp")}: <b>${esc(g.correcta)}</b></small>` : `<small>🔒 ${t("rs_resp")}: Premium</small>`) : ""}</div>`;
 }
@@ -378,7 +385,7 @@ function rsExtra(d, prem, bloqueo) {
     const vis = prem ? sub : sub.slice(0, 8);
     h += `<section class="sec panel" style="border-color:var(--teal)"><h2 style="margin-top:0">🎯 ${t("rs_prob")}</h2><p class="sub">${t("rs_prob_sub")}</p>
      <div style="overflow:auto"><table class="t"><thead><tr><th>#</th><th>${t("tema")}</th><th>%</th><th>${t("rs_preg")}</th></tr></thead><tbody>
-     ${vis.map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(x.concepto.charAt(0).toUpperCase() + x.concepto.slice(1))}</b><br><small style="color:var(--mut)">${esc(x.tema)}</small></td><td style="min-width:170px"><div class="barra"><i style="width:${x.pct}%"></i></div><small><b>${x.pct}%</b> · ${t("rs_salio")} ${x.salio} ${t("rs_de")} ${x.de} ${t("rs_anios")}</small></td><td>${x.preguntas}</td></tr>`).join("")}
+     ${vis.map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(x.concepto.charAt(0).toUpperCase() + x.concepto.slice(1))}</b><br><small style="color:var(--mut)">${esc(temaT(x.tema))}</small></td><td style="min-width:170px"><div class="barra"><i style="width:${x.pct}%"></i></div><small><b>${x.pct}%</b> · ${t("rs_salio")} ${x.salio} ${t("rs_de")} ${x.de} ${t("rs_anios")}</small></td><td>${x.preguntas}</td></tr>`).join("")}
      </tbody></table></div>${prem || sub.length <= 8 ? "" : `<p style="text-align:center"><a class="btn gold" href="#/planes">⭐ ${t("rs_ver_todo")} (${sub.length})</a></p>`}</section>`;
   }
   const rep = d.repetidas || [];
@@ -425,10 +432,10 @@ V.practica = id => {
     if (PRACT.resp) cl = k === g.correcta ? "ok" : (k === PRACT.resp ? "mal" : "");
     return `<li><button type="button" class="opcion ${cl}" data-pr-op="${esc(k)}" ${PRACT.resp ? "disabled" : ""}><b>${esc(k)}.</b> ${esc(unir(v))}</button></li>`;
   }).join("");
-  return cab + `<section class="panel"><div class="meta"><span class="tag">${PRACT.i + 1} / ${lim}</span><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(g.tema)}</span><span class="tag">✅ ${PRACT.ok}</span></div>
+  return cab + `<section class="panel"><div class="meta"><span class="tag">${PRACT.i + 1} / ${lim}</span><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(temaT(g.tema))}</span><span class="tag">✅ ${PRACT.ok}</span></div>
    <p style="font-size:17px;margin:14px 0"><b>${esc(unir(g.texto))}</b></p><ol class="ops practica">${ops}</ol>
    ${PRACT.resp ? `<p class="${PRACT.resp === g.correcta ? "bien" : "malmsg"}">${PRACT.resp === g.correcta ? "✅ " + t("pr_bien") : "❌ " + t("pr_mal") + " <b>" + esc(g.correcta) + "</b>."}</p><button class="btn pri" data-pr-sig="1">${t("pr_sig")} →</button>` : ""}
-   <p><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))} · ${t("rs_fuente")}: ${esc(d.institucion)}</small></p></section>`;
+   <p><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))} · ${t("rs_fuente")}: ${esc(instT(d.institucion))}</small></p></section>`;
 };
 document.addEventListener("click", ev => {
   const op = ev.target.closest && ev.target.closest("[data-pr-op]");
@@ -447,7 +454,7 @@ V.simulacro = id => {
     <p>${esc(d.institucion)} · ${(d.convocatorias || []).length} ${t("rs_conv")} (${esc((d.convocatorias || []).slice(0, 1).concat((d.convocatorias || []).slice(-1)).join(" – "))})</p>
     ${qs.map((g, i) => rsPreg(g, i, true, false)).join("")}
     <h2 style="page-break-before:always">✅ ${t("rs_solucion")}</h2><div class="grid g4">${qs.map((g, i) => `<div><b>${i + 1}.</b> ${esc(g.correcta || "—")}</div>`).join("")}</div>
-    <p><small style="color:var(--mut)">${t("rs_fuente")}: ${esc(d.institucion)} ${d.fuente ? "· " + esc(d.fuente) : ""}. ${t("rs_aviso")}</small></p></section></div>`;
+    <p><small style="color:var(--mut)">${t("rs_fuente")}: ${esc(instT(d.institucion))} ${d.fuente ? "· " + esc(d.fuente) : ""}. ${t("rs_aviso")}</small></p></section></div>`;
 };
 V.estadisticas = () => {
   const fr = D.frecuencias.examenes || {}; const ids = Object.keys(fr);
@@ -524,7 +531,7 @@ V.planes = () => `<section style="text-align:center"><h1>${t("pl_t")}</h1><p cla
  <div class="plans">
   <div class="panel plan"><h2>${t("pl_free")}</h2><div class="price">0 €</div><ul>${t("pl_free_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="#/mi-espacio">${t("pl_btn_free")}</a></div>
   <div class="panel plan best"><div class="kicker">⭐ Premium</div><h2>${t("pl_prem")}</h2><div class="price" style="color:var(--gold)">${D.config.premium_precio ? esc(D.config.premium_precio) + `<small style="font-size:14px">${t("mes")}</small>` : "⭐"}</div><ul>${t("pl_prem_l").map(x => `<li>${x}</li>`).join("")}</ul>
-   ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}</div>
+   ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}${en() ? `<p><small style="color:var(--mut)">Billed in euros; your card converts it to dollars automatically. Cancel anytime from your Stripe receipt.</small></p>` : `<p><small style="color:var(--mut)">Se cancela cuando quieras desde el recibo de Stripe.</small></p>`}</div>
  </div>`;
 
 /* ------------------------------------------------------------ Mi espacio */
