@@ -8,17 +8,17 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
-let PAIS = store.get("ea_pais", "");
+let PAIS = store.get("ea_pais", (navigator.language || "") === "en-US" ? "US" : "");
 let L = store.get("ea_lang", (navigator.language || "es").slice(0, 2) === "en" ? "en" : "es");
 const D = { config: {}, catalogo: { categorias: [], examenes: [], carreras: [], cursos: [] }, status: null, publicacion: null, frecuencias: { examenes: {} }, proximas: { fechas: [] }, enlaces: {} };
 
 /* ------------------------------------------------------------ textos */
 const T = {
- es: {m_inicio:"Inicio",m_examenes:"Exámenes",m_estadisticas:"Temas top",m_calendario:"Calendario",m_carreras:"Carreras",m_cursos:"Cursos",m_curriculum:"Currículum rápido",m_planes:"Planes",m_espacio:"Mi espacio",m_guias:"Guías",m_resumenes:"Resúmenes",m_resumen:"Resumen de examen",m_simulacro:"Simulacro",rs_prob:"Lo que más probabilidad tiene de salir",rs_prob_sub:"Calculado con los exámenes oficiales: si un concepto salió en 7 de 10 años, tiene un 70 % de probabilidad según el histórico.",rs_salio:"salió en",rs_de:"de",rs_anios:"exámenes",rs_rep:"Preguntas que se repiten (con respuesta oficial)",rs_rep_sub:"Preguntas que han caído casi iguales en varios años distintos.",rs_resp:"Respuesta oficial",rs_desc:"Descargas Premium",rs_sim:"Simulacro con las preguntas más probables",rs_sim_sub:"Preguntas reales ordenadas por probabilidad, con plantilla de respuestas. Imprímelo o guárdalo en PDF.",rs_ofi:"Exámenes oficiales de años anteriores",rs_ofi_resp:"plantilla",rs_datos:"Datos que dan puntos",rs_neg:"preguntas en negativo",rs_media:"preguntas de media por examen",rs_peso:"de las preguntas",rs_imprimir:"Imprimir / Guardar en PDF",rs_solucion:"Plantilla de respuestas",rs_ver_todo:"Ver todo con Premium",rs_con_resumen:"Con resumen",rs_t:"Resúmenes de exámenes",rs_sub:"Analizamos todos los exámenes oficiales de años anteriores: qué cae, con qué porcentaje y qué tienes que saber para sacar un 10.",rs_conv:"exámenes analizados",rs_estr:"Cómo es el examen",rs_temas:"Temas que más caen",rs_pct:"aparece en el",rs_dexam:"de los exámenes",rs_preg:"preguntas",rs_ult:"última vez",rs_claves:"Todo lo que debes saber",rs_trampas:"Trampas y errores típicos",rs_tecnica:"Técnica para sacar un 10",rs_plan:"Plan de estudio de 30 días",rs_dif:"Dificultad",rs_prev:"Previsibilidad",rs_fg:"Fase general (obligatoria)",rs_fe:"Fase específica (eliges según tu grado)",rs_elegir:"¿Qué asignaturas elijo?",rs_elegir_sub:"Elige la rama del grado que quieres estudiar y te recomendamos las asignaturas más previsibles y con más opciones de nota alta.",rs_rama:"Rama del grado",rs_reco:"Recomendadas para ti",rs_prem:"Contenido Premium",rs_prem_sub:"Desbloquea el resumen completo, la técnica de examen y el plan de 30 días de todas las asignaturas.",rs_fuente:"Fuente: exámenes oficiales",rs_aviso:"Elaborado a partir de los exámenes oficiales publicados. Confirma siempre el temario vigente en la web oficial.",m_acceso:"Acceso universidad",m_ciudadania:"Ciudadanía",m_mas:"Más ▾",ac_t:"Pruebas de acceso a la universidad",ac_sub:"Todas las pruebas de acceso ordenadas por país, tipo e institución, con su inscripción, convocatoria y exámenes anteriores oficiales.",ci_t:"Exámenes de ciudadanía y nacionalidad",ci_sub:"Pruebas oficiales para obtener la nacionalidad en cada país, con su web oficial, inscripción y material de estudio.",conv_of:"Convocatoria oficial",idi_t:"Todo sobre idiomas en nuestra web especializada",idi_sub:"Cursos, exámenes oficiales y práctica de 15 idiomas en un solo sitio.",idi_btn:"Ir a la web de idiomas",otros:"Otros",m_convocatorias:"Convocatorias",cv2_t:"Convocatorias oficiales",cv2_sub:"Oposiciones y concursos publicados en el Boletín Oficial del Estado, actualizados cada día de forma automática.",cv2_buscar:"Buscar en convocatorias: enfermería, policía, profesor…",cv2_solo:"Solo las de exámenes de nuestra web",cv2_ver:"Ver en el BOE",cv2_ult:"Últimas convocatorias oficiales",cv2_vacio:"El motor descarga las convocatorias del BOE cada día. Aparecerán aquí en la próxima actualización.",tp_estatal:"Estado",tp_autonomica:"Comunidades",tp_local:"Ayuntamientos",tp_universidades:"Universidades",mas_enl:"Más enlaces oficiales",te_inscripcion:"✍ Inscripción y solicitudes",te_temario:"📚 Temario, bases y contenido",te_anteriores:"📝 Exámenes anteriores y práctica",te_fechas:"🗓 Fechas y plazos",te_requisitos:"✅ Requisitos",te_resultados:"🏁 Resultados y listados",te_preparacion:"🎯 Guías de preparación",crec_enl:"enlaces oficiales descubiertos",crec_conv:"convocatorias del BOE",m_universidades:"Universidades",insc:"Inscripción oficial",info:"Información oficial",practica:"Exámenes anteriores y práctica",links_t:"Enlaces oficiales",uni_t:"Universidades y acceso",uni_sub:"Cómo entrar en la universidad en España y en EE. UU.: pruebas, preinscripción, becas y universidades.",uni_portal:"Preinscripción y admisión",uni_buscador:"Buscadores oficiales de grados",uni_ayudas:"Becas y ayudas",uni_univ:"Universidades",uni_ex:"Pruebas de acceso",pais_todos:"🌍 Ambos",area_t:"Área",gu_t:"Guías de estudio",gu_sub:"Una guía nueva cada día: exámenes, carreras y cursos con certificado.",gu_leer:"Leer guía",pag_full:"Página completa",mant_t:"Mantenimiento automático",mant_rep:"Reparaciones automáticas recientes",mant_ok:"Sin reparaciones necesarias: todo funciona.",crec_t:"Crecimiento diario",crec_pag:"páginas en Google",crec_gu:"guías publicadas",crec_cal:"calidad media",mej_t:"Próximas mejoras (por prioridad)",ultima:"Última revisión",
+ es: {m_inicio:"Inicio",m_examenes:"Exámenes",m_estadisticas:"Temas top",m_calendario:"Calendario",m_carreras:"Carreras",m_cursos:"Cursos",m_curriculum:"Currículum rápido",m_planes:"Planes",m_espacio:"Mi espacio",m_guias:"Guías",m_resumenes:"Resúmenes",m_resumen:"Resumen de examen",m_simulacro:"Simulacro",m_practica:"Practicar",pr_t:"Practica con preguntas oficiales",pr_sub:"Preguntas reales de exámenes oficiales, ordenadas por probabilidad. Elige una respuesta y te decimos al momento la oficial.",pr_bien:"¡Correcto!",pr_mal:"No es esa. La respuesta oficial es la",pr_sig:"Siguiente pregunta",pr_fin:"Has hecho las preguntas gratis",pr_fin_sub:"Con Premium practicas todas las preguntas de esta prueba y descargas el simulacro completo.",pr_aciertos:"aciertos",pr_btn:"Practicar gratis",pr_rep:"Empezar de nuevo",rs_prob:"Lo que más probabilidad tiene de salir",rs_prob_sub:"Calculado con los exámenes oficiales: si un concepto salió en 7 de 10 años, tiene un 70 % de probabilidad según el histórico.",rs_salio:"salió en",rs_de:"de",rs_anios:"exámenes",rs_rep:"Preguntas que se repiten (con respuesta oficial)",rs_rep_sub:"Preguntas que han caído casi iguales en varios años distintos.",rs_resp:"Respuesta oficial",rs_desc:"Descargas Premium",rs_sim:"Simulacro con las preguntas más probables",rs_sim_sub:"Preguntas reales ordenadas por probabilidad, con plantilla de respuestas. Imprímelo o guárdalo en PDF.",rs_ofi:"Exámenes oficiales de años anteriores",rs_ofi_resp:"plantilla",rs_datos:"Datos que dan puntos",rs_neg:"preguntas en negativo",rs_media:"preguntas de media por examen",rs_peso:"de las preguntas",rs_imprimir:"Imprimir / Guardar en PDF",rs_solucion:"Plantilla de respuestas",rs_ver_todo:"Ver todo con Premium",rs_con_resumen:"Con resumen",rs_t:"Resúmenes de exámenes",rs_sub:"Analizamos todos los exámenes oficiales de años anteriores: qué cae, con qué porcentaje y qué tienes que saber para sacar un 10.",rs_conv:"exámenes analizados",rs_estr:"Cómo es el examen",rs_temas:"Temas que más caen",rs_pct:"aparece en el",rs_dexam:"de los exámenes",rs_preg:"preguntas",rs_ult:"última vez",rs_claves:"Todo lo que debes saber",rs_trampas:"Trampas y errores típicos",rs_tecnica:"Técnica para sacar un 10",rs_plan:"Plan de estudio de 30 días",rs_dif:"Dificultad",rs_prev:"Previsibilidad",rs_fg:"Fase general (obligatoria)",rs_fe:"Fase específica (eliges según tu grado)",rs_elegir:"¿Qué asignaturas elijo?",rs_elegir_sub:"Elige la rama del grado que quieres estudiar y te recomendamos las asignaturas más previsibles y con más opciones de nota alta.",rs_rama:"Rama del grado",rs_reco:"Recomendadas para ti",rs_prem:"Contenido Premium",rs_prem_sub:"Desbloquea el resumen completo, la técnica de examen y el plan de 30 días de todas las asignaturas.",rs_fuente:"Fuente: exámenes oficiales",rs_aviso:"Elaborado a partir de los exámenes oficiales publicados. Confirma siempre el temario vigente en la web oficial.",m_acceso:"Acceso universidad",m_ciudadania:"Ciudadanía",m_mas:"Más ▾",ac_t:"Pruebas de acceso a la universidad",ac_sub:"Todas las pruebas de acceso ordenadas por país, tipo e institución, con su inscripción, convocatoria y exámenes anteriores oficiales.",ci_t:"Exámenes de ciudadanía y nacionalidad",ci_sub:"Pruebas oficiales para obtener la nacionalidad en cada país, con su web oficial, inscripción y material de estudio.",conv_of:"Convocatoria oficial",idi_t:"Todo sobre idiomas en nuestra web especializada",idi_sub:"Cursos, exámenes oficiales y práctica de 15 idiomas en un solo sitio.",idi_btn:"Ir a la web de idiomas",otros:"Otros",m_convocatorias:"Convocatorias",cv2_t:"Convocatorias oficiales",cv2_sub:"Oposiciones y concursos publicados en el Boletín Oficial del Estado, actualizados cada día de forma automática.",cv2_buscar:"Buscar en convocatorias: enfermería, policía, profesor…",cv2_solo:"Solo las de exámenes de nuestra web",cv2_ver:"Ver en el BOE",cv2_ult:"Últimas convocatorias oficiales",cv2_vacio:"El motor descarga las convocatorias del BOE cada día. Aparecerán aquí en la próxima actualización.",tp_estatal:"Estado",tp_autonomica:"Comunidades",tp_local:"Ayuntamientos",tp_universidades:"Universidades",mas_enl:"Más enlaces oficiales",te_inscripcion:"✍ Inscripción y solicitudes",te_temario:"📚 Temario, bases y contenido",te_anteriores:"📝 Exámenes anteriores y práctica",te_fechas:"🗓 Fechas y plazos",te_requisitos:"✅ Requisitos",te_resultados:"🏁 Resultados y listados",te_preparacion:"🎯 Guías de preparación",crec_enl:"enlaces oficiales descubiertos",crec_conv:"convocatorias del BOE",m_universidades:"Universidades",insc:"Inscripción oficial",info:"Información oficial",practica:"Exámenes anteriores y práctica",links_t:"Enlaces oficiales",uni_t:"Universidades y acceso",uni_sub:"Cómo entrar en la universidad en España y en EE. UU.: pruebas, preinscripción, becas y universidades.",uni_portal:"Preinscripción y admisión",uni_buscador:"Buscadores oficiales de grados",uni_ayudas:"Becas y ayudas",uni_univ:"Universidades",uni_ex:"Pruebas de acceso",pais_todos:"🌍 Ambos",area_t:"Área",gu_t:"Guías de estudio",gu_sub:"Una guía nueva cada día: exámenes, carreras y cursos con certificado.",gu_leer:"Leer guía",pag_full:"Página completa",mant_t:"Mantenimiento automático",mant_rep:"Reparaciones automáticas recientes",mant_ok:"Sin reparaciones necesarias: todo funciona.",crec_t:"Crecimiento diario",crec_pag:"páginas en Google",crec_gu:"guías publicadas",crec_cal:"calidad media",mej_t:"Próximas mejoras (por prioridad)",ultima:"Última revisión",
   explorar:"Explorar",cuenta:"Tu cuenta",privacidad:"Privacidad",terminos:"Términos de uso",cookies:"Cookies",aviso:"Aviso legal",asistente:"Asistente",bot_sub:"Exámenes, carreras y cursos al momento",
   pie:"Plataforma de análisis de exámenes oficiales de España y EE. UU. Datos de fuentes oficiales; cuando un dato no está verificado, lo indicamos.",
-  hero_k:"Análisis de exámenes oficiales · España y EE. UU.",hero_t:"Estudia lo que <em>más cae</em>. Llena tu currículum <em>rápido</em>.",
-  hero_p:"MIR, PIR, EIR, oposiciones, USMLE, NCLEX, EPPP, idiomas y más: requisitos, fechas, temas más preguntados, carreras y cursos con certificado. Todo en un sitio, gratis.",
+  hero_k:"Resúmenes de exámenes oficiales con estadísticas · España y EE. UU.",hero_t:"Aprueba sabiendo <em>qué va a caer</em>.",
+  hero_p:"Analizamos los exámenes oficiales de años anteriores (MIR, EIR, PIR, oposiciones, selectividad, SAT, USMLE…) y te decimos qué temas caen más, con qué porcentaje y qué preguntas se repiten. Empieza gratis; Premium por 5 €/mes con simulacros y respuestas oficiales.",hero_cta1:"Ver resúmenes gratis",hero_cta2:"Premium · 5 €/mes",hero_n1:"pruebas analizadas",hero_n2:"exámenes oficiales analizados",hero_n4:"exámenes en el catálogo",hero_n3:"preguntas clasificadas",hero_conf:"Datos sacados solo de exámenes oficiales publicados · Cancela cuando quieras · Pago seguro con Stripe",
   buscar:"Busca un examen, carrera o curso: MIR, psicología, policía, TOEFL…",ir:"Buscar",
   k_ex:"exámenes oficiales",k_car:"carreras con ruta",k_cur:"cursos enlazados",k_free:"cursos gratis",
   hoy:"Hoy en Study Analytic",ex_dia:"Examen del día",cu_dia:"Curso del día",ca_dia:"Carrera del día",
@@ -44,11 +44,11 @@ const T = {
   cv_t:"Llena tu currículum rápido",cv_sub:"Rutas listas por objetivo: cursos con certificado que puedes empezar hoy y exámenes que más valoran las empresas.",
   cv_cursos:"Cursos recomendados",cv_ex:"Exámenes y certificados",
   pl_t:"Planes",pl_sub:"Empieza gratis. Pasa a Premium cuando quieras ir más rápido.",
-  pl_free:"Gratis",pl_free_l:["Catálogo completo de exámenes de España y EE. UU.","Temas más preguntados de cada examen","Carreras, cursos y rutas de currículum","Mi espacio: favoritos, mis exámenes, fechas y notas","Asistente virtual"],
-  pl_prem:"Premium",pl_prem_l:["Todo lo del plan Gratis","Avisos por Telegram: plazos, fechas y novedades","Resumen diario personalizado de tus exámenes","Plan de estudio por temas que más caen","Soporte prioritario"],
+  pl_free:"Gratis",pl_free_l:["Resúmenes de cada prueba: temas que más caen y su %","Los 8 conceptos con más probabilidad y 3 preguntas repetidas por examen","Catálogo de exámenes de España y EE. UU. con fechas e inscripción","Mi espacio: favoritos, mis exámenes, fechas y notas","Asistente 24 h en español e inglés"],
+  pl_prem:"Premium",pl_prem_l:["Todo lo del plan Gratis","Lista completa de conceptos con su probabilidad de salir","Todas las preguntas repetidas con su respuesta oficial","Simulacro en PDF con las preguntas más probables","Exámenes oficiales de años anteriores para descargar","Técnica de examen y plan de estudio de 30 días","Avisos personales por Telegram (muy pronto)"],
   pl_cen:"Academias y centros",pl_cen_l:["Presencia destacada en tu categoría","Enlace a tus cursos","Estadísticas de interés"],
   pl_btn_free:"Crear mi espacio gratis",pl_btn_prem:"Quiero Premium",pl_btn_cen:"Contactar",mes:"/mes",
-  prem_ok:"¡Ya eres Premium! Gracias por confiar en Study Analytic. Los avisos por Telegram y tu resumen diario se activan en tu cuenta.",prem_m:"¡Gracias! Te avisamos en cuanto Premium esté disponible para tu cuenta.",prem_mail:"Escribir al equipo",
+  prem_ok:"¡Ya eres Premium! Gracias por confiar en Study Analytic. Ya puedes ver los resúmenes completos, los simulacros y los exámenes oficiales.",prem_m:"¡Gracias! Te avisamos en cuanto Premium esté disponible para tu cuenta.",prem_mail:"Escribir al equipo",
   es_t:"Mi espacio",es_new:"Crea tu perfil",es_new_p:"Tu espacio personal: favoritos, tus exámenes con fechas y notas, y tus apuntes.",
   nombre:"Nombre",email:"Correo",objetivo:"Objetivo principal",idioma:"Idioma",crear:"Crear mi espacio",
   t_resumen:"Resumen",t_favs:"Favoritos",t_mis:"Mis exámenes",t_notas:"Mis notas",t_ajustes:"Ajustes",t_panel:"Panel de control",
@@ -62,15 +62,22 @@ const T = {
   pubs:"Últimas publicaciones automáticas",redes_t:"Canales",conectado:"Conectado",pendiente:"Pendiente de conectar",act:"Actualizado",
   bot_hola:"¡Hola! Soy el asistente de Study Analytic. Pregúntame por un examen (MIR, PIR, policía, USMLE…), una carrera (psicología, psiquiatría…) o cursos gratis para tu currículum.",
   bot_nada:"No he encontrado eso exactamente. Prueba con el nombre del examen, la carrera o el tema (por ejemplo: «PIR», «enfermería EE. UU.», «cursos gratis de psicología»).",
-  bot_plan:"Tienes el plan Gratis con todo el catálogo, y Premium con avisos por Telegram y resumen diario personalizado.",
+  bot_plan:"Plan Gratis: resúmenes con los temas que más caen y su %. Premium (5 €/mes): lista completa de probabilidades, preguntas repetidas con respuesta oficial, simulacro en PDF y exámenes oficiales para descargar. Se cancela cuando quieras.",
   bot_mis:"En Mi espacio puedes añadir tus exámenes con fecha, estado y nota, guardar favoritos y escribir apuntes.",
   bot_enc:"Esto es lo que he encontrado:",ir_a:"Abrir",
+  bot_rapido:["¿Qué incluye Premium?","¿Cómo se calcula el %?","Cancelar mi suscripción","Hablar con una persona"],
+  bot_calc:"Leemos los exámenes oficiales de cada año, clasificamos cada pregunta por tema y contamos en cuántos exámenes sale cada tema o concepto. Si salió en 7 de 10 años, te mostramos 70 %. Es un dato del pasado, no una garantía.",
+  bot_cancel:"Puedes cancelar Premium cuando quieras desde el enlace del recibo de Stripe que te llegó por correo (botón «Gestionar suscripción»). Si no lo encuentras, escríbenos y lo hacemos por ti.",
+  bot_reemb:"Las devoluciones las revisa una persona del equipo. Escríbenos con el correo de tu compra y te respondemos lo antes posible.",
+  bot_pago:"El pago es con Stripe, seguro y con tarjeta. Si el pago falla o no ves Premium activo, escríbenos con el correo que usaste y lo revisamos.",
+  bot_priv:"No vendemos tus datos. Tu espacio se guarda en tu propio navegador. Más detalles en Privacidad.",
+  bot_humano:"Te paso con el equipo. Escríbenos y te responde una persona:",bot_escribir:"Escribir al equipo",
   nf:"Página no encontrada",volver:"Volver al inicio",dato_verif:"Dato de fuente oficial",sin_verif:"Periodo habitual: confirma en la web oficial"},
- en: {m_inicio:"Home",m_examenes:"Exams",m_estadisticas:"Top topics",m_calendario:"Calendar",m_carreras:"Careers",m_cursos:"Courses",m_curriculum:"Fast CV",m_planes:"Plans",m_espacio:"My space",m_guias:"Guides",m_resumenes:"Summaries",m_resumen:"Exam summary",m_simulacro:"Mock exam",rs_prob:"What is most likely to come up",rs_prob_sub:"Calculated from official exams: if a concept came up in 7 of 10 years, it has a 70% probability based on history.",rs_salio:"came up in",rs_de:"of",rs_anios:"exams",rs_rep:"Repeated questions (with official answer)",rs_rep_sub:"Questions that appeared almost identically in several different years.",rs_resp:"Official answer",rs_desc:"Premium downloads",rs_sim:"Mock exam with the most likely questions",rs_sim_sub:"Real questions ranked by probability, with answer key. Print it or save it as PDF.",rs_ofi:"Official past exams",rs_ofi_resp:"answer key",rs_datos:"Data that earns points",rs_neg:"negative questions",rs_media:"questions per exam on average",rs_peso:"of questions",rs_imprimir:"Print / Save as PDF",rs_solucion:"Answer key",rs_ver_todo:"See everything with Premium",rs_con_resumen:"With summary",rs_t:"Exam summaries",rs_sub:"We analyse every official past exam: what comes up, how often, and what you must know to score top marks.",rs_conv:"exams analysed",rs_estr:"Exam format",rs_temas:"Most frequent topics",rs_pct:"appears in",rs_dexam:"of exams",rs_preg:"questions",rs_ult:"last seen",rs_claves:"Everything you must know",rs_trampas:"Common traps",rs_tecnica:"Exam technique",rs_plan:"30-day study plan",rs_dif:"Difficulty",rs_prev:"Predictability",rs_fg:"General phase (compulsory)",rs_fe:"Specific phase (chosen by degree)",rs_elegir:"Which subjects should I choose?",rs_elegir_sub:"Pick the branch of the degree you want and we recommend the most predictable subjects with the best chances of a top mark.",rs_rama:"Degree branch",rs_reco:"Recommended for you",rs_prem:"Premium content",rs_prem_sub:"Unlock the full summary, exam technique and 30-day plan for every subject.",rs_fuente:"Source: official exams",rs_aviso:"Based on officially published exams. Always check the current syllabus on the official website.",m_acceso:"Admissions tests",m_ciudadania:"Citizenship",m_mas:"More ▾",ac_t:"University admission tests",ac_sub:"Every admission test sorted by country, type and institution, with official registration, call and past exams.",ci_t:"Citizenship and naturalization tests",ci_sub:"Official tests to obtain citizenship in each country, with official website, booking and study material.",conv_of:"Official call",idi_t:"Everything about languages on our dedicated website",idi_sub:"Courses, official exams and practice for 15 languages in one place.",idi_btn:"Go to the languages website",otros:"Other",m_convocatorias:"Official calls",cv2_t:"Official exam calls (Spain)",cv2_sub:"Civil service exams and competitions published in Spain\u2019s Official State Gazette (BOE), updated automatically every day.",cv2_buscar:"Search calls: nursing, police, teacher…",cv2_solo:"Only calls for exams on our site",cv2_ver:"View in the BOE",cv2_ult:"Latest official calls",cv2_vacio:"The engine downloads the BOE calls every day. They will appear here after the next update.",tp_estatal:"State",tp_autonomica:"Regions",tp_local:"Local councils",tp_universidades:"Universities",mas_enl:"More official links",te_inscripcion:"✍ Registration & applications",te_temario:"📚 Syllabus & content",te_anteriores:"📝 Past exams & practice",te_fechas:"🗓 Dates & deadlines",te_requisitos:"✅ Requirements",te_resultados:"🏁 Results & lists",te_preparacion:"🎯 Preparation guides",crec_enl:"official links discovered",crec_conv:"official calls (BOE)",m_universidades:"Universities",insc:"Official registration",info:"Official information",practica:"Past exams & practice",links_t:"Official links",uni_t:"Universities & admissions",uni_sub:"How to get into university in Spain and the USA: tests, applications, financial aid and universities.",uni_portal:"Applications & admissions",uni_buscador:"Official degree search",uni_ayudas:"Scholarships & financial aid",uni_univ:"Universities",uni_ex:"Admission tests",pais_todos:"🌍 Both",area_t:"Area",gu_t:"Study guides",gu_sub:"A new guide every day: exams, careers and certified courses.",gu_leer:"Read guide",pag_full:"Full page",mant_t:"Automatic maintenance",mant_rep:"Recent automatic fixes",mant_ok:"No fixes needed: everything works.",crec_t:"Daily growth",crec_pag:"pages on Google",crec_gu:"guides published",crec_cal:"average quality",mej_t:"Next improvements (by priority)",ultima:"Last check",
+ en: {m_inicio:"Home",m_examenes:"Exams",m_estadisticas:"Top topics",m_calendario:"Calendar",m_carreras:"Careers",m_cursos:"Courses",m_curriculum:"Fast CV",m_planes:"Plans",m_espacio:"My space",m_guias:"Guides",m_resumenes:"Summaries",m_resumen:"Exam summary",m_simulacro:"Mock exam",m_practica:"Practice",pr_t:"Practice with official questions",pr_sub:"Real questions from official exams, ranked by probability. Pick an answer and see the official one instantly.",pr_bien:"Correct!",pr_mal:"Not that one. The official answer is",pr_sig:"Next question",pr_fin:"You have finished the free questions",pr_fin_sub:"With Premium you practise every question of this test and download the full mock exam.",pr_aciertos:"correct",pr_btn:"Practise for free",pr_rep:"Start again",rs_prob:"What is most likely to come up",rs_prob_sub:"Calculated from official exams: if a concept came up in 7 of 10 years, it has a 70% probability based on history.",rs_salio:"came up in",rs_de:"of",rs_anios:"exams",rs_rep:"Repeated questions (with official answer)",rs_rep_sub:"Questions that appeared almost identically in several different years.",rs_resp:"Official answer",rs_desc:"Premium downloads",rs_sim:"Mock exam with the most likely questions",rs_sim_sub:"Real questions ranked by probability, with answer key. Print it or save it as PDF.",rs_ofi:"Official past exams",rs_ofi_resp:"answer key",rs_datos:"Data that earns points",rs_neg:"negative questions",rs_media:"questions per exam on average",rs_peso:"of questions",rs_imprimir:"Print / Save as PDF",rs_solucion:"Answer key",rs_ver_todo:"See everything with Premium",rs_con_resumen:"With summary",rs_t:"Exam summaries",rs_sub:"We analyse every official past exam: what comes up, how often, and what you must know to score top marks.",rs_conv:"exams analysed",rs_estr:"Exam format",rs_temas:"Most frequent topics",rs_pct:"appears in",rs_dexam:"of exams",rs_preg:"questions",rs_ult:"last seen",rs_claves:"Everything you must know",rs_trampas:"Common traps",rs_tecnica:"Exam technique",rs_plan:"30-day study plan",rs_dif:"Difficulty",rs_prev:"Predictability",rs_fg:"General phase (compulsory)",rs_fe:"Specific phase (chosen by degree)",rs_elegir:"Which subjects should I choose?",rs_elegir_sub:"Pick the branch of the degree you want and we recommend the most predictable subjects with the best chances of a top mark.",rs_rama:"Degree branch",rs_reco:"Recommended for you",rs_prem:"Premium content",rs_prem_sub:"Unlock the full summary, exam technique and 30-day plan for every subject.",rs_fuente:"Source: official exams",rs_aviso:"Based on officially published exams. Always check the current syllabus on the official website.",m_acceso:"Admissions tests",m_ciudadania:"Citizenship",m_mas:"More ▾",ac_t:"University admission tests",ac_sub:"Every admission test sorted by country, type and institution, with official registration, call and past exams.",ci_t:"Citizenship and naturalization tests",ci_sub:"Official tests to obtain citizenship in each country, with official website, booking and study material.",conv_of:"Official call",idi_t:"Everything about languages on our dedicated website",idi_sub:"Courses, official exams and practice for 15 languages in one place.",idi_btn:"Go to the languages website",otros:"Other",m_convocatorias:"Official calls",cv2_t:"Official exam calls (Spain)",cv2_sub:"Civil service exams and competitions published in Spain\u2019s Official State Gazette (BOE), updated automatically every day.",cv2_buscar:"Search calls: nursing, police, teacher…",cv2_solo:"Only calls for exams on our site",cv2_ver:"View in the BOE",cv2_ult:"Latest official calls",cv2_vacio:"The engine downloads the BOE calls every day. They will appear here after the next update.",tp_estatal:"State",tp_autonomica:"Regions",tp_local:"Local councils",tp_universidades:"Universities",mas_enl:"More official links",te_inscripcion:"✍ Registration & applications",te_temario:"📚 Syllabus & content",te_anteriores:"📝 Past exams & practice",te_fechas:"🗓 Dates & deadlines",te_requisitos:"✅ Requirements",te_resultados:"🏁 Results & lists",te_preparacion:"🎯 Preparation guides",crec_enl:"official links discovered",crec_conv:"official calls (BOE)",m_universidades:"Universities",insc:"Official registration",info:"Official information",practica:"Past exams & practice",links_t:"Official links",uni_t:"Universities & admissions",uni_sub:"How to get into university in Spain and the USA: tests, applications, financial aid and universities.",uni_portal:"Applications & admissions",uni_buscador:"Official degree search",uni_ayudas:"Scholarships & financial aid",uni_univ:"Universities",uni_ex:"Admission tests",pais_todos:"🌍 Both",area_t:"Area",gu_t:"Study guides",gu_sub:"A new guide every day: exams, careers and certified courses.",gu_leer:"Read guide",pag_full:"Full page",mant_t:"Automatic maintenance",mant_rep:"Recent automatic fixes",mant_ok:"No fixes needed: everything works.",crec_t:"Daily growth",crec_pag:"pages on Google",crec_gu:"guides published",crec_cal:"average quality",mej_t:"Next improvements (by priority)",ultima:"Last check",
   explorar:"Explore",cuenta:"Your account",privacidad:"Privacy",terminos:"Terms of use",cookies:"Cookies",aviso:"Legal notice",asistente:"Assistant",bot_sub:"Exams, careers and courses instantly",
   pie:"Analytics platform for official exams in Spain and the USA. Data from official sources; anything not verified is clearly marked.",
-  hero_k:"Official exam analytics · Spain & USA",hero_t:"Study what <em>comes up most</em>. Build your CV <em>fast</em>.",
-  hero_p:"MIR, PIR, USMLE, NCLEX, EPPP, civil service, languages and more: requirements, dates, most-asked topics, careers and certified courses. All in one place, free.",
+  hero_k:"Official exam summaries with statistics · Spain & USA",hero_t:"Pass knowing <em>what will come up</em>.",
+  hero_p:"We analyse official past exams (USMLE, SAT, LSAT, MIR, civil service, university access…) and show which topics come up most, how often, and which questions repeat. Start free; Premium for €5/month with mock exams and official answers.",hero_cta1:"See free summaries",hero_cta2:"Premium · €5/month",hero_n1:"tests analysed",hero_n2:"official exams analysed",hero_n4:"exams in the catalog",hero_n3:"questions classified",hero_conf:"Data taken only from officially published exams · Cancel anytime · Secure payment with Stripe (billed in euros; your card converts it to dollars automatically)",
   buscar:"Search an exam, career or course: USMLE, psychology, nursing, TOEFL…",ir:"Search",
   k_ex:"official exams",k_car:"career paths",k_cur:"linked courses",k_free:"free courses",
   hoy:"Today on Study Analytic",ex_dia:"Exam of the day",cu_dia:"Course of the day",ca_dia:"Career of the day",
@@ -96,11 +103,11 @@ const T = {
   cv_t:"Build your CV fast",cv_sub:"Ready-made paths by goal: certified courses you can start today and the exams employers value most.",
   cv_cursos:"Recommended courses",cv_ex:"Exams & certificates",
   pl_t:"Plans",pl_sub:"Start free. Go Premium whenever you want to move faster.",
-  pl_free:"Free",pl_free_l:["Full catalog of Spain & USA exams","Most-asked topics for each exam","Careers, courses and CV paths","My space: favourites, my exams, dates and notes","Virtual assistant"],
-  pl_prem:"Premium",pl_prem_l:["Everything in Free","Telegram alerts: deadlines, dates and news","Personal daily brief of your exams","Study plan by most-asked topics","Priority support"],
+  pl_free:"Free",pl_free_l:["Summaries for every test: most frequent topics and their %","Top 8 most likely concepts and 3 repeated questions per exam","Catalog of Spain & USA exams with dates and registration","My space: favourites, my exams, dates and notes","24/7 assistant in English and Spanish"],
+  pl_prem:"Premium",pl_prem_l:["Everything in Free","Full list of concepts with their probability of coming up","All repeated questions with the official answer","PDF mock exam with the most likely questions","Official past exams to download","Exam technique and 30-day study plan","Personal Telegram alerts (coming soon)"],
   pl_cen:"Academies & schools",pl_cen_l:["Featured listing in your category","Link to your courses","Interest statistics"],
   pl_btn_free:"Create my free space",pl_btn_prem:"I want Premium",pl_btn_cen:"Contact us",mes:"/month",
-  prem_ok:"You are Premium now! Thank you for trusting Study Analytic. Telegram alerts and your daily brief are enabled for your account.",prem_m:"Thank you! We will let you know as soon as Premium is available for your account.",prem_mail:"Email the team",
+  prem_ok:"You are Premium now! Thank you for trusting Study Analytic. You can now see full summaries, mock exams and official past exams.",prem_m:"Thank you! We will let you know as soon as Premium is available for your account.",prem_mail:"Email the team",
   es_t:"My space",es_new:"Create your profile",es_new_p:"Your personal space: favourites, your exams with dates and scores, and your notes.",
   nombre:"Name",email:"Email",objetivo:"Main goal",idioma:"Language",crear:"Create my space",
   t_resumen:"Overview",t_favs:"Favourites",t_mis:"My exams",t_notas:"My notes",t_ajustes:"Settings",t_panel:"Control panel",
@@ -114,9 +121,16 @@ const T = {
   pubs:"Latest automatic posts",redes_t:"Channels",conectado:"Connected",pendiente:"Ready to connect",act:"Updated",
   bot_hola:"Hi! I'm the Study Analytic assistant. Ask me about an exam (USMLE, NCLEX, MIR…), a career (psychology, psychiatry…) or free courses for your CV.",
   bot_nada:"I couldn't find exactly that. Try the exam name, career or topic (e.g. «EPPP», «nursing Spain», «free psychology courses»).",
-  bot_plan:"The Free plan includes the whole catalog; Premium adds Telegram alerts and a personal daily brief.",
+  bot_plan:"Free plan: summaries with the most frequent topics and their %. Premium (€5/month): full probability list, repeated questions with official answers, PDF mock exam and official past exams to download. Cancel anytime.",
   bot_mis:"In My space you can add your exams with date, status and score, save favourites and write notes.",
   bot_enc:"Here's what I found:",ir_a:"Open",
+  bot_rapido:["What does Premium include?","How is the % calculated?","Cancel my subscription","Talk to a person"],
+  bot_calc:"We read each year's official exams, classify every question by topic and count in how many exams each topic or concept appears. If it came up in 7 of 10 years, we show 70%. It is historical data, not a guarantee.",
+  bot_cancel:"You can cancel Premium anytime from the Stripe receipt link in your email (\"Manage subscription\"). If you can't find it, write to us and we'll do it for you.",
+  bot_reemb:"Refunds are reviewed by a person on our team. Write to us with your purchase email and we'll get back to you as soon as possible.",
+  bot_pago:"Payments are handled securely by Stripe. If a payment fails or Premium isn't active, write to us with the email you used and we'll check it.",
+  bot_priv:"We don't sell your data. Your space is stored in your own browser. More in Privacy.",
+  bot_humano:"Let me connect you with the team. Write to us and a person will reply:",bot_escribir:"Email the team",
   nf:"Page not found",volver:"Back to home",dato_verif:"Official source",sin_verif:"Usual period: confirm on the official site"}
 };
 const t = k => (T[L] && T[L][k] != null ? T[L][k] : T.es[k] != null ? T.es[k] : k);
@@ -185,20 +199,23 @@ V.inicio = () => {
   const ex = EXP(), cur = D.catalogo.cursos || [], car = D.catalogo.carreras || [];
   const pub = D.publicacion || {};
   const cats = D.catalogo.categorias || [];
+  const ri = RS.idx || {};
   return `<section class="hero">
    <div class="panel"><div class="kicker">${t("hero_k")}</div><h1>${t("hero_t")}</h1><p class="lead">${t("hero_p")}</p>
+    <p style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0"><a class="btn pri" href="#/resumenes">📑 ${t("hero_cta1")}</a>${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("hero_cta2")}</a>` : `<a class="btn gold" href="#/planes">⭐ ${t("hero_cta2")}</a>`}</p>
+    <p><small style="color:var(--mut)">🔒 ${t("hero_conf")}</small></p>
     <form class="search" id="home-s"><input id="home-q" placeholder="${esc(t("buscar"))}" aria-label="${esc(t("buscar"))}"><button class="btn pri">${t("ir")}</button></form>
-    <div class="chips">${["MIR","PIR","EIR","USMLE","NCLEX","EPPP","Policía","TOEFL"].map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
+    <div class="chips">${(en() || PAIS === "US" ? ["USMLE","SAT","ACT","LSAT","AP","GRE","TOEFL","Citizenship"] : ["MIR","EIR","PIR","USMLE","SAT","LSAT","Selectividad","Oposiciones"]).map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
    <div class="panel"><div class="kpis">
-    <div class="kpi"><b>${ex.length}</b><span>${t("k_ex")}</span></div><div class="kpi"><b>${car.length}</b><span>${t("k_car")}</span></div>
-    <div class="kpi"><b>${cur.length}</b><span>${t("k_cur")}</span></div><div class="kpi"><b>${cur.filter(c => c.gratis === "si").length}</b><span>${t("k_free")}</span></div></div>
-    <div class="kpis" style="margin-top:12px"><div class="kpi"><b>${ex.filter(e => e.pais === "ES").length}</b><span>🇪🇸 ${t("pais_es")}</span></div><div class="kpi"><b>${ex.filter(e => e.pais === "US").length}</b><span>🇺🇸 ${t("pais_us")}</span></div></div></div>
+    <div class="kpi"><b>${ri.total || "…"}</b><span>${t("hero_n1")}</span></div><div class="kpi"><b>${ri.examenes_analizados || "…"}</b><span>${t("hero_n2")}</span></div>
+    ${ri.preguntas_total ? `<div class="kpi"><b>${ri.preguntas_total.toLocaleString(en() ? "en-US" : "es-ES")}</b><span>${t("hero_n3")}</span></div>` : `<div class="kpi"><b>${(D.catalogo.universidades || []).length}</b><span>${t("m_universidades")}</span></div>`}<div class="kpi"><b>${ex.length}</b><span>${t("hero_n4")}</span></div></div>
+    <div class="kpis" style="margin-top:12px"><div class="kpi"><b>${ex.filter(e => e.pais === "ES").length}</b><span>🇪🇸 ${t("pais_es")}</span></div><div class="kpi"><b>${ex.filter(e => e.pais === "US").length}</b><span>🇺🇸 ${t("pais_us")}</span></div><div class="kpi"><b>${car.length}</b><span>${t("k_car")}</span></div><div class="kpi"><b>${cur.filter(c => c.gratis === "si").length}</b><span>${t("k_free")}</span></div></div></div>
   </section>
   ${pub.fecha ? `<section class="sec"><h2>📡 ${t("hoy")}</h2><p class="sub">${esc(pub.fecha)}</p><div class="grid g3">
    ${pub.examen ? `<div><div class="kicker" style="margin-bottom:6px">${t("ex_dia")}</div>${exCard(pub.examen)}</div>` : ""}
    ${pub.curso ? `<div><div class="kicker" style="margin-bottom:6px">${t("cu_dia")}</div>${cursoCard(pub.curso)}</div>` : ""}
    ${pub.carrera ? `<div><div class="kicker" style="margin-bottom:6px">${t("ca_dia")}</div>${carreraCard(pub.carrera)}</div>` : ""}</div></section>` : ""}
-  ${D.config.premium_pago ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--gold)"><div style="font-size:30px">⭐</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pl_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</b><br><span style="color:var(--mut)">${t("pl_prem_l").slice(1).join(" · ")}</span></div><a class="btn gold" href="#/planes">${t("pl_btn_prem")}</a></section>` : ""}
+  ${D.config.premium_pago ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--gold)"><div style="font-size:30px">⭐</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pl_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</b><br><span style="color:var(--mut)">${t("pl_prem_l").slice(1).join(" · ")}</span></div><a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")}</a></section>` : ""}
   ${(D.convocatorias || []).length && PAIS !== "US" ? `<section class="sec"><h2>📰 ${t("cv2_ult")}</h2><p class="sub">${t("cv2_sub")}</p><div class="grid g3">${D.convocatorias.filter(c => (c.examenes || []).length).concat(D.convocatorias).filter((c, i, a) => a.indexOf(c) === i).slice(0, 6).map(convItem).join("")}</div><p><a class="btn" href="#/convocatorias">${t("ver_todos")} →</a></p></section>` : ""}
   <section class="sec"><h2>${t("cats")}</h2><p class="sub">${t("cats_sub")}</p><div class="grid g4">
    ${cats.map(c => { const n = ex.filter(e => e.cat === c.id).length; return `<a class="card cat" href="#/examenes?cat=${c.id}" style="text-decoration:none;color:inherit"><span class="ico">${c.ico}</span><h3>${esc(en() ? c.en : c.es)}</h3><b>${n}</b><p>${ex.filter(e => e.cat === c.id && e.pais === "ES").length} 🇪🇸 · ${ex.filter(e => e.cat === c.id && e.pais === "US").length} 🇺🇸</p></a>`; }).join("")}
@@ -264,7 +281,7 @@ function resumenesDe(id) {
   if (!xs.length) return "";
   return `<section class="sec panel" style="border-color:var(--teal)"><h2 style="margin-top:0">📑 ${t("rs_t")}</h2><p class="sub">${t("rs_sub")}</p><div class="grid g3">${xs.map(rsCard).join("")}</div></section>`;
 }
-const convTxt = c => en() ? String(c).replace("Junio", "June").replace("Septiembre", "September").replace("Febrero", "February").replace("Mayo", "May") : c;
+const convTxt = c => en() ? String(c).replace("Junio", "June").replace("Septiembre", "September").replace("Febrero", "February").replace("Mayo", "May").replace(/ preguntas\)/g, " questions)") : c;
 function extraHTML(e) {
   const ex = ((D.extra || {})[e.id] || {}).enlaces || [];
   const conv = (D.convocatorias || []).filter(c => (c.examenes || []).includes(e.id)).slice(0, 6);
@@ -285,16 +302,21 @@ V.convocatorias = () => {
    ${lista.length ? `<p class="sub" style="color:var(--mut)">${lista.length} ${t("resultados")}</p><div class="grid g3">${lista.map(convItem).join("")}</div>` : `<div class="empty">${t("cv2_vacio")}</div>`}`;
 };
 const RS = { idx: null, det: {}, est: null };
+let TEMAS_EN = {};
+const instT = x => en() ? String(x || "").replace(/ y /g, " and ") : (x || "");
+const estrEN = x => { const m = String(x || "").match(/(\d+) convocatorias?.*?(\d+) puntos/); return m ? `${m[1]} official exams analysed; on average each one covers ${m[2]} points of the syllabus.` : (x || ""); };
+const temaT = (es, enTxt) => !en() ? es : (enTxt && enTxt !== es ? enTxt : (TEMAS_EN[es] || es));
 async function cargaRS() {
+  if (!Object.keys(TEMAS_EN).length) { try { TEMAS_EN = await (await fetch("data/temas_en.json", { cache: "no-cache" })).json(); } catch (e) { TEMAS_EN = { _: 1 }; } }
   if (!RS.idx) { try { RS.idx = await (await fetch("data/resumenes/index.json", { cache: "no-cache" })).json(); } catch (e) { RS.idx = { asignaturas: [] }; } }
   if (!RS.est) { try { RS.est = await (await fetch("data/resumenes/uned-m25-estructura.json", { cache: "no-cache" })).json(); } catch (e) { RS.est = {}; } }
 }
 const esPrem = () => { const p = P.cur(); return !!(p && (p.plan === "premium" || P.isOwner())); };
 const estrellas = n => "★".repeat(n || 0) + "☆".repeat(5 - (n || 0));
 function rsCard(a) {
-  return `<article class="card"><div class="meta"><span class="tag">${esc(a.institucion)}</span>${a.fase === "general" || a.fase === "especifica" ? `<span class="tag">${a.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
+  return `<article class="card"><div class="meta"><span class="tag">${esc(instT(a.institucion))}</span>${a.pais !== "US" && (a.fase === "general" || a.fase === "especifica") ? `<span class="tag">${a.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
    <h3><a href="#/resumen/${a.id}">${esc(en() ? a.asignatura_en : a.asignatura_es)}</a></h3><p>${a.n_conv} ${t("rs_conv")} · ${esc(a.rango)}</p>
-   ${(a.top || []).slice(0, 3).map(x => `<div style="margin:2px 0"><small>${esc(en() ? x.en : x.es)}</small><div class="barra"><i style="width:${x.peso != null ? Math.min(100, x.peso * 3) : x.pct}%"></i></div><small style="color:var(--teal)">${x.peso != null ? x.peso + "% " + t("rs_peso") : x.pct + "% " + t("rs_dexam")}</small></div>`).join("")}
+   ${(a.top || []).slice(0, 3).map(x => `<div style="margin:2px 0"><small>${esc(temaT(x.es, x.en))}</small><div class="barra"><i style="width:${x.peso != null ? Math.min(100, x.peso * 3) : x.pct}%"></i></div><small style="color:var(--teal)">${x.peso != null ? x.peso + "% " + t("rs_peso") : x.pct + "% " + t("rs_dexam")}</small></div>`).join("")}
    <p style="margin-top:6px"><small>${t("rs_dif")}: <span style="color:var(--gold)">${estrellas(a.dificultad)}</span> · ${t("rs_prev")}: <span style="color:var(--teal)">${estrellas(a.previsibilidad)}</span></small></p>
    <div style="margin-top:auto"><a class="btn sm pri" href="#/resumen/${a.id}">${t("ver")} →</a></div></article>`;
 }
@@ -309,8 +331,7 @@ V.resumenes = () => {
   const casa = (m, a) => { const x = ALIAS[norma(m)] || norma(m), y = norma(a.asignatura_es); return x.includes(y) || y.includes(x); };
   const reco = r ? xs.filter(a => a.fase !== "general" && (r.materias || []).some(m => casa(m, a))).sort((a, b) => (b.previsibilidad - b.dificultad) - (a.previsibilidad - a.dificultad)) : [];
   const sinRes = r ? (r.materias || []).filter(m => !xs.some(a => a.fase !== "general" && casa(m, a))) : [];
-  return `<h1>📑 ${t("rs_t")}</h1><p class="sub" style="color:var(--mut)">${t("rs_sub")}</p>
-   <section class="panel"><h2 style="margin-top:0">🎓 UNED · ${en() ? "University access for over-25s" : "Acceso a la universidad para mayores de 25 años"}</h2>
+  const UNEDB = !xs.some(a => a.examen === "mayores-uned") ? "" : `   <section class="panel"><h2 style="margin-top:0">🎓 UNED · ${en() ? "University access for over-25s" : "Acceso a la universidad para mayores de 25 años"}</h2>
     ${est.fase_general_es ? `<p>${esc(en() ? (est.fase_general_en || est.fase_general_es) : est.fase_general_es)}</p><p>${esc(en() ? (est.fase_especifica_en || est.fase_especifica_es) : est.fase_especifica_es)}</p>` : ""}
     ${est.fuente ? `<p><small>${t("rs_fuente")}: <a href="${esc(est.fuente)}" target="_blank" rel="noopener">UNED ↗</a></small></p>` : ""}</section>
    ${ramas.length ? `<section class="sec panel"><h2 style="margin-top:0">🧭 ${t("rs_elegir")}</h2><p class="sub">${t("rs_elegir_sub")}</p>
@@ -319,9 +340,12 @@ V.resumenes = () => {
      ${r.opcion ? `<p><span class="tag">${en() ? "Option" : "Opción"} ${esc(r.opcion)}</span> ${esc(en() ? (r.regla_en || r.regla_es || "") : (r.regla_es || ""))}</p>` : ""}
      <h3>${t("rs_reco")}</h3><p class="sub">${en() ? "Ordered by best chance of a top mark (most predictable and least difficult first)." : "Ordenadas por más opciones de nota alta (las más previsibles y menos difíciles primero)."}</p>${reco.length ? `<div class="grid g3">${reco.map(rsCard).join("")}</div>` : ""}
      ${sinRes.length ? `<p><small style="color:var(--mut)">${en() ? "Also in this option (summary coming soon)" : "También en esta opción (resumen próximamente)"}: ${esc(sinRes.join(" · "))}</small></p>` : ""}
-     ${est.consejo_eleccion_es ? `<div class="note info" style="margin-top:12px">${esc(est.consejo_eleccion_es)}</div>` : ""}` : ""}</section>` : ""}
-   ${[...new Set(xs.map(a => a.institucion))].map(inst => { const g = xs.filter(a => a.institucion === inst && a.fase === "general"), f = xs.filter(a => a.institucion === inst && a.fase !== "general");
-     return `<section class="sec"><h2>🏛 ${esc(inst)}</h2>${g.length ? `<h3>${t("rs_fg")}</h3><div class="grid g3">${g.map(rsCard).join("")}</div>` : ""}${f.length ? `<h3>${t("rs_fe")}</h3><div class="grid g3">${f.map(rsCard).join("")}</div>` : ""}</section>`; }).join("")}
+     ${est.consejo_eleccion_es ? `<div class="note info" style="margin-top:12px">${esc(est.consejo_eleccion_es)}</div>` : ""}` : ""}</section>` : ""}`;
+  return `<h1>📑 ${t("rs_t")}</h1><p class="sub" style="color:var(--mut)">${t("rs_sub")}</p>
+   ${en() || PAIS === "US" ? "" : UNEDB}
+   ${[...new Set(xs.slice().sort((p, q) => ((q.pais === "US") - (p.pais === "US")) * (en() || PAIS === "US" ? 1 : -1)).map(a => a.institucion))].map(inst => { const g = xs.filter(a => a.institucion === inst && a.fase === "general"), f = xs.filter(a => a.institucion === inst && a.fase !== "general");
+     return `<section class="sec"><h2>🏛 ${esc(instT(inst))}</h2>${g.length ? `<h3>${t("rs_fg")}</h3><div class="grid g3">${g.map(rsCard).join("")}</div>` : ""}${f.length ? `${f.some(a => a.pais !== "US") && g.length ? `<h3>${t("rs_fe")}</h3>` : ""}<div class="grid g3">${f.map(rsCard).join("")}</div>` : ""}</section>`; }).join("")}
+   ${en() || PAIS === "US" ? UNEDB : ""}
    <p><small style="color:var(--mut)">${t("rs_aviso")}</small></p>`;
 };
 V.resumen = id => {
@@ -331,15 +355,17 @@ V.resumen = id => {
   const lista = (arr, icono) => `<ul>${(arr || []).map(x => `<li>${icono || ""} ${esc(x)}</li>`).join("")}</ul>`;
   const bloqueo = `<div class="panel" style="border-color:var(--gold);text-align:center"><div style="font-size:30px">🔒</div><h3>⭐ ${t("rs_prem")}</h3><p class="sub">${t("rs_prem_sub")}</p><a class="btn gold" href="#/planes">${t("pl_btn_prem")}</a></div>`;
   return `<p><a href="#/resumenes">← ${t("rs_t")}</a></p>
-   <section class="panel"><div class="meta"><span class="tag">${esc(d.institucion)}</span><span class="tag">${esc(en() ? d.prueba_en : d.prueba_es)}</span>${d.fase === "general" || d.fase === "especifica" ? `<span class="tag">${d.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
+   <section class="panel"><div class="meta"><span class="tag">${esc(instT(d.institucion))}</span><span class="tag">${esc(en() ? d.prueba_en : d.prueba_es)}</span>${d.pais !== "US" && (d.fase === "general" || d.fase === "especifica") ? `<span class="tag">${d.fase === "general" ? t("rs_fg") : t("rs_fe")}</span>` : ""}</div>
     <h1 style="margin:8px 0">${esc(en() ? d.asignatura_en : d.asignatura_es)}</h1>
     <p>${(d.convocatorias || []).length} ${t("rs_conv")}: <small style="color:var(--mut)">${esc((d.convocatorias || []).map(convTxt).join(" · "))}</small></p>
     <p>${t("rs_dif")}: <span style="color:var(--gold)">${estrellas(d.dificultad)}</span> · ${t("rs_prev")}: <span style="color:var(--teal)">${estrellas(d.previsibilidad)}</span></p>
-    <h3>📋 ${t("rs_estr")}</h3><p>${esc(en() ? (d.estructura_en || d.estructura_es) : d.estructura_es)}</p></section>
+    <h3>📋 ${t("rs_estr")}</h3><p>${esc(en() ? (d.estructura_en || estrEN(d.estructura_es)) : d.estructura_es)}</p></section>
    <section class="sec panel"><h2 style="margin-top:0">📊 ${t("rs_temas")}</h2><div style="overflow:auto"><table class="t"><thead><tr><th>#</th><th>${t("tema")}</th><th>%</th><th>${t("rs_preg")}</th><th>${t("tend")}</th><th>${t("rs_ult")}</th></tr></thead><tbody>
-    ${(d.temas || []).map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(en() ? (x.tema_en || x.tema_es) : x.tema_es)}</b>${(x.ejemplos_es || []).length && !en() ? `<br><small style="color:var(--mut)">${esc(x.ejemplos_es.join(" · "))}</small>` : ""}</td>
+    ${(d.temas || []).map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(temaT(x.tema_es, x.tema_en))}</b>${(x.ejemplos_es || []).length && !en() ? `<br><small style="color:var(--mut)">${esc(x.ejemplos_es.join(" · "))}</small>` : ""}</td>
      <td style="min-width:150px">${x.peso != null ? `<div class="barra"><i style="width:${Math.min(100, x.peso * 3)}%"></i></div><small><b>${x.peso}%</b> ${t("rs_peso")} · ${t("rs_pct")} ${x.porcentaje}% ${t("rs_dexam")}</small>` : `<div class="barra"><i style="width:${x.porcentaje}%"></i></div><small>${t("rs_pct")} <b>${x.porcentaje}%</b> ${t("rs_dexam")}</small>`}</td><td>${x.preguntas}</td><td>${t(x.tendencia)}</td><td>${esc(convTxt(x.ultima || ""))}</td></tr>`).join("")}
     </tbody></table></div></section>
+   ${preguntasOrales(d).length >= 12 ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--gold)"><div style="font-size:30px">🇺🇸</div><div style="flex:1;min-width:220px"><h3 style="margin:0">${en() ? "Citizenship interview simulator — free" : "Simulacro gratis de la entrevista de ciudadanía"}</h3><p class="sub" style="margin:4px 0 0">${en() ? "Up to 20 official questions, pass with 12, like the real 2025 test." : "Hasta 20 preguntas oficiales, apruebas con 12, como la prueba real de 2025."}</p></div><a class="btn gold" href="#/entrevista/${id}">${en() ? "Start the interview" : "Empezar la entrevista"} →</a></section>` : ""}
+   ${preguntasPractica(d).length ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--teal)"><div style="font-size:30px">🎯</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pr_t")}</b><br><span style="color:var(--mut)">${t("pr_sub")}</span></div><a class="btn pri" href="#/practica/${d.id}">${t("pr_btn")} (${prem ? preguntasPractica(d).length : Math.min(LIBRES, preguntasPractica(d).length)})</a></section>` : ""}
    ${rsExtra(d, prem, bloqueo)}
    <div class="grid g2 sec">
     <section class="panel"><h2 style="margin-top:0">🎯 ${t("rs_claves")}</h2>${prem ? lista(en() ? (d.claves_en || d.claves_es) : d.claves_es, "✓") : `${lista((d.claves_es || []).slice(0, 3), "✓")}${bloqueo}`}</section>
@@ -349,8 +375,8 @@ V.resumen = id => {
 };
 function rsPreg(g, i, prem, conResp) {
   const ops = Object.entries(g.opciones || {});
-  return `<div class="preg"><div class="meta"><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(g.tema)}</span><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))}</small></div>
-   <p><b>${i + 1}.</b> ${esc(g.texto)}</p>${ops.length ? `<ol class="ops">${ops.map(([k, v]) => `<li class="${conResp && prem && g.correcta === k ? "ok" : ""}"><b>${esc(k)}.</b> ${esc(v)}</li>`).join("")}</ol>` : ""}
+  return `<div class="preg"><div class="meta"><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(temaT(g.tema))}</span><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))}</small></div>
+   <p><b>${i + 1}.</b> ${esc(unir(g.texto))}</p>${ops.length ? `<ol class="ops">${ops.map(([k, v]) => `<li class="${conResp && prem && g.correcta === k ? "ok" : ""}"><b>${esc(k)}.</b> ${esc(unir(v))}</li>`).join("")}</ol>` : ""}
    ${conResp && g.correcta ? (prem ? `<small>✅ ${t("rs_resp")}: <b>${esc(g.correcta)}</b></small>` : `<small>🔒 ${t("rs_resp")}: Premium</small>`) : ""}</div>`;
 }
 function rsExtra(d, prem, bloqueo) {
@@ -360,7 +386,7 @@ function rsExtra(d, prem, bloqueo) {
     const vis = prem ? sub : sub.slice(0, 8);
     h += `<section class="sec panel" style="border-color:var(--teal)"><h2 style="margin-top:0">🎯 ${t("rs_prob")}</h2><p class="sub">${t("rs_prob_sub")}</p>
      <div style="overflow:auto"><table class="t"><thead><tr><th>#</th><th>${t("tema")}</th><th>%</th><th>${t("rs_preg")}</th></tr></thead><tbody>
-     ${vis.map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(x.concepto.charAt(0).toUpperCase() + x.concepto.slice(1))}</b><br><small style="color:var(--mut)">${esc(x.tema)}</small></td><td style="min-width:170px"><div class="barra"><i style="width:${x.pct}%"></i></div><small><b>${x.pct}%</b> · ${t("rs_salio")} ${x.salio} ${t("rs_de")} ${x.de} ${t("rs_anios")}</small></td><td>${x.preguntas}</td></tr>`).join("")}
+     ${vis.map((x, i) => `<tr><td>${i + 1}</td><td><b>${esc(x.concepto.charAt(0).toUpperCase() + x.concepto.slice(1))}</b><br><small style="color:var(--mut)">${esc(temaT(x.tema))}</small></td><td style="min-width:170px"><div class="barra"><i style="width:${x.pct}%"></i></div><small><b>${x.pct}%</b> · ${t("rs_salio")} ${x.salio} ${t("rs_de")} ${x.de} ${t("rs_anios")}</small></td><td>${x.preguntas}</td></tr>`).join("")}
      </tbody></table></div>${prem || sub.length <= 8 ? "" : `<p style="text-align:center"><a class="btn gold" href="#/planes">⭐ ${t("rs_ver_todo")} (${sub.length})</a></p>`}</section>`;
   }
   const rep = d.repetidas || [];
@@ -384,6 +410,82 @@ function rsExtra(d, prem, bloqueo) {
   }
   return h;
 }
+const PRACT = { id: null, i: 0, ok: 0, resp: null };
+const unir = x => String(x || "").replace(/(\p{Ll})- (\p{Ll})/gu, "$1$2");
+const LIBRES = 5;
+function preguntasPractica(d) {
+  const vistos = new Set();
+  return (d.simulacro || []).concat(d.repetidas || []).filter(g => g.correcta && g.opciones && Object.keys(g.opciones).length >= 2 && !vistos.has(g.texto) && vistos.add(g.texto));
+}
+V.practica = id => {
+  if (!RS.det[id]) { fetch("data/resumenes/" + id + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { RS.det[id] = d; render(); }).catch(() => { RS.det[id] = { error: 1 }; render(); }); return `<div class="empty">…</div>`; }
+  const d = RS.det[id]; if (d.error) return V.nf();
+  if (PRACT.id !== id) Object.assign(PRACT, { id, i: 0, ok: 0, resp: null });
+  const qs = preguntasPractica(d), prem = esPrem(), lim = prem ? qs.length : Math.min(LIBRES, qs.length);
+  const cab = `<p><a href="#/resumen/${id}">← ${esc(en() ? d.asignatura_en : d.asignatura_es)}</a></p><h1>🎯 ${t("pr_t")}</h1><p class="sub">${t("pr_sub")}</p>`;
+  if (!qs.length) return cab + `<div class="empty">—</div>`;
+  if (PRACT.i >= lim) return cab + `<section class="panel" style="text-align:center;border-color:var(--gold)"><div style="font-size:34px">🏁</div><h2>${PRACT.ok} / ${lim} ${t("pr_aciertos")}</h2>
+    ${prem ? "" : `<p><b>${t("pr_fin")}</b></p><p class="sub">${t("pr_fin_sub")}</p>${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : ""}`}
+    <p><button class="btn" data-pr-reset="1">↺ ${t("pr_rep")}</button></p></section>`;
+  const g = qs[PRACT.i];
+  const ops = Object.entries(g.opciones).map(([k, v]) => {
+    let cl = "";
+    if (PRACT.resp) cl = k === g.correcta ? "ok" : (k === PRACT.resp ? "mal" : "");
+    return `<li><button type="button" class="opcion ${cl}" data-pr-op="${esc(k)}" ${PRACT.resp ? "disabled" : ""}><b>${esc(k)}.</b> ${esc(unir(v))}</button></li>`;
+  }).join("");
+  return cab + `<section class="panel"><div class="meta"><span class="tag">${PRACT.i + 1} / ${lim}</span><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(temaT(g.tema))}</span><span class="tag">✅ ${PRACT.ok}</span></div>
+   <p style="font-size:17px;margin:14px 0"><b>${esc(unir(g.texto))}</b></p><ol class="ops practica">${ops}</ol>
+   ${PRACT.resp ? `<p class="${PRACT.resp === g.correcta ? "bien" : "malmsg"}">${PRACT.resp === g.correcta ? "✅ " + t("pr_bien") : "❌ " + t("pr_mal") + " <b>" + esc(g.correcta) + "</b>."}</p><button class="btn pri" data-pr-sig="1">${t("pr_sig")} →</button>` : ""}
+   <p><small style="color:var(--mut)">${esc((g.anios || []).join(" · "))} · ${t("rs_fuente")}: ${esc(instT(d.institucion))}</small></p></section>`;
+};
+// Simulacro de la entrevista oral de ciudadanía (regla oficial 2025: hasta 20 preguntas; aprueba con 12 aciertos, para con 9 fallos)
+const ENT = { id: null, qs: [], i: 0, ok: 0, mal: 0, ver: false };
+function preguntasOrales(d) {
+  const vistos = new Set();
+  return (d.simulacro || []).concat(d.repetidas || []).filter(g => String(g.texto || "").includes(" • ") && !vistos.has(g.texto) && vistos.add(g.texto))
+    .map(g => { const p = String(g.texto).split(" • "); return { q: p[0].trim(), r: p.slice(1).map(x => x.trim()).filter(Boolean), tema: g.tema, anios: g.anios || [] }; });
+}
+V.entrevista = id => {
+  if (!RS.det[id]) { fetch("data/resumenes/" + id + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { RS.det[id] = d; render(); }).catch(() => { RS.det[id] = { error: 1 }; render(); }); return `<div class="empty">…</div>`; }
+  const d = RS.det[id]; if (d.error) return V.nf();
+  if (ENT.id !== id) { const qs = preguntasOrales(d).sort(() => Math.random() - .5).slice(0, 20); Object.assign(ENT, { id, qs, i: 0, ok: 0, mal: 0, ver: false }); }
+  const E = en();
+  const cab = `<p><a href="#/resumen/${id}">← ${esc(E ? d.asignatura_en : d.asignatura_es)}</a></p><h1>🇺🇸 ${E ? "Citizenship interview simulator" : "Simulacro de la entrevista de ciudadanía"}</h1>
+   <p class="sub">${E ? "Like the real 2025 civics test: the officer asks up to 20 questions out loud; you pass with 12 correct and the test stops at 9 wrong. Answer out loud, then check the official answer." : "Como la prueba oficial de 2025: el oficial hace hasta 20 preguntas en voz alta; apruebas con 12 aciertos y la prueba se para con 9 fallos. Responde en voz alta (en inglés, como en la entrevista) y mira la respuesta oficial."}</p>`;
+  if (!ENT.qs.length) return cab + `<div class="empty">—</div>`;
+  const fin = ENT.ok >= 12 || ENT.mal >= 9 || ENT.i >= ENT.qs.length;
+  if (fin) {
+    const aprobado = ENT.ok >= 12 || (ENT.i >= ENT.qs.length && ENT.ok / Math.max(1, ENT.i) >= .6);
+    return cab + `<section class="panel" style="text-align:center;border-color:${aprobado ? "var(--teal)" : "var(--gold)"}"><div style="font-size:40px">${aprobado ? "🎉" : "📚"}</div>
+     <h2>${aprobado ? (E ? "You would pass!" : "¡Aprobarías!") : (E ? "Not yet — keep practising" : "Todavía no — sigue practicando")}</h2>
+     <p><b>${ENT.ok}</b> ${E ? "correct" : "aciertos"} · <b>${ENT.mal}</b> ${E ? "wrong" : "fallos"}</p>
+     <p class="sub">${E ? "Premium gives you the full list of most likely questions with official answers and a printable PDF mock test." : "Con Premium tienes la lista completa de preguntas más probables con su respuesta oficial y un simulacro en PDF para imprimir."}</p>
+     ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : ""}
+     ${(() => { const u = "https://studyanalytic.com/" + (E ? "us/us-citizenship-test-questions.html" : "es-us/preguntas-examen-ciudadania-americana.html"), m = (E ? `I got ${ENT.ok} right in the free U.S. citizenship interview simulator. Try it: ` : `Saqué ${ENT.ok} aciertos en el simulacro gratis de la entrevista de ciudadanía americana. Pruébalo: `) + u;
+       return `<p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(m)}" target="_blank" rel="noopener">💬 WhatsApp</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(u)}" target="_blank" rel="noopener">📘 Facebook</a></p>`; })()}
+     <p><button class="btn" data-ent-reset="1">↺ ${E ? "New interview" : "Otra entrevista"}</button> <a class="btn" href="#/resumen/${id}">📑 ${E ? "Topic summary" : "Resumen por temas"}</a></p>
+     <p><small style="color:var(--mut)">${E ? "Practice only. Official questions and answers from USCIS; check uscis.gov for your version (2008 or 2025)." : "Solo práctica. Preguntas y respuestas oficiales de USCIS; confirma en uscis.gov qué versión te toca (2008 o 2025)."}</small></p></section>`;
+  }
+  const g = ENT.qs[ENT.i];
+  return cab + `<section class="panel"><div class="meta"><span class="tag">${E ? "Question" : "Pregunta"} ${ENT.i + 1}</span><span class="tag ok">✅ ${ENT.ok} / 12</span><span class="tag">❌ ${ENT.mal} / 9</span><span class="tag">${esc(temaT(g.tema))}</span></div>
+   <p style="font-size:20px;margin:16px 0" lang="en"><b>${esc(g.q)}</b></p>
+   ${ENT.ver ? `<div class="sec note info"><b>${E ? "Official answers (any one is valid unless the question asks for more):" : "Respuestas oficiales (vale cualquiera, salvo que la pregunta pida más de una):"}</b><ul lang="en">${g.r.slice(0, 12).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+     <p>${E ? "Did you get it right?" : "¿La acertaste?"}</p><div class="cta" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn pri" data-ent-ok="1">✅ ${E ? "Yes" : "Sí"}</button><button class="btn" data-ent-mal="1">❌ ${E ? "No" : "No"}</button></div>`
+     : `<button class="btn pri" data-ent-ver="1">👀 ${E ? "Show official answer" : "Ver respuesta oficial"}</button>`}
+   <p><small style="color:var(--mut)">${esc(g.anios.map(convTxt).join(" · "))} · ${t("rs_fuente")}: USCIS</small></p></section>`;
+};
+document.addEventListener("click", ev => {
+  const c = s => ev.target.closest && ev.target.closest(s);
+  if (c("[data-ent-ver]")) { ENT.ver = true; render(); return; }
+  if (c("[data-ent-ok]") || c("[data-ent-mal]")) { if (c("[data-ent-ok]")) ENT.ok++; else ENT.mal++; ENT.i++; ENT.ver = false; render(); scrollTo(0, 0); return; }
+  if (c("[data-ent-reset]")) { ENT.id = null; render(); }
+});
+document.addEventListener("click", ev => {
+  const op = ev.target.closest && ev.target.closest("[data-pr-op]");
+  if (op && !PRACT.resp) { const d = RS.det[PRACT.id]; const g = preguntasPractica(d)[PRACT.i]; PRACT.resp = op.dataset.prOp; if (PRACT.resp === g.correcta) PRACT.ok++; render(); return; }
+  if (ev.target.closest && ev.target.closest("[data-pr-sig]")) { PRACT.i++; PRACT.resp = null; render(); scrollTo(0, 0); return; }
+  if (ev.target.closest && ev.target.closest("[data-pr-reset]")) { Object.assign(PRACT, { i: 0, ok: 0, resp: null }); render(); }
+});
 V.simulacro = id => {
   if (!RS.det[id]) { fetch("data/resumenes/" + id + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { RS.det[id] = d; render(); }).catch(() => { RS.det[id] = { error: 1 }; render(); }); return `<div class="empty">…</div>`; }
   const d = RS.det[id]; if (d.error) return V.nf();
@@ -395,7 +497,7 @@ V.simulacro = id => {
     <p>${esc(d.institucion)} · ${(d.convocatorias || []).length} ${t("rs_conv")} (${esc((d.convocatorias || []).slice(0, 1).concat((d.convocatorias || []).slice(-1)).join(" – "))})</p>
     ${qs.map((g, i) => rsPreg(g, i, true, false)).join("")}
     <h2 style="page-break-before:always">✅ ${t("rs_solucion")}</h2><div class="grid g4">${qs.map((g, i) => `<div><b>${i + 1}.</b> ${esc(g.correcta || "—")}</div>`).join("")}</div>
-    <p><small style="color:var(--mut)">${t("rs_fuente")}: ${esc(d.institucion)} ${d.fuente ? "· " + esc(d.fuente) : ""}. ${t("rs_aviso")}</small></p></section></div>`;
+    <p><small style="color:var(--mut)">${t("rs_fuente")}: ${esc(instT(d.institucion))} ${d.fuente ? "· " + esc(d.fuente) : ""}. ${t("rs_aviso")}</small></p></section></div>`;
 };
 V.estadisticas = () => {
   const fr = D.frecuencias.examenes || {}; const ids = Object.keys(fr);
@@ -472,7 +574,7 @@ V.planes = () => `<section style="text-align:center"><h1>${t("pl_t")}</h1><p cla
  <div class="plans">
   <div class="panel plan"><h2>${t("pl_free")}</h2><div class="price">0 €</div><ul>${t("pl_free_l").map(x => `<li>${x}</li>`).join("")}</ul><a class="btn" href="#/mi-espacio">${t("pl_btn_free")}</a></div>
   <div class="panel plan best"><div class="kicker">⭐ Premium</div><h2>${t("pl_prem")}</h2><div class="price" style="color:var(--gold)">${D.config.premium_precio ? esc(D.config.premium_precio) + `<small style="font-size:14px">${t("mes")}</small>` : "⭐"}</div><ul>${t("pl_prem_l").map(x => `<li>${x}</li>`).join("")}</ul>
-   ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}</div>
+   ${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : `<button class="btn gold" data-premium="1">${t("pl_btn_prem")}</button>`}${en() ? `<p><small style="color:var(--mut)">Billed in euros; your card converts it to dollars automatically. Cancel anytime from your Stripe receipt.</small></p>` : `<p><small style="color:var(--mut)">Se cancela cuando quieras desde el recibo de Stripe.</small></p>`}</div>
  </div>`;
 
 /* ------------------------------------------------------------ Mi espacio */
@@ -496,7 +598,10 @@ V["mi-espacio"] = () => {
   if (tab === "resumen") {
     const prox = (p.mis || []).filter(m => m.fecha).sort((a, b) => a.fecha.localeCompare(b.fecha))[0];
     const obj = exById(p.objetivo);
-    body = `<div class="grid g4"><div class="kpi"><b>${p.favs.length}</b><span>${t("t_favs")}</span></div><div class="kpi"><b>${(p.mis || []).length}</b><span>${t("t_mis")}</span></div>
+    const tgBot = D.config.telegram_bot;
+    body = `<div class="note info" style="margin-bottom:14px">📲 <b>${en() ? "Your personal Telegram alerts" : "Tus avisos personales en Telegram"}</b> — ${en() ? "dates, deadlines and new summaries for your exams, sent only to you." : "fechas, plazos y nuevos resúmenes de tus exámenes, solo para ti."}
+     ${tgBot ? `<a class="btn sm pri" target="_blank" rel="noopener" href="https://t.me/${esc(tgBot)}?start=${encodeURIComponent(p.id)}">${en() ? "Connect Telegram" : "Conectar Telegram"}</a>` : `<span class="tag">${en() ? "Coming soon" : "Muy pronto"}</span>`}</div>
+     <div class="grid g4"><div class="kpi"><b>${p.favs.length}</b><span>${t("t_favs")}</span></div><div class="kpi"><b>${(p.mis || []).length}</b><span>${t("t_mis")}</span></div>
      <div class="kpi"><b>${(p.mis || []).filter(m => m.estado === "e_apr").length}</b><span>${t("e_apr")}</span></div><div class="kpi"><b>${p.plan === "premium" ? "⭐" : "0 €"}</b><span>${t("plan")}: ${p.plan === "premium" ? t("pl_prem") : t("pl_free")}</span></div></div>
      ${obj ? `<div class="sec"><h3>🎯 ${t("objetivo")}</h3>${exCard(obj)}</div>` : ""}
      ${prox ? `<div class="sec note info">🗓 ${esc(prox.fecha)} · ${esc(exById(prox.examen) ? exName(exById(prox.examen)) : prox.examen)}</div>` : ""}
@@ -569,7 +674,7 @@ function render() {
   $("#menu").innerHTML = MENU.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("") + `<details class="mas"><summary class="${MAS.includes(ruta) ? "on" : ""}">${t("m_mas")}</summary><div class="drop">${MAS.map(m => `<a href="#/${m}" class="${m === ruta ? "on" : ""}">${t("m_" + m)}</a>`).join("")}</div></details>`;
   $("#menu").querySelectorAll(".drop a").forEach(a => a.onclick = () => a.closest("details").removeAttribute("open"));
   $("#menu").querySelectorAll("a").forEach(a => a.addEventListener("click", cerrarMenu));
-  if (innerWidth <= 1100) { const d = $("#menu .mas"); if (d) d.setAttribute("open", ""); }
+  if (innerWidth <= 1240) { const d = $("#menu .mas"); if (d) d.setAttribute("open", ""); }
   $("#lang").textContent = en() ? "ES" : "EN";
   const codigos = [...new Set(EX().map(e => e.pais))].sort((a, b) => (a === "ES" ? -2 : a === "US" ? -1 : 0) - (b === "ES" ? -2 : b === "US" ? -1 : 0) || paisNom(a).slice(3).localeCompare(paisNom(b).slice(3)));
   $("#pais").innerHTML = `<option value="">${en() ? "🌍 All countries" : "🌍 Todos los países"}</option>` + codigos.map(c => `<option value="${c}" ${PAIS === c ? "selected" : ""}>${esc(paisNom(c))} (${EX().filter(e => e.pais === c).length})</option>`).join("");
@@ -578,7 +683,7 @@ function render() {
   $("#pie-txt").textContent = t("pie");
   $("#bot-i").placeholder = t("buscar");
   const fn = V[ruta];
-  $("#app").innerHTML = ruta === "simulacro" ? V.simulacro(h[1]) : ruta === "resumen" ? V.resumen(h[1]) : ruta === "examen" ? V.examen(h[1]) : ruta === "panel" ? (P.isOwner() ? `<section class="panel"><h1 style="margin-top:0">👑 ${t("pan_t")}</h1>${panelHTML()}</section>` : V["mi-espacio"]()) : fn ? fn() : V.nf();
+  $("#app").innerHTML = ruta === "practica" ? V.practica(h[1]) : ruta === "entrevista" ? V.entrevista(h[1]) : ruta === "simulacro" ? V.simulacro(h[1]) : ruta === "resumen" ? V.resumen(h[1]) : ruta === "examen" ? V.examen(h[1]) : ruta === "panel" ? (P.isOwner() ? `<section class="panel"><h1 style="margin-top:0">👑 ${t("pan_t")}</h1>${panelHTML()}</section>` : V["mi-espacio"]()) : fn ? fn() : V.nf();
   const titulo = { inicio: "", examen: (exById(h[1]) ? exName(exById(h[1])) : "") }[ruta];
   document.title = (titulo !== undefined && titulo !== "" ? titulo : ruta !== "inicio" ? t("m_" + ruta) : "") + (ruta !== "inicio" ? " · " : "") + "Study Analytic" + (ruta === "inicio" ? (en() ? " · Official exams, careers & courses" : " · Exámenes oficiales, carreras y cursos") : "");
   bind();
@@ -621,9 +726,21 @@ function bind() {
 
 /* ------------------------------------------------------------ asistente */
 function botAdd(html, quien) { const d = document.createElement("div"); d.className = "m " + (quien || "b"); d.innerHTML = html; $("#bot-msgs").appendChild(d); $("#bot-msgs").scrollTop = 1e9; }
+function botContacto(tema) {
+  const c = D.config.correo || "contacto@studyanalytic.com";
+  const u = "mailto:" + c + "?subject=" + encodeURIComponent("Study Analytic · " + tema) + "&body=" + encodeURIComponent((P.cur() ? "Cuenta: " + P.cur().email + "\n" : "") + "\n");
+  const tg = D.config.telegram_bot ? ` · <a href="https://t.me/${esc(D.config.telegram_bot)}" target="_blank" rel="noopener">Telegram</a>` : "";
+  return `<a href="${u}">✉️ ${t("bot_escribir")}</a>${tg}`;
+}
 function botResponder(q) {
   const n = norm(q);
-  if (/premium|precio|price|pago|pagar|plan|telegram|suscrip|subscri/.test(n)) return botAdd(`${t("bot_plan")}<br><a href="#/planes">${t("m_planes")} →</a>`);
+  if (/persona|humano|agente|soporte|ayuda urgente|contact|human|person|support|queja|complaint/.test(n)) return botAdd(`${t("bot_humano")}<br>${botContacto("Ayuda")}`);
+  if (/cancel|baja|darme de baja|unsubscribe/.test(n)) return botAdd(`${t("bot_cancel")}<br>${botContacto("Cancelar suscripción")}`);
+  if (/reembols|devoluc|devolver|refund|money back/.test(n)) return botAdd(`${t("bot_reemb")}<br>${botContacto("Devolución")}`);
+  if (/no funciona|error|fall|cobrad|cargo|factura|invoice|charged|not working|payment failed/.test(n)) return botAdd(`${t("bot_pago")}<br>${botContacto("Pago")}`);
+  if (/porcentaje|probabilidad|como se calcula|calcul|percent|probabil|how is/.test(n)) return botAdd(`${t("bot_calc")}<br><a href="#/resumenes">${t("m_resumenes")} →</a>`);
+  if (/privacidad|datos personales|privacy|my data|gdpr|rgpd/.test(n)) return botAdd(`${t("bot_priv")}<br><a href="legal.html">${t("privacidad")} →</a>`);
+  if (/premium|precio|price|pago|pagar|plan|telegram|suscrip|subscri/.test(n)) return botAdd(`${t("bot_plan")}<br><a href="#/planes">${t("m_planes")} →</a>${D.config.premium_pago ? ` · <a href="${esc(pagoURL())}" rel="noopener">⭐ ${t("pl_btn_prem")}</a>` : ""}`);
   if (/mi espacio|perfil|favorit|anot|apunt|mis examenes|my space|profile|notes/.test(n)) return botAdd(`${t("bot_mis")}<br><a href="#/mi-espacio">${t("m_espacio")} →</a>`);
   if (/^(hola|buenas|hello|hi|hey)\b/.test(n)) return botAdd(t("bot_hola"));
   const stop = new Set("de del la el los las un una para por que como con en y o a mi me quiero saber sobre ser hacer llegar puedo the of for to in and how what is are i want about become be can curso cursos course courses examen examenes exam exams eeuu usa ee uu estados unidos espana spain gratis free".split(" "));
@@ -641,7 +758,8 @@ function botResponder(q) {
   botAdd(`${t("bot_enc")}<br>${res.slice(0, 5).map(r => r.h).join("<br>")}`);
 }
 function botInit() {
-  $("#bot-btn").onclick = () => { $("#bot").classList.toggle("open"); if (!$("#bot-msgs").children.length) botAdd(t("bot_hola")); $("#bot-i").focus(); };
+  $("#bot-btn").onclick = () => { $("#bot").classList.toggle("open"); if (!$("#bot-msgs").children.length) { botAdd(t("bot_hola")); botAdd(t("bot_rapido").map(x => `<button class="chip" type="button" data-rapido="${esc(x)}">${esc(x)}</button>`).join(" ")); } $("#bot-i").focus(); };
+  $("#bot-msgs").addEventListener("click", ev => { const b = ev.target.closest("[data-rapido]"); if (!b) return; const q = b.dataset.rapido; botAdd(esc(q), "u"); setTimeout(() => botResponder(q), 250); });
   $("#bot-x").onclick = () => $("#bot").classList.remove("open");
   $("#bot-f").onsubmit = ev => { ev.preventDefault(); const q = $("#bot-i").value.trim(); if (!q) return; botAdd(esc(q), "u"); $("#bot-i").value = ""; setTimeout(() => botResponder(q), 250); };
 }
@@ -669,7 +787,7 @@ let TICK_KEY = "";
 function cerrarMenu() { document.body.classList.remove("menu-abierto"); const b = $("#burger"); if (b) b.setAttribute("aria-expanded", "false"); }
 function altoCabecera() { const h = document.querySelector("header.top"); if (h) document.documentElement.style.setProperty("--hdr", Math.round(h.getBoundingClientRect().bottom) + "px"); }
 document.addEventListener("click", ev => { const b = ev.target.closest && ev.target.closest("#burger"); if (!b) return; altoCabecera(); const ab = document.body.classList.toggle("menu-abierto"); b.setAttribute("aria-expanded", ab ? "true" : "false"); });
-addEventListener("resize", () => { if (innerWidth > 1100) cerrarMenu(); altoCabecera(); });
+addEventListener("resize", () => { if (innerWidth > 1240) cerrarMenu(); altoCabecera(); });
 addEventListener("hashchange", cerrarMenu);
 function ticker() {
   const key = PAIS + "|" + L; if (key === TICK_KEY) return; TICK_KEY = key;

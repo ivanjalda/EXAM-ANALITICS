@@ -3,12 +3,12 @@
  "repo": "EXAM-ANALITICS",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:28+00:00",
+ "actualizado": "2026-12-07T02:28:53+00:00",
  "dominio": "studyanalytic.com",
  "web": {
   "responde": true,
   "codigo": 200,
-  "boton_cobro_en_portada": false,
+  "boton_cobro_en_portada": true,
   "redes_enlazadas": {
    "instagram": false,
    "facebook": false,
@@ -45,14 +45,19 @@
   ]
  },
  "ejecuciones": {
+  "mantenimiento_mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:56:54Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:35Z",
+   "fallos_recientes": 0
+  },
   "exam_update.yml": {
    "resultado": "success",
    "fecha": "2026-12-06T14:37:30Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento_mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T08:14:38Z",
    "fallos_recientes": 0
   },
   "diagnostico.yml": {
@@ -63,10 +68,6 @@
  },
  "problemas": [],
  "pendientes": [
-  {
-   "codigo": "cobro",
-   "texto": "Falta un sistema de cobro"
-  },
   {
    "codigo": "meta",
    "texto": "Falta publicación automática en Instagram y Facebook"
