@@ -254,7 +254,8 @@ def feed(hist):
 
 
 # ------------------------------------------------------------------ 6. Google y Bing
-PAGINAS = ["", "legal.html"] + [x for x in leer("paginas.json", []) if isinstance(x, str)]
+PAGINAS = ["", "legal.html"] + [x for x in leer("paginas.json", []) if isinstance(x, str)] + sorted(
+    os.path.relpath(f, RAIZ).replace(os.sep, "/") for c in ("us", "es-us") for f in glob.glob(os.path.join(RAIZ, c, "*.html")))
 
 
 def sitemap():
