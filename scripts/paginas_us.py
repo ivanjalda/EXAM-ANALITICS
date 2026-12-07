@@ -113,9 +113,11 @@ def cuerpo(a, d, idioma, tr):
     if banco and d.get("simulacro"):
         ejemplos = ("<h2>%s</h2><ol>%s</ol>" % ("Sample official questions" if EN else "Ejemplos de preguntas oficiales (en inglés, como en el examen)",
                     "".join("<li>%s</li>" % e(g["texto"][:220]) for g in d["simulacro"][:15])))
+    extra = ("<a class='btn' href='../#/practica/%s'>🎯 %s</a>" % (a["id"], cta2)) if practica else ""
+    if a["id"] == "us-naturalization-test":
+        extra += "<a class='btn' href='../#/entrevista/%s'>🇺🇸 %s</a>" % (a["id"], "Free interview simulator (12 of 20 to pass)" if EN else "Simulacro gratis de la entrevista (apruebas con 12 de 20)")
     botones = ("<div class='cta'><a class='btn pri' href='../#/resumen/%s'>📑 %s</a>%s<a class='btn gold' href='%s' rel='noopener'>⭐ %s</a></div>"
-               "<p><small style='color:var(--mut)'>%s</small></p>") % (
-        a["id"], cta1, ("<a class='btn' href='../#/practica/%s'>🎯 %s</a>" % (a["id"], cta2)) if practica else "", e(pago), cta3, nota)
+               "<p><small style='color:var(--mut)'>%s</small></p>") % (a["id"], cta1, extra, e(pago), cta3, nota)
     top = temas[0] if temas else {}
     if EN:
         faq = [("What comes up most on the %s?" % nombre,
