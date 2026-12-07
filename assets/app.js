@@ -685,7 +685,7 @@ function render() {
   const fn = V[ruta];
   $("#app").innerHTML = ruta === "practica" ? V.practica(h[1]) : ruta === "entrevista" ? V.entrevista(h[1]) : ruta === "simulacro" ? V.simulacro(h[1]) : ruta === "resumen" ? V.resumen(h[1]) : ruta === "examen" ? V.examen(h[1]) : ruta === "panel" ? (P.isOwner() ? `<section class="panel"><h1 style="margin-top:0">👑 ${t("pan_t")}</h1>${panelHTML()}</section>` : V["mi-espacio"]()) : fn ? fn() : V.nf();
   const titulo = { inicio: "", examen: (exById(h[1]) ? exName(exById(h[1])) : "") }[ruta];
-  document.title = (titulo !== undefined && titulo !== "" ? titulo : ruta !== "inicio" ? t("m_" + ruta) : "") + (ruta !== "inicio" ? " · " : "") + "Study Analytic" + (ruta === "inicio" ? (en() ? " · Official exams, careers & courses" : " · Exámenes oficiales, carreras y cursos") : "");
+  if (ruta !== "inicio" || localStorage.getItem("ea_lang")) document.title = (titulo !== undefined && titulo !== "" ? titulo : ruta !== "inicio" ? t("m_" + ruta) : "") + (ruta !== "inicio" ? " · " : "") + "Study Analytic" + (ruta === "inicio" ? (en() ? " · Official exams, careers & courses" : " · Exámenes oficiales, carreras y cursos") : "");
   bind();
 }
 function goFiltros() {
