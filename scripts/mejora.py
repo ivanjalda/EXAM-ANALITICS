@@ -9,6 +9,7 @@ Cada dia hace crecer la web sin inventar nada (todo sale del catalogo verificado
  5. Sitemap, feed y aviso a Bing con las paginas nuevas.
 """
 import datetime as dt
+import glob
 import html
 import json
 import os
@@ -346,7 +347,9 @@ def main():
     guias, nueva = guia_del_dia()
     rutas += [g["url"] for g in guias]
     ee.guardar("paginas.json", rutas)
-    ee.PAGINAS[:] = ["", "legal.html"] + rutas
+    # las paginas de EE. UU. (us/ y es-us/) no estan en paginas.json: se anaden aqui para que el mapa del sitio no las pierda
+    us = sorted(os.path.relpath(f, RAIZ).replace(os.sep, "/") for c in ("us", "es-us") for f in glob.glob(os.path.join(RAIZ, c, "*.html")))
+    ee.PAGINAS[:] = ["", "legal.html"] + rutas + [u for u in us if u not in rutas]
     ee.sitemap()
     ee.feed(ee.leer("publicaciones.json", []))
     recien = [r for r in rutas if r not in paginas_antes]

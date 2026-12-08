@@ -28,7 +28,6 @@ jobs:
       - name: Relanzar una vez al día lo que falló; avisar si vuelve a fallar
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VISAGLOBO_BOT_TOKEN: ${{ secrets.VISAGLOBO_BOT_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
         run: python kit/relanzar_motores.py
