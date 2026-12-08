@@ -216,7 +216,7 @@ V.inicio = () => {
    ${pub.curso ? `<div><div class="kicker" style="margin-bottom:6px">${t("cu_dia")}</div>${cursoCard(pub.curso)}</div>` : ""}
    ${pub.carrera ? `<div><div class="kicker" style="margin-bottom:6px">${t("ca_dia")}</div>${carreraCard(pub.carrera)}</div>` : ""}</div></section>` : ""}
   ${D.config.premium_pago ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--gold)"><div style="font-size:30px">⭐</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pl_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</b><br><span style="color:var(--mut)">${t("pl_prem_l").slice(1).join(" · ")}</span></div><a class="btn gold" href="${esc(pagoURL())}" rel="noopener">${t("pl_btn_prem")}</a></section>` : ""}
-  ${(D.convocatorias || []).length && PAIS !== "US" ? `<section class="sec"><h2>📰 ${t("cv2_ult")}</h2><p class="sub">${t("cv2_sub")}</p><div class="grid g3">${D.convocatorias.filter(c => (c.examenes || []).length).concat(D.convocatorias).filter((c, i, a) => a.indexOf(c) === i).slice(0, 6).map(convItem).join("")}</div><p><a class="btn" href="#/convocatorias">${t("ver_todos")} →</a></p></section>` : ""}
+  ${(D.convocatorias || []).length && PAIS !== "US" ? `<section class="sec"><h2>📰 ${t("cv2_ult")}</h2><p class="sub">${t("cv2_sub")}</p>${[D.convocatorias.filter(c => (c.examenes || []).length).concat(D.convocatorias).filter((c, i, a) => a.indexOf(c) === i).slice(0, 6).map(convItem)].map(l => `<div class="grid g3">${l.slice(0, 3).join("")}</div><details style="margin:12px 0"><summary class="btn" style="cursor:pointer;display:inline-block">${en() ? "See more" : "Ver más"}</summary><div class="grid g3" style="margin-top:12px">${l.slice(3).join("")}</div></details>`).join("")}<p><a class="btn" href="#/convocatorias">${t("ver_todos")} →</a></p></section>` : ""}
   <section class="sec"><h2>${t("cats")}</h2><p class="sub">${t("cats_sub")}</p><div class="grid g4">
    ${cats.map(c => { const n = ex.filter(e => e.cat === c.id).length; return `<a class="card cat" href="#/examenes?cat=${c.id}" style="text-decoration:none;color:inherit"><span class="ico">${c.ico}</span><h3>${esc(en() ? c.en : c.es)}</h3><b>${n}</b><p>${ex.filter(e => e.cat === c.id && e.pais === "ES").length} 🇪🇸 · ${ex.filter(e => e.cat === c.id && e.pais === "US").length} 🇺🇸</p></a>`; }).join("")}
    <a class="card cat" href="#/cursos" style="text-decoration:none;color:inherit"><span class="ico">📚</span><h3>${t("m_cursos")}</h3><b>${cur.length}</b><p>${t("cur_sub")}</p></a></div></section>
@@ -841,7 +841,7 @@ addEventListener("hashchange", cerrarMenu);
 function ticker() {
   const key = PAIS + "|" + L; if (key === TICK_KEY) return; TICK_KEY = key;
   const lista = EXP();
-  const tk = lista.map(e => `<b>${esc(e.id.toUpperCase())}</b> <span style="color:#cbd5e1">(${esc(paisNom(e.pais))})</span> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join("");
+  const tk = lista.slice(0, 24).map(e => `<b>${esc(e.id.toUpperCase())}</b> <span style="color:#cbd5e1">(${esc(paisNom(e.pais))})</span> ${esc(en() ? e.periodo_en : e.periodo_es)}<i>◆</i>`).join("");
   const el = $("#ticker"); el.innerHTML = tk + tk;
   requestAnimationFrame(() => { const w = el.scrollWidth / 2; el.style.setProperty("--dur", Math.max(60, Math.round(w / 45)) + "s"); });
 }
