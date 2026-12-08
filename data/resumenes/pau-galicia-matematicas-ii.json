@@ -11,7 +11,7 @@
  "fuente": "https://www.ciug.gal/pau/exames",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2020 Ordinaria y extraordinaria (mismo PDF)",
   "2021 Ordinaria y extraordinaria (mismo PDF)",
@@ -120,8 +120,8 @@
    "ejemplos_es": [
     "continua",
     "limite",
-    "continuidad",
-    "bolzano"
+    "bolzano",
+    "continuidad"
    ]
   },
   {
@@ -167,10 +167,10 @@
    "ultima": "2023 Ordinaria y extraordinaria (mismo PDF)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "cambio de variable",
     "integracion por partes",
+    "cambio de variable",
     "integral",
-    "primitiva"
+    "integral definida"
    ]
   },
   {
@@ -6725,7 +6725,7 @@
   },
   {
    "dias": "Días 21-22",
-   "tarea": "Limites y continuidad: conceptos que más salen (continua, limite, continuidad) y sus preguntas repetidas."
+   "tarea": "Limites y continuidad: conceptos que más salen (continua, limite, bolzano) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",

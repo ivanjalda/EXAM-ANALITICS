@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2020 Julio (ordinaria, día 6)",
   "2020 Julio (ordinaria, día 7)",
@@ -99,7 +99,7 @@
     "colonizaciones",
     "neolitico",
     "paleolitico",
-    "reino visigodo"
+    "fenicios"
    ]
   },
   {
@@ -200,8 +200,8 @@
    "ejemplos_es": [
     "union europea",
     "transicion",
-    "constitucion de 1978",
-    "estado de las autonomias"
+    "estado de las autonomias",
+    "constitucion de 1978"
    ]
   },
   {
@@ -218,7 +218,7 @@
     "isabel ii",
     "constitucion de 1869",
     "desamortizacion",
-    "guerras carlistas"
+    "amadeo de saboya"
    ]
   },
   {
@@ -252,7 +252,7 @@
     "segunda republica",
     "constitucion de 1931",
     "bienio reformista",
-    "ceda"
+    "frente popular"
    ]
   },
   {
@@ -267,9 +267,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "primo de rivera",
-    "marruecos",
     "alfonso xiii",
-    "directorio"
+    "marruecos",
+    "crisis de 1917"
    ]
   },
   {
@@ -3344,7 +3344,7 @@
    ]
   },
   {
-   "concepto": "navarra",
+   "concepto": "castilla",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3367,7 +3367,7 @@
    ]
   },
   {
-   "concepto": "castilla",
+   "concepto": "navarra",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3532,7 +3532,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3551,7 +3551,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3820,7 +3820,7 @@
    ]
   },
   {
-   "concepto": "cordoba",
+   "concepto": "califato",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3854,7 +3854,7 @@
    ]
   },
   {
-   "concepto": "califato",
+   "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3905,7 +3905,7 @@
    ]
   },
   {
-   "concepto": "griegos",
+   "concepto": "fenicios",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -3922,7 +3922,7 @@
    ]
   },
   {
-   "concepto": "fenicios",
+   "concepto": "griegos",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -4728,6 +4728,21 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "La evolución política tras la muerte de Franco",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -4770,21 +4785,6 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Al-Andalus",
-   "texto": "Al-Ándalus: evolución política",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
    ]
   },
   {
@@ -5531,6 +5531,21 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "La evolución política tras la muerte de Franco",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -5573,21 +5588,6 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Al-Andalus",
-   "texto": "Al-Ándalus: evolución política",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
    ]
   },
   {
@@ -6087,7 +6087,7 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, constitucion de 1978) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, estado de las autonomias) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",

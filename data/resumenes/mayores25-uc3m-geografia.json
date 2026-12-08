@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -72,7 +72,7 @@
     "ciudad",
     "periferia",
     "ensanche",
-    "urbanizacion"
+    "casco historico"
    ]
   },
   {
@@ -103,8 +103,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "relieve",
-    "caliza",
-    "unidades de relieve"
+    "unidades de relieve",
+    "caliza"
    ]
   },
   {
@@ -119,9 +119,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "industria",
-    "reconversion industrial",
     "deslocalizacion",
-    "energia"
+    "energia",
+    "reconversion industrial"
    ]
   },
   {
@@ -642,7 +642,7 @@
    ]
   },
   {
-   "concepto": "precipitaciones",
+   "concepto": "temperaturas",
    "tema": "Clima",
    "salio": 3,
    "de": 8,
@@ -655,7 +655,7 @@
    ]
   },
   {
-   "concepto": "temperaturas",
+   "concepto": "precipitaciones",
    "tema": "Clima",
    "salio": 3,
    "de": 8,
@@ -1069,11 +1069,11 @@
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Relieve: conceptos que más salen (relieve, caliza, unidades de relieve) y sus preguntas repetidas."
+   "tarea": "Relieve: conceptos que más salen (relieve, unidades de relieve, caliza) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Industria y energia: conceptos que más salen (industria, reconversion industrial, deslocalizacion) y sus preguntas repetidas."
+   "tarea": "Industria y energia: conceptos que más salen (industria, deslocalizacion, energia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
