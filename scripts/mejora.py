@@ -49,6 +49,25 @@ def escribir(ruta, texto):
     return previo is None
 
 
+def titulo_corto(t, maximo=65, marca=" · Study Analytic"):
+    """Titulo para Google (<= 65 caracteres, lo que muestra sin cortar): con la marca si cabe; si no, sin ella;
+    si aun no cabe, la parte antes de los dos puntos; y como ultimo recurso, cortado por palabra completa."""
+    t = " ".join(str(t).split())
+    if len(t + marca) <= maximo:
+        return t + marca
+    if len(t) <= maximo:
+        return t
+    cabeza = t.split(":")[0].strip()
+    cola = t[len(cabeza):].lower()
+    for clave in ("temas más preguntados", "temas que más caen", "temas que más salen"):
+        if clave in cola and len(cabeza + ": " + clave) <= maximo:
+            return cabeza + ": " + clave
+    if 20 <= len(cabeza) <= maximo:
+        return cabeza + marca if len(cabeza + marca) <= maximo else cabeza
+    corto = t[:maximo - 1].rsplit(" ", 1)[0].rstrip(",;:–-· ")
+    return corto + "…"
+
+
 def pagina(ruta, titulo, descripcion, cuerpo, imagen="img/og-image.png", tipo="WebPage"):
     nivel = "../" * ruta.count("/")
     ld = {"@context": "https://schema.org", "@type": tipo, "headline" if tipo == "Article" else "name": titulo,
@@ -59,7 +78,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, imagen="img/og-image.png", tipo="W
         ld["author"] = {"@type": "Organization", "name": "Study Analytic"}
     return """<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{t} · Study Analytic</title><meta name="description" content="{d}"><link rel="canonical" href="{w}{r}">
+<title>{tc}</title><meta name="description" content="{d}"><link rel="canonical" href="{w}{r}">
 <link rel="icon" href="{n}favicon.ico"><link rel="stylesheet" href="{n}assets/style.css">
 <meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:image" content="{w}{img}"><meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld}</script>
@@ -70,7 +89,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, imagen="img/og-image.png", tipo="W
 <div class="panel" style="margin-top:26px;border-color:var(--gold)"><b>⭐ Premium · {precio}/mes</b><p>Avisos por Telegram de plazos y fechas, resumen diario y plan de estudio por los temas que más caen.</p><div class="cta"><a class="btn gold" href="{n}#/planes">Quiero Premium</a><a class="btn" href="{n}#/mi-espacio">Crear mi espacio gratis</a></div></div>
 <p style="font-size:13px;color:var(--mut)">Información orientativa basada en fuentes oficiales. Confirma siempre fechas y requisitos en la web oficial del organismo. Actualizado: {hoy}.</p></article></main>
 <footer><div class="wrap">© {anio} Community16 LLC · Study Analytic · <a href="{n}legal.html">Legal</a></div></footer></body></html>
-""".format(t=e(titulo), d=e(descripcion), w=e(WEB), r=e(ruta), n=nivel, img=e(imagen), ld=json.dumps(ld, ensure_ascii=False),
+""".format(t=e(titulo), tc=e(titulo_corto(titulo)), d=e(descripcion), w=e(WEB), r=e(ruta), n=nivel, img=e(imagen), ld=json.dumps(ld, ensure_ascii=False),
            c=cuerpo, precio=e(CFG.get("premium_precio") or "5 €"), hoy=HOY, anio=HOY[:4])
 
 
