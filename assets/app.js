@@ -60,7 +60,7 @@ const T = {
   pan_t:"Panel de control del propietario",pan_sub:"Estado de los motores automáticos, contenido y publicaciones. Se actualiza solo cada día.",
   motores:"Motores",activos:"activos",contenido:"Contenido",avisos:"Avisos del revisor",sin_avisos:"Todo correcto. Sin avisos.",
   pubs:"Últimas publicaciones automáticas",redes_t:"Canales",conectado:"Conectado",pendiente:"Pendiente de conectar",act:"Actualizado",
-  bot_hola:"¡Hola! Soy el asistente de Study Analytic. Pregúntame por un examen (MIR, PIR, policía, USMLE…), una carrera (psicología, psiquiatría…) o cursos gratis para tu currículum.",
+  bot_hola:"¡Hola! Soy el asistente de Study Analytic y te acompaño en tu preparación. Dime qué examen preparas (USMLE, ciudadanía americana, SAT, MIR, oposiciones…) y te digo qué temas salen más y por dónde empezar.",
   bot_nada:"No he encontrado eso exactamente. Prueba con el nombre del examen, la carrera o el tema (por ejemplo: «PIR», «enfermería EE. UU.», «cursos gratis de psicología»).",
   bot_plan:"Plan Gratis: resúmenes con los temas que más caen y su %. Premium (5 €/mes): lista completa de probabilidades, preguntas repetidas con respuesta oficial, simulacro en PDF y exámenes oficiales para descargar. Se cancela cuando quieras.",
   bot_mis:"En Mi espacio puedes añadir tus exámenes con fecha, estado y nota, guardar favoritos y escribir apuntes.",
@@ -119,7 +119,7 @@ const T = {
   pan_t:"Owner control panel",pan_sub:"Status of the automatic engines, content and posts. Updates itself every day.",
   motores:"Engines",activos:"active",contenido:"Content",avisos:"Checker warnings",sin_avisos:"All good. No warnings.",
   pubs:"Latest automatic posts",redes_t:"Channels",conectado:"Connected",pendiente:"Ready to connect",act:"Updated",
-  bot_hola:"Hi! I'm the Study Analytic assistant. Ask me about an exam (USMLE, NCLEX, MIR…), a career (psychology, psychiatry…) or free courses for your CV.",
+  bot_hola:"Hi! I'm the Study Analytic assistant and I'm here to guide your prep. Tell me which exam you're studying for (USMLE, U.S. citizenship, SAT, LSAT, AP…) and I'll show you what comes up most and where to start.",
   bot_nada:"I couldn't find exactly that. Try the exam name, career or topic (e.g. «EPPP», «nursing Spain», «free psychology courses»).",
   bot_plan:"Free plan: summaries with the most frequent topics and their %. Premium (€5/month): full probability list, repeated questions with official answers, PDF mock exam and official past exams to download. Cancel anytime.",
   bot_mis:"In My space you can add your exams with date, status and score, save favourites and write notes.",
@@ -732,8 +732,47 @@ function botContacto(tema) {
   const tg = D.config.telegram_bot ? ` · <a href="https://t.me/${esc(D.config.telegram_bot)}" target="_blank" rel="noopener">Telegram</a>` : "";
   return `<a href="${u}">✉️ ${t("bot_escribir")}</a>${tg}`;
 }
+// Asistente que acompaña: reconoce el examen del que se habla, recuerda el contexto y guía el siguiente paso
+const BOT = { examen: null };
+function botExamen(n) {
+  const xs = (RS.idx && RS.idx.asignaturas) || [];
+  const alias = { "us-naturalization-test": "citizenship ciudadania naturalizacion naturalization civics uscis", "ube": "bar exam mbe abogacia", "ube-mee": "mee", "usmle": "usmle step", "lsat": "lsat", "gre": "gre", "toefl": "toefl", "ielts": "ielts", "act": "act", "mpre": "mpre" };
+  let mejor = null, pm = 0;
+  xs.forEach(a => {
+    const claves = [a.id.replace(/-/g, " "), alias[a.id] || "", norm(a.asignatura_es || ""), norm(a.asignatura_en || "")].join(" ").split(/[^a-z0-9]+/).filter(w => w.length > 2 && !/^(exam|examen|test|prueba|the|del|las|los|and|questions|preguntas|free|response)$/.test(w));
+    let pts = claves.reduce((t, w) => t + (new RegExp("\\b" + w + "\\b").test(n) ? (w.length > 4 ? 2 : 1) : 0), 0);
+    if (pts && a.pais === "US" && (/americ|\\busa?\\b|uscis|estados unidos|united states|estadounidense/.test(n) || en() || PAIS === "US")) pts += 3;
+    if (pts && a.pais && a.pais !== "US" && /americ|\\busa?\\b|uscis|estados unidos|united states|estadounidense/.test(n)) pts -= 3;
+    if (pts > pm) { pm = pts; mejor = a; }
+  });
+  return pm >= 2 || (mejor && pm >= 1 && /^(usmle|lsat|gre|toefl|ielts|act|mpre|mir|eir|pir|fir|bir|qir)$/.test(mejor.id)) ? mejor : null;
+}
+function botGuiaExamen(a) {
+  const E = en(), id = a.id, nom = esc(E ? a.asignatura_en : a.asignatura_es);
+  const pintar = d => {
+    const ts = (d.temas || []).filter(x => x.tema_es !== "Otros").slice(0, 3);
+    const lista = ts.length ? `<br>${E ? "What comes up most" : "Lo que más sale"}:<br>${ts.map((x, i) => `${i + 1}. <b>${esc(temaT(x.tema_es, x.tema_en))}</b> · ${x.peso} %`).join("<br>")}` : "";
+    const orales = typeof preguntasOrales === "function" && preguntasOrales(d).length >= 12;
+    const pract = typeof preguntasPractica === "function" && preguntasPractica(d).length;
+    botAdd(`📘 <b>${nom}</b>${lista}<br><br>${E ? "Your next step" : "Tu siguiente paso"}:<br>
+      <a href="#/resumen/${id}">📑 ${E ? "Free summary by topic" : "Resumen gratis por temas"}</a>
+      ${orales ? `<br><a href="#/entrevista/${id}">🇺🇸 ${E ? "Interview simulator (free)" : "Simulacro de la entrevista (gratis)"}</a>` : ""}
+      ${pract ? `<br><a href="#/practica/${id}">🎯 ${E ? "Practise official questions" : "Practicar preguntas oficiales"}</a>` : ""}
+      ${D.config.premium_pago ? `<br><a href="${esc(pagoURL())}" rel="noopener">⭐ ${E ? "Premium: full probability list + PDF mock exam" : "Premium: lista completa de probabilidades + simulacro en PDF"}</a>` : ""}`);
+  };
+  if (RS.det[id] && !RS.det[id].error) return pintar(RS.det[id]);
+  fetch("data/resumenes/" + id + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { RS.det[id] = d; pintar(d); }).catch(() => botAdd(`📑 <a href="#/resumen/${id}">${nom}</a>`));
+}
 function botResponder(q) {
   const n = norm(q);
+  if (!RS.idx) { cargaRS().then(() => botResponder(q)); return; }
+  const E = en();
+  if (/dolar|dollar|usd|euro|moneda|currency|conver/.test(n)) return botAdd(E ? "Premium is billed in euros (€5/month). Your card converts it to dollars automatically at your bank's rate — about $5–6. No extra steps, and you can cancel anytime." : "Premium se cobra en euros (5 €/mes). Tu tarjeta lo convierte sola a dólares al cambio de tu banco (unos 5–6 $). No tienes que hacer nada más y puedes cancelar cuando quieras.");
+  if (/segur|safe|secure|confi|trust|legit|estafa|scam/.test(n)) return botAdd(E ? "Payments go through Stripe, the same checkout used by Amazon and Google. We never see your card. Study Analytic belongs to Community16 LLC (Albuquerque, New Mexico, USA)." : "El pago va por Stripe, la misma pasarela que usan Amazon o Google. Nunca vemos tu tarjeta. Study Analytic es de Community16 LLC (Albuquerque, Nuevo México, EE. UU.).");
+  if (/empie|empez|comienz|start|begin|primer paso|first step|como funciona|how does it work/.test(n)) return botAdd(E ? `Three steps:<br>1. Pick your exam and open its <a href="#/resumenes">free summary</a>: topics ranked by how often they come up.<br>2. Practise the official questions of the top topics.<br>3. If you want everything (probabilities, all repeated questions, PDF mock exam), go Premium.<br>Tell me your exam and I'll take you there.` : `Tres pasos:<br>1. Elige tu examen y abre su <a href="#/resumenes">resumen gratis</a>: temas ordenados por lo que más sale.<br>2. Practica las preguntas oficiales de los temas que más pesan.<br>3. Si lo quieres todo (probabilidades, todas las preguntas repetidas y simulacro en PDF), pásate a Premium.<br>Dime tu examen y te llevo.`);
+  const ex = botExamen(n);
+  if (ex) { BOT.examen = ex; return botGuiaExamen(ex); }
+  if (BOT.examen && /(y )?(cuanto|cuesta|precio|price|cost|how much)/.test(n) && n.length < 40) return botAdd((E ? `For ${esc(BOT.examen.asignatura_en)}: the summary and practice are free; Premium is €5/month and includes the full probability list and a PDF mock exam.` : `Para ${esc(BOT.examen.asignatura_es)}: el resumen y la práctica son gratis; Premium cuesta 5 €/mes e incluye la lista completa de probabilidades y un simulacro en PDF.`) + (D.config.premium_pago ? `<br><a href="${esc(pagoURL())}" rel="noopener">⭐ ${t("pl_btn_prem")}</a>` : ""));
   if (/persona|humano|agente|soporte|ayuda urgente|contact|human|person|support|queja|complaint/.test(n)) return botAdd(`${t("bot_humano")}<br>${botContacto("Ayuda")}`);
   if (/cancel|baja|darme de baja|unsubscribe/.test(n)) return botAdd(`${t("bot_cancel")}<br>${botContacto("Cancelar suscripción")}`);
   if (/reembols|devoluc|devolver|refund|money back/.test(n)) return botAdd(`${t("bot_reemb")}<br>${botContacto("Devolución")}`);
@@ -758,7 +797,17 @@ function botResponder(q) {
   botAdd(`${t("bot_enc")}<br>${res.slice(0, 5).map(r => r.h).join("<br>")}`);
 }
 function botInit() {
-  $("#bot-btn").onclick = () => { $("#bot").classList.toggle("open"); if (!$("#bot-msgs").children.length) { botAdd(t("bot_hola")); botAdd(t("bot_rapido").map(x => `<button class="chip" type="button" data-rapido="${esc(x)}">${esc(x)}</button>`).join(" ")); } $("#bot-i").focus(); };
+  const rapidos = () => (en() || PAIS === "US") ? (en() ? ["Citizenship interview practice", "What comes up most in the USMLE?", "How do I start?", "Can I pay in dollars?", "Talk to a person"] : ["Simulacro de la ciudadanía americana", "¿Qué sale más en el USMLE?", "¿Cómo empiezo?", "¿Puedo pagar en dólares?", "Hablar con una persona"]) : t("bot_rapido");
+  setTimeout(() => {
+    const m = (location.hash || "").match(/^#\/(resumen|practica|entrevista)\/([^/?]+)/);
+    if (!m || $("#bot").classList.contains("open") || sessionStorage.getItem("bot_inv")) return;
+    try { sessionStorage.setItem("bot_inv", "1"); } catch (e) {}
+    const b = $("#bot-btn"); const tip = document.createElement("div"); tip.className = "bot-tip"; tip.setAttribute("role", "status");
+    tip.textContent = en() ? "Need a study plan for this exam? I can help 👋" : "¿Te ayudo con un plan para este examen? 👋";
+    tip.onclick = () => { tip.remove(); b.click(); const a = ((RS.idx && RS.idx.asignaturas) || []).find(x => x.id === m[2]); if (a) { BOT.examen = a; botGuiaExamen(a); } };
+    document.body.appendChild(tip); setTimeout(() => tip.remove(), 15000);
+  }, 25000);
+  $("#bot-btn").onclick = () => { $("#bot").classList.toggle("open"); document.querySelectorAll(".bot-tip").forEach(x => x.remove()); if (!$("#bot-msgs").children.length) { botAdd(t("bot_hola")); botAdd(rapidos().map(x => `<button class="chip" type="button" data-rapido="${esc(x)}">${esc(x)}</button>`).join(" ")); } $("#bot-i").focus(); };
   $("#bot-msgs").addEventListener("click", ev => { const b = ev.target.closest("[data-rapido]"); if (!b) return; const q = b.dataset.rapido; botAdd(esc(q), "u"); setTimeout(() => botResponder(q), 250); });
   $("#bot-x").onclick = () => $("#bot").classList.remove("open");
   $("#bot-f").onsubmit = ev => { ev.preventDefault(); const q = $("#bot-i").value.trim(); if (!q) return; botAdd(esc(q), "u"); $("#bot-i").value = ""; setTimeout(() => botResponder(q), 250); };
