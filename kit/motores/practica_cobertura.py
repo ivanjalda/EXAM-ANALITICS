@@ -18,13 +18,19 @@ NOMBRE = "Cobertura de practica"
 
 
 def contar(j):
+    """test = con opciones y correcta; oral = respuesta abierta practicable: orales con " • " y preguntas de
+    desarrollo de un anio con correccion oficial publicada (asi las practica la web desde el 09/12)."""
     test = oral = 0
+    resp = {str(o.get("anio")) for o in (j.get("oficiales") or []) if isinstance(o, dict) and o.get("respuestas")}
     for it in list(j.get("simulacro") or []) + list(j.get("repetidas") or []):
         if not isinstance(it, dict):
             continue
+        texto = it.get("texto") or ""
         if it.get("correcta") and it.get("opciones"):
             test += 1
-        elif " • " in (it.get("texto") or ""):
+        elif " • " in texto:
+            oral += 1
+        elif len(texto) >= 40 and any(str(y)[:4] in resp for y in (it.get("anios") or [])):
             oral += 1
     return test, oral
 
