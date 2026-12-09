@@ -33,6 +33,20 @@ SLUGS = {
 }
 
 
+AVISO_ES = "Study Analytic no está afiliada ni respaldada por USCIS, NBME/FSMB (USMLE), College Board (SAT, AP), ACT, LSAC (LSAT), ETS (GRE, TOEFL), NCBE ni ningún organismo convocante; las marcas pertenecen a sus dueños y solo usamos material oficial publicado."
+AVISO_EN = "Study Analytic is not affiliated with or endorsed by USCIS, NBME/FSMB (USMLE), College Board (SAT, AP), ACT, LSAC (LSAT), ETS (GRE, TOEFL), NCBE or any exam body; all trademarks belong to their owners and we only use officially published material."
+
+
+def titulo_corto(t, maximo=65, marca=" · Study Analytic"):
+    """Titulo que Google muestra sin cortar (<= 65): con marca si cabe, si no sin ella, si no por palabra completa."""
+    t = " ".join(str(t).split())
+    if len(t + marca) <= maximo:
+        return t + marca
+    if len(t) <= maximo:
+        return t
+    return t[:maximo - 1].rsplit(" ", 1)[0].rstrip(",;:–-· ") + "…"
+
+
 def leer(ruta, defecto):
     try:
         with open(ruta, encoding="utf-8") as f:
@@ -64,7 +78,7 @@ def pagina(ruta, idioma, gemela, titulo, desc, cuerpo, faq):
             else '<a href="{n}es-us/index.html">Exámenes de EE. UU.</a><a href="{n}#/resumenes">Resúmenes</a><a href="{n}#/planes">Planes</a>').format(n=nivel)
     return """<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{t} · Study Analytic</title><meta name="description" content="{d}"><link rel="canonical" href="{w}{r}">{alt}
+<title>{tc}</title><meta name="description" content="{d}"><link rel="canonical" href="{w}{r}">{alt}
 <link rel="icon" href="{n}favicon.ico"><link rel="stylesheet" href="{n}assets/style.css">
 <meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:image" content="{w}img/og-image.png"><meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld}</script>
@@ -72,9 +86,9 @@ def pagina(ruta, idioma, gemela, titulo, desc, cuerpo, faq):
 <body><header class="top"><div class="wrap bar"><a class="brand" href="{n}#/inicio"><img src="{n}img/logo.svg" alt="Study Analytic" width="36" height="36"><span>STUDY ANALYTIC</span></a>
 <nav class="menu simple" style="display:flex">{menu}</nav><a class="btn sm gold" href="{pago}" rel="noopener">⭐ Premium</a></div></header>
 <main class="wrap"><article class="panel art">{c}</article></main>
-<footer><div class="wrap">© {anio} Community16 LLC · Study Analytic · <a href="{n}legal.html">Legal</a> · contacto@studyanalytic.com</div></footer></body></html>
-""".format(lang=idioma, t=e(titulo), d=e(desc), w=WEB, r=ruta, alt=alt, n=nivel, ld=json.dumps(ld, ensure_ascii=False), menu=menu,
-           pago=e(leer(os.path.join(DATA, "config.json"), {}).get("premium_pago") or nivel + "#/planes"), c=cuerpo, anio=HOY[:4])
+<footer><div class="wrap">© {anio} Community16 LLC · Study Analytic · <a href="{n}legal.html">Legal</a> · contacto@studyanalytic.com<br><small style="opacity:.75">{aviso}</small></div></footer></body></html>
+""".format(lang=idioma, t=e(titulo), tc=e(titulo_corto(titulo)), d=e(desc), w=WEB, r=ruta, alt=alt, n=nivel, ld=json.dumps(ld, ensure_ascii=False), menu=menu,
+           pago=e(leer(os.path.join(DATA, "config.json"), {}).get("premium_pago") or nivel + "#/planes"), c=cuerpo, anio=HOY[:4], aviso=e(AVISO_EN if idioma == "en" else AVISO_ES))
 
 
 def cuerpo(a, d, idioma, tr):
