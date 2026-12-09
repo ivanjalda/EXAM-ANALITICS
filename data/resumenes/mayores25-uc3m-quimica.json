@@ -68,9 +68,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "acido",
-    "base",
     "neutralizacion",
-    "poh"
+    "base",
+    "hidrolisis"
    ]
   },
   {
@@ -104,7 +104,7 @@
     "anodo",
     "catodo",
     "oxidacion",
-    "reduccion"
+    "pila"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "covalente"
+    "polaridad"
    ]
   },
   {
@@ -136,8 +136,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "atomo",
-    "orbital",
     "numeros cuanticos",
+    "orbital",
     "configuracion electronica"
    ]
   },
@@ -171,7 +171,7 @@
    "ejemplos_es": [
     "organica",
     "grupo funcional",
-    "aldehido",
+    "cetona",
     "ester"
    ]
   },
@@ -188,8 +188,8 @@
    "ejemplos_es": [
     "exotermica",
     "endotermica",
-    "energia libre",
-    "entalpia"
+    "entalpia",
+    "energia libre"
    ]
   },
   {
@@ -1649,19 +1649,6 @@
    ]
   },
   {
-   "concepto": "orbital",
-   "tema": "Estructura atomica",
-   "salio": 3,
-   "de": 6,
-   "pct": 50,
-   "preguntas": 3,
-   "anios": [
-    "2017 Convocatoria anual",
-    "2018 Convocatoria anual",
-    "2026 Prueba (examen 1)"
-   ]
-  },
-  {
    "concepto": "numeros cuanticos",
    "tema": "Estructura atomica",
    "salio": 3,
@@ -1672,6 +1659,19 @@
     "2017 Convocatoria anual",
     "2018 Convocatoria anual",
     "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "orbital",
+   "tema": "Estructura atomica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2026 Prueba (examen 1)"
    ]
   },
   {
@@ -1832,18 +1832,6 @@
    ]
   },
   {
-   "concepto": "formulacion",
-   "tema": "Formulacion y estequiometria",
-   "salio": 2,
-   "de": 6,
-   "pct": 33,
-   "preguntas": 2,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
    "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
@@ -1856,8 +1844,8 @@
    ]
   },
   {
-   "concepto": "aldehido",
-   "tema": "Quimica organica",
+   "concepto": "formulacion",
+   "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
    "pct": 33,
@@ -1869,6 +1857,18 @@
   },
   {
    "concepto": "grupo funcional",
+   "tema": "Quimica organica",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "aldehido",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2555,7 +2555,7 @@
   },
   {
    "dias": "Días 10-12",
-   "tarea": "Acidos y bases: conceptos que más salen (acido, base, neutralizacion) y sus preguntas repetidas."
+   "tarea": "Acidos y bases: conceptos que más salen (acido, neutralizacion, base) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -2571,7 +2571,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Estructura atomica: conceptos que más salen (atomo, orbital, numeros cuanticos) y sus preguntas repetidas."
+   "tarea": "Estructura atomica: conceptos que más salen (atomo, numeros cuanticos, orbital) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -2579,11 +2579,11 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, aldehido) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, cetona) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, energia libre) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, entalpia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

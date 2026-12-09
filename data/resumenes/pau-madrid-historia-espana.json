@@ -64,8 +64,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "union dinastica",
-    "reyes catolicos"
+    "reyes catolicos",
+    "union dinastica"
    ]
   },
   {
@@ -99,7 +99,7 @@
     "colonizaciones",
     "paleolitico",
     "neolitico",
-    "fenicios"
+    "reino visigodo"
    ]
   },
   {
@@ -113,8 +113,8 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "navarra",
     "castilla",
+    "navarra",
     "cortes",
     "repoblacion"
    ]
@@ -133,7 +133,7 @@
     "utrecht",
     "guerra de sucesion",
     "decretos de nueva planta",
-    "ilustracion"
+    "despotismo ilustrado"
    ]
   },
   {
@@ -166,8 +166,8 @@
    "ejemplos_es": [
     "restauracion",
     "alfonso xii",
-    "cuba",
-    "constitucion de 1876"
+    "constitucion de 1876",
+    "cuba"
    ]
   },
   {
@@ -267,9 +267,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "primo de rivera",
-    "alfonso xiii",
     "marruecos",
-    "crisis de 1917"
+    "alfonso xiii",
+    "directorio"
    ]
   },
   {
@@ -3344,7 +3344,7 @@
    ]
   },
   {
-   "concepto": "aragon",
+   "concepto": "castilla",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3367,7 +3367,7 @@
    ]
   },
   {
-   "concepto": "castilla",
+   "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3532,7 +3532,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3551,7 +3551,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 9,
    "de": 18,
@@ -3820,23 +3820,6 @@
    ]
   },
   {
-   "concepto": "califato",
-   "tema": "Al-Andalus",
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "preguntas": 7,
-   "anios": [
-    "2020 Julio (ordinaria, día 6)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)",
-    "2022 Julio",
-    "2022 Junio (día 6)",
-    "2023 Junio (día 5)"
-   ]
-  },
-  {
    "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 7,
@@ -3855,6 +3838,23 @@
   },
   {
    "concepto": "emirato",
+   "tema": "Al-Andalus",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
+   "concepto": "califato",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3905,7 +3905,7 @@
    ]
   },
   {
-   "concepto": "griegos",
+   "concepto": "fenicios",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -3922,7 +3922,7 @@
    ]
   },
   {
-   "concepto": "fenicios",
+   "concepto": "griegos",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -4728,6 +4728,21 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "La evolución política tras la muerte de Franco",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -4770,21 +4785,6 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Al-Andalus",
-   "texto": "Al-Ándalus: evolución política",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
    ]
   },
   {
@@ -5531,6 +5531,21 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "La evolución política tras la muerte de Franco",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -5573,21 +5588,6 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Al-Andalus",
-   "texto": "Al-Ándalus: evolución política",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
    ]
   },
   {
@@ -6055,7 +6055,7 @@
   },
   {
    "dias": "Días 4-6",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 7-8",
@@ -6067,7 +6067,7 @@
   },
   {
    "dias": "Días 11-12",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (navarra, castilla, cortes) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, navarra, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -6079,7 +6079,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, cuba) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, constitucion de 1876) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",

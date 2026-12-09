@@ -110,9 +110,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "derivada",
-    "maximo",
     "extremos",
-    "derivable"
+    "maximo",
+    "recta tangente"
    ]
   },
   {
@@ -5507,7 +5507,7 @@
    ]
   },
   {
-   "concepto": "bolzano",
+   "concepto": "teorema de bolzano",
    "tema": "Limites y continuidad",
    "salio": 3,
    "de": 14,
@@ -5520,7 +5520,7 @@
    ]
   },
   {
-   "concepto": "teorema de bolzano",
+   "concepto": "bolzano",
    "tema": "Limites y continuidad",
    "salio": 3,
    "de": 14,
@@ -5861,6 +5861,22 @@
    ]
   },
   {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "El sistema es compatible determinado si λ ∈ / {−2, 2} pues en tales casos la matriz de coeficientes tiene rango 3 y coincide con el de la ampliada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
    "tema": "Distribuciones de probabilidad",
    "texto": "Identifica fenómenos que pueden modelizarse mediante la distribución binomial, obtiene sus parámetros y calcula su media y desviación tı́pica",
    "opciones": {},
@@ -5890,22 +5906,6 @@
     "2022 Junio",
     "2023 Julio",
     "2023 Junio"
-   ]
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Si k 6= 0 y k 6= −1, entonces el rango de la matriz de coeficientes y de la ampliada es",
-   "opciones": {},
-   "correcta": null,
-   "salio": 5,
-   "de": 14,
-   "pct": 36,
-   "anios": [
-    "2022 Junio",
-    "2023 Julio",
-    "2024 Julio",
-    "2025 Julio",
-    "2025 Junio (coincidentes)"
    ]
   },
   {
@@ -6595,6 +6595,22 @@
    ]
   },
   {
+   "tema": "Sistemas de ecuaciones lineales",
+   "texto": "El sistema es compatible determinado si λ ∈ / {−2, 2} pues en tales casos la matriz de coeficientes tiene rango 3 y coincide con el de la ampliada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 5,
+   "de": 14,
+   "pct": 36,
+   "anios": [
+    "2022 Junio",
+    "2023 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio (coincidentes)"
+   ]
+  },
+  {
    "tema": "Distribuciones de probabilidad",
    "texto": "Identifica fenómenos que pueden modelizarse mediante la distribución binomial, obtiene sus parámetros y calcula su media y desviación tı́pica",
    "opciones": {},
@@ -6624,22 +6640,6 @@
     "2022 Junio",
     "2023 Julio",
     "2023 Junio"
-   ]
-  },
-  {
-   "tema": "Matrices y determinantes",
-   "texto": "Si k 6= 0 y k 6= −1, entonces el rango de la matriz de coeficientes y de la ampliada es",
-   "opciones": {},
-   "correcta": null,
-   "salio": 5,
-   "de": 14,
-   "pct": 36,
-   "anios": [
-    "2022 Junio",
-    "2023 Julio",
-    "2024 Julio",
-    "2025 Julio",
-    "2025 Junio (coincidentes)"
    ]
   },
   {
@@ -7193,7 +7193,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, maximo, extremos) y sus preguntas repetidas."
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, extremos, maximo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",

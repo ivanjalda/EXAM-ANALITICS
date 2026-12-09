@@ -70,9 +70,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "ciudad",
-    "periferia",
     "ensanche",
-    "urbanizacion"
+    "periferia",
+    "casco historico"
    ]
   },
   {
@@ -120,8 +120,8 @@
    "ejemplos_es": [
     "industria",
     "reconversion industrial",
-    "deslocalizacion",
-    "energia"
+    "energia",
+    "deslocalizacion"
    ]
   },
   {
@@ -150,8 +150,8 @@
    "ultima": "2025 Convocatoria anual",
    "tendencia": "sube",
    "ejemplos_es": [
-    "ganaderia",
-    "pac"
+    "pac",
+    "ganaderia"
    ]
   },
   {
@@ -642,19 +642,6 @@
    ]
   },
   {
-   "concepto": "precipitaciones",
-   "tema": "Clima",
-   "salio": 3,
-   "de": 8,
-   "pct": 38,
-   "preguntas": 4,
-   "anios": [
-    "2020 Convocatoria anual",
-    "2022 Convocatoria anual",
-    "2023 Convocatoria anual"
-   ]
-  },
-  {
    "concepto": "temperaturas",
    "tema": "Clima",
    "salio": 3,
@@ -668,7 +655,20 @@
    ]
   },
   {
-   "concepto": "periferia",
+   "concepto": "precipitaciones",
+   "tema": "Clima",
+   "salio": 3,
+   "de": 8,
+   "pct": 38,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "ensanche",
    "tema": "Ciudad y urbanismo",
    "salio": 3,
    "de": 8,
@@ -681,7 +681,7 @@
    ]
   },
   {
-   "concepto": "ensanche",
+   "concepto": "periferia",
    "tema": "Ciudad y urbanismo",
    "salio": 3,
    "de": 8,
@@ -1061,7 +1061,7 @@
   },
   {
    "dias": "Días 15-17",
-   "tarea": "Ciudad y urbanismo: conceptos que más salen (ciudad, periferia, ensanche) y sus preguntas repetidas."
+   "tarea": "Ciudad y urbanismo: conceptos que más salen (ciudad, ensanche, periferia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -1073,7 +1073,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Industria y energia: conceptos que más salen (industria, reconversion industrial, deslocalizacion) y sus preguntas repetidas."
+   "tarea": "Industria y energia: conceptos que más salen (industria, reconversion industrial, energia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
@@ -1081,7 +1081,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Espacio rural y sector primario: conceptos que más salen (ganaderia, pac) y sus preguntas repetidas."
+   "tarea": "Espacio rural y sector primario: conceptos que más salen (pac, ganaderia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

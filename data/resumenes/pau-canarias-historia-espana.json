@@ -86,8 +86,8 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "cuba",
     "nacionalismo",
+    "cuba",
     "alfonso xii",
     "restauracion"
    ]
@@ -122,8 +122,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "union dinastica",
-    "reyes catolicos"
+    "reyes catolicos",
+    "union dinastica"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "desamortizacion",
-    "mendizabal",
     "isabel ii",
+    "mendizabal",
     "sexenio democratico"
    ]
   },
@@ -155,8 +155,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "castilla",
-    "cortes",
     "repoblacion",
+    "cortes",
     "fueros"
    ]
   },
@@ -223,8 +223,8 @@
    "ejemplos_es": [
     "segunda republica",
     "estatuto de autonomia",
-    "constitucion de 1931",
-    "bienio reformista"
+    "frente popular",
+    "constitucion de 1931"
    ]
   },
   {
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "guerra de sucesion",
     "decretos de nueva planta",
-    "ilustracion",
-    "despotismo ilustrado"
+    "guerra de sucesion",
+    "despotismo ilustrado",
+    "ilustracion"
    ]
   },
   {
@@ -2278,7 +2278,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2293,7 +2293,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2612,6 +2612,19 @@
    ]
   },
   {
+   "concepto": "bienio progresista",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
    "concepto": "espartero",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
@@ -2626,19 +2639,6 @@
   },
   {
    "concepto": "maria cristina",
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "concepto": "bienio progresista",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -2772,18 +2772,6 @@
    ]
   },
   {
-   "concepto": "frente popular",
-   "tema": "Segunda Republica",
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "preguntas": 2,
-   "anios": [
-    "2017 Julio",
-    "2025 Julio"
-   ]
-  },
-  {
    "concepto": "bienio reformista",
    "tema": "Segunda Republica",
    "salio": 2,
@@ -2793,6 +2781,18 @@
    "anios": [
     "2017 Julio",
     "2017 Junio"
+   ]
+  },
+  {
+   "concepto": "frente popular",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2025 Julio"
    ]
   },
   {
@@ -3076,20 +3076,6 @@
    ]
   },
   {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3129,6 +3115,20 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
@@ -3820,20 +3820,6 @@
    ]
   },
   {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3873,6 +3859,20 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
@@ -4517,7 +4517,7 @@
   },
   {
    "dias": "Días 9-11",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (cuba, nacionalismo, alfonso xii) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (nacionalismo, cuba, alfonso xii) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-14",
@@ -4525,15 +4525,15 @@
   },
   {
    "dias": "Días 15-16",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, mendizabal, isabel ii) y sus preguntas repetidas."
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, isabel ii, mendizabal) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, cortes, repoblacion) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, repoblacion, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
@@ -4549,7 +4549,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, constitucion de 1931) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, frente popular) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

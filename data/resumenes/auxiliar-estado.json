@@ -29,8 +29,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "antonimo",
     "porcentaje",
+    "antonimo",
     "sinonimo",
     "secuencia"
    ]
@@ -47,8 +47,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "gobierno",
-    "ministros",
     "presidente del gobierno",
+    "ministros",
     "consejo de ministros"
    ]
   },
@@ -96,8 +96,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "estatuto basico",
-    "funcionario",
-    "retribuciones"
+    "retribuciones",
+    "funcionario"
    ]
   },
   {
@@ -128,8 +128,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "procedimiento administrativo",
     "ley 39/2015",
+    "procedimiento administrativo",
     "silencio administrativo"
    ]
   },
@@ -173,8 +173,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "tribunal supremo",
-    "consejo general del poder judicial"
+    "consejo general del poder judicial",
+    "tribunal supremo"
    ]
   },
   {
@@ -986,18 +986,6 @@
    ]
   },
   {
-   "concepto": "procedimiento administrativo",
-   "tema": "Procedimiento administrativo (Ley 39/2015)",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 6,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
    "concepto": "ley 39/2015",
    "tema": "Procedimiento administrativo (Ley 39/2015)",
    "salio": 2,
@@ -1010,8 +998,8 @@
    ]
   },
   {
-   "concepto": "funcionario",
-   "tema": "Empleo publico (TREBEP)",
+   "concepto": "procedimiento administrativo",
+   "tema": "Procedimiento administrativo (Ley 39/2015)",
    "salio": 2,
    "de": 2,
    "pct": 100,
@@ -1023,6 +1011,18 @@
   },
   {
    "concepto": "retribuciones",
+   "tema": "Empleo publico (TREBEP)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
+   "concepto": "funcionario",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1166,7 +1166,7 @@
    ]
   },
   {
-   "concepto": "congreso",
+   "concepto": "cortes generales",
    "tema": "Cortes Generales",
    "salio": 2,
    "de": 2,
@@ -1178,7 +1178,7 @@
    ]
   },
   {
-   "concepto": "cortes generales",
+   "concepto": "congreso",
    "tema": "Cortes Generales",
    "salio": 2,
    "de": 2,
@@ -1214,6 +1214,18 @@
    ]
   },
   {
+   "concepto": "consejo general del poder judicial",
+   "tema": "Poder Judicial",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
    "concepto": "tribunal supremo",
    "tema": "Poder Judicial",
    "salio": 2,
@@ -1227,18 +1239,6 @@
   },
   {
    "concepto": "poder judicial",
-   "tema": "Poder Judicial",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
-   "concepto": "consejo general del poder judicial",
    "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
@@ -2207,11 +2207,11 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (antonimo, porcentaje, sinonimo) y sus preguntas repetidas."
+   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (porcentaje, antonimo, sinonimo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Gobierno y Administracion General del Estado: conceptos que más salen (gobierno, ministros, presidente del gobierno) y sus preguntas repetidas."
+   "tarea": "Gobierno y Administracion General del Estado: conceptos que más salen (gobierno, presidente del gobierno, ministros) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-9",
@@ -2223,7 +2223,7 @@
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, funcionario, retribuciones) y sus preguntas repetidas."
+   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, retribuciones, funcionario) y sus preguntas repetidas."
   },
   {
    "dias": "Día 14",
@@ -2231,7 +2231,7 @@
   },
   {
    "dias": "Día 15",
-   "tarea": "Procedimiento administrativo (Ley 39/2015): conceptos que más salen (procedimiento administrativo, ley 39/2015, silencio administrativo) y sus preguntas repetidas."
+   "tarea": "Procedimiento administrativo (Ley 39/2015): conceptos que más salen (ley 39/2015, procedimiento administrativo, silencio administrativo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 16",
@@ -2243,7 +2243,7 @@
   },
   {
    "dias": "Día 18",
-   "tarea": "Poder Judicial: conceptos que más salen (tribunal supremo, consejo general del poder judicial) y sus preguntas repetidas."
+   "tarea": "Poder Judicial: conceptos que más salen (consejo general del poder judicial, tribunal supremo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-24",

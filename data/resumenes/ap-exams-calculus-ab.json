@@ -83,7 +83,7 @@
     "increasing",
     "decreasing",
     "concave",
-    "relative maximum"
+    "point of inflection"
    ]
   },
   {
@@ -98,8 +98,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "differential equation",
-    "separation of variables",
-    "slope field"
+    "slope field",
+    "separation of variables"
    ]
   },
   {
@@ -113,8 +113,8 @@
    "ultima": "2025 Mayo",
    "tendencia": "baja",
    "ejemplos_es": [
-    "total distance",
-    "volume"
+    "volume",
+    "total distance"
    ]
   },
   {
@@ -813,19 +813,6 @@
    ]
   },
   {
-   "concepto": "initial condition",
-   "tema": "Ecuaciones diferenciales",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 3,
-   "anios": [
-    "2023 Mayo",
-    "2024 Mayo",
-    "2026 Mayo"
-   ]
-  },
-  {
    "concepto": "separation of variables",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
@@ -840,6 +827,19 @@
   },
   {
    "concepto": "particular solution",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "initial condition",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
    "de": 4,
@@ -1747,11 +1747,11 @@
   },
   {
    "dias": "Días 21-23",
-   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, slope field, separation of variables) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Aplicaciones de la integral: conceptos que más salen (total distance, volume) y sus preguntas repetidas."
+   "tarea": "Aplicaciones de la integral: conceptos que más salen (volume, total distance) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
