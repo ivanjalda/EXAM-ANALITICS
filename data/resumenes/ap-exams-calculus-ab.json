@@ -11,7 +11,7 @@
  "fuente": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2023 Mayo",
   "2024 Mayo",
@@ -83,7 +83,7 @@
     "increasing",
     "decreasing",
     "concave",
-    "relative maximum"
+    "relative minimum"
    ]
   },
   {
@@ -98,8 +98,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "differential equation",
-    "separation of variables",
-    "slope field"
+    "slope field",
+    "separation of variables"
    ]
   },
   {
@@ -813,19 +813,6 @@
    ]
   },
   {
-   "concepto": "separation of variables",
-   "tema": "Ecuaciones diferenciales",
-   "salio": 3,
-   "de": 4,
-   "pct": 75,
-   "preguntas": 3,
-   "anios": [
-    "2023 Mayo",
-    "2024 Mayo",
-    "2026 Mayo"
-   ]
-  },
-  {
    "concepto": "initial condition",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
@@ -840,6 +827,19 @@
   },
   {
    "concepto": "particular solution",
+   "tema": "Ecuaciones diferenciales",
+   "salio": 3,
+   "de": 4,
+   "pct": 75,
+   "preguntas": 3,
+   "anios": [
+    "2023 Mayo",
+    "2024 Mayo",
+    "2026 Mayo"
+   ]
+  },
+  {
+   "concepto": "separation of variables",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
    "de": 4,
@@ -876,7 +876,7 @@
    ]
   },
   {
-   "concepto": "relative minimum",
+   "concepto": "relative maximum",
    "tema": "Análisis de funciones con derivadas",
    "salio": 2,
    "de": 4,
@@ -888,7 +888,7 @@
    ]
   },
   {
-   "concepto": "relative maximum",
+   "concepto": "relative minimum",
    "tema": "Análisis de funciones con derivadas",
    "salio": 2,
    "de": 4,
@@ -1747,7 +1747,7 @@
   },
   {
    "dias": "Días 21-23",
-   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, slope field, separation of variables) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

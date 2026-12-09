@@ -11,7 +11,7 @@
  "fuente": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-general-auxiliar-de-la-administracion-del-estado",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
   "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
@@ -29,9 +29,9 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
+    "porcentaje",
     "antonimo",
     "sinonimo",
-    "porcentaje",
     "secuencia"
    ]
   },
@@ -80,8 +80,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "constitucion",
-    "reforma constitucional",
-    "tribunal constitucional"
+    "tribunal constitucional",
+    "reforma constitucional"
    ]
   },
   {
@@ -96,8 +96,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "estatuto basico",
-    "retribuciones",
-    "funcionario"
+    "funcionario",
+    "retribuciones"
    ]
   },
   {
@@ -111,10 +111,10 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "transparencia",
     "buen gobierno",
-    "igualdad",
-    "ley organica 3/2007"
+    "transparencia",
+    "ley organica 3/2007",
+    "igualdad"
    ]
   },
   {
@@ -128,8 +128,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "procedimiento administrativo",
     "ley 39/2015",
+    "procedimiento administrativo",
     "silencio administrativo"
    ]
   },
@@ -173,8 +173,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "consejo general del poder judicial",
-    "tribunal supremo"
+    "tribunal supremo",
+    "consejo general del poder judicial"
    ]
   },
   {
@@ -986,18 +986,6 @@
    ]
   },
   {
-   "concepto": "procedimiento administrativo",
-   "tema": "Procedimiento administrativo (Ley 39/2015)",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 6,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
    "concepto": "ley 39/2015",
    "tema": "Procedimiento administrativo (Ley 39/2015)",
    "salio": 2,
@@ -1010,8 +998,8 @@
    ]
   },
   {
-   "concepto": "retribuciones",
-   "tema": "Empleo publico (TREBEP)",
+   "concepto": "procedimiento administrativo",
+   "tema": "Procedimiento administrativo (Ley 39/2015)",
    "salio": 2,
    "de": 2,
    "pct": 100,
@@ -1023,6 +1011,18 @@
   },
   {
    "concepto": "funcionario",
+   "tema": "Empleo publico (TREBEP)",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 6,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
+   "concepto": "retribuciones",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1082,7 +1082,7 @@
    ]
   },
   {
-   "concepto": "transparencia",
+   "concepto": "buen gobierno",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1094,7 +1094,7 @@
    ]
   },
   {
-   "concepto": "buen gobierno",
+   "concepto": "transparencia",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1214,7 +1214,7 @@
    ]
   },
   {
-   "concepto": "consejo general del poder judicial",
+   "concepto": "tribunal supremo",
    "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
@@ -1226,7 +1226,7 @@
    ]
   },
   {
-   "concepto": "tribunal supremo",
+   "concepto": "consejo general del poder judicial",
    "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
@@ -2207,7 +2207,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (antonimo, sinonimo, porcentaje) y sus preguntas repetidas."
+   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (porcentaje, antonimo, sinonimo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -2219,19 +2219,19 @@
   },
   {
    "dias": "Días 10-11",
-   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, reforma constitucional, tribunal constitucional) y sus preguntas repetidas."
+   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, tribunal constitucional, reforma constitucional) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, retribuciones, funcionario) y sus preguntas repetidas."
+   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, funcionario, retribuciones) y sus preguntas repetidas."
   },
   {
    "dias": "Día 14",
-   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (transparencia, buen gobierno, igualdad) y sus preguntas repetidas."
+   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (buen gobierno, transparencia, ley organica 3/2007) y sus preguntas repetidas."
   },
   {
    "dias": "Día 15",
-   "tarea": "Procedimiento administrativo (Ley 39/2015): conceptos que más salen (procedimiento administrativo, ley 39/2015, silencio administrativo) y sus preguntas repetidas."
+   "tarea": "Procedimiento administrativo (Ley 39/2015): conceptos que más salen (ley 39/2015, procedimiento administrativo, silencio administrativo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 16",
@@ -2243,7 +2243,7 @@
   },
   {
    "dias": "Día 18",
-   "tarea": "Poder Judicial: conceptos que más salen (consejo general del poder judicial, tribunal supremo) y sus preguntas repetidas."
+   "tarea": "Poder Judicial: conceptos que más salen (tribunal supremo, consejo general del poder judicial) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-24",

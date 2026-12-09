@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -183,10 +183,10 @@
    "ultima": "2024 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "lenz",
     "faraday",
-    "fuerza electromotriz",
-    "flujo magnetico"
+    "lenz",
+    "flujo magnetico",
+    "fuerza electromotriz"
    ]
   },
   {
@@ -4101,7 +4101,7 @@
    ]
   },
   {
-   "concepto": "campo gravitatorio",
+   "concepto": "gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4123,7 +4123,7 @@
    ]
   },
   {
-   "concepto": "gravitatorio",
+   "concepto": "campo gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4442,19 +4442,6 @@
    ]
   },
   {
-   "concepto": "newton",
-   "tema": "Interaccion gravitatoria",
-   "salio": 3,
-   "de": 20,
-   "pct": 15,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2018 Julio",
-    "2022 Julio"
-   ]
-  },
-  {
    "concepto": "gravitacion",
    "tema": "Interaccion gravitatoria",
    "salio": 3,
@@ -4465,6 +4452,19 @@
     "2017 Julio",
     "2018 Julio",
     "2018 Junio"
+   ]
+  },
+  {
+   "concepto": "newton",
+   "tema": "Interaccion gravitatoria",
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2018 Julio",
+    "2022 Julio"
    ]
   },
   {
@@ -4798,21 +4798,6 @@
   },
   {
    "tema": "Optica geometrica",
-   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -4824,6 +4809,21 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
    ]
   },
   {
@@ -5902,21 +5902,6 @@
   },
   {
    "tema": "Optica geometrica",
-   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -5928,6 +5913,21 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
    ]
   },
   {

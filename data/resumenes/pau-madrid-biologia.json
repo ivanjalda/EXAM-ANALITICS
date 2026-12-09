@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2020 Julio (ordinaria)",
   "2020 Septiembre (extraordinaria)",
@@ -109,8 +109,8 @@
    "ultima": "2026 Junio",
    "tendencia": "sube",
    "ejemplos_es": [
-    "fermentacion",
     "atp",
+    "fermentacion",
     "glucolisis",
     "fosforilacion oxidativa"
    ]
@@ -146,7 +146,7 @@
     "enzima",
     "proteinas",
     "centro activo",
-    "aminoacidos"
+    "desnaturalizacion"
    ]
   },
   {
@@ -197,7 +197,7 @@
     "glucosa",
     "glucidos",
     "monosacaridos",
-    "glucogeno"
+    "polisacaridos"
    ]
   },
   {
@@ -262,10 +262,10 @@
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "biotecnologia",
     "adn recombinante",
-    "ingenieria genetica",
-    "clonacion"
+    "biotecnologia",
+    "clonacion",
+    "ingenieria genetica"
    ]
   },
   {
@@ -280,8 +280,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "agua",
-    "puente de hidrogeno",
     "osmosis",
+    "sales minerales",
     "tampon"
    ]
   },
@@ -4456,8 +4456,8 @@
    ]
   },
   {
-   "tema": "Genetica molecular",
-   "texto": "A.- En relación con la información genética de los seres vivos:",
+   "tema": "Metabolismo: catabolismo",
+   "texto": "B.- Respecto al metabolismo de los seres vivos:",
    "opciones": {},
    "correcta": null,
    "salio": 3,
@@ -4607,8 +4607,8 @@
    ]
   },
   {
-   "tema": "Genetica molecular",
-   "texto": "A.- En relación con la información genética de los seres vivos:",
+   "tema": "Metabolismo: catabolismo",
+   "texto": "B.- Respecto al metabolismo de los seres vivos:",
    "opciones": {},
    "correcta": null,
    "salio": 3,
@@ -4940,7 +4940,7 @@
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Metabolismo: catabolismo: conceptos que más salen (fermentacion, atp, glucolisis) y sus preguntas repetidas."
+   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, fermentacion, glucolisis) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-15",

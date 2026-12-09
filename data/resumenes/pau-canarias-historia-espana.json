@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -189,8 +189,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "transicion",
-    "pactos de la moncloa",
     "constitucion de 1978",
+    "pactos de la moncloa",
     "estado de las autonomias"
    ]
   },
@@ -221,10 +221,10 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "segunda republica",
     "estatuto de autonomia",
+    "segunda republica",
     "constitucion de 1931",
-    "bienio reformista"
+    "frente popular"
    ]
   },
   {
@@ -238,8 +238,8 @@
    "ultima": "2025 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "textil catalan",
     "siderurgia",
+    "textil catalan",
     "psoe",
     "agricultura"
    ]
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "decretos de nueva planta",
     "guerra de sucesion",
-    "ilustracion",
-    "despotismo ilustrado"
+    "decretos de nueva planta",
+    "borbones",
+    "ilustracion"
    ]
   },
   {
@@ -2278,7 +2278,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2293,7 +2293,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2560,19 +2560,6 @@
    ]
   },
   {
-   "concepto": "pactos de la moncloa",
-   "tema": "Transicion y democracia",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2025 Junio (Ciencias)",
-    "2026 Junio (Ciencias)"
-   ]
-  },
-  {
    "concepto": "constitucion de 1978",
    "tema": "Transicion y democracia",
    "salio": 3,
@@ -2583,6 +2570,19 @@
     "2017 Julio",
     "2025 Junio (HCCSS y Arte)",
     "2026 Junio (HCCSS y Arte)"
+   ]
+  },
+  {
+   "concepto": "pactos de la moncloa",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2025 Junio (Ciencias)",
+    "2026 Junio (Ciencias)"
    ]
   },
   {
@@ -2612,7 +2612,7 @@
    ]
   },
   {
-   "concepto": "espartero",
+   "concepto": "bienio progresista",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -2625,7 +2625,7 @@
    ]
   },
   {
-   "concepto": "bienio progresista",
+   "concepto": "espartero",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -3076,20 +3076,6 @@
    ]
   },
   {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3129,6 +3115,20 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
@@ -3820,20 +3820,6 @@
    ]
   },
   {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3873,6 +3859,20 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
@@ -4541,7 +4541,7 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Transicion y democracia: conceptos que más salen (transicion, pactos de la moncloa, constitucion de 1978) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (transicion, constitucion de 1978, pactos de la moncloa) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -4549,11 +4549,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, constitucion de 1931) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, segunda republica, constitucion de 1931) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (textil catalan, siderurgia, psoe) y sus preguntas repetidas."
+   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (siderurgia, textil catalan, psoe) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
