@@ -1,41 +1,39 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "examen": {
-  "id": "gestion-age",
-  "pais": "ES",
-  "cat": "oposiciones",
-  "nombre": "Cuerpo de Gestión de la Administración Civil del Estado",
-  "en": "State Civil Administration Management Corps",
-  "org": "Instituto Nacional de Administración Pública (INAP)",
-  "url": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-gestion-de-la-administracion-civil-del-estado",
-  "inscripcion": "https://ips.redsara.es/",
-  "nivel": "Grado universitario, diplomatura o equivalente",
-  "periodo_es": "Convocatoria habitual anual junto a los cuerpos generales de la AGE",
-  "periodo_en": "Usually an annual call together with the general State corps",
-  "formato_es": "Cuestionario tipo test y ejercicio de supuestos prácticos",
-  "formato_en": "Multiple-choice questionnaire and practical-case exercise",
-  "carreras": [
-   "derecho",
-   "ade"
-  ],
-  "enlace_revisar": false
+  "id": "psat-nmsqt",
+  "pais": "US",
+  "cat": "acceso",
+  "nombre": "PSAT/NMSQT",
+  "en": "PSAT/NMSQT",
+  "org": "College Board / National Merit Scholarship Corporation",
+  "url": "https://satsuite.collegeboard.org/psat-nmsqt",
+  "inscripcion": "https://satsuite.collegeboard.org/psat-nmsqt",
+  "nivel": "Alumnos de secundaria (normalmente 10.º-11.º grado); inscripción a través del instituto",
+  "periodo_es": "Normalmente en octubre, en fechas fijadas por cada instituto",
+  "periodo_en": "Usually in October, on dates set by each school",
+  "formato_es": "Examen digital en la app Bluebook: Lectura y Escritura y Matemáticas",
+  "formato_en": "Digital test in the Bluebook app: Reading and Writing, and Math",
+  "carreras": [],
+  "enlace_revisar": false,
+  "grupo": "Exámenes de admisión (SAT, ACT, AP…)"
  },
  "curso": {
-  "n": "OpenLearn (The Open University)",
-  "url": "https://www.open.edu/openlearn/",
+  "n": "UPC – Cursos MOOC",
+  "url": "https://www.upc.edu/es/otra-oferta-formativa/mooc",
   "gratis": "si",
-  "area": "psicologia",
-  "idioma": "EN",
+  "area": "informatica",
+  "idioma": "ES/EN",
   "cert": true,
-  "es": "Incluye psicología y salud mental con certificado gratuito.",
-  "en": "Includes psychology and mental health with free statements."
+  "es": "MOOC gratis de la Universitat Politècnica de Catalunya.",
+  "en": "Free MOOCs from the Polytechnic University of Catalonia."
  },
  "carrera": {
-  "id": "arquitectura",
-  "es": "Arquitectura",
-  "en": "Architecture",
-  "area": "profesional",
-  "ruta_es": "España: Grado en Fundamentos de la Arquitectura (5 años) + Máster en Arquitectura habilitante para ejercer como arquitecto, y colegiación. EE. UU.: B.Arch o M.Arch acreditado por NAAB, prácticas AXP y examen ARE de NCARB para la licencia del estado.",
-  "ruta_en": "Spain: Bachelor's in Fundamentals of Architecture (5 years) + qualifying Master's in Architecture to practise, plus registration. US: NAAB-accredited B.Arch or M.Arch, AXP experience and the NCARB ARE exam for a state licence."
+  "id": "psicologia",
+  "es": "Psicología",
+  "en": "Psychology",
+  "area": "psicologia",
+  "ruta_es": "España: Grado en Psicología (4 años) → Máster en Psicología General Sanitaria o PIR (residencia de 4 años). EE. UU.: Bachelor → doctorado PhD/PsyD → EPPP y licencia del estado.",
+  "ruta_en": "Spain: Psychology degree (4 years) → Health Psychology master or PIR (4-year residency). USA: Bachelor → PhD/PsyD → EPPP and state license."
  }
 }
