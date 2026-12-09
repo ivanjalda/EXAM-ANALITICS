@@ -543,12 +543,14 @@ V.calendario = () => {
 
 V.guias = () => { const g = D.guias || [];
   return `<h1>📘 ${t("gu_t")}</h1><p class="sub" style="color:var(--mut)">${t("gu_sub")}</p>${g.length ? `<div class="grid g3">${g.map(x => `<article class="card"><div class="meta"><span class="tag">${esc(x.fecha)}</span></div><h3><a href="${esc(x.url)}">${esc(x.titulo)}</a></h3><p>${esc(x.resumen)}</p><div style="margin-top:auto"><a class="btn sm" href="${esc(x.url)}">${t("gu_leer")} →</a></div></article>`).join("")}</div>` : `<div class="empty">${t("gu_sub")}</div>`}`; };
+const GRUPO_EN = { "Ciudadanía y nacionalidad": "Citizenship and naturalization", "PAU por comunidad": "University entrance exam (PAU) by region", "Mayores de 25, 40 y 45": "University access for adults over 25, 40 and 45", "Admisión en EE. UU.": "US admissions", "Acceso a FP": "Vocational training (FP) entrance", "Universidades a distancia y online": "Distance and online universities", "Acceso a posgrado y escuelas profesionales": "Graduate and professional school admissions", "Exámenes de admisión (SAT, ACT, AP…)": "Admission tests (SAT, ACT, AP…)", "Equivalencia de secundaria": "High school equivalency", "Pruebas libres (ESO y Bachillerato)": "Open exams for secondary diplomas (ESO and Bachillerato)" };
+const grupoNom = g => en() ? (GRUPO_EN[g] || g) : g;
 function agrupado(lista, titulo, sub, icono) {
   const paises = [...new Set(lista.map(e => e.pais))];
   return `<h1>${icono} ${titulo}</h1><p class="sub" style="color:var(--mut)">${sub}</p>
    <div class="tabs">${paises.map(p => `<a class="chip" href="javascript:void(0)" onclick="document.getElementById('p-${p}').scrollIntoView({behavior:'smooth'})">${esc(paisNom(p))} (${lista.filter(e => e.pais === p).length})</a>`).join("")}</div>
    ${paises.map(p => { const xs = lista.filter(e => e.pais === p); const grupos = [...new Set(xs.map(e => e.grupo || t("otros")))];
-     return `<section class="sec panel" id="p-${p}"><h2 style="margin-top:0">${esc(paisNom(p))}</h2>${grupos.map(g => `<div class="grupo"><h3>${esc(g)}</h3><div class="grid g3">${xs.filter(e => (e.grupo || t("otros")) === g).map(exCard).join("")}</div></div>`).join("")}</section>`; }).join("")}`;
+     return `<section class="sec panel" id="p-${p}"><h2 style="margin-top:0">${esc(paisNom(p))}</h2>${grupos.map(g => `<div class="grupo"><h3>${esc(grupoNom(g))}</h3><div class="grid g3">${xs.filter(e => (e.grupo || t("otros")) === g).map(exCard).join("")}</div></div>`).join("")}</section>`; }).join("")}`;
 }
 V.acceso = () => agrupado(EXP().filter(e => e.cat === "acceso" || e.cat === "fp").map(e => Object.assign({ grupo: e.cat === "fp" ? "Acceso a FP" : (e.pais === "US" ? "Admisión en EE. UU." : "Pruebas oficiales de acceso") }, e)), t("ac_t"), t("ac_sub"), "🎓");
 V.ciudadania = () => agrupado(EXP().filter(e => e.cat === "ciudadania"), t("ci_t"), t("ci_sub"), "🛂");
