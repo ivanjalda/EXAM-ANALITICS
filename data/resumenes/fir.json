@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -70,8 +70,8 @@
    "ejemplos_es": [
     "absorcion",
     "eliminacion",
-    "distribucion",
-    "metabolismo"
+    "metabolismo",
+    "distribucion"
    ]
   },
   {
@@ -170,10 +170,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "cromatografia",
     "equilibrio",
+    "cromatografia",
     "solubilidad",
-    "tampon"
+    "valoracion"
    ]
   },
   {
@@ -188,9 +188,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "musculo",
-    "gasto cardiaco",
+    "filtracion glomerular",
     "neurona",
-    "filtracion glomerular"
+    "gasto cardiaco"
    ]
   },
   {
@@ -207,7 +207,7 @@
     "alcaloide",
     "principio activo",
     "vitamina",
-    "fibra"
+    "nutricion"
    ]
   },
   {
@@ -223,8 +223,8 @@
    "ejemplos_es": [
     "ensayo clinico",
     "prevalencia",
-    "receta",
-    "incidencia"
+    "estadistica",
+    "agencia española de medicamentos"
    ]
   },
   {
@@ -255,10 +255,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "mutacion",
     "cromosoma",
-    "herencia",
-    "clonacion"
+    "mutacion",
+    "clonacion",
+    "herencia"
    ]
   },
   {
@@ -274,8 +274,8 @@
    "ejemplos_es": [
     "farmacia hospitalaria",
     "atencion farmaceutica",
-    "farmacovigilancia",
-    "nutricion parenteral"
+    "nutricion parenteral",
+    "farmacovigilancia"
    ]
   },
   {
@@ -9611,7 +9611,7 @@
   },
   {
    "dias": "Días 10-12",
-   "tarea": "Farmacocinética y biofarmacia: conceptos que más salen (absorcion, eliminacion, distribucion) y sus preguntas repetidas."
+   "tarea": "Farmacocinética y biofarmacia: conceptos que más salen (absorcion, eliminacion, metabolismo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-15",
@@ -9635,11 +9635,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Química analítica y fisicoquímica: conceptos que más salen (cromatografia, equilibrio, solubilidad) y sus preguntas repetidas."
+   "tarea": "Química analítica y fisicoquímica: conceptos que más salen (equilibrio, cromatografia, solubilidad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Fisiología y fisiopatología: conceptos que más salen (musculo, gasto cardiaco, neurona) y sus preguntas repetidas."
+   "tarea": "Fisiología y fisiopatología: conceptos que más salen (musculo, filtracion glomerular, neurona) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -11,7 +11,7 @@
  "fuente": "https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2023 Mayo",
   "2024 Mayo",
@@ -83,7 +83,7 @@
     "increasing",
     "decreasing",
     "concave",
-    "relative minimum"
+    "relative maximum"
    ]
   },
   {
@@ -98,8 +98,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "differential equation",
-    "slope field",
-    "separation of variables"
+    "separation of variables",
+    "slope field"
    ]
   },
   {
@@ -113,8 +113,8 @@
    "ultima": "2025 Mayo",
    "tendencia": "baja",
    "ejemplos_es": [
-    "volume",
-    "total distance"
+    "total distance",
+    "volume"
    ]
   },
   {
@@ -826,7 +826,7 @@
    ]
   },
   {
-   "concepto": "particular solution",
+   "concepto": "separation of variables",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
    "de": 4,
@@ -839,7 +839,7 @@
    ]
   },
   {
-   "concepto": "separation of variables",
+   "concepto": "particular solution",
    "tema": "Ecuaciones diferenciales",
    "salio": 3,
    "de": 4,
@@ -1747,11 +1747,11 @@
   },
   {
    "dias": "Días 21-23",
-   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, slope field, separation of variables) y sus preguntas repetidas."
+   "tarea": "Ecuaciones diferenciales: conceptos que más salen (differential equation, separation of variables, slope field) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Aplicaciones de la integral: conceptos que más salen (volume, total distance) y sus preguntas repetidas."
+   "tarea": "Aplicaciones de la integral: conceptos que más salen (total distance, volume) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

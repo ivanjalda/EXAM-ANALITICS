@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2020 Julio (ordinaria)",
   "2020 Septiembre (extraordinaria)",
@@ -110,9 +110,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "derivada",
-    "extremos",
     "maximo",
-    "recta tangente"
+    "extremos",
+    "derivable"
    ]
   },
   {
@@ -5507,7 +5507,7 @@
    ]
   },
   {
-   "concepto": "teorema de bolzano",
+   "concepto": "bolzano",
    "tema": "Limites y continuidad",
    "salio": 3,
    "de": 14,
@@ -5520,7 +5520,7 @@
    ]
   },
   {
-   "concepto": "bolzano",
+   "concepto": "teorema de bolzano",
    "tema": "Limites y continuidad",
    "salio": 3,
    "de": 14,
@@ -7193,7 +7193,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, extremos, maximo) y sus preguntas repetidas."
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, maximo, extremos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",

@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2020 Julio (ordinaria, día 6)",
   "2020 Julio (ordinaria, día 7)",
@@ -45,10 +45,10 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "granada",
     "al-andalus",
-    "nazari",
-    "taifas"
+    "granada",
+    "taifas",
+    "nazari"
    ]
   },
   {
@@ -97,8 +97,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "colonizaciones",
-    "neolitico",
     "paleolitico",
+    "neolitico",
     "fenicios"
    ]
   },
@@ -113,8 +113,8 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "castilla",
     "navarra",
+    "castilla",
     "cortes",
     "repoblacion"
    ]
@@ -166,8 +166,8 @@
    "ejemplos_es": [
     "restauracion",
     "alfonso xii",
-    "constitucion de 1876",
-    "cuba"
+    "cuba",
+    "constitucion de 1876"
    ]
   },
   {
@@ -234,8 +234,8 @@
    "ejemplos_es": [
     "guerra de la independencia",
     "fernando vii",
-    "constitucion de 1812",
-    "cortes de cadiz"
+    "cortes de cadiz",
+    "constitucion de 1812"
    ]
   },
   {
@@ -3321,6 +3321,29 @@
    ]
   },
   {
+   "concepto": "navarra",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 13,
+   "de": 18,
+   "pct": 72,
+   "preguntas": 14,
+   "anios": [
+    "2020 Septiembre (extraordinaria)",
+    "2021 Julio",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Junio (día 6)",
+    "2022 Junio (día 7)",
+    "2023 Julio",
+    "2023 Junio (día 6)",
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2025 Junio",
+    "2026 Junio"
+   ]
+  },
+  {
    "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
@@ -3345,29 +3368,6 @@
   },
   {
    "concepto": "castilla",
-   "tema": "Reinos cristianos y Reconquista",
-   "salio": 13,
-   "de": 18,
-   "pct": 72,
-   "preguntas": 14,
-   "anios": [
-    "2020 Septiembre (extraordinaria)",
-    "2021 Julio",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)",
-    "2022 Junio (día 6)",
-    "2022 Junio (día 7)",
-    "2023 Julio",
-    "2023 Junio (día 6)",
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2025 Junio",
-    "2026 Junio"
-   ]
-  },
-  {
-   "concepto": "navarra",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3492,7 +3492,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
    "de": 18,
@@ -3512,7 +3512,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
    "de": 18,
@@ -3837,7 +3837,7 @@
    ]
   },
   {
-   "concepto": "emirato",
+   "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3854,7 +3854,7 @@
    ]
   },
   {
-   "concepto": "cordoba",
+   "concepto": "emirato",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3905,7 +3905,7 @@
    ]
   },
   {
-   "concepto": "fenicios",
+   "concepto": "griegos",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -3922,7 +3922,7 @@
    ]
   },
   {
-   "concepto": "griegos",
+   "concepto": "fenicios",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -4728,21 +4728,6 @@
    ]
   },
   {
-   "tema": "Guerra Civil",
-   "texto": "La evolución política tras la muerte de Franco",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
-   ]
-  },
-  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -4785,6 +4770,21 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "Al-Ándalus: evolución política",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
    ]
   },
   {
@@ -5531,21 +5531,6 @@
    ]
   },
   {
-   "tema": "Guerra Civil",
-   "texto": "La evolución política tras la muerte de Franco",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
-   ]
-  },
-  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -5588,6 +5573,21 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
+   ]
+  },
+  {
+   "tema": "Al-Andalus",
+   "texto": "Al-Ándalus: evolución política",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
    ]
   },
   {
@@ -6051,7 +6051,7 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Al-Andalus: conceptos que más salen (granada, al-andalus, nazari) y sus preguntas repetidas."
+   "tarea": "Al-Andalus: conceptos que más salen (al-andalus, granada, taifas) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
@@ -6063,11 +6063,11 @@
   },
   {
    "dias": "Días 9-10",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (colonizaciones, neolitico, paleolitico) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (colonizaciones, paleolitico, neolitico) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-12",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, navarra, cortes) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (navarra, castilla, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -6079,7 +6079,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, constitucion de 1876) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (restauracion, alfonso xii, cuba) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
@@ -6095,7 +6095,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (guerra de la independencia, fernando vii, constitucion de 1812) y sus preguntas repetidas."
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (guerra de la independencia, fernando vii, cortes de cadiz) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

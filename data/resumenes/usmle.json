@@ -11,7 +11,7 @@
  "fuente": "https://www.usmle.org/exam-resources",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
   "2026 Step 1 – Sample Test Questions (119 preguntas)"
@@ -31,8 +31,8 @@
    "ejemplos_es": [
     "emergency department",
     "trauma",
-    "postoperative",
-    "surgery"
+    "surgery",
+    "postoperative"
    ]
   },
   {
@@ -48,8 +48,8 @@
    "ejemplos_es": [
     "abdominal pain",
     "diarrhea",
-    "colon",
-    "liver"
+    "liver",
+    "colon"
    ]
   },
   {
@@ -81,8 +81,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "diabetes",
-    "insulin",
     "thyroid",
+    "insulin",
     "parathyroid"
    ]
   },
@@ -117,7 +117,7 @@
     "lung",
     "pneumonia",
     "asthma",
-    "pleural effusion"
+    "tuberculosis"
    ]
   },
   {
@@ -149,8 +149,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "kidney",
-    "urinary tract infection",
     "creatinine",
+    "urinary tract infection",
     "dialysis"
    ]
   },
@@ -165,10 +165,10 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "fracture",
     "rash",
-    "melanoma",
-    "gout"
+    "fracture",
+    "gout",
+    "melanoma"
    ]
   },
   {
@@ -199,10 +199,10 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "seizure",
     "headache",
-    "meningitis",
-    "parkinson"
+    "seizure",
+    "vision",
+    "meningitis"
    ]
   },
   {
@@ -218,8 +218,8 @@
    "ejemplos_es": [
     "inhibitor",
     "dose",
-    "receptor",
-    "adverse effect"
+    "adverse effect",
+    "receptor"
    ]
   },
   {
@@ -264,8 +264,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "edema",
-    "atrophy",
-    "biopsy"
+    "biopsy",
+    "atrophy"
    ]
   },
   {
@@ -280,9 +280,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "enzyme",
-    "amino acid",
     "deficiency",
-    "lipid"
+    "lipid",
+    "amino acid"
    ]
   },
   {
@@ -311,9 +311,9 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "complement",
+    "antibody",
     "hypersensitivity",
-    "antibody"
+    "complement"
    ]
   },
   {
@@ -370,8 +370,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "interpreter",
-    "ethics"
+    "ethics",
+    "interpreter"
    ]
   },
   {
@@ -2008,7 +2008,7 @@
    ]
   },
   {
-   "concepto": "liver",
+   "concepto": "colon",
    "tema": "Sistema gastrointestinal",
    "salio": 2,
    "de": 2,
@@ -2020,7 +2020,7 @@
    ]
   },
   {
-   "concepto": "colon",
+   "concepto": "liver",
    "tema": "Sistema gastrointestinal",
    "salio": 2,
    "de": 2,
@@ -2350,11 +2350,11 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cirugía y urgencias: conceptos que más salen (emergency department, trauma, postoperative) y sus preguntas repetidas."
+   "tarea": "Cirugía y urgencias: conceptos que más salen (emergency department, trauma, surgery) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, diarrhea, colon) y sus preguntas repetidas."
+   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, diarrhea, liver) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-10",
@@ -2362,7 +2362,7 @@
   },
   {
    "dias": "Días 11-13",
-   "tarea": "Sistema endocrino: conceptos que más salen (diabetes, insulin, thyroid) y sus preguntas repetidas."
+   "tarea": "Sistema endocrino: conceptos que más salen (diabetes, thyroid, insulin) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-15",
@@ -2378,11 +2378,11 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, urinary tract infection, creatinine) y sus preguntas repetidas."
+   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, creatinine, urinary tract infection) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (fracture, rash, melanoma) y sus preguntas repetidas."
+   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, gout) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -2390,11 +2390,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (seizure, headache, meningitis) y sus preguntas repetidas."
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, vision) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Farmacología: conceptos que más salen (inhibitor, dose, receptor) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (inhibitor, dose, adverse effect) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

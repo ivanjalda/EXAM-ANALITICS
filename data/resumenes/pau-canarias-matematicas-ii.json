@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -101,7 +101,7 @@
     "sistema",
     "parametro",
     "determinado",
-    "compatible"
+    "discutir"
    ]
   },
   {
@@ -197,9 +197,9 @@
    "ultima": "2024 Julio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "dominio",
     "representar",
-    "grafica"
+    "grafica",
+    "dominio"
    ]
   }
  ],
@@ -3106,7 +3106,7 @@
   },
   {
    "tema": "Matrices y determinantes",
-   "texto": "Averiguar la matriz 𝑋 que cumple la siguiente 2 1 3 ecuación matricial: 𝐷 · 𝑋 = −30 ( 0 1 4 2B",
+   "texto": "Calcular el valor de la matriz 𝑀 = 𝑋 2 − 𝑌 2 , siendo 𝑋 e 𝑌 las matrices que son solución del siguiente sistema:",
    "opciones": {},
    "correcta": null,
    "salio": 4,
@@ -3550,7 +3550,7 @@
   },
   {
    "tema": "Matrices y determinantes",
-   "texto": "Averiguar la matriz 𝑋 que cumple la siguiente 2 1 3 ecuación matricial: 𝐷 · 𝑋 = −30 ( 0 1 4 2B",
+   "texto": "Calcular el valor de la matriz 𝑀 = 𝑋 2 − 𝑌 2 , siendo 𝑋 e 𝑌 las matrices que son solución del siguiente sistema:",
    "opciones": {},
    "correcta": null,
    "salio": 4,

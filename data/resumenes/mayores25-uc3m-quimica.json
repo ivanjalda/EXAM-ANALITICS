@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -86,8 +86,8 @@
    "ejemplos_es": [
     "energia de ionizacion",
     "afinidad electronica",
-    "radio atomico",
-    "sistema periodico"
+    "sistema periodico",
+    "radio atomico"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "fuerzas intermoleculares"
+    "covalente"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ejemplos_es": [
     "cinetica",
     "catalizador",
-    "ecuacion de velocidad",
-    "velocidad de reaccion"
+    "velocidad de reaccion",
+    "ecuacion de velocidad"
    ]
   },
   {
@@ -170,7 +170,7 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "cetona",
+    "grupo funcional",
     "aldehido",
     "ester"
    ]
@@ -1832,6 +1832,18 @@
    ]
   },
   {
+   "concepto": "formulacion",
+   "tema": "Formulacion y estequiometria",
+   "salio": 2,
+   "de": 6,
+   "pct": 33,
+   "preguntas": 2,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
    "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
@@ -1844,8 +1856,8 @@
    ]
   },
   {
-   "concepto": "formulacion",
-   "tema": "Formulacion y estequiometria",
+   "concepto": "aldehido",
+   "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
    "pct": 33,
@@ -1869,18 +1881,6 @@
   },
   {
    "concepto": "cetona",
-   "tema": "Quimica organica",
-   "salio": 2,
-   "de": 6,
-   "pct": 33,
-   "preguntas": 2,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
-   "concepto": "aldehido",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2559,7 +2559,7 @@
   },
   {
    "dias": "Días 13-14",
-   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, radio atomico) y sus preguntas repetidas."
+   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, sistema periodico) y sus preguntas repetidas."
   },
   {
    "dias": "Días 15-16",
@@ -2575,11 +2575,11 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, ecuacion de velocidad) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, velocidad de reaccion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, aldehido) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, aldehido) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",

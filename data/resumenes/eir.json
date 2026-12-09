@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "convocatorias": [
   "2018 Convocatoria 2018/2019 (examen enero 2019)",
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
@@ -71,7 +71,7 @@
    "ejemplos_es": [
     "farmaco",
     "dosis",
-    "antibiotico",
+    "perfusion",
     "via intravenosa"
    ]
   },
@@ -106,7 +106,7 @@
     "niño",
     "fiebre",
     "recien nacido",
-    "lactante"
+    "deshidratacion"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "soporte vital",
     "via aerea",
+    "soporte vital",
     "hemorragia",
     "parada cardiorrespiratoria"
    ]
@@ -173,8 +173,8 @@
    "ejemplos_es": [
     "estudio",
     "investigacion",
-    "variable",
-    "muestra"
+    "muestra",
+    "variable"
    ]
   },
   {
@@ -191,7 +191,7 @@
     "nutricion",
     "dieta",
     "proteinas",
-    "nutricion enteral"
+    "disfagia"
    ]
   },
   {
@@ -205,10 +205,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "ansiedad",
     "depresion",
-    "alucinacion",
-    "esquizofrenia"
+    "ansiedad",
+    "esquizofrenia",
+    "alucinacion"
    ]
   },
   {
@@ -224,7 +224,7 @@
    "ejemplos_es": [
     "fragilidad",
     "caidas",
-    "demencia",
+    "deterioro cognitivo",
     "anciano"
    ]
   },
@@ -242,7 +242,7 @@
     "familia",
     "cuidados paliativos",
     "apgar familiar",
-    "sedacion paliativa"
+    "final de la vida"
    ]
   },
   {
@@ -258,8 +258,8 @@
    "ejemplos_es": [
     "callista roy",
     "peplau",
-    "marjory gordon",
-    "virginia henderson"
+    "virginia henderson",
+    "marjory gordon"
    ]
   },
   {
@@ -6339,21 +6339,6 @@
    ]
   },
   {
-   "concepto": "variable",
-   "tema": "Investigación y estadística",
-   "salio": 5,
-   "de": 8,
-   "pct": 62,
-   "preguntas": 7,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-    "2021 Convocatoria 2021/2022 (examen enero 2022)",
-    "2022 Convocatoria 2022/2023 (examen enero 2023)",
-    "2025 Convocatoria 2025/2026"
-   ]
-  },
-  {
    "concepto": "muestra",
    "tema": "Investigación y estadística",
    "salio": 5,
@@ -6366,6 +6351,21 @@
     "2021 Convocatoria 2021/2022 (examen enero 2022)",
     "2022 Convocatoria 2022/2023 (examen enero 2023)",
     "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "variable",
+   "tema": "Investigación y estadística",
+   "salio": 5,
+   "de": 8,
+   "pct": 62,
+   "preguntas": 7,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022 (examen enero 2022)",
+    "2022 Convocatoria 2022/2023 (examen enero 2023)",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
@@ -8144,7 +8144,7 @@
   },
   {
    "dias": "Días 7-9",
-   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, antibiotico) y sus preguntas repetidas."
+   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, perfusion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -8164,11 +8164,11 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, hemorragia) y sus preguntas repetidas."
+   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (via aerea, soporte vital, hemorragia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Investigación y estadística: conceptos que más salen (estudio, investigacion, variable) y sus preguntas repetidas."
+   "tarea": "Investigación y estadística: conceptos que más salen (estudio, investigacion, muestra) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -8176,11 +8176,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Enfermería de salud mental: conceptos que más salen (ansiedad, depresion, alucinacion) y sus preguntas repetidas."
+   "tarea": "Enfermería de salud mental: conceptos que más salen (depresion, ansiedad, esquizofrenia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Enfermería geriátrica: conceptos que más salen (fragilidad, caidas, demencia) y sus preguntas repetidas."
+   "tarea": "Enfermería geriátrica: conceptos que más salen (fragilidad, caidas, deterioro cognitivo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
