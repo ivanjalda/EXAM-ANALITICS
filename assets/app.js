@@ -365,7 +365,7 @@ V.resumen = id => {
      <td style="min-width:150px">${x.peso != null ? `<div class="barra"><i style="width:${Math.min(100, x.peso * 3)}%"></i></div><small><b>${x.peso}%</b> ${t("rs_peso")} · ${t("rs_pct")} ${x.porcentaje}% ${t("rs_dexam")}</small>` : `<div class="barra"><i style="width:${x.porcentaje}%"></i></div><small>${t("rs_pct")} <b>${x.porcentaje}%</b> ${t("rs_dexam")}</small>`}</td><td>${x.preguntas}</td><td>${t(x.tendencia)}</td><td>${esc(convTxt(x.ultima || ""))}</td></tr>`).join("")}
     </tbody></table></div></section>
    ${preguntasOrales(d).length >= 12 ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--gold)"><div style="font-size:30px">🇺🇸</div><div style="flex:1;min-width:220px"><h3 style="margin:0">${en() ? "Citizenship interview simulator — free" : "Simulacro gratis de la entrevista de ciudadanía"}</h3><p class="sub" style="margin:4px 0 0">${en() ? "Up to 20 official questions, pass with 12, like the real 2025 test." : "Hasta 20 preguntas oficiales, apruebas con 12, como la prueba real de 2025."}</p></div><a class="btn gold" href="#/entrevista/${id}">${en() ? "Start the interview" : "Empezar la entrevista"} →</a></section>` : ""}
-   ${preguntasPractica(d).length ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--teal)"><div style="font-size:30px">🎯</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pr_t")}</b><br><span style="color:var(--mut)">${t("pr_sub")}</span></div><a class="btn pri" href="#/practica/${d.id}">${t("pr_btn")} (${prem ? preguntasPractica(d).length : Math.min(LIBRES, preguntasPractica(d).length)})</a></section>` : ""}
+   ${nPractica(d) ? `<section class="sec panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-color:var(--teal)"><div style="font-size:30px">🎯</div><div style="flex:1;min-width:240px"><b style="font-size:18px">${t("pr_t")}</b><br><span style="color:var(--mut)">${t("pr_sub")}</span></div><a class="btn pri" href="#/practica/${d.id}">${t("pr_btn")} (${prem ? nPractica(d) : Math.min(LIBRES, nPractica(d))})</a></section>` : ""}
    ${rsExtra(d, prem, bloqueo)}
    <div class="grid g2 sec">
     <section class="panel"><h2 style="margin-top:0">🎯 ${t("rs_claves")}</h2>${prem ? lista(en() ? (d.claves_en || d.claves_es) : d.claves_es, "✓") : `${lista((d.claves_es || []).slice(0, 3), "✓")}${bloqueo}`}</section>
@@ -417,17 +417,38 @@ function preguntasPractica(d) {
   const vistos = new Set();
   return (d.simulacro || []).concat(d.repetidas || []).filter(g => g.correcta && g.opciones && Object.keys(g.opciones).length >= 2 && !vistos.has(g.texto) && vistos.add(g.texto));
 }
+// Práctica de respuesta abierta (AP, ensayos, exámenes de desarrollo): pregunta oficial + corrección oficial del organismo de ese año
+function preguntasAbiertas(d) {
+  const resp = {}; (d.oficiales || []).forEach(o => { if (o.respuestas) resp[String(o.anio)] = { r: o.respuestas, e: o.examen }; });
+  if (!Object.keys(resp).length) return [];
+  const vistos = new Set();
+  return (d.simulacro || []).concat(d.repetidas || []).filter(g => String(g.texto || "").length >= 40 && !String(g.texto).includes(" • ") && !vistos.has(g.texto) && vistos.add(g.texto))
+    .map(g => { const y = (g.anios || []).map(a => String(a).slice(0, 4)).filter(a => resp[a]).sort().pop(); return y ? Object.assign({}, g, { anio: y, corr: resp[y].r, examenPDF: resp[y].e }) : null; })
+    .filter(Boolean);
+}
+const nPractica = d => { const t1 = preguntasPractica(d).length; if (t1) return t1; const a = preguntasAbiertas(d).length; return a >= 5 ? a : 0; };
 V.practica = id => {
   if (!RS.det[id]) { fetch("data/resumenes/" + id + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { RS.det[id] = d; render(); }).catch(() => { RS.det[id] = { error: 1 }; render(); }); return `<div class="empty">…</div>`; }
   const d = RS.det[id]; if (d.error) return V.nf();
   if (PRACT.id !== id) Object.assign(PRACT, { id, i: 0, ok: 0, resp: null });
-  const qs = preguntasPractica(d), prem = esPrem(), lim = prem ? qs.length : Math.min(LIBRES, qs.length);
+  const abierta = !preguntasPractica(d).length && nPractica(d) > 0;
+  const qs = abierta ? preguntasAbiertas(d) : preguntasPractica(d), prem = esPrem(), lim = prem ? qs.length : Math.min(LIBRES, qs.length);
   const cab = `<p><a href="#/resumen/${id}">← ${esc(en() ? d.asignatura_en : d.asignatura_es)}</a></p><h1>🎯 ${t("pr_t")}</h1><p class="sub">${t("pr_sub")}</p>`;
   if (!qs.length) return cab + `<div class="empty">—</div>`;
   if (PRACT.i >= lim) return cab + `<section class="panel" style="text-align:center;border-color:var(--gold)"><div style="font-size:34px">🏁</div><h2>${PRACT.ok} / ${lim} ${t("pr_aciertos")}</h2>
     ${prem ? "" : `<p><b>${t("pr_fin")}</b></p><p class="sub">${t("pr_fin_sub")}</p>${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("pl_btn_prem")} · ${esc(D.config.premium_precio || "")}${t("mes")}</a>` : ""}`}
     <p><button class="btn" data-pr-reset="1">↺ ${t("pr_rep")}</button></p></section>`;
   const g = qs[PRACT.i];
+  if (abierta) {
+    const E = en();
+    return cab + `<section class="panel"><div class="meta"><span class="tag">${PRACT.i + 1} / ${lim}</span><span class="tag ok">${g.pct}% · ${t("rs_salio")} ${g.salio} ${t("rs_de")} ${g.de}</span><span class="tag">${esc(temaT(g.tema))}</span><span class="tag">✅ ${PRACT.ok}</span></div>
+     <p class="sub">${E ? "Official free-response question. Answer it on paper first, then compare with the official scoring guidelines." : "Pregunta oficial de respuesta abierta. Respóndela primero en papel y luego compárala con la corrección oficial."}</p>
+     <p style="font-size:17px;margin:14px 0"><b>${esc(unir(g.texto))}</b></p>
+     ${PRACT.resp ? `<p><a class="btn" href="${esc(g.corr)}" target="_blank" rel="noopener">📄 ${E ? "Official scoring guidelines" : "Corrección oficial"} ${esc(g.anio)}</a> ${g.examenPDF ? `<a class="btn" href="${esc(g.examenPDF)}" target="_blank" rel="noopener">📝 ${E ? "Full official exam" : "Examen oficial completo"} ${esc(g.anio)}</a>` : ""}</p>
+       <p>${E ? "Did your answer match the official scoring?" : "¿Tu respuesta coincide con la corrección oficial?"}</p><p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn pri" data-pr-ab="ok">✅ ${E ? "Yes" : "Sí"}</button><button class="btn" data-pr-ab="mal">❌ ${E ? "Not yet" : "Todavía no"}</button></p>`
+       : `<button class="btn pri" data-pr-ab="ver">👀 ${E ? "I've answered — show the official scoring" : "Ya la he respondido: ver la corrección oficial"}</button>`}
+     <p><small style="color:var(--mut)">${esc((g.anios || []).map(convTxt).join(" · "))} · ${t("rs_fuente")}: ${esc(instT(d.institucion))}</small></p></section>`;
+  }
   const ops = Object.entries(g.opciones).map(([k, v]) => {
     let cl = "";
     if (PRACT.resp) cl = k === g.correcta ? "ok" : (k === PRACT.resp ? "mal" : "");
@@ -483,6 +504,8 @@ document.addEventListener("click", ev => {
 document.addEventListener("click", ev => {
   const op = ev.target.closest && ev.target.closest("[data-pr-op]");
   if (op && !PRACT.resp) { const d = RS.det[PRACT.id]; const g = preguntasPractica(d)[PRACT.i]; PRACT.resp = op.dataset.prOp; if (PRACT.resp === g.correcta) PRACT.ok++; render(); return; }
+  const ab = ev.target.closest && ev.target.closest("[data-pr-ab]");
+  if (ab) { const v = ab.getAttribute("data-pr-ab"); if (v === "ver") PRACT.resp = "ver"; else { if (v === "ok") PRACT.ok++; PRACT.i++; PRACT.resp = null; scrollTo(0, 0); } render(); return; }
   if (ev.target.closest && ev.target.closest("[data-pr-sig]")) { PRACT.i++; PRACT.resp = null; render(); scrollTo(0, 0); return; }
   if (ev.target.closest && ev.target.closest("[data-pr-reset]")) { Object.assign(PRACT, { i: 0, ok: 0, resp: null }); render(); }
 });
@@ -753,7 +776,7 @@ function botGuiaExamen(a) {
     const ts = (d.temas || []).filter(x => x.tema_es !== "Otros").slice(0, 3);
     const lista = ts.length ? `<br>${E ? "What comes up most" : "Lo que más sale"}:<br>${ts.map((x, i) => `${i + 1}. <b>${esc(temaT(x.tema_es, x.tema_en))}</b> · ${x.peso} %`).join("<br>")}` : "";
     const orales = typeof preguntasOrales === "function" && preguntasOrales(d).length >= 12;
-    const pract = typeof preguntasPractica === "function" && preguntasPractica(d).length;
+    const pract = typeof nPractica === "function" && nPractica(d);
     botAdd(`📘 <b>${nom}</b>${lista}<br><br>${E ? "Your next step" : "Tu siguiente paso"}:<br>
       <a href="#/resumen/${id}">📑 ${E ? "Free summary by topic" : "Resumen gratis por temas"}</a>
       ${orales ? `<br><a href="#/entrevista/${id}">🇺🇸 ${E ? "Interview simulator (free)" : "Simulacro de la entrevista (gratis)"}</a>` : ""}
