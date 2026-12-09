@@ -31,7 +31,7 @@ jobs:
         run: python3 kit/relanzar_motores.py || true
       - name: SEO, enlaces, peso, frescura, cobertura EE. UU., traducciones, accesibilidad, compra, privacidad
         run: |
-          for m in seo_paginas enlaces_internos peso_web frescura_datos cobertura_eeuu traducciones accesibilidad botones_compra guardia_privacidad; do
+          for m in seo_paginas enlaces_internos peso_web frescura_datos cobertura_eeuu traducciones accesibilidad botones_compra guardia_privacidad sitemap_salud coherencia_precios practica_cobertura feed_salud crecimiento_contenido; do
             python3 kit/motores/$m.py || true
           done
           python3 kit/motores/registro_motores.py || true
