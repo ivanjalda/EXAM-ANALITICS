@@ -98,6 +98,11 @@ def cuerpo(a, d, idioma, tr):
     temas = [t for t in d.get("temas", []) if t.get("tema_es") != "Otros"]
     sub = d.get("subtemas", [])[:12]
     practica = [g for g in d.get("simulacro", []) + d.get("repetidas", []) if g.get("correcta") and g.get("opciones")]
+    if not practica:  # respuesta abierta (AP): pregunta oficial + correccion oficial de su anio
+        resp = {str(o.get("anio")) for o in d.get("oficiales", []) if o.get("respuestas")}
+        abiertas = [g for g in d.get("simulacro", []) + d.get("repetidas", []) if len(g.get("texto", "")) >= 40 and " • " not in g["texto"]
+                    and any(str(y)[:4] in resp for y in g.get("anios", []))]
+        practica = abiertas if len(abiertas) >= 5 else []
     pago = leer(os.path.join(DATA, "config.json"), {}).get("premium_pago") or "../#/planes"
     nombre = a.get("asignatura_en") if EN else a.get("asignatura_es")
     banco = d.get("tipo") == "banco"
