@@ -1,0 +1,280 @@
+{
+ "aprendizaje_min_ejecuciones": 5,
+ "areas_minimo": {
+  "seo": 5,
+  "social": 4,
+  "email": 3,
+  "cro": 3,
+  "alianzas": 3,
+  "contenido": 3,
+  "fiabilidad": 4,
+  "seguridad": 2,
+  "rendimiento": 3
+ },
+ "excluir_dirs": [
+  "cloudflare"
+ ],
+ "desactivar": [],
+ "widgets": [
+  "asistente/asistente.js"
+ ],
+ "redes": [
+  "instagram",
+  "tiktok",
+  "pinterest",
+  "facebook",
+  "youtube",
+  "email"
+ ],
+ "correo_ignorar": [
+  "data/config.json"
+ ],
+ "repo": "EXAM-ANALITICS",
+ "marca": "Study Analytic",
+ "equipo": "Aula",
+ "director": "ALTAIR",
+ "dominio": "studyanalytic.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "descripcion": "Resúmenes de exámenes oficiales de España y EE. UU. con los temas que más caen, preguntas repetidas y guías.",
+ "cta_url": "/index.html#/planes",
+ "cta_urls": [
+  "#/planes",
+  "premium",
+  "buy.stripe.com"
+ ],
+ "correo_marca": "contacto@studyanalytic.com",
+ "correos_prohibidos": [
+  [
+   "community16jalda",
+   "gmail.com"
+  ]
+ ],
+ "tablero": "Exámenes y oposiciones",
+ "avisos_obligatorios": [
+  "no está afiliad",
+  "oficial"
+ ],
+ "keywords_es": [
+  "temas que más caen en el MIR",
+  "examen MIR resumen",
+  "oposiciones enfermería temario",
+  "preguntas repetidas examen",
+  "simulacro examen oficial",
+  "selectividad EBAU temas",
+  "acceso a la universidad mayores de 25",
+  "examen PIR",
+  "examen EIR",
+  "cuánto tarda en prepararse una oposición"
+ ],
+ "keywords_en": [
+  "USMLE Step 1 high yield topics",
+  "SAT topics breakdown",
+  "LSAT preparation",
+  "ACT exam summary",
+  "most repeated exam questions",
+  "official exam summaries",
+  "free practice exam analysis",
+  "how to study for a licensing exam"
+ ],
+ "competidores": [
+  {
+   "nombre": "Academia AMIR",
+   "url": "https://www.academiamir.com"
+  },
+  {
+   "nombre": "Khan Academy",
+   "url": "https://www.khanacademy.org"
+  },
+  {
+   "nombre": "UWorld",
+   "url": "https://www.uworld.com"
+  }
+ ],
+ "marketplaces": [
+  "Hotmart",
+  "Gumroad",
+  "Amazon KDP",
+  "Udemy"
+ ],
+ "foros": [
+  "r/oposiciones",
+  "r/medicalschool y r/step1 (leer normas)",
+  "Forocoches (leer normas)",
+  "Quora (exámenes)"
+ ],
+ "alianzas": [
+  {
+   "tipo": "Academias y preparadores independientes",
+   "busqueda": "«academia oposiciones» «colaboración»",
+   "oferta": "Material de estadísticas de exámenes oficiales como recurso complementario."
+  },
+  {
+   "tipo": "Canales de estudio y bloggers",
+   "busqueda": "«canal de estudio» «oposiciones» contacto",
+   "oferta": "Resúmenes gratuitos para su comunidad con enlace de recomendación (indicando la relación)."
+  },
+  {
+   "tipo": "Asociaciones de estudiantes",
+   "busqueda": "asociación de estudiantes medicina enfermería",
+   "oferta": "Recurso gratuito de análisis de exámenes."
+  }
+ ],
+ "b2b": [
+  {
+   "tipo": "Universidades y centros de FP",
+   "busqueda": "servicio de orientación universidad",
+   "propuesta": "Resúmenes de exámenes de acceso como recurso para orientadores."
+  },
+  {
+   "tipo": "Academias de oposiciones",
+   "busqueda": "academias de oposiciones de tu zona",
+   "propuesta": "Panel de temas más repetidos para sus alumnos."
+  }
+ ],
+ "directorios": [
+  "Bing Webmaster Tools",
+  "Pinterest (cuenta de empresa)",
+  "Product Hunt",
+  "Alternativeto.net",
+  "Directorios educativos gratuitos",
+  "Foros de oposiciones (leer normas)",
+  "Medium (artículos con enlace canónico)"
+ ],
+ "eventos": [
+  [
+   "01-20",
+   "Convocatoria MIR/FIR/BIR: preparación final"
+  ],
+  [
+   "03-01",
+   "Inscripciones de selectividad"
+  ],
+  [
+   "05-15",
+   "Fechas de EBAU y PAU"
+  ],
+  [
+   "06-01",
+   "Resultados y notas de corte"
+  ],
+  [
+   "09-01",
+   "Vuelta a los estudios y nuevas oposiciones"
+  ],
+  [
+   "11-01",
+   "Fechas del SAT y ACT de diciembre"
+  ],
+  [
+   "12-01",
+   "Plan de estudio para el año nuevo"
+  ]
+ ],
+ "existentes": [
+  {
+   "nombre": "Motor principal de exámenes",
+   "que": "Construye páginas de exámenes y datos",
+   "archivo": "scripts/exam_engine.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Bancos de exámenes oficiales",
+   "que": "Descarga y organiza bancos",
+   "archivo": "scripts/banco.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Descubridor diario",
+   "que": "Encuentra exámenes y fuentes nuevas",
+   "archivo": "scripts/descubridor.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Resumidor",
+   "que": "Resume exámenes oficiales",
+   "archivo": "scripts/resumidor.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Mejora diaria",
+   "que": "Mejora la web cada día",
+   "archivo": "scripts/mejora.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Mantenimiento",
+   "que": "Se revisa y arregla solo",
+   "archivo": "scripts/mantenimiento.py",
+   "cuando": "cada 6 h"
+  },
+  {
+   "nombre": "Avisos por Telegram",
+   "que": "Avisos diarios ES/EN",
+   "archivo": "scripts/telegram_notifier.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Analítica propia",
+   "que": "Resumen anónimo de visitas",
+   "archivo": "kit/analitica_engine.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Competencia",
+   "que": "Mejora aprendiendo de fuentes públicas",
+   "archivo": "kit/competencia_engine.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Suscriptores",
+   "que": "Gratis y Premium",
+   "archivo": "kit/suscriptores_engine.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Viralidad",
+   "que": "Qué publicaciones funcionan",
+   "archivo": "kit/viralidad_engine.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Predicciones semanales",
+   "que": "Resumen y previsión",
+   "archivo": "kit/predicciones_engine.py",
+   "cuando": "lunes"
+  },
+  {
+   "nombre": "Cola de redes",
+   "que": "Prepara publicaciones con datos reales",
+   "archivo": "kit/social_cola.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Publicador con veto",
+   "que": "Publica pasadas 2 h sin veto",
+   "archivo": "kit/social_publisher.py",
+   "cuando": "cada hora"
+  },
+  {
+   "nombre": "Guardián",
+   "que": "Relanza motores que fallaron",
+   "archivo": "kit/relanzar_motores.py",
+   "cuando": "cada 3 h"
+  },
+  {
+   "nombre": "Asistente virtual",
+   "que": "Conocimiento del asistente",
+   "archivo": "asistente/motor.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Director para YARVIS",
+   "que": "Informa del estado a YARVIS",
+   "archivo": "yarvis/director.py",
+   "cuando": "cada 3 h"
+  }
+ ]
+}

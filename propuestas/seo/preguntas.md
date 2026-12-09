@@ -1,0 +1,73 @@
+# Búsquedas de compra y comparación sin respuesta en la web
+
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-09
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+- temas que más caen en el MIR: ¿cuál es la mejor opción?
+- temas que más caen en el MIR: errores comunes
+- temas que más caen en el MIR: guía paso a paso
+- examen MIR resumen: ¿cuál es la mejor opción?
+- examen MIR resumen: errores comunes
+- examen MIR resumen: guía paso a paso
+- oposiciones enfermería temario: ¿cuánto cuesta?
+- oposiciones enfermería temario: ¿cuál es la mejor opción?
+- oposiciones enfermería temario: errores comunes
+- oposiciones enfermería temario: guía paso a paso
+- preguntas repetidas examen: ¿cuánto cuesta?
+- preguntas repetidas examen: ¿cuál es la mejor opción?
+- preguntas repetidas examen: errores comunes
+- preguntas repetidas examen: guía paso a paso
+- simulacro examen oficial: ¿cuánto cuesta?
+- simulacro examen oficial: ¿cuál es la mejor opción?
+- simulacro examen oficial: errores comunes
+- simulacro examen oficial: guía paso a paso
+- selectividad EBAU temas: ¿cuánto cuesta?
+- selectividad EBAU temas: ¿cuál es la mejor opción?
+- selectividad EBAU temas: errores comunes
+- selectividad EBAU temas: guía paso a paso
+- acceso a la universidad mayores de 25: ¿cuál es la mejor opción?
+- acceso a la universidad mayores de 25: errores comunes
+- acceso a la universidad mayores de 25: guía paso a paso
+- examen PIR: ¿cuál es la mejor opción?
+- examen PIR: errores comunes
+- examen PIR: guía paso a paso
+- examen EIR: ¿cuál es la mejor opción?
+- examen EIR: errores comunes
+- examen EIR: guía paso a paso
+- cuánto tarda en prepararse una oposición: ¿cuánto cuesta?
+- cuánto tarda en prepararse una oposición: ¿cuál es la mejor opción?
+- cuánto tarda en prepararse una oposición: errores comunes
+- cuánto tarda en prepararse una oposición: guía paso a paso
+- USMLE Step 1 high yield topics: how much does it cost?
+- USMLE Step 1 high yield topics: what is the best option?
+- USMLE Step 1 high yield topics: common mistakes
+- USMLE Step 1 high yield topics: step-by-step guide
+- SAT topics breakdown: how much does it cost?
+- SAT topics breakdown: what is the best option?
+- SAT topics breakdown: common mistakes
+- SAT topics breakdown: step-by-step guide
+- LSAT preparation: how much does it cost?
+- LSAT preparation: what is the best option?
+- LSAT preparation: common mistakes
+- LSAT preparation: step-by-step guide
+- ACT exam summary: how much does it cost?
+- ACT exam summary: what is the best option?
+- ACT exam summary: common mistakes
+- ACT exam summary: step-by-step guide
+- most repeated exam questions: how much does it cost?
+- most repeated exam questions: what is the best option?
+- most repeated exam questions: common mistakes
+- most repeated exam questions: step-by-step guide
+- official exam summaries: how much does it cost?
+- official exam summaries: what is the best option?
+- official exam summaries: common mistakes
+- official exam summaries: step-by-step guide
+- free practice exam analysis: how much does it cost?
+- free practice exam analysis: what is the best option?
+- free practice exam analysis: common mistakes
+- free practice exam analysis: step-by-step guide
+- how to study for a licensing exam: how much does it cost?
+- how to study for a licensing exam: what is the best option?
+- how to study for a licensing exam: common mistakes
+- how to study for a licensing exam: step-by-step guide
