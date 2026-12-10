@@ -1,5 +1,47 @@
 [
  {
+  "fecha": "2026-12-10",
+  "examen": {
+   "id": "eir",
+   "pais": "ES",
+   "cat": "sanidad",
+   "nombre": "EIR – Enfermero Interno Residente",
+   "en": "EIR – Nursing specialty residency (Spain)",
+   "org": "Ministerio de Sanidad",
+   "url": "https://fse.sanidad.gob.es/fseweb/",
+   "nivel": "Grado en Enfermería",
+   "periodo_es": "Misma convocatoria anual que el MIR (enero)",
+   "periodo_en": "Same yearly call as MIR (January)",
+   "formato_es": "Test de respuesta múltiple + baremo",
+   "formato_en": "Multiple-choice test + record",
+   "carreras": [
+    "enfermeria"
+   ],
+   "enlace_revisar": false,
+   "inscripcion": "https://fse.sanidad.gob.es/fseweb/",
+   "practica": "https://fse.sanidad.gob.es/fseweb/",
+   "info": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm"
+  },
+  "curso": {
+   "n": "Stanford Online – Free courses",
+   "url": "https://online.stanford.edu/free-courses",
+   "gratis": "si",
+   "area": "todas",
+   "idioma": "EN",
+   "cert": false,
+   "es": "Cursos gratis de la Universidad de Stanford.",
+   "en": "Free courses from Stanford University."
+  },
+  "carrera": {
+   "id": "psicologia",
+   "es": "Psicología",
+   "en": "Psychology",
+   "area": "psicologia",
+   "ruta_es": "España: Grado en Psicología (4 años) → Máster en Psicología General Sanitaria o PIR (residencia de 4 años). EE. UU.: Bachelor → doctorado PhD/PsyD → EPPP y licencia del estado.",
+   "ruta_en": "Spain: Psychology degree (4 years) → Health Psychology master or PIR (4-year residency). USA: Bachelor → PhD/PsyD → EPPP and state license."
+  }
+ },
+ {
   "fecha": "2026-12-09",
   "examen": {
    "id": "psat-nmsqt",

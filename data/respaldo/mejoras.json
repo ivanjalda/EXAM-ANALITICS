@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-10",
- "calidad_media": 60.7,
+ "calidad_media": 60.6,
  "fichas": [
   {
    "id": "aptis",
@@ -23,8 +23,8 @@
    "nota": 35
   },
   {
-   "id": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "id": "homologacion",
+   "nombre": "Homologación de títulos universitarios extranjeros",
    "nota": 40
   },
   {
@@ -148,6 +148,11 @@
    "nota": 55
   },
   {
+   "id": "indfodsretsproven",
+   "nombre": "Examen de ciudadanía danesa (Indfødsretsprøven)",
+   "nota": 55
+  },
+  {
    "id": "se-medborgarskapsprov",
    "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
    "nota": 55
@@ -215,11 +220,6 @@
   {
    "id": "eoi",
    "nombre": "Certificados de las Escuelas Oficiales de Idiomas",
-   "nota": 60
-  },
-  {
-   "id": "homologacion",
-   "nombre": "Homologación de títulos universitarios extranjeros",
    "nota": 60
   },
   {
@@ -633,6 +633,11 @@
    "nota": 60
   },
   {
+   "id": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "nota": 60
+  },
+  {
    "id": "pau-la-rioja",
    "nombre": "PAU – Prueba de Acceso a la Universidad (La Rioja)",
    "nota": 60
@@ -853,11 +858,6 @@
    "nota": 60
   },
   {
-   "id": "indfodsretsproven",
-   "nombre": "Examen de ciudadanía danesa (Indfødsretsprøven)",
-   "nota": 75
-  },
-  {
    "id": "mir",
    "nombre": "MIR – Médico Interno Residente",
    "nota": 80
@@ -1027,24 +1027,6 @@
    "prioridad": 260
   },
   {
-   "examen": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 240
-  },
-  {
    "examen": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "tarea": "revisar enlace oficial",
@@ -1103,6 +1085,24 @@
    "nombre": "MPJE (legislación farmacéutica por estado)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
    "prioridad": 225
+  },
+  {
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "bir-qir",
+   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 200
+  },
+  {
+   "examen": "bir-qir",
+   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 200
   }
  ]
 }
