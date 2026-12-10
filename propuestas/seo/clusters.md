@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-09
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -40,7 +40,7 @@ Eje sugerido: es-us/ap-calculus-ab-temas-mas-preguntados.html
 ## tested (17 páginas)
 Eje sugerido: us/index.html
 
-## Páginas huérfanas (79)
+## Páginas huérfanas (80)
 - carreras/arquitectura.html
 - carreras/bellas-artes-diseno.html
 - carreras/biologia.html
@@ -108,6 +108,7 @@ Eje sugerido: us/index.html
 - examenes/suiza-naturalizacion.html
 - examenes/trinity-ise.html
 - examenes/usps-vea.html
+- guias/como-ser-medicina-en-espana-y-en-ee-uu.html
 - guias/como-ser-psicologia-en-espana-y-en-ee-uu.html
 - guias/como-ser-psiquiatria-en-espana-y-en-ee-uu.html
 - guias/cursos-gratis-con-certificado-de-psicologia-y-salud-mental-para-llenar.html

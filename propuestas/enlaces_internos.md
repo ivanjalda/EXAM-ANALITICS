@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-09
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -52,8 +52,8 @@
 | carreras/marketing.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
 | carreras/matematicas.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
 | carreras/matematicas.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
+| carreras/medicina.html | guias/como-ser-medicina-en-espana-y-en-ee-uu.html | Cómo ser Medicina en España y en EE. UU. |
 | carreras/medicina.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
-| carreras/medicina.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
 | carreras/nutricion-dietetica.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
 | carreras/nutricion-dietetica.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
 | carreras/odontologia.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |

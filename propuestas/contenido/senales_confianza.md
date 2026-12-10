@@ -1,0 +1,66 @@
+# Señales de confianza del contenido
+
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+- carreras/ade.html (3/4): sin enlace a fuente oficial
+- carreras/bellas-artes-diseno.html (3/4): sin enlace a fuente oficial
+- carreras/derecho.html (3/4): sin enlace a fuente oficial
+- carreras/enfermeria.html (3/4): sin enlace a fuente oficial
+- carreras/farmacia.html (3/4): sin enlace a fuente oficial
+- carreras/ingenieria.html (3/4): sin enlace a fuente oficial
+- carreras/magisterio.html (3/4): sin enlace a fuente oficial
+- carreras/medicina.html (3/4): sin enlace a fuente oficial
+- carreras/nutricion-dietetica.html (3/4): sin enlace a fuente oficial
+- carreras/psicologia.html (3/4): sin enlace a fuente oficial
+- carreras/psiquiatria.html (3/4): sin enlace a fuente oficial
+- carreras/tcae-fp.html (3/4): sin enlace a fuente oficial
+- carreras/tseducacion-infantil-fp.html (3/4): sin enlace a fuente oficial
+- es-us/ap-biology-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-calculus-ab-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-calculus-bc-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-chemistry-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-english-language-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-macroeconomics-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-physics-1-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-psychology-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-statistics-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/ap-us-history-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/index.html (3/4): sin enlace a fuente oficial
+- es-us/materias-mee-examen-abogacia.html (3/4): sin enlace a fuente oficial
+- es-us/preguntas-examen-ciudadania-americana.html (3/4): sin enlace a fuente oficial
+- es-us/sat-que-entra-preguntas-por-tema.html (3/4): sin enlace a fuente oficial
+- es-us/temas-gre-subject.html (3/4): sin enlace a fuente oficial
+- es-us/temas-mas-preguntados-act.html (3/4): sin enlace a fuente oficial
+- es-us/temas-mas-preguntados-usmle.html (3/4): sin enlace a fuente oficial
+- es-us/temas-mpre.html (3/4): sin enlace a fuente oficial
+- es-us/temas-ube-mbe.html (3/4): sin enlace a fuente oficial
+- es-us/tipos-de-preguntas-gre.html (3/4): sin enlace a fuente oficial
+- es-us/tipos-de-preguntas-ielts.html (3/4): sin enlace a fuente oficial
+- es-us/tipos-de-preguntas-lsat.html (3/4): sin enlace a fuente oficial
+- es-us/tipos-de-preguntas-toefl.html (3/4): sin enlace a fuente oficial
+- examenes/abogacia.html (3/4): sin enlace a fuente oficial
+- examenes/abpn.html (3/4): sin enlace a fuente oficial
+- examenes/acceso-grado-medio.html (3/4): sin enlace a fuente oficial
+- examenes/acceso-grado-superior.html (3/4): sin enlace a fuente oficial
+- examenes/act.html (3/4): sin enlace a fuente oficial
+- examenes/administrativo-estado.html (3/4): sin enlace a fuente oficial
+- examenes/admision-udima.html (3/4): sin enlace a fuente oficial
+- examenes/admision-uned.html (3/4): sin enlace a fuente oficial
+- examenes/admision-unie.html (3/4): sin enlace a fuente oficial
+- examenes/admision-unir.html (3/4): sin enlace a fuente oficial
+- examenes/admision-universidad-europea-online.html (3/4): sin enlace a fuente oficial
+- examenes/admision-uoc.html (3/4): sin enlace a fuente oficial
+- examenes/admision-viu.html (3/4): sin enlace a fuente oficial
+- examenes/ap-exams.html (3/4): sin enlace a fuente oficial
+- examenes/aptis.html (3/4): sin enlace a fuente oficial
+- examenes/asvab.html (3/4): sin enlace a fuente oficial
+- examenes/aswb.html (3/4): sin enlace a fuente oficial
+- examenes/ati-teas.html (3/4): sin enlace a fuente oficial
+- examenes/australia-citizenship-test.html (3/4): sin enlace a fuente oficial
+- examenes/auxiliar-estado.html (3/4): sin enlace a fuente oficial
+- examenes/ayudante-penitenciarias.html (3/4): sin enlace a fuente oficial
+- examenes/bcba.html (3/4): sin enlace a fuente oficial
+- examenes/bir-qir.html (3/4): sin enlace a fuente oficial
+- examenes/bomberos.html (3/4): sin enlace a fuente oficial

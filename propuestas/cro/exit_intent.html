@@ -1,0 +1,12 @@
+<!-- Oferta de salida de Study Analytic: pegar antes de </body> solo en las páginas de más visitas. No usa cookies. -->
+<div id="salida" role="dialog" aria-modal="true" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.6);align-items:center;justify-content:center">
+<div style="background:#070b14;color:#fff;padding:28px;border-radius:12px;width:min(92vw,520px)">
+<img src="/img/logo.svg" alt="Study Analytic" width="40" height="40">
+<h2 data-l="es" style="margin:.5em 0">Antes de irte: llévate «Cómo entrar en la universidad en España y en EE. UU.» gratis</h2><h2 data-l="en" style="margin:.5em 0">Before you go: get “Cómo entrar en la universidad en España y en EE. UU.” free</h2>
+<p><a href="/index.html?utm_source=web&amp;utm_medium=exit&amp;utm_campaign=salida#/planes" style="background:#3b82f6;color:#000;padding:12px 18px;border-radius:8px;display:inline-block;font-weight:700">Quiero la guía / Get the guide</a>
+<button type="button" onclick="document.getElementById('salida').style.display='none'" style="margin-left:12px">No, gracias / No thanks</button></p></div></div>
+<script>(function(){var e=document.getElementById('salida');if(!e||sessionStorage.getItem('salida'))return;var es=(document.documentElement.lang||'es').slice(0,2)==='es';
+e.querySelectorAll('[data-l]').forEach(function(n){n.style.display=(n.getAttribute('data-l')===(es?'es':'en'))?'':'none'});
+function mostrar(){if(sessionStorage.getItem('salida'))return;sessionStorage.setItem('salida','1');e.style.display='flex'}
+document.addEventListener('mouseout',function(ev){if(ev.clientY<=0&&!ev.relatedTarget)mostrar()});
+var y=0;window.addEventListener('scroll',function(){if(window.scrollY<y-300&&window.scrollY>400)mostrar();y=Math.max(y,window.scrollY)},{passive:true})})();</script>

@@ -1,0 +1,88 @@
+# Apartados que faltan en las páginas de examen
+
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+190 apartados ausentes.
+
+- examenes/administrativo-estado.html (Administrativo del Estado): añadir apartado «preguntas anteriores»
+- examenes/asvab.html (ASVAB (acceso a las Fuerzas Armadas)): añadir apartado «preguntas anteriores»
+- examenes/auxiliar-estado.html (Auxiliar Administrativo del Estado): añadir apartado «preguntas anteriores»
+- examenes/ayudante-penitenciarias.html (Cuerpo de Ayudantes de Instituciones Penitenciaria): añadir apartado «preguntas anteriores»
+- examenes/bir-qir.html (BIR, QIR y RFIR – Biología, Química y Radiofísica): añadir apartado «preguntas anteriores»
+- examenes/bomberos.html (Bombero/a): añadir apartado «preguntas anteriores»
+- examenes/carrera-judicial-fiscal.html (Carrera Judicial y Fiscal (jueces y fiscales)): añadir apartado «preguntas anteriores»
+- examenes/cdr-rd.html (Examen de Dietista Registrado (RD/RDN)): añadir apartado «preguntas anteriores»
+- examenes/comlex.html (COMLEX-USA): añadir apartado «preguntas anteriores»
+- examenes/eir.html (EIR – Enfermero Interno Residente): añadir apartado «preguntas anteriores»
+- examenes/ertzaintza.html (Ertzaintza (agente escala básica)): añadir apartado «preguntas anteriores»
+- examenes/fir.html (FIR – Farmacéutico Interno Residente): añadir apartado «preguntas anteriores»
+- examenes/fsot.html (Examen de Funcionario del Servicio Exterior (FSOT)): añadir apartado «preguntas anteriores»
+- examenes/gestion-age.html (Cuerpo de Gestión de la Administración Civil del E): añadir apartado «preguntas anteriores»
+- examenes/guardia-civil.html (Guardia Civil – Cabos y Guardias): añadir apartado «preguntas anteriores»
+- examenes/hacienda.html (Agente de la Hacienda Pública): añadir apartado «preguntas anteriores»
+- examenes/inbde.html (INBDE (licencia de Odontología)): añadir apartado «preguntas anteriores»
+- examenes/inspector-hacienda.html (Cuerpo Superior de Inspectores de Hacienda del Est): añadir apartado «preguntas anteriores»
+- examenes/justicia.html (Justicia – Auxilio, Tramitación y Gestión Procesal): añadir apartado «preguntas anteriores»
+- examenes/maestros.html (Oposiciones de Maestros y Profesores): añadir apartado «preguntas anteriores»
+- examenes/mir.html (MIR – Médico Interno Residente): añadir apartado «preguntas anteriores»
+- examenes/mossos-esquadra.html (Mossos d'Esquadra (escala básica)): añadir apartado «preguntas anteriores»
+- examenes/mpje.html (MPJE (legislación farmacéutica por estado)): añadir apartado «preguntas anteriores»
+- examenes/naplex.html (NAPLEX – Farmacia): añadir apartado «preguntas anteriores»
+- examenes/navle.html (NAVLE (licencia de Veterinaria)): añadir apartado «preguntas anteriores»
+- examenes/nbcot.html (Examen NBCOT (Terapia Ocupacional, OTR/COTA)): añadir apartado «preguntas anteriores»
+- examenes/nclex.html (NCLEX-RN / NCLEX-PN): añadir apartado «preguntas anteriores»
+- examenes/notarias.html (Oposiciones a Notarías): añadir apartado «preguntas anteriores»
+- examenes/npte.html (NPTE (licencia de Fisioterapia)): añadir apartado «preguntas anteriores»
+- examenes/nremt.html (NREMT (certificación de EMT y paramédico)): añadir apartado «preguntas anteriores»
+- examenes/ope-sanidad.html (OPE de los servicios de salud (Celador, TCAE, Enfe): añadir apartado «preguntas anteriores»
+- examenes/pance.html (PANCE – Physician Assistant): añadir apartado «preguntas anteriores»
+- examenes/policia-local.html (Policía Local): añadir apartado «preguntas anteriores»
+- examenes/policia-nacional.html (Policía Nacional – Escala Básica): añadir apartado «preguntas anteriores»
+- examenes/profesores-secundaria.html (Profesores de Enseñanza Secundaria): añadir apartado «preguntas anteriores»
+- examenes/ptce.html (PTCE (técnico de farmacia)): añadir apartado «preguntas anteriores»
+- examenes/registros.html (Oposiciones a Registros (Registradores de la Propi): añadir apartado «preguntas anteriores»
+- examenes/tecnico-hacienda.html (Cuerpo Técnico de Hacienda): añadir apartado «preguntas anteriores»
+- examenes/usmle.html (USMLE – Step 1, Step 2 CK y Step 3): añadir apartado «preguntas anteriores»
+- examenes/usps-vea.html (Examen de acceso a Correos de EE. UU. (USPS)): añadir apartado «preguntas anteriores»
+- examenes/act.html (ACT): añadir apartado «preguntas anteriores»
+- examenes/admision-udima.html (Admisión y preinscripción en grados – UDIMA): añadir apartado «preguntas anteriores»
+- examenes/admision-uned.html (Admisión y preinscripción en grados – UNED): añadir apartado «preguntas anteriores»
+- examenes/admision-unie.html (Admisión y preinscripción en grados – UNIE Univers): añadir apartado «preguntas anteriores»
+- examenes/admision-unir.html (Admisión y preinscripción en grados – UNIR): añadir apartado «preguntas anteriores»
+- examenes/admision-universidad-europea-online.html (Admisión y preinscripción en grados – Universidad ): añadir apartado «preguntas anteriores»
+- examenes/admision-uoc.html (Admisión y preinscripción en grados – UOC): añadir apartado «preguntas anteriores»
+- examenes/admision-viu.html (Admisión y preinscripción en grados – VIU): añadir apartado «preguntas anteriores»
+- examenes/ap-exams.html (Exámenes AP (Advanced Placement)): añadir apartado «preguntas anteriores»
+- examenes/ati-teas.html (ATI TEAS (acceso a escuelas de enfermería)): añadir apartado «preguntas anteriores»
+- examenes/ccse-nacionalidad.html (Prueba CCSE para la nacionalidad española): añadir apartado «preguntas anteriores»
+- examenes/clep.html (CLEP (créditos universitarios por examen)): añadir apartado «preguntas anteriores»
+- examenes/dat.html (DAT (acceso a Odontología)): añadir apartado «preguntas anteriores»
+- examenes/dele-a2-nacionalidad.html (DELE A2 para la nacionalidad española): añadir apartado «preguntas anteriores»
+- examenes/fp-acceso-andalucia.html (Pruebas de acceso a ciclos de FP de grado medio y ): añadir apartado «preguntas anteriores»
+- examenes/fp-acceso-castilla-y-leon.html (Pruebas de acceso a ciclos de FP de grado medio y ): añadir apartado «preguntas anteriores»
+- examenes/fp-acceso-cataluna.html (Pruebas de acceso a ciclos de FP de grado medio y ): añadir apartado «preguntas anteriores»
+- examenes/fp-acceso-comunitat-valenciana.html (Pruebas de acceso a ciclos de FP de grado medio y ): añadir apartado «preguntas anteriores»
+- examenes/fp-acceso-galicia.html (Pruebas de acceso a ciclos de FP de grado medio y ): añadir apartado «preguntas anteriores»
+- examenes/fp-acceso-madrid.html (Pruebas de acceso a ciclos de FP de grado medio y ): añadir apartado «preguntas anteriores»
+- examenes/fp-acceso-pais-vasco.html (Pruebas de acceso a ciclos de FP de grado medio y ): añadir apartado «preguntas anteriores»
+- examenes/ged.html (GED – Título de secundaria): añadir apartado «preguntas anteriores»
+- examenes/gmat.html (GMAT): añadir apartado «preguntas anteriores»
+- examenes/gre.html (GRE General Test): añadir apartado «preguntas anteriores»
+- examenes/gre-subject.html (GRE Subject Tests (Matemáticas, Física, Psicología): añadir apartado «preguntas anteriores»
+- examenes/hiset.html (HiSET (equivalencia de secundaria)): añadir apartado «preguntas anteriores»
+- examenes/lsat.html (LSAT – acceso a Derecho): añadir apartado «preguntas anteriores»
+- examenes/mayores-25.html (Acceso a la universidad para mayores de 25): añadir apartado «preguntas anteriores»
+- examenes/mayores-40.html (Acceso a la universidad para mayores de 40 años (e): añadir apartado «preguntas anteriores»
+- examenes/mayores-45.html (Prueba de acceso a la universidad para mayores de ): añadir apartado «preguntas anteriores»
+- examenes/mayores-ub.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-ucm.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-udima.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-uned.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-unir.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-universidad-europea.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-uoc.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-us.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mayores-viu.html (Acceso a la universidad para mayores de 25, 40 y 4): añadir apartado «preguntas anteriores»
+- examenes/mcat.html (MCAT – acceso a Medicina): añadir apartado «preguntas anteriores»
