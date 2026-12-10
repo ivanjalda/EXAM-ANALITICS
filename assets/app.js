@@ -8,7 +8,7 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
-let PAIS = store.get("ea_pais", (navigator.language || "") === "en-US" ? "US" : "");
+let PAIS = store.get("ea_pais", /-US$/i.test(navigator.language || "") ? "US" : "");
 let L = store.get("ea_lang", (navigator.language || "es").slice(0, 2) === "en" ? "en" : "es");
 const D = { config: {}, catalogo: { categorias: [], examenes: [], carreras: [], cursos: [] }, status: null, publicacion: null, frecuencias: { examenes: {} }, proximas: { fechas: [] }, enlaces: {} };
 
@@ -18,7 +18,7 @@ const T = {
   explorar:"Explorar",cuenta:"Tu cuenta",privacidad:"Privacidad",terminos:"Términos de uso",cookies:"Cookies",aviso:"Aviso legal",asistente:"Asistente",bot_sub:"Exámenes, carreras y cursos al momento",
   pie:"Plataforma de análisis de exámenes oficiales de España y EE. UU. Datos de fuentes oficiales; cuando un dato no está verificado, lo indicamos.",
   hero_k:"Resúmenes de exámenes oficiales con estadísticas · España y EE. UU.",hero_t:"Aprueba sabiendo <em>qué va a caer</em>.",
-  hero_p:"Analizamos los exámenes oficiales de años anteriores (MIR, EIR, PIR, oposiciones, selectividad, SAT, USMLE…) y te decimos qué temas caen más, con qué porcentaje y qué preguntas se repiten. Empieza gratis; Premium por 5 €/mes con simulacros y respuestas oficiales.",hero_cta1:"Ver el resumen gratis de mi examen",hero_cta2:"Premium · 5 €/mes",hero_n1:"pruebas analizadas",hero_n2:"exámenes oficiales analizados",hero_n4:"exámenes en el catálogo",hero_n3:"preguntas clasificadas",hero_conf:"Datos sacados solo de exámenes oficiales publicados · Cancela cuando quieras · Pago seguro con Stripe",
+  hero_p:"Analizamos los exámenes oficiales de años anteriores (MIR, EIR, PIR, oposiciones, selectividad, SAT, USMLE…) y te decimos qué temas caen más, con qué porcentaje y qué preguntas se repiten. Empieza gratis; Premium por 5 €/mes con simulacros y respuestas oficiales.",hero_p_us:"Analizamos los exámenes oficiales de EE. UU. (USMLE, SAT, ACT, LSAT, AP, GRE, examen de ciudadanía…) y te decimos qué temas caen más, con qué porcentaje y qué preguntas se repiten. Empieza gratis; Premium por 5 €/mes con simulacros y respuestas oficiales.",hero_cta1:"Ver el resumen gratis de mi examen",hero_cta2:"Premium · 5 €/mes",hero_n1:"pruebas analizadas",hero_n2:"exámenes oficiales analizados",hero_n4:"exámenes en el catálogo",hero_n3:"preguntas clasificadas",hero_conf:"Datos sacados solo de exámenes oficiales publicados · Cancela cuando quieras · Pago seguro con Stripe",
   buscar:"Busca un examen, carrera o curso: MIR, psicología, policía, TOEFL…",ir:"Buscar",
   k_ex:"exámenes oficiales",k_car:"carreras con ruta",k_cur:"cursos enlazados",k_free:"cursos gratis",
   hoy:"Hoy en Study Analytic",ex_dia:"Examen del día",cu_dia:"Curso del día",ca_dia:"Carrera del día",
@@ -77,7 +77,7 @@ const T = {
   explorar:"Explore",cuenta:"Your account",privacidad:"Privacy",terminos:"Terms of use",cookies:"Cookies",aviso:"Legal notice",asistente:"Assistant",bot_sub:"Exams, careers and courses instantly",
   pie:"Analytics platform for official exams in Spain and the USA. Data from official sources; anything not verified is clearly marked.",
   hero_k:"Official exam summaries with statistics · Spain & USA",hero_t:"Pass knowing <em>what will come up</em>.",
-  hero_p:"We analyse official past exams (USMLE, SAT, LSAT, MIR, civil service, university access…) and show which topics come up most, how often, and which questions repeat. Start free; Premium for €5/month with mock exams and official answers.",hero_cta1:"See the free summary of my exam",hero_cta2:"Premium · €5/month",hero_n1:"tests analysed",hero_n2:"official exams analysed",hero_n4:"exams in the catalog",hero_n3:"questions classified",hero_conf:"Data taken only from officially published exams · Cancel anytime · Secure payment with Stripe (billed in euros; your card converts it to dollars automatically)",
+  hero_p:"We analyse official past exams (USMLE, SAT, LSAT, MIR, civil service, university access…) and show which topics come up most, how often, and which questions repeat. Start free; Premium for €5/month with mock exams and official answers.",hero_p_us:"We analyse official U.S. exams (USMLE, SAT, ACT, LSAT, AP, GRE, citizenship test…) and show which topics come up most, how often, and which questions repeat. Start free; Premium for €5/month with mock exams and official answers.",hero_cta1:"See the free summary of my exam",hero_cta2:"Premium · €5/month",hero_n1:"tests analysed",hero_n2:"official exams analysed",hero_n4:"exams in the catalog",hero_n3:"questions classified",hero_conf:"Data taken only from officially published exams · Cancel anytime · Secure payment with Stripe (billed in euros; your card converts it to dollars automatically)",
   buscar:"Search an exam, career or course: USMLE, psychology, nursing, TOEFL…",ir:"Search",
   k_ex:"official exams",k_car:"career paths",k_cur:"linked courses",k_free:"free courses",
   hoy:"Today on Study Analytic",ex_dia:"Exam of the day",cu_dia:"Course of the day",ca_dia:"Career of the day",
@@ -201,7 +201,7 @@ V.inicio = () => {
   const cats = D.catalogo.categorias || [];
   const ri = RS.idx || {};
   return `<section class="hero">
-   <div class="panel"><div class="kicker">${t("hero_k")}</div><h1>${t("hero_t")}</h1><p class="lead">${t("hero_p")}</p>
+   <div class="panel"><div class="kicker">${t("hero_k")}</div><h1>${t("hero_t")}</h1><p class="lead">${t(en() || PAIS === "US" ? "hero_p_us" : "hero_p")}</p>
     <p style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0"><a class="btn pri" href="#/resumenes">📑 ${t("hero_cta1")}</a>${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("hero_cta2")}</a>` : `<a class="btn gold" href="#/planes">⭐ ${t("hero_cta2")}</a>`}</p>
     <p><small style="color:var(--mut)">🔒 ${t("hero_conf")}</small></p>
     <form class="search" id="home-s"><input id="home-q" placeholder="${esc(t("buscar"))}" aria-label="${esc(t("buscar"))}"><button class="btn pri">${t("ir")}</button></form>
