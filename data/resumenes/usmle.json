@@ -11,7 +11,7 @@
  "fuente": "https://www.usmle.org/exam-resources",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
   "2026 Step 1 – Sample Test Questions (119 preguntas)"
@@ -31,8 +31,8 @@
    "ejemplos_es": [
     "emergency department",
     "trauma",
-    "postoperative",
-    "surgery"
+    "surgery",
+    "postoperative"
    ]
   },
   {
@@ -47,9 +47,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "abdominal pain",
-    "diarrhea",
+    "liver",
     "colon",
-    "liver"
+    "diarrhea"
    ]
   },
   {
@@ -98,9 +98,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "gestation",
-    "pregnancy",
     "labor",
-    "prenatal"
+    "prenatal",
+    "pregnancy"
    ]
   },
   {
@@ -115,9 +115,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "lung",
-    "pneumonia",
     "asthma",
-    "tuberculosis"
+    "pneumonia",
+    "pleural effusion"
    ]
   },
   {
@@ -133,8 +133,8 @@
    "ejemplos_es": [
     "breast",
     "menstrual",
-    "prostate",
-    "estrogen"
+    "estrogen",
+    "prostate"
    ]
   },
   {
@@ -167,8 +167,8 @@
    "ejemplos_es": [
     "rash",
     "fracture",
-    "gout",
-    "melanoma"
+    "osteoporosis",
+    "gout"
    ]
   },
   {
@@ -199,10 +199,10 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "headache",
     "seizure",
-    "meningitis",
-    "parkinson"
+    "headache",
+    "vision",
+    "meningitis"
    ]
   },
   {
@@ -216,10 +216,10 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "dose",
     "inhibitor",
-    "adverse effect",
-    "receptor"
+    "dose",
+    "receptor",
+    "adverse effect"
    ]
   },
   {
@@ -248,8 +248,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "child",
-    "vaccination",
-    "developmental milestone"
+    "developmental milestone",
+    "vaccination"
    ]
   },
   {
@@ -280,9 +280,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "enzyme",
-    "lipid",
+    "deficiency",
     "amino acid",
-    "deficiency"
+    "lipid"
    ]
   },
   {
@@ -312,8 +312,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "complement",
-    "antibody",
-    "hypersensitivity"
+    "hypersensitivity",
+    "antibody"
    ]
   },
   {
@@ -327,8 +327,8 @@
    "ultima": "2023 Step 2 CK – Sample Test Questions (120 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "antibiotic",
-    "bacteria"
+    "bacteria",
+    "antibiotic"
    ]
   },
   {
@@ -370,8 +370,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "interpreter",
-    "ethics"
+    "ethics",
+    "interpreter"
    ]
   },
   {
@@ -2350,11 +2350,11 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cirugía y urgencias: conceptos que más salen (emergency department, trauma, postoperative) y sus preguntas repetidas."
+   "tarea": "Cirugía y urgencias: conceptos que más salen (emergency department, trauma, surgery) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, diarrhea, colon) y sus preguntas repetidas."
+   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, liver, colon) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-10",
@@ -2366,15 +2366,15 @@
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, pregnancy, labor) y sus preguntas repetidas."
+   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, labor, prenatal) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Sistema respiratorio: conceptos que más salen (lung, pneumonia, asthma) y sus preguntas repetidas."
+   "tarea": "Sistema respiratorio: conceptos que más salen (lung, asthma, pneumonia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, prostate) y sus preguntas repetidas."
+   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, estrogen) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
@@ -2382,7 +2382,7 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, gout) y sus preguntas repetidas."
+   "tarea": "Sistema musculoesquelético y piel: conceptos que más salen (rash, fracture, osteoporosis) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -2390,11 +2390,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, meningitis) y sus preguntas repetidas."
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (seizure, headache, vision) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Farmacología: conceptos que más salen (dose, inhibitor, adverse effect) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (inhibitor, dose, receptor) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

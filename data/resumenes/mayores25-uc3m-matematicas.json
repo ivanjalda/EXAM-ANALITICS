@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -55,8 +55,8 @@
    "ejemplos_es": [
     "derivada",
     "maximo",
-    "decrecimiento",
-    "crecimiento"
+    "crecimiento",
+    "decrecimiento"
    ]
   },
   {
@@ -106,8 +106,8 @@
    "ejemplos_es": [
     "sistema",
     "discutir",
-    "incompatible",
-    "gauss"
+    "gauss",
+    "incompatible"
    ]
   },
   {
@@ -123,8 +123,8 @@
    "ejemplos_es": [
     "area",
     "volumen",
-    "tetraedro",
-    "angulo"
+    "angulo",
+    "tetraedro"
    ]
   },
   {
@@ -184,8 +184,8 @@
    "ultima": "2026 Prueba (examen 2)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "normal",
     "distribucion",
+    "normal",
     "binomial"
    ]
   }
@@ -1631,7 +1631,7 @@
    ]
   },
   {
-   "concepto": "decrecimiento",
+   "concepto": "crecimiento",
    "tema": "Derivadas y aplicaciones",
    "salio": 8,
    "de": 9,
@@ -1649,7 +1649,7 @@
    ]
   },
   {
-   "concepto": "crecimiento",
+   "concepto": "decrecimiento",
    "tema": "Derivadas y aplicaciones",
    "salio": 8,
    "de": 9,
@@ -2949,7 +2949,7 @@
   },
   {
    "dias": "Días 9-13",
-   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, maximo, decrecimiento) y sus preguntas repetidas."
+   "tarea": "Derivadas y aplicaciones: conceptos que más salen (derivada, maximo, crecimiento) y sus preguntas repetidas."
   },
   {
    "dias": "Días 14-16",
@@ -2961,11 +2961,11 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, incompatible) y sus preguntas repetidas."
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, gauss) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Geometria metrica: conceptos que más salen (area, volumen, tetraedro) y sus preguntas repetidas."
+   "tarea": "Geometria metrica: conceptos que más salen (area, volumen, angulo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -2981,7 +2981,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Distribuciones de probabilidad: conceptos que más salen (normal, distribucion, binomial) y sus preguntas repetidas."
+   "tarea": "Distribuciones de probabilidad: conceptos que más salen (distribucion, normal, binomial) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -1,32 +1,35 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "examen": {
-  "id": "psat-nmsqt",
-  "pais": "US",
-  "cat": "acceso",
-  "nombre": "PSAT/NMSQT",
-  "en": "PSAT/NMSQT",
-  "org": "College Board / National Merit Scholarship Corporation",
-  "url": "https://satsuite.collegeboard.org/psat-nmsqt",
-  "inscripcion": "https://satsuite.collegeboard.org/psat-nmsqt",
-  "nivel": "Alumnos de secundaria (normalmente 10.º-11.º grado); inscripción a través del instituto",
-  "periodo_es": "Normalmente en octubre, en fechas fijadas por cada instituto",
-  "periodo_en": "Usually in October, on dates set by each school",
-  "formato_es": "Examen digital en la app Bluebook: Lectura y Escritura y Matemáticas",
-  "formato_en": "Digital test in the Bluebook app: Reading and Writing, and Math",
-  "carreras": [],
+  "id": "eir",
+  "pais": "ES",
+  "cat": "sanidad",
+  "nombre": "EIR – Enfermero Interno Residente",
+  "en": "EIR – Nursing specialty residency (Spain)",
+  "org": "Ministerio de Sanidad",
+  "url": "https://fse.sanidad.gob.es/fseweb/",
+  "nivel": "Grado en Enfermería",
+  "periodo_es": "Misma convocatoria anual que el MIR (enero)",
+  "periodo_en": "Same yearly call as MIR (January)",
+  "formato_es": "Test de respuesta múltiple + baremo",
+  "formato_en": "Multiple-choice test + record",
+  "carreras": [
+   "enfermeria"
+  ],
   "enlace_revisar": false,
-  "grupo": "Exámenes de admisión (SAT, ACT, AP…)"
+  "inscripcion": "https://fse.sanidad.gob.es/fseweb/",
+  "practica": "https://fse.sanidad.gob.es/fseweb/",
+  "info": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm"
  },
  "curso": {
-  "n": "UPC – Cursos MOOC",
-  "url": "https://www.upc.edu/es/otra-oferta-formativa/mooc",
+  "n": "Stanford Online – Free courses",
+  "url": "https://online.stanford.edu/free-courses",
   "gratis": "si",
-  "area": "informatica",
-  "idioma": "ES/EN",
-  "cert": true,
-  "es": "MOOC gratis de la Universitat Politècnica de Catalunya.",
-  "en": "Free MOOCs from the Polytechnic University of Catalonia."
+  "area": "todas",
+  "idioma": "EN",
+  "cert": false,
+  "es": "Cursos gratis de la Universidad de Stanford.",
+  "en": "Free courses from Stanford University."
  },
  "carrera": {
   "id": "psicologia",

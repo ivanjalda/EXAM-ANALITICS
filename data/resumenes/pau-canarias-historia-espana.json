@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -221,9 +221,9 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "segunda republica",
     "estatuto de autonomia",
-    "frente popular",
+    "segunda republica",
+    "bienio reformista",
     "constitucion de 1931"
    ]
   },
@@ -257,8 +257,8 @@
    "ejemplos_es": [
     "decretos de nueva planta",
     "guerra de sucesion",
-    "despotismo ilustrado",
-    "ilustracion"
+    "ilustracion",
+    "borbones"
    ]
   },
   {
@@ -2278,7 +2278,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2293,7 +2293,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2396,7 +2396,7 @@
    ]
   },
   {
-   "concepto": "textil catalan",
+   "concepto": "siderurgia",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2410,7 +2410,7 @@
    ]
   },
   {
-   "concepto": "siderurgia",
+   "concepto": "textil catalan",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -3076,6 +3076,20 @@
    ]
   },
   {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3115,20 +3129,6 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
-   ]
-  },
-  {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
    ]
   },
   {
@@ -3820,6 +3820,20 @@
    ]
   },
   {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3859,20 +3873,6 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
-   ]
-  },
-  {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
    ]
   },
   {
@@ -4549,7 +4549,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, frente popular) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, segunda republica, bienio reformista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -68,8 +68,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "adn",
-    "cromosoma",
     "arn",
+    "cromosoma",
     "mutacion"
    ]
   },
@@ -120,8 +120,8 @@
    "ejemplos_es": [
     "hipofisis",
     "corazon",
-    "filtracion",
-    "musculo"
+    "musculo",
+    "filtracion"
    ]
   },
   {
@@ -138,7 +138,7 @@
     "orina",
     "glucosa",
     "urea",
-    "marcador tumoral"
+    "troponina"
    ]
   },
   {
@@ -185,8 +185,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "intervalo de confianza",
     "estadistica",
+    "intervalo de confianza",
     "sensibilidad",
     "desviacion"
    ]
@@ -6740,7 +6740,7 @@
   },
   {
    "dias": "Días 8-10",
-   "tarea": "Biología molecular y genética: conceptos que más salen (adn, cromosoma, arn) y sus preguntas repetidas."
+   "tarea": "Biología molecular y genética: conceptos que más salen (adn, arn, cromosoma) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-12",
@@ -6752,7 +6752,7 @@
   },
   {
    "dias": "Día 15",
-   "tarea": "Fisiología: conceptos que más salen (hipofisis, corazon, filtracion) y sus preguntas repetidas."
+   "tarea": "Fisiología: conceptos que más salen (hipofisis, corazon, musculo) y sus preguntas repetidas."
   },
   {
    "dias": "Día 16",
@@ -6768,7 +6768,7 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Bioestadística, epidemiología y legislación: conceptos que más salen (intervalo de confianza, estadistica, sensibilidad) y sus preguntas repetidas."
+   "tarea": "Bioestadística, epidemiología y legislación: conceptos que más salen (estadistica, intervalo de confianza, sensibilidad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",

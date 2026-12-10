@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -105,8 +105,8 @@
    "ejemplos_es": [
     "restricciones",
     "vertices",
-    "funcion objetivo",
-    "region factible"
+    "region factible",
+    "funcion objetivo"
    ]
   },
   {
@@ -140,7 +140,7 @@
     "maximo",
     "crecimiento",
     "decrecimiento",
-    "derivada"
+    "minimo"
    ]
   },
   {
@@ -2893,7 +2893,7 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Programacion lineal: conceptos que más salen (restricciones, vertices, funcion objetivo) y sus preguntas repetidas."
+   "tarea": "Programacion lineal: conceptos que más salen (restricciones, vertices, region factible) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",

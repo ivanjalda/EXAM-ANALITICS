@@ -11,7 +11,7 @@
  "fuente": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-general-auxiliar-de-la-administracion-del-estado",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
   "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
@@ -29,8 +29,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "porcentaje",
     "antonimo",
+    "porcentaje",
     "sinonimo",
     "secuencia"
    ]
@@ -47,8 +47,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "gobierno",
-    "presidente del gobierno",
     "ministros",
+    "presidente del gobierno",
     "consejo de ministros"
    ]
   },
@@ -64,8 +64,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "decreto legislativo",
-    "cortes generales",
-    "diputados"
+    "diputados",
+    "cortes generales"
    ]
   },
   {
@@ -80,8 +80,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "constitucion",
-    "tribunal constitucional",
-    "reforma constitucional"
+    "reforma constitucional",
+    "tribunal constitucional"
    ]
   },
   {
@@ -96,8 +96,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "estatuto basico",
-    "retribuciones",
-    "funcionario"
+    "funcionario",
+    "retribuciones"
    ]
   },
   {
@@ -111,8 +111,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "buen gobierno",
     "transparencia",
+    "buen gobierno",
     "ley organica 3/2007",
     "igualdad"
    ]
@@ -173,8 +173,8 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "consejo general del poder judicial",
-    "tribunal supremo"
+    "tribunal supremo",
+    "consejo general del poder judicial"
    ]
   },
   {
@@ -1010,7 +1010,7 @@
    ]
   },
   {
-   "concepto": "retribuciones",
+   "concepto": "funcionario",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1022,7 +1022,7 @@
    ]
   },
   {
-   "concepto": "funcionario",
+   "concepto": "retribuciones",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1082,7 +1082,7 @@
    ]
   },
   {
-   "concepto": "buen gobierno",
+   "concepto": "transparencia",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1094,7 +1094,7 @@
    ]
   },
   {
-   "concepto": "transparencia",
+   "concepto": "buen gobierno",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1166,6 +1166,18 @@
    ]
   },
   {
+   "concepto": "diputados",
+   "tema": "Cortes Generales",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
    "concepto": "cortes generales",
    "tema": "Cortes Generales",
    "salio": 2,
@@ -1190,18 +1202,6 @@
    ]
   },
   {
-   "concepto": "diputados",
-   "tema": "Cortes Generales",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
    "concepto": "reforma constitucional",
    "tema": "Constitucion Espanola",
    "salio": 2,
@@ -1214,7 +1214,7 @@
    ]
   },
   {
-   "concepto": "consejo general del poder judicial",
+   "concepto": "poder judicial",
    "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
@@ -1238,7 +1238,7 @@
    ]
   },
   {
-   "concepto": "poder judicial",
+   "concepto": "consejo general del poder judicial",
    "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
@@ -2207,27 +2207,27 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (porcentaje, antonimo, sinonimo) y sus preguntas repetidas."
+   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (antonimo, porcentaje, sinonimo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Gobierno y Administracion General del Estado: conceptos que más salen (gobierno, presidente del gobierno, ministros) y sus preguntas repetidas."
+   "tarea": "Gobierno y Administracion General del Estado: conceptos que más salen (gobierno, ministros, presidente del gobierno) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Cortes Generales: conceptos que más salen (decreto legislativo, cortes generales, diputados) y sus preguntas repetidas."
+   "tarea": "Cortes Generales: conceptos que más salen (decreto legislativo, diputados, cortes generales) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
-   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, tribunal constitucional, reforma constitucional) y sus preguntas repetidas."
+   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, reforma constitucional, tribunal constitucional) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, retribuciones, funcionario) y sus preguntas repetidas."
+   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, funcionario, retribuciones) y sus preguntas repetidas."
   },
   {
    "dias": "Día 14",
-   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (buen gobierno, transparencia, ley organica 3/2007) y sus preguntas repetidas."
+   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (transparencia, buen gobierno, ley organica 3/2007) y sus preguntas repetidas."
   },
   {
    "dias": "Día 15",
@@ -2243,7 +2243,7 @@
   },
   {
    "dias": "Día 18",
-   "tarea": "Poder Judicial: conceptos que más salen (consejo general del poder judicial, tribunal supremo) y sus preguntas repetidas."
+   "tarea": "Poder Judicial: conceptos que más salen (tribunal supremo, consejo general del poder judicial) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-24",

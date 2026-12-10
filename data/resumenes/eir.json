@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2018 Convocatoria 2018/2019 (examen enero 2019)",
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
@@ -38,7 +38,7 @@
     "dolor",
     "diabetes",
     "cateter",
-    "insulina"
+    "sonda"
    ]
   },
   {
@@ -71,8 +71,8 @@
    "ejemplos_es": [
     "farmaco",
     "dosis",
-    "perfusion",
-    "antibiotico"
+    "antibiotico",
+    "perfusion"
    ]
   },
   {
@@ -106,7 +106,7 @@
     "niño",
     "fiebre",
     "recien nacido",
-    "deshidratacion"
+    "lactante"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "via aerea",
     "soporte vital",
+    "via aerea",
     "hemorragia",
     "parada cardiorrespiratoria"
    ]
@@ -205,9 +205,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "depresion",
     "ansiedad",
-    "esquizofrenia",
+    "depresion",
+    "trastorno bipolar",
     "alucinacion"
    ]
   },
@@ -222,9 +222,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "caidas",
     "fragilidad",
-    "anciano",
+    "caidas",
+    "deterioro cognitivo",
     "demencia"
    ]
   },
@@ -273,9 +273,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
+    "salud laboral",
     "prevencion de riesgos",
-    "vigilancia de la salud",
-    "salud laboral"
+    "vigilancia de la salud"
    ]
   },
   {
@@ -8144,7 +8144,7 @@
   },
   {
    "dias": "Días 7-9",
-   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, perfusion) y sus preguntas repetidas."
+   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, antibiotico) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -8164,7 +8164,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (via aerea, soporte vital, hemorragia) y sus preguntas repetidas."
+   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, hemorragia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -8176,11 +8176,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Enfermería de salud mental: conceptos que más salen (depresion, ansiedad, esquizofrenia) y sus preguntas repetidas."
+   "tarea": "Enfermería de salud mental: conceptos que más salen (ansiedad, depresion, trastorno bipolar) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Enfermería geriátrica: conceptos que más salen (caidas, fragilidad, anciano) y sus preguntas repetidas."
+   "tarea": "Enfermería geriátrica: conceptos que más salen (fragilidad, caidas, deterioro cognitivo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

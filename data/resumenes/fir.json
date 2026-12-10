@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -173,7 +173,7 @@
     "equilibrio",
     "cromatografia",
     "solubilidad",
-    "valoracion"
+    "tampon"
    ]
   },
   {
@@ -188,9 +188,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "musculo",
-    "gasto cardiaco",
     "filtracion glomerular",
-    "neurona"
+    "neurona",
+    "gasto cardiaco"
    ]
   },
   {
@@ -207,7 +207,7 @@
     "alcaloide",
     "principio activo",
     "vitamina",
-    "fibra"
+    "terpeno"
    ]
   },
   {
@@ -223,8 +223,8 @@
    "ejemplos_es": [
     "ensayo clinico",
     "prevalencia",
-    "incidencia",
-    "estadistica"
+    "desviacion",
+    "incidencia"
    ]
   },
   {
@@ -255,10 +255,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "cromosoma",
     "mutacion",
-    "polimorfismo",
-    "herencia"
+    "cromosoma",
+    "herencia",
+    "clonacion"
    ]
   },
   {
@@ -273,8 +273,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "farmacia hospitalaria",
-    "atencion farmaceutica",
     "nutricion parenteral",
+    "atencion farmaceutica",
     "farmacovigilancia"
    ]
   },
@@ -8222,20 +8222,6 @@
    ]
   },
   {
-   "concepto": "mycobacterium",
-   "tema": "Microbiología y parasitología",
-   "salio": 4,
-   "de": 7,
-   "pct": 57,
-   "preguntas": 6,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-    "2022 Convocatoria 2022/2023 (examen enero 2023)",
-    "2024 Convocatoria 2024/2025"
-   ]
-  },
-  {
    "concepto": "escherichia",
    "tema": "Microbiología y parasitología",
    "salio": 4,
@@ -8247,6 +8233,20 @@
     "2022 Convocatoria 2022/2023 (examen enero 2023)",
     "2023 Convocatoria 2023/2024 (examen enero 2024)",
     "2025 Convocatoria 2025/2026"
+   ]
+  },
+  {
+   "concepto": "mycobacterium",
+   "tema": "Microbiología y parasitología",
+   "salio": 4,
+   "de": 7,
+   "pct": 57,
+   "preguntas": 6,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2022 Convocatoria 2022/2023 (examen enero 2023)",
+    "2024 Convocatoria 2024/2025"
    ]
   },
   {
@@ -9639,7 +9639,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Fisiología y fisiopatología: conceptos que más salen (musculo, gasto cardiaco, filtracion glomerular) y sus preguntas repetidas."
+   "tarea": "Fisiología y fisiopatología: conceptos que más salen (musculo, filtracion glomerular, neurona) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

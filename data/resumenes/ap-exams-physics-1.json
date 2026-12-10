@@ -11,7 +11,7 @@
  "fuente": "https://apcentral.collegeboard.org/courses/ap-physics-1/exam/past-exam-questions",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2023 Mayo",
   "2024 Mayo",
@@ -115,9 +115,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "pendulum",
+    "oscillation",
     "frequency",
-    "period",
-    "oscillation"
+    "period"
    ]
   },
   {
@@ -1545,19 +1545,6 @@
    ]
   },
   {
-   "tema": "Trabajo, energía y potencia",
-   "texto": "Figure 4 shows an energy bar chart that represents the kinetic energy K of the block, the gravitational potential energy Ug of the block-spring-Earth system, and the spring potential energy Us of the block-spring-Earth system at the instant that the block is at x = 10D",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "anios": [
-    "2023 Mayo",
-    "2025 Mayo"
-   ]
-  },
-  {
    "tema": "Sistemas lineales y momento",
    "texto": "Disk R Disk S The center of mass of the two-disk system On the graph shown in Figure 4, draw three lines that represent the positions x of Disk R, Disk S, and the center of mass of the two-disk system as functions of t from t = t1 to t = 2t1",
    "opciones": {},
@@ -1646,6 +1633,19 @@
    "anios": [
     "2025 Mayo",
     "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis cuantitativo",
+   "texto": "Figure 6 shows a graph of the energy of the system as a function of the position of the block from x = 8D to x = 12D",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
    ]
   },
   {
@@ -1837,19 +1837,6 @@
    ]
   },
   {
-   "tema": "Trabajo, energía y potencia",
-   "texto": "Figure 4 shows an energy bar chart that represents the kinetic energy K of the block, the gravitational potential energy Ug of the block-spring-Earth system, and the spring potential energy Us of the block-spring-Earth system at the instant that the block is at x = 10D",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 4,
-   "pct": 50,
-   "anios": [
-    "2023 Mayo",
-    "2025 Mayo"
-   ]
-  },
-  {
    "tema": "Sistemas lineales y momento",
    "texto": "Disk R Disk S The center of mass of the two-disk system On the graph shown in Figure 4, draw three lines that represent the positions x of Disk R, Disk S, and the center of mass of the two-disk system as functions of t from t = t1 to t = 2t1",
    "opciones": {},
@@ -1938,6 +1925,19 @@
    "anios": [
     "2025 Mayo",
     "2026 Mayo"
+   ]
+  },
+  {
+   "tema": "Diseño experimental y análisis cuantitativo",
+   "texto": "Figure 6 shows a graph of the energy of the system as a function of the position of the block from x = 8D to x = 12D",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 4,
+   "pct": 50,
+   "anios": [
+    "2023 Mayo",
+    "2025 Mayo"
    ]
   },
   {
@@ -2190,7 +2190,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Oscilaciones: conceptos que más salen (pendulum, frequency, period) y sus preguntas repetidas."
+   "tarea": "Oscilaciones: conceptos que más salen (pendulum, oscillation, frequency) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",

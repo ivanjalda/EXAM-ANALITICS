@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -70,7 +70,7 @@
     "acido",
     "neutralizacion",
     "base",
-    "hidrolisis"
+    "poh"
    ]
   },
   {
@@ -104,7 +104,7 @@
     "anodo",
     "catodo",
     "oxidacion",
-    "pila"
+    "reduccion"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "polaridad"
+    "metalico"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ejemplos_es": [
     "cinetica",
     "catalizador",
-    "velocidad de reaccion",
-    "ecuacion de velocidad"
+    "ecuacion de velocidad",
+    "velocidad de reaccion"
    ]
   },
   {
@@ -170,9 +170,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "grupo funcional",
     "cetona",
-    "ester"
+    "grupo funcional",
+    "aldehido"
    ]
   },
   {
@@ -186,10 +186,10 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "exotermica",
     "endotermica",
-    "entalpia",
-    "energia libre"
+    "exotermica",
+    "energia libre",
+    "entalpia"
    ]
   },
   {
@@ -1832,7 +1832,7 @@
    ]
   },
   {
-   "concepto": "nomenclatura",
+   "concepto": "formulacion",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
@@ -1844,7 +1844,7 @@
    ]
   },
   {
-   "concepto": "formulacion",
+   "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
@@ -2575,15 +2575,15 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, velocidad de reaccion) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, ecuacion de velocidad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, cetona) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, grupo funcional) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, entalpia) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (endotermica, exotermica, energia libre) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
