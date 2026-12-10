@@ -220,5 +220,77 @@
   "area": "mejora",
   "nombre": "Motores sin consumidores",
   "que": "Detecta motores cuyos resultados nadie lee."
+ },
+ {
+  "id": "j01_test_de_nivel",
+  "area": "cro",
+  "nombre": "Test de nivel como imán",
+  "que": "Cuestionario corto que termina en el correo y recomienda la guía adecuada."
+ },
+ {
+  "id": "j02_barra_de_oferta",
+  "area": "cro",
+  "nombre": "Barra de oferta con fecha",
+  "que": "Propone una barra superior con la oferta o la novedad real de la semana."
+ },
+ {
+  "id": "j03_comparador_de_planes",
+  "area": "cro",
+  "nombre": "Comparador de planes",
+  "que": "Tabla gratis frente a Premium con lo que incluye de verdad."
+ },
+ {
+  "id": "j04_faq_precio_pagos",
+  "area": "cro",
+  "nombre": "Preguntas de precio y pago",
+  "que": "Respuestas cortas sobre pago, cancelación y factura junto al botón."
+ },
+ {
+  "id": "j05_semana_telegram_personal",
+  "area": "comunidad",
+  "nombre": "Resumen personal en Telegram",
+  "que": "Resumen semanal según los intereses de cada suscriptor."
+ },
+ {
+  "id": "j06_traducciones_pendientes",
+  "area": "contenido",
+  "nombre": "Traducciones pendientes",
+  "que": "Lista las páginas con pareja solo en un idioma por orden de visitas."
+ },
+ {
+  "id": "j07_archivo_boletines",
+  "area": "seo",
+  "nombre": "Archivo público de boletines",
+  "que": "Publica cada boletín como página para captar búsquedas."
+ },
+ {
+  "id": "j08_schema_howto_auto",
+  "area": "seo",
+  "nombre": "HowTo automático",
+  "que": "Añade HowTo a las guías con pasos numerados."
+ },
+ {
+  "id": "j09_alerta_caida_visitas",
+  "area": "fiabilidad",
+  "nombre": "Alerta de caída de visitas",
+  "que": "Avisa si las visitas bajan más de un 30 % frente a la media."
+ },
+ {
+  "id": "j10_banner_visitante_nuevo",
+  "area": "cro",
+  "nombre": "Mensaje para visitante nuevo",
+  "que": "Propone un mensaje de bienvenida distinto para quien llega por primera vez."
+ },
+ {
+  "id": "j11_pruebas_enlaces_pago",
+  "area": "fiabilidad",
+  "nombre": "Prueba del enlace de pago",
+  "que": "Comprueba cada día que el enlace de pago abre sin llamar a Stripe."
+ },
+ {
+  "id": "j12_microcopy_errores",
+  "area": "contenido",
+  "nombre": "Mensajes de error útiles",
+  "que": "Revisa los textos de error del alta y propone mensajes que ayuden a seguir."
  }
 ]
