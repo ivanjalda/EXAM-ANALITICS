@@ -1,20 +1,10 @@
 # Convocatorias de la semana
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Convocatorias de los últimos 7 días (hasta 2026-12-09): 246; se muestran 15 con prioridad estatal y universitaria.
-
-## Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el 
-- Fecha: 2026-12-02 · Tipo: estatal · Departamento: MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25303.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo de Astrónomos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Acuerdo de 26 de noviembre de 2026, de la Comisión de Selección prevista en el artículo 305 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, por el
-- Fecha: 2026-12-02 · Tipo: estatal · Departamento: CONSEJO GENERAL DEL PODER JUDICIAL
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25302.pdf
-- Borrador: «Nueva convocatoria oficial: Carreras Judicial y Fiscal. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+Convocatorias de los últimos 7 días (hasta 2026-12-10): 235; se muestran 15 con prioridad estatal y universitaria.
 
 ## Resolución de 26 de noviembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de traba
 - Fecha: 2026-12-03 · Tipo: estatal · Departamento: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
@@ -80,3 +70,13 @@ Convocatorias de los últimos 7 días (hasta 2026-12-09): 246; se muestran 15 co
 - Fecha: 2026-12-04 · Tipo: estatal · Departamento: MINISTERIO DE HACIENDA
 - Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25503.pdf
 - Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Orden PJC/1317/2026, de 1 de diciembre, por la que se convoca la provisión de puesto de trabajo, por el sistema de libre designación, en la Subdirección de Sori
+- Fecha: 2026-12-04 · Tipo: estatal · Departamento: MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25502.pdf
+- Borrador: «Nueva convocatoria oficial: Procedimientos de libre designación. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se aprueba la relación definitiva de personas admitidas y excluidas del proceso selectivo
+- Fecha: 2026-12-05 · Tipo: estatal · Departamento: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25590.pdf
+- Borrador: «Nueva convocatoria oficial: Personal laboral. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»

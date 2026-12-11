@@ -1,6 +1,6 @@
 # Planes y precios (propuesta, no se aplica)
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cambiar precios o crear productos en Stripe necesita permiso expreso del dueño.
 

@@ -1,6 +1,6 @@
 # Resumen de una línea
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -13,7 +13,6 @@
 - examenes/pau-comunitat-valenciana.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requi</p>`
 - examenes/pau-galicia.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Galicia) (CiUG – Comisión Interuniversitaria de Galicia): requisitos, cuándo es, formato, temas que más caen y enlace oficial.</p>`
 - examenes/pau-madrid.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid) (Comunidad de Madrid y universidades públicas madrileñas): requisitos, cuándo es, formato, temas que más cae</p>`
-- examenes/profesores-secundaria.html: `<p class="resumen"><strong>En una línea:</strong> Profesores de Enseñanza Secundaria (Consejerías de Educación de las comunidades autónomas y Ministerio de Educación (Ceuta y Melilla)): requisitos, cuándo es, formato, te</p>`
 - examenes/us-naturalization-test.html: `<p class="resumen"><strong>En una línea:</strong> Examen de naturalización: cívica e inglés (U.S.</p>`
 - resumenes/uned-m25-biologia.html: `<p class="resumen"><strong>En una línea:</strong> Resumen de Biología (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.</p>`
 - resumenes/uned-m25-lengua-castellana.html: `<p class="resumen"><strong>En una línea:</strong> Resumen de Lengua Castellana (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.</p>`

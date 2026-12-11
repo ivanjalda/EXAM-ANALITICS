@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) preguntas repetidas examen errores comunes
-- (es) simulacro examen oficial gratis
-- (es) simulacro examen oficial paso a paso
-- (es) simulacro examen oficial para principiantes
-- (es) simulacro examen oficial precio
-- (es) simulacro examen oficial mejor
-- (es) simulacro examen oficial pdf
 - (es) simulacro examen oficial ejemplos
 - (es) simulacro examen oficial errores comunes
 - (es) selectividad EBAU temas gratis
@@ -44,3 +37,10 @@
 - (es) cuánto tarda en prepararse una oposición precio
 - (es) cuánto tarda en prepararse una oposición mejor
 - (es) cuánto tarda en prepararse una oposición pdf
+- (es) cuánto tarda en prepararse una oposición ejemplos
+- (es) cuánto tarda en prepararse una oposición errores comunes
+- (en) USMLE Step 1 high yield topics free
+- (en) USMLE Step 1 high yield topics step by step
+- (en) USMLE Step 1 high yield topics for beginners
+- (en) USMLE Step 1 high yield topics price
+- (en) USMLE Step 1 high yield topics best

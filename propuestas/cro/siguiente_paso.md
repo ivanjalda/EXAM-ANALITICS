@@ -1,28 +1,8 @@
 # Bloque «siguiente paso»
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
-
-## resumenes/ope-sanidad-madrid-tcae.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/pau-madrid-biologia.html">PAU Comunidad de Madrid – Biología: temas que más caen y resumen</a></li><li><a href="/resumenes/pau-madrid-filosofia.html">PAU Comunidad de Madrid – Historia de la Filosofía: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## examenes/uk-english-b1-ciudadania.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/life-in-the-uk-test.html">Life in the UK Test (examen de ciudadanía británica)</a></li><li><a href="/examenes/us-naturalization-test.html">Examen de naturalización: cívica e inglés</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## examenes/bir-qir.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/eir.html">EIR – Enfermero Interno Residente</a></li><li><a href="/examenes/fir.html">FIR – Farmacéutico Interno Residente</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## es-us/temas-mas-preguntados-act.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/es-us/temas-mas-preguntados-usmle.html">Temas más preguntados del USMLE</a></li><li><a href="/es-us/ap-biology-temas-mas-preguntados.html">AP Biología – preguntas de respuesta libre: temas que más salen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
 
 ## examenes/sie.html
 ```html
@@ -62,4 +42,24 @@
 ## resumenes/fir.html
 ```html
 <aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/act.html">ACT (prueba de acceso a la universidad): temas que más caen y resumen</a></li><li><a href="/resumenes/administrativo-estado.html">Cuerpo General Administrativo del Estado (INAP) – ingreso libre: temas que más c</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## resumenes/act.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/lsat.html">LSAT – acceso a Derecho: temas que más caen y resumen</a></li><li><a href="/resumenes/mayores25-uc3m-biologia.html">Acceso mayores de 25 (UC3M) – Biología: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/us-applytexas.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/us-common-app.html">Common App – solicitud única para universidades de EE. UU.</a></li><li><a href="/examenes/us-community-college.html">Admisión en community colleges (universidades comunitarias de 2 años)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## resumenes/pir.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/ap-exams-psychology.html">AP Psicología – preguntas de respuesta libre: temas que más caen y resumen</a></li><li><a href="/resumenes/gre-subject.html">GRE Subject Tests (Matemáticas, Física, Psicología): temas que más caen y resume</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## es-us/temas-gre-subject.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/es-us/ap-biology-temas-mas-preguntados.html">AP Biología – preguntas de respuesta libre: temas que más salen</a></li><li><a href="/es-us/ap-calculus-ab-temas-mas-preguntados.html">AP Cálculo AB – preguntas de respuesta libre: temas que más salen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```

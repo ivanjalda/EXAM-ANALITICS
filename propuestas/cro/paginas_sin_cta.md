@@ -1,6 +1,6 @@
 # Páginas sin llamada a la acción
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Conversión = #/planes, premium, buy.stripe.com
 

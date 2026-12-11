@@ -1,6 +1,6 @@
 # Mini curso
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Plataformas: Hotmart, Gumroad, Amazon KDP, Udemy
 
@@ -40,15 +40,15 @@
 - Pregunta de repaso: ¿Qué es lo más importante de «Examen de naturalización: cívica e inglés»?
 - Fuente: https://studyanalytic.com/examenes/us-naturalization-test.html
 
-## Lección 8: Profesores de Enseñanza Secundaria
-- Objetivo: Profesores de Enseñanza Secundaria (Consejerías de Educación de las comunidades autónomas y Ministerio de Educación (Ceuta y Melilla)): requisitos, cuándo es, f
-- Pregunta de repaso: ¿Qué es lo más importante de «Profesores de Enseñanza Secundaria»?
-- Fuente: https://studyanalytic.com/examenes/profesores-secundaria.html
-
-## Lección 9: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
+## Lección 8: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
 - Objetivo: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitar
 - Pregunta de repaso: ¿Qué es lo más importante de «PAU – Prueba de Acceso a la Universidad (Comunitat»?
 - Fuente: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html
+
+## Lección 9: Profesores de Enseñanza Secundaria
+- Objetivo: Profesores de Enseñanza Secundaria (Consejerías de Educación de las comunidades autónomas y Ministerio de Educación (Ceuta y Melilla)): requisitos, cuándo es, f
+- Pregunta de repaso: ¿Qué es lo más importante de «Profesores de Enseñanza Secundaria»?
+- Fuente: https://studyanalytic.com/examenes/profesores-secundaria.html
 
 ## Lección 10: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU
 - Objetivo: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU (Universidad Internacional de Valencia (privada, online)): requisitos, cuándo es, formato, temas 

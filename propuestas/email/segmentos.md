@@ -1,6 +1,6 @@
 # Segmentos por interés
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo con personas que dieron su permiso; baja visible en cada correo.
 

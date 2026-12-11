@@ -1,34 +1,34 @@
 # Fichas para plataformas externas
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-10
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Hotmart · Biología: temas que más caen y resumen
-- Título: Biología: temas que más caen y resumen — por Study Analytic
-- Descripción: Resumen de Biología (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
-- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
+## Hotmart · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
+- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
+- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/uned-m25-biologia.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Gumroad · Biología: temas que más caen y resumen
-- Título: Biología: temas que más caen y resumen — por Study Analytic
-- Descripción: Resumen de Biología (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
-- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
+## Gumroad · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
+- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
+- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/uned-m25-biologia.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · Biología: temas que más caen y resumen
-- Título: Biología: temas que más caen y resumen — por Study Analytic
-- Descripción: Resumen de Biología (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
-- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
+## Amazon KDP · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
+- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
+- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/uned-m25-biologia.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Udemy · Biología: temas que más caen y resumen
-- Título: Biología: temas que más caen y resumen — por Study Analytic
-- Descripción: Resumen de Biología (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
-- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
+## Udemy · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
+- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
+- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/uned-m25-biologia.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
 
