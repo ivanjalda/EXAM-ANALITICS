@@ -11,7 +11,7 @@
  "fuente": "https://www.ets.org/gre/test-takers/subject-tests/prepare/practice-books.html",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "None Física – Practice Book (Form GR1775, 70 preguntas)",
   "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)"
@@ -31,8 +31,8 @@
    "ejemplos_es": [
     "group",
     "modulo",
-    "prime",
-    "ring"
+    "ring",
+    "prime"
    ]
   },
   {
@@ -47,8 +47,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "integral",
-    "differential equation",
     "derivative",
+    "differential equation",
     "series"
    ]
   },
@@ -113,8 +113,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "orbit",
-    "momentum",
-    "angular momentum"
+    "angular momentum",
+    "momentum"
    ]
   },
   {
@@ -128,9 +128,9 @@
    "ultima": "None Física – Practice Book (Form GR1775, 70 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "electric field",
     "circuit",
-    "electromagnetic wave"
+    "electromagnetic wave",
+    "electric field"
    ]
   },
   {
@@ -742,11 +742,11 @@
  "plan_es": [
   {
    "dias": "Días 1-2",
-   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, modulo, prime) y sus preguntas repetidas."
+   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, modulo, ring) y sus preguntas repetidas."
   },
   {
    "dias": "Días 3-4",
-   "tarea": "Matemáticas: cálculo: conceptos que más salen (integral, differential equation, derivative) y sus preguntas repetidas."
+   "tarea": "Matemáticas: cálculo: conceptos que más salen (integral, derivative, differential equation) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-6",
@@ -762,11 +762,11 @@
   },
   {
    "dias": "Día 9",
-   "tarea": "Física: mecánica clásica: conceptos que más salen (orbit, momentum, angular momentum) y sus preguntas repetidas."
+   "tarea": "Física: mecánica clásica: conceptos que más salen (orbit, angular momentum, momentum) y sus preguntas repetidas."
   },
   {
    "dias": "Día 10",
-   "tarea": "Física: electromagnetismo: conceptos que más salen (electric field, circuit, electromagnetic wave) y sus preguntas repetidas."
+   "tarea": "Física: electromagnetismo: conceptos que más salen (circuit, electromagnetic wave, electric field) y sus preguntas repetidas."
   },
   {
    "dias": "Día 11",

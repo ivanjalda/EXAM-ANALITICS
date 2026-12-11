@@ -11,7 +11,7 @@
  "fuente": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
  "tipo": "banco",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "2008 Civics Test 2008 – 100 preguntas y respuestas",
   "2025 Civics Test 2025 – 128 preguntas y respuestas"
@@ -66,7 +66,7 @@
     "states",
     "powers",
     "federal government",
-    "separation of powers"
+    "checks and balances"
    ]
   },
   {
@@ -100,7 +100,7 @@
     "world war i",
     "world war ii",
     "civil rights",
-    "korean war"
+    "martin luther king"
    ]
   },
   {
@@ -117,7 +117,7 @@
     "civil war",
     "emancipation proclamation",
     "war of 1812",
-    "mexican-american war"
+    "abraham lincoln"
    ]
   },
   {
@@ -131,10 +131,10 @@
    "ultima": "2025 Civics Test 2025 – 128 preguntas y respuestas",
    "tendencia": "estable",
    "ejemplos_es": [
-    "vote",
     "rights",
-    "pledge of allegiance",
-    "jury"
+    "vote",
+    "jury",
+    "selective service"
    ]
   },
   {
@@ -148,10 +148,10 @@
    "ultima": "2025 Civics Test 2025 – 128 preguntas y respuestas",
    "tendencia": "estable",
    "ejemplos_es": [
-    "flag",
     "independence day",
-    "statue of liberty",
-    "thanksgiving"
+    "flag",
+    "national anthem",
+    "statue of liberty"
    ]
   },
   {
@@ -183,9 +183,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "independence",
-    "slaves",
+    "colonists",
     "native americans",
-    "colonists"
+    "slaves"
    ]
   },
   {
@@ -200,8 +200,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "federalist papers",
-    "benjamin franklin",
     "george washington",
+    "benjamin franklin",
     "constitutional convention"
    ]
   },
@@ -219,7 +219,7 @@
     "territory",
     "ocean",
     "border",
-    "mexico"
+    "mississippi"
    ]
   }
  ],
@@ -2261,7 +2261,7 @@
    ]
   },
   {
-   "concepto": "separation of powers",
+   "concepto": "checks and balances",
    "tema": "Sistema de gobierno: federalismo y estados",
    "salio": 2,
    "de": 2,
@@ -2273,7 +2273,7 @@
    ]
   },
   {
-   "concepto": "checks and balances",
+   "concepto": "separation of powers",
    "tema": "Sistema de gobierno: federalismo y estados",
    "salio": 2,
    "de": 2,
@@ -2767,7 +2767,7 @@
   },
   {
    "tema": "Sistema de gobierno: federalismo y estados",
-   "texto": "What part of the federal government writes laws? • (U.S.) Congress • (U.S. or national) legislature • Legislative branch",
+   "texto": "Why? • (Because of) the state’s population • (Because) they have more people • (Because) some states have more people",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3078,19 +3078,6 @@
    ]
   },
   {
-   "tema": "Sistema de gobierno: Congreso",
-   "texto": "Some states have more representatives than other states",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "anios": [
-    "2008 Civics Test 2008 – 100 preguntas y respuestas",
-    "2025 Civics Test 2025 – 128 preguntas y respuestas"
-   ]
-  },
-  {
    "tema": "Historia: Constitución y padres fundadores",
    "texto": "The Federalist Papers supported the passage of the U.S",
    "opciones": {},
@@ -3104,8 +3091,21 @@
    ]
   },
   {
+   "tema": "Sistema de gobierno: Congreso",
+   "texto": "Congress? • Senate and House (of Representatives)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2008 Civics Test 2008 – 100 preguntas y respuestas",
+    "2025 Civics Test 2025 – 128 preguntas y respuestas"
+   ]
+  },
+  {
    "tema": "Principios de la democracia estadounidense",
-   "texto": "Constitution about who can vote",
+   "texto": "There are four amendments to the U.S",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3432,7 +3432,7 @@
   },
   {
    "tema": "Sistema de gobierno: federalismo y estados",
-   "texto": "What part of the federal government writes laws? • (U.S.) Congress • (U.S. or national) legislature • Legislative branch",
+   "texto": "Why? • (Because of) the state’s population • (Because) they have more people • (Because) some states have more people",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3743,19 +3743,6 @@
    ]
   },
   {
-   "tema": "Sistema de gobierno: Congreso",
-   "texto": "Some states have more representatives than other states",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "anios": [
-    "2008 Civics Test 2008 – 100 preguntas y respuestas",
-    "2025 Civics Test 2025 – 128 preguntas y respuestas"
-   ]
-  },
-  {
    "tema": "Historia: Constitución y padres fundadores",
    "texto": "The Federalist Papers supported the passage of the U.S",
    "opciones": {},
@@ -3769,8 +3756,21 @@
    ]
   },
   {
+   "tema": "Sistema de gobierno: Congreso",
+   "texto": "Congress? • Senate and House (of Representatives)",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2008 Civics Test 2008 – 100 preguntas y respuestas",
+    "2025 Civics Test 2025 – 128 preguntas y respuestas"
+   ]
+  },
+  {
    "tema": "Principios de la democracia estadounidense",
-   "texto": "Constitution about who can vote",
+   "texto": "There are four amendments to the U.S",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3849,11 +3849,11 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Derechos y responsabilidades: conceptos que más salen (vote, rights, pledge of allegiance) y sus preguntas repetidas."
+   "tarea": "Derechos y responsabilidades: conceptos que más salen (rights, vote, jury) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Símbolos y fiestas: conceptos que más salen (flag, independence day, statue of liberty) y sus preguntas repetidas."
+   "tarea": "Símbolos y fiestas: conceptos que más salen (independence day, flag, national anthem) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -3861,11 +3861,11 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Historia: periodo colonial e independencia: conceptos que más salen (independence, slaves, native americans) y sus preguntas repetidas."
+   "tarea": "Historia: periodo colonial e independencia: conceptos que más salen (independence, colonists, native americans) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, benjamin franklin, george washington) y sus preguntas repetidas."
+   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, george washington, benjamin franklin) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

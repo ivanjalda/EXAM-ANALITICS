@@ -11,7 +11,7 @@
  "fuente": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "None Academic Reading – cuadernillo de preguntas (letra grande, adaptación oficial)",
   "None Academic Writing – respuestas de ejemplo con nota y comentarios del examinador",
@@ -33,7 +33,7 @@
     "letter",
     "chart",
     "graph",
-    "diagram"
+    "process"
    ]
   },
   {
@@ -48,8 +48,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "describe",
-    "part 1",
-    "part 2"
+    "part 2",
+    "part 1"
    ]
   },
   {
@@ -424,7 +424,7 @@
    ]
   },
   {
-   "concepto": "false",
+   "concepto": "true",
    "tema": "Reading: verdadero/falso/no se dice",
    "salio": 2,
    "de": 3,
@@ -436,7 +436,7 @@
    ]
   },
   {
-   "concepto": "true",
+   "concepto": "false",
    "tema": "Reading: verdadero/falso/no se dice",
    "salio": 2,
    "de": 3,
@@ -594,7 +594,7 @@
   },
   {
    "dias": "Días 7-10",
-   "tarea": "Speaking: conceptos que más salen (describe, part 1, part 2) y sus preguntas repetidas."
+   "tarea": "Speaking: conceptos que más salen (describe, part 2, part 1) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-13",

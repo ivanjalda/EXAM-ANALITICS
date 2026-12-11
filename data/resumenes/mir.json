@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -68,8 +68,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "embarazo",
     "gestacion",
+    "embarazo",
     "parto",
     "cancer de mama"
    ]
@@ -105,7 +105,7 @@
     "endoscopia",
     "cirrosis",
     "colonoscopia",
-    "colangitis"
+    "colitis ulcerosa"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "ejemplos_es": [
     "fractura",
     "cadera",
-    "luxacion",
-    "rodilla"
+    "rodilla",
+    "luxacion"
    ]
   },
   {
@@ -170,8 +170,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "baja",
    "ejemplos_es": [
-    "demencia",
     "parkinson",
+    "demencia",
     "cefalea",
     "alzheimer"
    ]
@@ -188,8 +188,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "dosis",
-    "agonista",
     "receptor",
+    "agonista",
     "inhibidor"
    ]
   },
@@ -204,10 +204,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "litio",
     "antipsicotico",
+    "litio",
     "esquizofrenia",
-    "trastorno bipolar"
+    "depresion"
    ]
   },
   {
@@ -256,8 +256,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "linfoma",
-    "anemia hemolitica",
     "leucemia",
+    "anemia hemolitica",
     "hodgkin"
    ]
   },
@@ -342,8 +342,8 @@
    "ejemplos_es": [
     "fragilidad",
     "paciente mayor",
-    "deterioro cognitivo",
-    "caidas"
+    "caidas",
+    "deterioro cognitivo"
    ]
   },
   {
@@ -360,7 +360,7 @@
     "biopsia",
     "granuloma",
     "necrosis",
-    "neoplasia"
+    "cuerpos de"
    ]
   },
   {
@@ -394,7 +394,7 @@
     "hipoacusia",
     "acufenos",
     "vertigo",
-    "otitis"
+    "paralisis facial"
    ]
   },
   {
@@ -410,8 +410,8 @@
    "ejemplos_es": [
     "mutacion",
     "cromosoma",
-    "autosomica recesiva",
-    "expansion de tripletes"
+    "penetrancia",
+    "klinefelter"
    ]
   },
   {
@@ -426,8 +426,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "shock",
-    "ventilacion mecanica",
     "intubacion",
+    "ventilacion mecanica",
     "shock septico"
    ]
   },
@@ -461,7 +461,7 @@
    "ejemplos_es": [
     "colecistitis",
     "apendicitis",
-    "diverticulitis",
+    "obstruccion intestinal",
     "peritonitis"
    ]
   },
@@ -476,10 +476,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "atencion primaria",
     "opioides",
+    "atencion primaria",
     "riesgo cardiovascular",
-    "tabaquismo"
+    "cuidados paliativos"
    ]
   },
   {
@@ -494,9 +494,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "hormona",
-    "filtracion glomerular",
     "vitamina",
-    "potencial de accion"
+    "potencial de accion",
+    "filtracion glomerular"
    ]
   },
   {
@@ -510,8 +510,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "glaucoma",
     "fondo de ojo",
+    "glaucoma",
     "agudeza visual",
     "presion intraocular"
    ]
@@ -545,9 +545,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "carcinoma basocelular",
-    "psoriasis",
+    "dermatitis atopica",
     "stevens-johnson",
-    "liquen plano"
+    "psoriasis"
    ]
   },
   {
@@ -563,8 +563,8 @@
    "ejemplos_es": [
     "traumatismo craneoencefalico",
     "traumatismo toracico",
-    "glasgow",
-    "hematoma subdural"
+    "hematoma subdural",
+    "glasgow"
    ]
   },
   {
@@ -579,9 +579,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "eutanasia",
-    "instrucciones previas",
     "secreto profesional",
-    "historia clinica"
+    "historia clinica",
+    "seguridad del paciente"
    ]
   },
   {
@@ -596,9 +596,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "trombosis venosa profunda",
-    "aneurisma de aorta abdominal",
+    "embolia arterial",
     "sindrome de leriche",
-    "embolia arterial"
+    "aneurisma de aorta abdominal"
    ]
   },
   {
@@ -8309,7 +8309,7 @@
    ]
   },
   {
-   "concepto": "litio",
+   "concepto": "antipsicotico",
    "tema": "Psiquiatría",
    "salio": 6,
    "de": 7,
@@ -8325,7 +8325,7 @@
    ]
   },
   {
-   "concepto": "antipsicotico",
+   "concepto": "litio",
    "tema": "Psiquiatría",
    "salio": 6,
    "de": 7,
@@ -10102,7 +10102,7 @@
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Ginecología y Obstetricia: conceptos que más salen (embarazo, gestacion, parto) y sus preguntas repetidas."
+   "tarea": "Ginecología y Obstetricia: conceptos que más salen (gestacion, embarazo, parto) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
@@ -10118,7 +10118,7 @@
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, luxacion) y sus preguntas repetidas."
+   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, rodilla) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -10126,15 +10126,15 @@
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Neurología: conceptos que más salen (demencia, parkinson, cefalea) y sus preguntas repetidas."
+   "tarea": "Neurología: conceptos que más salen (parkinson, demencia, cefalea) y sus preguntas repetidas."
   },
   {
    "dias": "Días 22-23",
-   "tarea": "Farmacología: conceptos que más salen (dosis, agonista, receptor) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (dosis, receptor, agonista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Psiquiatría: conceptos que más salen (litio, antipsicotico, esquizofrenia) y sus preguntas repetidas."
+   "tarea": "Psiquiatría: conceptos que más salen (antipsicotico, litio, esquizofrenia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

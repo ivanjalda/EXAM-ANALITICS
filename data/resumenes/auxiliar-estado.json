@@ -11,7 +11,7 @@
  "fuente": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-general-auxiliar-de-la-administracion-del-estado",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
   "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
@@ -29,9 +29,9 @@
    "ultima": "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B",
    "tendencia": "estable",
    "ejemplos_es": [
-    "antonimo",
     "porcentaje",
     "sinonimo",
+    "antonimo",
     "secuencia"
    ]
   },
@@ -80,8 +80,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "constitucion",
-    "reforma constitucional",
-    "tribunal constitucional"
+    "tribunal constitucional",
+    "reforma constitucional"
    ]
   },
   {
@@ -96,8 +96,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "estatuto basico",
-    "funcionario",
-    "retribuciones"
+    "retribuciones",
+    "funcionario"
    ]
   },
   {
@@ -113,8 +113,8 @@
    "ejemplos_es": [
     "transparencia",
     "buen gobierno",
-    "ley organica 3/2007",
-    "igualdad"
+    "igualdad",
+    "ley organica 3/2007"
    ]
   },
   {
@@ -1010,7 +1010,7 @@
    ]
   },
   {
-   "concepto": "funcionario",
+   "concepto": "retribuciones",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1022,7 +1022,7 @@
    ]
   },
   {
-   "concepto": "retribuciones",
+   "concepto": "funcionario",
    "tema": "Empleo publico (TREBEP)",
    "salio": 2,
    "de": 2,
@@ -1166,6 +1166,18 @@
    ]
   },
   {
+   "concepto": "congreso",
+   "tema": "Cortes Generales",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
    "concepto": "diputados",
    "tema": "Cortes Generales",
    "salio": 2,
@@ -1190,32 +1202,8 @@
    ]
   },
   {
-   "concepto": "congreso",
-   "tema": "Cortes Generales",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
    "concepto": "reforma constitucional",
    "tema": "Constitucion Espanola",
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "preguntas": 2,
-   "anios": [
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
-    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
-   ]
-  },
-  {
-   "concepto": "poder judicial",
-   "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
    "pct": 100,
@@ -1239,6 +1227,18 @@
   },
   {
    "concepto": "consejo general del poder judicial",
+   "tema": "Poder Judicial",
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "preguntas": 2,
+   "anios": [
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo A",
+    "2026 OEP 2025 – ejercicio único 23/05/2026 – Modelo B"
+   ]
+  },
+  {
+   "concepto": "poder judicial",
    "tema": "Poder Judicial",
    "salio": 2,
    "de": 2,
@@ -1310,7 +1310,7 @@
    ]
   },
   {
-   "concepto": "ley organica 3/2007",
+   "concepto": "igualdad",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -1322,7 +1322,7 @@
    ]
   },
   {
-   "concepto": "igualdad",
+   "concepto": "ley organica 3/2007",
    "tema": "Igualdad, transparencia y proteccion de datos",
    "salio": 2,
    "de": 2,
@@ -2207,7 +2207,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (antonimo, porcentaje, sinonimo) y sus preguntas repetidas."
+   "tarea": "Psicotecnicos y razonamiento: conceptos que más salen (porcentaje, sinonimo, antonimo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -2219,15 +2219,15 @@
   },
   {
    "dias": "Días 10-11",
-   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, reforma constitucional, tribunal constitucional) y sus preguntas repetidas."
+   "tarea": "Constitucion Espanola: conceptos que más salen (constitucion, tribunal constitucional, reforma constitucional) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-13",
-   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, funcionario, retribuciones) y sus preguntas repetidas."
+   "tarea": "Empleo publico (TREBEP): conceptos que más salen (estatuto basico, retribuciones, funcionario) y sus preguntas repetidas."
   },
   {
    "dias": "Día 14",
-   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (transparencia, buen gobierno, ley organica 3/2007) y sus preguntas repetidas."
+   "tarea": "Igualdad, transparencia y proteccion de datos: conceptos que más salen (transparencia, buen gobierno, igualdad) y sus preguntas repetidas."
   },
   {
    "dias": "Día 15",

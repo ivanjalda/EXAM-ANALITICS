@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -122,8 +122,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "reyes catolicos",
-    "union dinastica"
+    "union dinastica",
+    "reyes catolicos"
    ]
   },
   {
@@ -157,7 +157,7 @@
     "castilla",
     "repoblacion",
     "cortes",
-    "fueros"
+    "aragon"
    ]
   },
   {
@@ -174,7 +174,7 @@
     "fernando vii",
     "guerra de la independencia",
     "absolutismo",
-    "trienio liberal"
+    "constitucion de 1812"
    ]
   },
   {
@@ -205,8 +205,8 @@
    "ultima": "2022 Junio (HCCSS y Arte)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "paleolitico",
     "neolitico",
+    "paleolitico",
     "romanizacion"
    ]
   },
@@ -221,8 +221,8 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "estatuto de autonomia",
     "segunda republica",
+    "estatuto de autonomia",
     "bienio reformista",
     "constitucion de 1931"
    ]
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "decretos de nueva planta",
     "guerra de sucesion",
-    "ilustracion",
-    "borbones"
+    "decretos de nueva planta",
+    "despotismo ilustrado",
+    "ilustracion"
    ]
   },
   {
@@ -2152,7 +2152,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2169,7 +2169,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2308,7 +2308,7 @@
    ]
   },
   {
-   "concepto": "madoz",
+   "concepto": "mendizabal",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2323,7 +2323,7 @@
    ]
   },
   {
-   "concepto": "mendizabal",
+   "concepto": "madoz",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2396,7 +2396,7 @@
    ]
   },
   {
-   "concepto": "siderurgia",
+   "concepto": "textil catalan",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2410,7 +2410,7 @@
    ]
   },
   {
-   "concepto": "textil catalan",
+   "concepto": "siderurgia",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2560,19 +2560,6 @@
    ]
   },
   {
-   "concepto": "constitucion de 1978",
-   "tema": "Transicion y democracia",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2025 Junio (HCCSS y Arte)",
-    "2026 Junio (HCCSS y Arte)"
-   ]
-  },
-  {
    "concepto": "pactos de la moncloa",
    "tema": "Transicion y democracia",
    "salio": 3,
@@ -2583,6 +2570,19 @@
     "2017 Julio",
     "2025 Junio (Ciencias)",
     "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1978",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
@@ -2612,19 +2612,6 @@
    ]
   },
   {
-   "concepto": "bienio progresista",
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
    "concepto": "espartero",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
@@ -2639,6 +2626,19 @@
   },
   {
    "concepto": "maria cristina",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
+   "concepto": "bienio progresista",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -4525,7 +4525,7 @@
   },
   {
    "dias": "Días 15-16",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
@@ -4545,11 +4545,11 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (paleolitico, neolitico, romanizacion) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (neolitico, paleolitico, romanizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, segunda republica, bienio reformista) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, bienio reformista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

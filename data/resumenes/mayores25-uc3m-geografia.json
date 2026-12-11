@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -36,8 +36,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "clima",
-    "precipitaciones",
     "temperaturas",
+    "precipitaciones",
     "mediterraneo"
    ]
   },
@@ -642,19 +642,6 @@
    ]
   },
   {
-   "concepto": "precipitaciones",
-   "tema": "Clima",
-   "salio": 3,
-   "de": 8,
-   "pct": 38,
-   "preguntas": 4,
-   "anios": [
-    "2020 Convocatoria anual",
-    "2022 Convocatoria anual",
-    "2023 Convocatoria anual"
-   ]
-  },
-  {
    "concepto": "temperaturas",
    "tema": "Clima",
    "salio": 3,
@@ -668,7 +655,20 @@
    ]
   },
   {
-   "concepto": "ensanche",
+   "concepto": "precipitaciones",
+   "tema": "Clima",
+   "salio": 3,
+   "de": 8,
+   "pct": 38,
+   "preguntas": 4,
+   "anios": [
+    "2020 Convocatoria anual",
+    "2022 Convocatoria anual",
+    "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "periferia",
    "tema": "Ciudad y urbanismo",
    "salio": 3,
    "de": 8,
@@ -681,7 +681,7 @@
    ]
   },
   {
-   "concepto": "periferia",
+   "concepto": "ensanche",
    "tema": "Ciudad y urbanismo",
    "salio": 3,
    "de": 8,
@@ -1053,7 +1053,7 @@
  "plan_es": [
   {
    "dias": "Días 1-8",
-   "tarea": "Clima: conceptos que más salen (clima, precipitaciones, temperaturas) y sus preguntas repetidas."
+   "tarea": "Clima: conceptos que más salen (clima, temperaturas, precipitaciones) y sus preguntas repetidas."
   },
   {
    "dias": "Días 9-14",

@@ -11,7 +11,7 @@
  "fuente": "https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "convocatorias": [
   "2023 Mayo",
   "2024 Mayo",
@@ -49,7 +49,7 @@
     "mrna",
     "translation",
     "mutation",
-    "transcription"
+    "gene expression"
    ]
   },
   {
@@ -63,10 +63,10 @@
    "ultima": "2026 Mayo",
    "tendencia": "sube",
    "ejemplos_es": [
-    "control",
     "predict",
-    "error bars",
-    "hypothesis"
+    "control",
+    "hypothesis",
+    "error bars"
    ]
   },
   {
@@ -97,8 +97,8 @@
    "ultima": "2026 Mayo",
    "tendencia": "sube",
    "ejemplos_es": [
-    "genotype",
     "meiosis",
+    "genotype",
     "allele",
     "chi-square"
    ]
@@ -117,7 +117,7 @@
     "enzyme",
     "electron transport",
     "atp",
-    "cellular respiration"
+    "photosynthesis"
    ]
   },
   {
@@ -132,9 +132,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "receptor",
-    "mitosis",
+    "signal transduction",
     "cell cycle",
-    "signal transduction"
+    "mitosis"
    ]
   },
   {
@@ -2093,7 +2093,7 @@
   },
   {
    "dias": "Días 12-15",
-   "tarea": "Diseño experimental y análisis de datos: conceptos que más salen (control, predict, error bars) y sus preguntas repetidas."
+   "tarea": "Diseño experimental y análisis de datos: conceptos que más salen (predict, control, hypothesis) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-18",
@@ -2101,7 +2101,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Herencia: conceptos que más salen (genotype, meiosis, allele) y sus preguntas repetidas."
+   "tarea": "Herencia: conceptos que más salen (meiosis, genotype, allele) y sus preguntas repetidas."
   },
   {
    "dias": "Días 21-22",
@@ -2109,7 +2109,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Comunicación celular y ciclo celular: conceptos que más salen (receptor, mitosis, cell cycle) y sus preguntas repetidas."
+   "tarea": "Comunicación celular y ciclo celular: conceptos que más salen (receptor, signal transduction, cell cycle) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
