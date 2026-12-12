@@ -1,6 +1,6 @@
 # Precarga de la imagen principal
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
 

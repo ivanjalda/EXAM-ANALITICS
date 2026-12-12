@@ -1,6 +1,6 @@
 # Reciclaje de contenido (cada 60 días)
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Se publica solo con foto real y logo y pasa por el aviso «🚫 No publicar».
 

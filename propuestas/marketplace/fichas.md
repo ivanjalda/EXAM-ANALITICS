@@ -1,34 +1,34 @@
 # Fichas para plataformas externas
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Hotmart · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
-- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Hotmart · Cómo llegar a ser: Trabajo Social
+- Título: Cómo llegar a ser: Trabajo Social — por Study Analytic
+- Descripción: Camino paso a paso para ser Trabajo Social en España y EE. UU.: estudios, exámenes oficiales y cursos.
+- Capítulos: Cursos para tu currículum; English
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/carreras/trabajo-social.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Gumroad · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
-- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Gumroad · Cómo llegar a ser: Trabajo Social
+- Título: Cómo llegar a ser: Trabajo Social — por Study Analytic
+- Descripción: Camino paso a paso para ser Trabajo Social en España y EE. UU.: estudios, exámenes oficiales y cursos.
+- Capítulos: Cursos para tu currículum; English
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/carreras/trabajo-social.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
-- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Amazon KDP · Cómo llegar a ser: Trabajo Social
+- Título: Cómo llegar a ser: Trabajo Social — por Study Analytic
+- Descripción: Camino paso a paso para ser Trabajo Social en España y EE. UU.: estudios, exámenes oficiales y cursos.
+- Capítulos: Cursos para tu currículum; English
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/carreras/trabajo-social.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Udemy · PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
-- Título: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Udemy · Cómo llegar a ser: Trabajo Social
+- Título: Cómo llegar a ser: Trabajo Social — por Study Analytic
+- Descripción: Camino paso a paso para ser Trabajo Social en España y EE. UU.: estudios, exámenes oficiales y cursos.
+- Capítulos: Cursos para tu currículum; English
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/carreras/trabajo-social.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
 

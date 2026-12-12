@@ -1,19 +1,20 @@
 # Guía PDF para Gumroad
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-# Ficha: Inglés: temas que más caen y resumen
+# Ficha: PAU – Prueba de Acceso a la Universidad (La Rioja)
 - Plataforma: Gumroad (o Hotmart/KDP)
-- Título: Inglés: temas que más caen y resumen
-- Descripción corta: Resumen de Inglés (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
+- Título: PAU – Prueba de Acceso a la Universidad (La Rioja)
+- Descripción corta: PAU – Prueba de Acceso a la Universidad (La Rioja) (Universidad de La Rioja): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
 - Contenido del PDF (con el logo en portada y pie, orden de la guía original):
-  - 📋 Cómo es el examen
-  - 📊 Temas que más caen
-  - ⚠️ Trampas típicas
+  - 📊 Temas que más se preguntan
+  - 🔗 Más enlaces oficiales
+  - ✅ Cómo prepararlo con eficiencia
+  - Otros exámenes de Acceso a estudios
   - English summary
 - Para quién: Estudiantes y profesionales de sanidad, idiomas y oposiciones en España y EE. UU.
-- Gancho gratis: la versión web https://studyanalytic.com/resumenes/uned-m25-ingles.html
+- Gancho gratis: la versión web https://studyanalytic.com/examenes/pau-la-rioja.html
 - Precio: lo decide el dueño (este motor no fija precios)
 - Aviso: indicar que es material informativo y no oficial.

@@ -1,6 +1,6 @@
 # Datos estructurados que faltan
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -46,10 +46,7 @@
 - examenes/fp-acceso-cataluna.html
 - examenes/fp-acceso-comunitat-valenciana.html
 
-## BreadcrumbList (338)
-- es-us/ap-physics-1-temas-mas-preguntados.html
-- es-us/ap-psychology-temas-mas-preguntados.html
-- es-us/ap-statistics-temas-mas-preguntados.html
+## BreadcrumbList (336)
 - es-us/ap-us-history-temas-mas-preguntados.html
 - es-us/index.html
 - es-us/materias-mee-examen-abogacia.html
@@ -87,4 +84,7 @@
 - examenes/ayudante-penitenciarias.html
 - examenes/bcba.html
 - examenes/bir-qir.html
+- examenes/bomberos.html
+- examenes/br-celpe-bras-naturalizacao.html
+- examenes/cambridge.html
 

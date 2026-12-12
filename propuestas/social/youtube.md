@@ -1,66 +1,50 @@
 # YouTube
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## PAU – Prueba de Acceso a la Universidad (Comunitat Valenci
-PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 Esp
+## Cómo llegar a ser: Trabajo Social
+Camino paso a paso para ser Trabajo Social en España y EE. UU.: estudios, exámenes oficiales y cursos.
 
 Capítulos:
-00:00 📊 Temas que más se preguntan
-02:00 🔗 Más enlaces oficiales
-04:00 ✅ Cómo prepararlo con eficiencia
-06:00 Otros exámenes de Acceso a estudios
-08:00 English summary
+00:00 Cursos para tu currículum
+02:00 English
 
-Más: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://studyanalytic.com/carreras/trabajo-social.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Economía de empresa: temas que más caen y resumen
-Resumen de Economía de empresa (Acceso a la universidad para mayores de 25 años): 15 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
+## Cómo llegar a ser: Terapia Ocupacional
+Camino paso a paso para ser Terapia Ocupacional en España y EE. UU.: estudios, exámenes oficiales y cursos.
 
 Capítulos:
-00:00 📋 Cómo es el examen
-02:00 📊 Temas que más caen
-04:00 ⚠️ Trampas típicas
-06:00 English summary
+00:00 Cursos para tu currículum
+02:00 English
 
-Más: https://studyanalytic.com/resumenes/uned-m25-economia-de-empresa.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://studyanalytic.com/carreras/terapia-ocupacional.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Profesores de Enseñanza Secundaria
-Profesores de Enseñanza Secundaria (Consejerías de Educación de las comunidades autónomas y Ministerio de Educación (Ceuta y Melilla)): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+## Cómo llegar a ser: Biotecnología
+Camino paso a paso para ser Biotecnología en España y EE. UU.: estudios, exámenes oficiales y cursos.
 
 Capítulos:
-00:00 📊 Temas que más se preguntan
-02:00 🔗 Más enlaces oficiales
-04:00 📰 Convocatorias recientes en el BOE
-06:00 ✅ Cómo prepararlo con eficiencia
-08:00 🧭 Carreras relacionadas
-10:00 Otros exámenes de Oposiciones y empleo público
+00:00 Cursos para tu currículum
+02:00 English
 
-Más: https://studyanalytic.com/examenes/profesores-secundaria.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://studyanalytic.com/carreras/biotecnologia.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Acceso a la universidad para mayores de 25, 40 y 45 años –
-Acceso a la universidad para mayores de 25, 40 y 45 años – VIU (Universidad Internacional de Valencia (privada, online)): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+## Cómo llegar a ser: Física
+Camino paso a paso para ser Física en España y EE. UU.: estudios, exámenes oficiales y cursos.
 
 Capítulos:
-00:00 📊 Temas que más se preguntan
-02:00 🔗 Más enlaces oficiales
-04:00 ✅ Cómo prepararlo con eficiencia
-06:00 Otros exámenes de Acceso a estudios
-08:00 English summary
+00:00 Cursos para tu currículum
+02:00 English
 
-Más: https://studyanalytic.com/examenes/mayores-viu.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://studyanalytic.com/carreras/fisica.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Acceso a la universidad para mayores de 25
-Acceso a la universidad para mayores de 25 (Universidades): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+## Cómo llegar a ser: Economía
+Camino paso a paso para ser Economía en España y EE. UU.: estudios, exámenes oficiales y cursos.
 
 Capítulos:
-00:00 📊 Temas que más se preguntan
-02:00 📑 Resúmenes por asignatura (exámenes de otros años)
-04:00 🔗 Más enlaces oficiales
-06:00 ✅ Cómo prepararlo con eficiencia
-08:00 Otros exámenes de Acceso a estudios
-10:00 English summary
+00:00 Cursos para tu currículum
+02:00 English
 
-Más: https://studyanalytic.com/examenes/mayores-25.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://studyanalytic.com/carreras/economia.html?utm_source=youtube&utm_medium=social&utm_campaign=video

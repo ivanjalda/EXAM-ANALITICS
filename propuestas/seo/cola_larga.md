@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) simulacro examen oficial ejemplos
-- (es) simulacro examen oficial errores comunes
-- (es) selectividad EBAU temas gratis
-- (es) selectividad EBAU temas paso a paso
-- (es) selectividad EBAU temas para principiantes
-- (es) selectividad EBAU temas precio
-- (es) selectividad EBAU temas mejor
 - (es) selectividad EBAU temas pdf
 - (es) selectividad EBAU temas ejemplos
 - (es) selectividad EBAU temas errores comunes
@@ -44,3 +37,10 @@
 - (en) USMLE Step 1 high yield topics for beginners
 - (en) USMLE Step 1 high yield topics price
 - (en) USMLE Step 1 high yield topics best
+- (en) USMLE Step 1 high yield topics pdf
+- (en) USMLE Step 1 high yield topics examples
+- (en) USMLE Step 1 high yield topics common mistakes
+- (en) SAT topics breakdown step by step
+- (en) SAT topics breakdown for beginners
+- (en) SAT topics breakdown price
+- (en) SAT topics breakdown best

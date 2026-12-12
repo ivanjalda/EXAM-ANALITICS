@@ -1,12 +1,12 @@
 # Nota de prensa
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 **Cómo llegar a ser: Empresa, finanzas y contabilidad**
 
-Study Analytic publica cómo llegar a ser: empresa, finanzas y contabilidad (2026-12-10). Camino paso a paso para ser Empresa, finanzas y contabilidad en España y EE. UU.: estudios, exámenes oficiales y cursos.
+Study Analytic publica cómo llegar a ser: empresa, finanzas y contabilidad (2026-12-11). Camino paso a paso para ser Empresa, finanzas y contabilidad en España y EE. UU.: estudios, exámenes oficiales y cursos.
 
 Más: https://studyanalytic.com/carreras/ade.html
 Contacto de prensa: contacto@studyanalytic.com

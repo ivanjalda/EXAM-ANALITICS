@@ -1,28 +1,8 @@
 # Bloque «siguiente paso»
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-11
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
-
-## examenes/sie.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/series-63.html">Series 63 (agente de valores estatal)</a></li><li><a href="/examenes/abogacia.html">Examen de acceso a la Abogacía y la Procura</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## examenes/hacienda.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/inspector-hacienda.html">Cuerpo Superior de Inspectores de Hacienda del Estado</a></li><li><a href="/examenes/tecnico-hacienda.html">Cuerpo Técnico de Hacienda</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## resumenes/mayores25-uc3m-historia-espana.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/mayores25-uc3m-filosofia.html">Acceso mayores de 25 (UC3M) – Historia de la Filosofía: temas que más caen y res</a></li><li><a href="/resumenes/mayores25-uc3m-geografia.html">Acceso mayores de 25 (UC3M) – Geografía de España: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## resumenes/pau-canarias-historia-espana.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/mayores25-uc3m-historia-espana.html">Acceso mayores de 25 (UC3M) – Historia de España: temas que más caen y resumen</a></li><li><a href="/resumenes/pau-canarias-filosofia.html">PAU Canarias – Historia de la Filosofía: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
 
 ## examenes/per-nautica.html
 ```html
@@ -62,4 +42,24 @@
 ## es-us/temas-gre-subject.html
 ```html
 <aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/es-us/ap-biology-temas-mas-preguntados.html">AP Biología – preguntas de respuesta libre: temas que más salen</a></li><li><a href="/es-us/ap-calculus-ab-temas-mas-preguntados.html">AP Cálculo AB – preguntas de respuesta libre: temas que más salen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/pmp.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/abogacia.html">Examen de acceso a la Abogacía y la Procura</a></li><li><a href="/examenes/cfa.html">CFA (analista financiero)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## resumenes/pau-madrid-lengua.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/mayores25-uc3m-lengua.html">Acceso mayores de 25 (UC3M) – Lengua Castellana y Literatura II: temas que más c</a></li><li><a href="/resumenes/pau-canarias-lengua.html">PAU Canarias – Lengua Castellana y Literatura II: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/acceso-grado-medio.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/acceso-grado-superior.html">Prueba de acceso a ciclos formativos de Grado Superior</a></li><li><a href="/examenes/fp-acceso-andalucia.html">Pruebas de acceso a ciclos de FP de grado medio y superior – Andalucía</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## resumenes/pau-galicia-biologia.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/ap-exams-biology.html">AP Biología – preguntas de respuesta libre: temas que más caen y resumen</a></li><li><a href="/resumenes/bir.html">BIR – Biología: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
