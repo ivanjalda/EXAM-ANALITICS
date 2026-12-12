@@ -230,23 +230,29 @@ def item_rss(titulo, texto, enlace, imagen, fecha, guid):
 
 
 def feed(hist):
-    items = []
+    items, vistos = [], set()
+
+    def poner(titulo, *resto):
+        # el mismo titulo no se repite en el canal (Google y los lectores lo ven como contenido duplicado)
+        if titulo not in vistos:
+            vistos.add(titulo)
+            items.append(item_rss(titulo, *resto))
     for h in hist[:30]:
         e, c, k = h.get("examen"), h.get("curso"), h.get("carrera")
         if e:
-            items.append(item_rss("Examen oficial del día: %s" % e["nombre"],
+            poner("Examen oficial del día: %s" % e["nombre"],
                                   "%s · %s · %s. Fechas, requisitos y temas más preguntados en Study Analytic." % (e["org"], e["periodo_es"], e.get("formato_es", "")),
-                                  WEB + "#/examen/" + e["id"], WEB + "img/pin-%s.png" % e["cat"], h["fecha"], "ex-%s-%s" % (h["fecha"], e["id"])))
+                                  WEB + "#/examen/" + e["id"], WEB + "img/pin-%s.png" % e["cat"], h["fecha"], "ex-%s-%s" % (h["fecha"], e["id"]))
         if c:
-            items.append(item_rss("Curso para tu currículum: %s" % c["n"],
+            poner("Curso para tu currículum: %s" % c["n"],
                                   "%s %s" % (c["es"], "Gratis." if c["gratis"] == "si" else ""),
-                                  WEB + "#/cursos", WEB + "img/pin-cursos.png", h["fecha"], "cu-%s" % h["fecha"]))
+                                  WEB + "#/cursos", WEB + "img/pin-cursos.png", h["fecha"], "cu-%s" % h["fecha"])
         if k:
-            items.append(item_rss("Cómo llegar a ser: %s" % k["es"], k["ruta_es"],
-                                  WEB + "#/carreras", WEB + "img/pin-carreras.png", h["fecha"], "ca-%s" % h["fecha"]))
+            poner("Cómo llegar a ser: %s" % k["es"], k["ruta_es"],
+                                  WEB + "#/carreras", WEB + "img/pin-carreras.png", h["fecha"], "ca-%s" % h["fecha"])
     for g in leer("guias.json", [])[:15]:
-        items.append(item_rss(g["titulo"], g["resumen"], WEB + g["url"], WEB + "img/pin-%s.png" % g.get("pin", "cursos"),
-                              g["fecha"], "gu-%s" % g["id"]))
+        poner(g["titulo"], g["resumen"], WEB + g["url"], WEB + "img/pin-%s.png" % g.get("pin", "cursos"),
+                              g["fecha"], "gu-%s" % g["id"])
     rss = ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Study Analytic</title>"
            "<link>%s</link><description>Exámenes oficiales de España y EE. UU., carreras y cursos para llenar tu currículum.</description>"
            "<language>es</language>%s</channel></rss>\n") % (html.escape(WEB), "".join(items))

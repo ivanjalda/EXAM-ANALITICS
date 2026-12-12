@@ -34,7 +34,6 @@ jobs:
           SECO: ${{ github.event.inputs.seco }}
           ANALITICA_CLAVE: ${{ secrets.ANALITICA_CLAVE }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-          VISAGLOBO_BOT_TOKEN: ${{ secrets.VISAGLOBO_BOT_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ES: ${{ secrets.TELEGRAM_CHAT_ES }}
           TELEGRAM_CHAT_EN: ${{ secrets.TELEGRAM_CHAT_EN }}
