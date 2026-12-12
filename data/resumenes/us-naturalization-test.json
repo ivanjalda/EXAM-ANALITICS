@@ -11,7 +11,7 @@
  "fuente": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
  "tipo": "banco",
  "generado": "motor-banco",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "convocatorias": [
   "2008 Civics Test 2008 – 100 preguntas y respuestas",
   "2025 Civics Test 2025 – 128 preguntas y respuestas"
@@ -66,7 +66,7 @@
     "states",
     "powers",
     "federal government",
-    "checks and balances"
+    "governor"
    ]
   },
   {
@@ -133,8 +133,8 @@
    "ejemplos_es": [
     "rights",
     "vote",
-    "jury",
-    "selective service"
+    "pledge of allegiance",
+    "freedom of speech"
    ]
   },
   {
@@ -151,7 +151,7 @@
     "independence day",
     "flag",
     "national anthem",
-    "statue of liberty"
+    "holidays"
    ]
   },
   {
@@ -201,8 +201,8 @@
    "ejemplos_es": [
     "federalist papers",
     "george washington",
-    "benjamin franklin",
-    "constitutional convention"
+    "constitutional convention",
+    "benjamin franklin"
    ]
   },
   {
@@ -2610,19 +2610,6 @@
    ]
   },
   {
-   "tema": "Sistema de gobierno: Congreso",
-   "texto": "What is the name of the Speaker of the House of Representatives now? • Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "anios": [
-    "2008 Civics Test 2008 – 100 preguntas y respuestas",
-    "2025 Civics Test 2025 – 128 preguntas y respuestas"
-   ]
-  },
-  {
    "tema": "Principios de la democracia estadounidense",
    "texto": "What does the judicial branch do? • Reviews laws • Explains laws • Resolves disputes (disagreements) about the law • Decides if a law goes against the (U.S.) Constitution",
    "opciones": {},
@@ -2677,6 +2664,19 @@
   {
    "tema": "Símbolos y fiestas",
    "texto": "Where is the Statue of Liberty? • New York (Harbor) • Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).] 121",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2008 Civics Test 2008 – 100 preguntas y respuestas",
+    "2025 Civics Test 2025 – 128 preguntas y respuestas"
+   ]
+  },
+  {
+   "tema": "Sistema de gobierno: Presidente y poder ejecutivo",
+   "texto": "What is the name of the President of the United States now? • Visit uscis.gov/citizenship/testupdates for the name of the President of the United States",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -2767,7 +2767,7 @@
   },
   {
    "tema": "Sistema de gobierno: federalismo y estados",
-   "texto": "Why? • (Because of) the state’s population • (Because) they have more people • (Because) some states have more people",
+   "texto": "What part of the federal government writes laws? • (U.S.) Congress • (U.S. or national) legislature • Legislative branch",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3078,8 +3078,8 @@
    ]
   },
   {
-   "tema": "Historia: Constitución y padres fundadores",
-   "texto": "The Federalist Papers supported the passage of the U.S",
+   "tema": "Sistema de gobierno: Congreso",
+   "texto": "Some states have more representatives than other states",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3091,8 +3091,8 @@
    ]
   },
   {
-   "tema": "Sistema de gobierno: Congreso",
-   "texto": "Congress? • Senate and House (of Representatives)",
+   "tema": "Historia: Constitución y padres fundadores",
+   "texto": "The Federalist Papers supported the passage of the U.S",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3275,19 +3275,6 @@
    ]
   },
   {
-   "tema": "Sistema de gobierno: Congreso",
-   "texto": "What is the name of the Speaker of the House of Representatives now? • Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "anios": [
-    "2008 Civics Test 2008 – 100 preguntas y respuestas",
-    "2025 Civics Test 2025 – 128 preguntas y respuestas"
-   ]
-  },
-  {
    "tema": "Principios de la democracia estadounidense",
    "texto": "What does the judicial branch do? • Reviews laws • Explains laws • Resolves disputes (disagreements) about the law • Decides if a law goes against the (U.S.) Constitution",
    "opciones": {},
@@ -3342,6 +3329,19 @@
   {
    "tema": "Símbolos y fiestas",
    "texto": "Where is the Statue of Liberty? • New York (Harbor) • Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).] 121",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2008 Civics Test 2008 – 100 preguntas y respuestas",
+    "2025 Civics Test 2025 – 128 preguntas y respuestas"
+   ]
+  },
+  {
+   "tema": "Sistema de gobierno: Presidente y poder ejecutivo",
+   "texto": "What is the name of the President of the United States now? • Visit uscis.gov/citizenship/testupdates for the name of the President of the United States",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3432,7 +3432,7 @@
   },
   {
    "tema": "Sistema de gobierno: federalismo y estados",
-   "texto": "Why? • (Because of) the state’s population • (Because) they have more people • (Because) some states have more people",
+   "texto": "What part of the federal government writes laws? • (U.S.) Congress • (U.S. or national) legislature • Legislative branch",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3743,8 +3743,8 @@
    ]
   },
   {
-   "tema": "Historia: Constitución y padres fundadores",
-   "texto": "The Federalist Papers supported the passage of the U.S",
+   "tema": "Sistema de gobierno: Congreso",
+   "texto": "Some states have more representatives than other states",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3756,8 +3756,8 @@
    ]
   },
   {
-   "tema": "Sistema de gobierno: Congreso",
-   "texto": "Congress? • Senate and House (of Representatives)",
+   "tema": "Historia: Constitución y padres fundadores",
+   "texto": "The Federalist Papers supported the passage of the U.S",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3849,7 +3849,7 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Derechos y responsabilidades: conceptos que más salen (rights, vote, jury) y sus preguntas repetidas."
+   "tarea": "Derechos y responsabilidades: conceptos que más salen (rights, vote, pledge of allegiance) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
@@ -3865,7 +3865,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, george washington, benjamin franklin) y sus preguntas repetidas."
+   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, george washington, constitutional convention) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

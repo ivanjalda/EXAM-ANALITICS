@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "convocatorias": [
   "2018 Convocatoria 2018/2019 (examen enero 2019)",
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
@@ -38,7 +38,7 @@
     "dolor",
     "diabetes",
     "cateter",
-    "sonda"
+    "insulina"
    ]
   },
   {
@@ -71,8 +71,8 @@
    "ejemplos_es": [
     "farmaco",
     "dosis",
-    "via intravenosa",
-    "perfusion"
+    "perfusion",
+    "via intravenosa"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "soporte vital",
     "via aerea",
+    "soporte vital",
     "hemorragia",
     "parada cardiorrespiratoria"
    ]
@@ -191,7 +191,7 @@
     "nutricion",
     "dieta",
     "proteinas",
-    "nutricion enteral"
+    "disfagia"
    ]
   },
   {
@@ -208,7 +208,7 @@
     "depresion",
     "ansiedad",
     "esquizofrenia",
-    "alucinacion"
+    "trastorno bipolar"
    ]
   },
   {
@@ -242,7 +242,7 @@
     "familia",
     "cuidados paliativos",
     "apgar familiar",
-    "final de la vida"
+    "sedacion paliativa"
    ]
   },
   {
@@ -274,8 +274,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "vigilancia de la salud",
-    "salud laboral",
-    "prevencion de riesgos"
+    "prevencion de riesgos",
+    "salud laboral"
    ]
   },
   {
@@ -6339,21 +6339,6 @@
    ]
   },
   {
-   "concepto": "variable",
-   "tema": "Investigación y estadística",
-   "salio": 5,
-   "de": 8,
-   "pct": 62,
-   "preguntas": 7,
-   "anios": [
-    "2019 Convocatoria 2019/2020 (examen enero 2020)",
-    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
-    "2021 Convocatoria 2021/2022 (examen enero 2022)",
-    "2022 Convocatoria 2022/2023 (examen enero 2023)",
-    "2025 Convocatoria 2025/2026"
-   ]
-  },
-  {
    "concepto": "muestra",
    "tema": "Investigación y estadística",
    "salio": 5,
@@ -6366,6 +6351,21 @@
     "2021 Convocatoria 2021/2022 (examen enero 2022)",
     "2022 Convocatoria 2022/2023 (examen enero 2023)",
     "2023 Convocatoria 2023/2024 (examen enero 2024)"
+   ]
+  },
+  {
+   "concepto": "variable",
+   "tema": "Investigación y estadística",
+   "salio": 5,
+   "de": 8,
+   "pct": 62,
+   "preguntas": 7,
+   "anios": [
+    "2019 Convocatoria 2019/2020 (examen enero 2020)",
+    "2020 Convocatoria 2020/2021 (examen marzo 2021)",
+    "2021 Convocatoria 2021/2022 (examen enero 2022)",
+    "2022 Convocatoria 2022/2023 (examen enero 2023)",
+    "2025 Convocatoria 2025/2026"
    ]
   },
   {
@@ -8144,7 +8144,7 @@
   },
   {
    "dias": "Días 7-9",
-   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, via intravenosa) y sus preguntas repetidas."
+   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, perfusion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -8164,7 +8164,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, hemorragia) y sus preguntas repetidas."
+   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (via aerea, soporte vital, hemorragia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",

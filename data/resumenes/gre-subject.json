@@ -11,7 +11,7 @@
  "fuente": "https://www.ets.org/gre/test-takers/subject-tests/prepare/practice-books.html",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "convocatorias": [
   "None Física – Practice Book (Form GR1775, 70 preguntas)",
   "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)"
@@ -30,8 +30,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "group",
-    "modulo",
     "ring",
+    "modulo",
     "prime"
    ]
   },
@@ -80,8 +80,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "matrix",
-    "eigenvalue",
-    "linear transformation"
+    "linear transformation",
+    "eigenvalue"
    ]
   },
   {
@@ -113,8 +113,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "orbit",
-    "angular momentum",
-    "momentum"
+    "momentum",
+    "angular momentum"
    ]
   },
   {
@@ -129,8 +129,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "circuit",
-    "electromagnetic wave",
-    "electric field"
+    "electric field",
+    "electromagnetic wave"
    ]
   },
   {
@@ -742,7 +742,7 @@
  "plan_es": [
   {
    "dias": "Días 1-2",
-   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, modulo, ring) y sus preguntas repetidas."
+   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, ring, modulo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 3-4",
@@ -754,7 +754,7 @@
   },
   {
    "dias": "Día 7",
-   "tarea": "Matemáticas: álgebra lineal: conceptos que más salen (matrix, eigenvalue, linear transformation) y sus preguntas repetidas."
+   "tarea": "Matemáticas: álgebra lineal: conceptos que más salen (matrix, linear transformation, eigenvalue) y sus preguntas repetidas."
   },
   {
    "dias": "Día 8",
@@ -762,11 +762,11 @@
   },
   {
    "dias": "Día 9",
-   "tarea": "Física: mecánica clásica: conceptos que más salen (orbit, angular momentum, momentum) y sus preguntas repetidas."
+   "tarea": "Física: mecánica clásica: conceptos que más salen (orbit, momentum, angular momentum) y sus preguntas repetidas."
   },
   {
    "dias": "Día 10",
-   "tarea": "Física: electromagnetismo: conceptos que más salen (circuit, electromagnetic wave, electric field) y sus preguntas repetidas."
+   "tarea": "Física: electromagnetismo: conceptos que más salen (circuit, electric field, electromagnetic wave) y sus preguntas repetidas."
   },
   {
    "dias": "Día 11",

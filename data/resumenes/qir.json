@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -53,7 +53,7 @@
     "cromatografia",
     "espectrometria de masas",
     "electrodo",
-    "infrarrojo"
+    "cromatografia de gases"
    ]
   },
   {
@@ -118,10 +118,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "baja",
    "ejemplos_es": [
-    "cromosoma",
-    "virus",
     "mutacion",
-    "bacteria"
+    "bacteria",
+    "virus",
+    "cromosoma"
    ]
   },
   {
@@ -5394,7 +5394,7 @@
    ]
   },
   {
-   "concepto": "gram",
+   "concepto": "mutacion",
    "tema": "Microbiología y genética",
    "salio": 2,
    "de": 6,
@@ -5406,7 +5406,7 @@
    ]
   },
   {
-   "concepto": "mutacion",
+   "concepto": "gram",
    "tema": "Microbiología y genética",
    "salio": 2,
    "de": 6,
@@ -6132,7 +6132,7 @@
   },
   {
    "dias": "Día 15",
-   "tarea": "Microbiología y genética: conceptos que más salen (cromosoma, virus, mutacion) y sus preguntas repetidas."
+   "tarea": "Microbiología y genética: conceptos que más salen (mutacion, bacteria, virus) y sus preguntas repetidas."
   },
   {
    "dias": "Día 16",

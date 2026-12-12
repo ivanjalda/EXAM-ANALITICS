@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -52,8 +52,8 @@
    "ejemplos_es": [
     "mol",
     "estequiometria",
-    "formulacion",
-    "nomenclatura"
+    "nomenclatura",
+    "formulacion"
    ]
   },
   {
@@ -86,8 +86,8 @@
    "ejemplos_es": [
     "energia de ionizacion",
     "afinidad electronica",
-    "sistema periodico",
-    "tabla periodica"
+    "radio atomico",
+    "sistema periodico"
    ]
   },
   {
@@ -170,9 +170,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "grupo funcional",
-    "aldehido",
-    "cetona"
+    "ester",
+    "cetona",
+    "aldehido"
    ]
   },
   {
@@ -186,10 +186,10 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "endotermica",
     "exotermica",
-    "entalpia",
-    "energia libre"
+    "endotermica",
+    "energia libre",
+    "entalpia"
    ]
   },
   {
@@ -1868,7 +1868,7 @@
    ]
   },
   {
-   "concepto": "grupo funcional",
+   "concepto": "aldehido",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -1880,7 +1880,7 @@
    ]
   },
   {
-   "concepto": "aldehido",
+   "concepto": "grupo funcional",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2551,7 +2551,7 @@
   },
   {
    "dias": "Días 6-9",
-   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, formulacion) y sus preguntas repetidas."
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, nomenclatura) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -2559,7 +2559,7 @@
   },
   {
    "dias": "Días 13-14",
-   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, sistema periodico) y sus preguntas repetidas."
+   "tarea": "Sistema periodico y propiedades: conceptos que más salen (energia de ionizacion, afinidad electronica, radio atomico) y sus preguntas repetidas."
   },
   {
    "dias": "Días 15-16",
@@ -2579,11 +2579,11 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, aldehido) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, ester, cetona) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (endotermica, exotermica, entalpia) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, energia libre) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

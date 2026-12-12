@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -35,8 +35,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "infarto",
-    "electrocardiograma",
     "hipertension arterial",
+    "electrocardiograma",
     "fibrilacion auricular"
    ]
   },
@@ -68,10 +68,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "gestacion",
     "embarazo",
-    "parto",
-    "cancer de mama"
+    "gestacion",
+    "cancer de mama",
+    "parto"
    ]
   },
   {
@@ -88,7 +88,7 @@
     "creatinina",
     "filtrado glomerular",
     "hematuria",
-    "glomerulonefritis"
+    "proteinuria"
    ]
   },
   {
@@ -105,7 +105,7 @@
     "endoscopia",
     "cirrosis",
     "colonoscopia",
-    "colitis ulcerosa"
+    "hepatitis"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "ejemplos_es": [
     "fractura",
     "cadera",
-    "rodilla",
-    "luxacion"
+    "luxacion",
+    "rodilla"
    ]
   },
   {
@@ -156,7 +156,7 @@
     "antibiotico",
     "vih",
     "herpes",
-    "tuberculosis"
+    "vancomicina"
    ]
   },
   {
@@ -170,8 +170,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "baja",
    "ejemplos_es": [
-    "parkinson",
     "demencia",
+    "parkinson",
     "cefalea",
     "alzheimer"
    ]
@@ -204,8 +204,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "antipsicotico",
     "litio",
+    "antipsicotico",
     "esquizofrenia",
     "depresion"
    ]
@@ -273,8 +273,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "lactante",
-    "sarampion",
     "recien nacido",
+    "sarampion",
     "kawasaki"
    ]
   },
@@ -377,7 +377,7 @@
     "linfocitos t",
     "linfocitos b",
     "interleucina",
-    "inmunoglobulina"
+    "hla"
    ]
   },
   {
@@ -394,7 +394,7 @@
     "hipoacusia",
     "acufenos",
     "vertigo",
-    "paralisis facial"
+    "laringe"
    ]
   },
   {
@@ -410,8 +410,8 @@
    "ejemplos_es": [
     "mutacion",
     "cromosoma",
-    "penetrancia",
-    "klinefelter"
+    "cariotipo",
+    "herencia autosomica dominante"
    ]
   },
   {
@@ -445,7 +445,7 @@
     "sensibilidad",
     "especificidad",
     "valor predictivo",
-    "variable"
+    "tamaño muestral"
    ]
   },
   {
@@ -459,9 +459,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "colecistitis",
     "apendicitis",
-    "obstruccion intestinal",
+    "colecistitis",
+    "diverticulitis",
     "peritonitis"
    ]
   },
@@ -494,9 +494,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "hormona",
+    "filtracion glomerular",
     "vitamina",
-    "potencial de accion",
-    "filtracion glomerular"
+    "potencial de accion"
    ]
   },
   {
@@ -529,8 +529,8 @@
    "ejemplos_es": [
     "cancer de prostata",
     "psa",
-    "reflujo vesicoureteral",
-    "hiperplasia benigna de prostata"
+    "hiperplasia benigna de prostata",
+    "reflujo vesicoureteral"
    ]
   },
   {
@@ -545,9 +545,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "carcinoma basocelular",
-    "dermatitis atopica",
+    "psoriasis",
     "stevens-johnson",
-    "psoriasis"
+    "liquen plano"
    ]
   },
   {
@@ -562,9 +562,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "traumatismo craneoencefalico",
-    "traumatismo toracico",
     "hematoma subdural",
-    "glasgow"
+    "glasgow",
+    "traumatismo toracico"
    ]
   },
   {
@@ -579,9 +579,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "eutanasia",
-    "secreto profesional",
-    "historia clinica",
-    "seguridad del paciente"
+    "no maleficencia",
+    "limitacion del esfuerzo terapeutico",
+    "instrucciones previas"
    ]
   },
   {
@@ -10094,7 +10094,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cardiología: conceptos que más salen (infarto, electrocardiograma, hipertension arterial) y sus preguntas repetidas."
+   "tarea": "Cardiología: conceptos que más salen (infarto, hipertension arterial, electrocardiograma) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -10102,7 +10102,7 @@
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Ginecología y Obstetricia: conceptos que más salen (gestacion, embarazo, parto) y sus preguntas repetidas."
+   "tarea": "Ginecología y Obstetricia: conceptos que más salen (embarazo, gestacion, cancer de mama) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
@@ -10118,7 +10118,7 @@
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, rodilla) y sus preguntas repetidas."
+   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, luxacion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -10126,7 +10126,7 @@
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Neurología: conceptos que más salen (parkinson, demencia, cefalea) y sus preguntas repetidas."
+   "tarea": "Neurología: conceptos que más salen (demencia, parkinson, cefalea) y sus preguntas repetidas."
   },
   {
    "dias": "Días 22-23",
@@ -10134,7 +10134,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Psiquiatría: conceptos que más salen (antipsicotico, litio, esquizofrenia) y sus preguntas repetidas."
+   "tarea": "Psiquiatría: conceptos que más salen (litio, antipsicotico, esquizofrenia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
