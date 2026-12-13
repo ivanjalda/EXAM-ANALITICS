@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -47,8 +47,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "acido",
-    "base",
     "neutralizacion",
+    "base",
     "bronsted"
    ]
   },
@@ -111,9 +111,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "isomeria",
-    "ester",
     "alcohol",
-    "organica"
+    "ester",
+    "acido carboxilico"
    ]
   },
   {
@@ -127,8 +127,8 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "polaridad",
     "enlace",
+    "polaridad",
     "lewis",
     "metalico"
    ]
@@ -193,8 +193,8 @@
    "ejemplos_es": [
     "entalpia",
     "entropia",
-    "hess",
-    "entalpia de formacion"
+    "entalpia de formacion",
+    "hess"
    ]
   },
   {
@@ -209,8 +209,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "cinetica",
-    "catalizador",
-    "velocidad de reaccion"
+    "velocidad de reaccion",
+    "catalizador"
    ]
   }
  ],
@@ -4382,7 +4382,7 @@
   },
   {
    "tema": "Acidos y bases",
-   "texto": "Razone, en base a sus configuraciones electrónicas, el grupo y periodo al que pertenecen A y B",
+   "texto": "Justifique, en base a sus configuraciones electrónicas, el grupo y el periodo al que pertenece cada uno",
    "opciones": {},
    "correcta": null,
    "salio": 5,
@@ -5547,7 +5547,7 @@
   },
   {
    "tema": "Acidos y bases",
-   "texto": "Razone, en base a sus configuraciones electrónicas, el grupo y periodo al que pertenecen A y B",
+   "texto": "Justifique, en base a sus configuraciones electrónicas, el grupo y el periodo al que pertenece cada uno",
    "opciones": {},
    "correcta": null,
    "salio": 5,
@@ -6604,7 +6604,7 @@
  "plan_es": [
   {
    "dias": "Días 1-5",
-   "tarea": "Acidos y bases: conceptos que más salen (acido, base, neutralizacion) y sus preguntas repetidas."
+   "tarea": "Acidos y bases: conceptos que más salen (acido, neutralizacion, base) y sus preguntas repetidas."
   },
   {
    "dias": "Días 6-9",
@@ -6620,11 +6620,11 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Quimica organica: conceptos que más salen (isomeria, ester, alcohol) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (isomeria, alcohol, ester) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Enlace quimico: conceptos que más salen (polaridad, enlace, lewis) y sus preguntas repetidas."
+   "tarea": "Enlace quimico: conceptos que más salen (enlace, polaridad, lewis) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -6640,7 +6640,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (entalpia, entropia, hess) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (entalpia, entropia, entalpia de formacion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

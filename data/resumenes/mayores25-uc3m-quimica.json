@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -87,7 +87,7 @@
     "energia de ionizacion",
     "afinidad electronica",
     "radio atomico",
-    "sistema periodico"
+    "tabla periodica"
    ]
   },
   {
@@ -104,7 +104,7 @@
     "anodo",
     "catodo",
     "oxidacion",
-    "pila"
+    "reduccion"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "polaridad"
+    "fuerzas intermoleculares"
    ]
   },
   {
@@ -136,8 +136,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "atomo",
-    "numeros cuanticos",
     "orbital",
+    "numeros cuanticos",
     "configuracion electronica"
    ]
   },
@@ -154,8 +154,8 @@
    "ejemplos_es": [
     "cinetica",
     "catalizador",
-    "ecuacion de velocidad",
-    "velocidad de reaccion"
+    "velocidad de reaccion",
+    "ecuacion de velocidad"
    ]
   },
   {
@@ -170,8 +170,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "ester",
     "cetona",
+    "ester",
     "aldehido"
    ]
   },
@@ -188,8 +188,8 @@
    "ejemplos_es": [
     "exotermica",
     "endotermica",
-    "energia libre",
-    "entalpia"
+    "entalpia",
+    "energia libre"
    ]
   },
   {
@@ -1649,19 +1649,6 @@
    ]
   },
   {
-   "concepto": "numeros cuanticos",
-   "tema": "Estructura atomica",
-   "salio": 3,
-   "de": 6,
-   "pct": 50,
-   "preguntas": 3,
-   "anios": [
-    "2017 Convocatoria anual",
-    "2018 Convocatoria anual",
-    "2023 Convocatoria anual"
-   ]
-  },
-  {
    "concepto": "orbital",
    "tema": "Estructura atomica",
    "salio": 3,
@@ -1672,6 +1659,19 @@
     "2017 Convocatoria anual",
     "2018 Convocatoria anual",
     "2026 Prueba (examen 1)"
+   ]
+  },
+  {
+   "concepto": "numeros cuanticos",
+   "tema": "Estructura atomica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2023 Convocatoria anual"
    ]
   },
   {
@@ -1832,7 +1832,7 @@
    ]
   },
   {
-   "concepto": "nomenclatura",
+   "concepto": "formulacion",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
@@ -1844,7 +1844,7 @@
    ]
   },
   {
-   "concepto": "formulacion",
+   "concepto": "nomenclatura",
    "tema": "Formulacion y estequiometria",
    "salio": 2,
    "de": 6,
@@ -2571,19 +2571,19 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Estructura atomica: conceptos que más salen (atomo, numeros cuanticos, orbital) y sus preguntas repetidas."
+   "tarea": "Estructura atomica: conceptos que más salen (atomo, orbital, numeros cuanticos) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
-   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, ecuacion de velocidad) y sus preguntas repetidas."
+   "tarea": "Cinetica quimica: conceptos que más salen (cinetica, catalizador, velocidad de reaccion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, ester, cetona) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, ester) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, energia libre) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, entalpia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

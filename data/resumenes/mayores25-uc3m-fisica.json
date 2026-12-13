@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -40,7 +40,7 @@
     "orbita",
     "gravitacion",
     "satelite",
-    "campo gravitatorio"
+    "gravitatorio"
    ]
   },
   {
@@ -185,8 +185,8 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "fuerza electromotriz",
     "corriente inducida",
+    "fuerza electromotriz",
     "induccion",
     "flujo magnetico"
    ]
@@ -2981,7 +2981,7 @@
    ]
   },
   {
-   "concepto": "gravitatorio",
+   "concepto": "campo gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 3,
    "de": 10,
@@ -2994,7 +2994,7 @@
    ]
   },
   {
-   "concepto": "campo gravitatorio",
+   "concepto": "gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 3,
    "de": 10,
@@ -3464,19 +3464,6 @@
    ]
   },
   {
-   "tema": "Ondas",
-   "texto": "Pregunta 5.a) La longitud de onda umbral es la longitud de onda del fotón que tienen la misma energía que el trabajo de extracción, em este caso 1,2 eV que son:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 10,
-   "pct": 20,
-   "anios": [
-    "2019 Convocatoria anual",
-    "2020 Convocatoria anual"
-   ]
-  },
-  {
    "tema": "Optica geometrica",
    "texto": "Un objeto de 2 cm de altura, situado a la izquierda de una lente delgada, forma una imagen real de 1.5 cm de altura a una distancia de 10 cm de la lente",
    "opciones": {},
@@ -3629,6 +3616,19 @@
    "pct": 20,
    "anios": [
     "2017 Convocatoria anual",
+    "2020 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "La longitud de onda umbral para dicho metal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2019 Convocatoria anual",
     "2020 Convocatoria anual"
    ]
   },
@@ -4005,19 +4005,6 @@
    ]
   },
   {
-   "tema": "Ondas",
-   "texto": "Pregunta 5.a) La longitud de onda umbral es la longitud de onda del fotón que tienen la misma energía que el trabajo de extracción, em este caso 1,2 eV que son:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 10,
-   "pct": 20,
-   "anios": [
-    "2019 Convocatoria anual",
-    "2020 Convocatoria anual"
-   ]
-  },
-  {
    "tema": "Optica geometrica",
    "texto": "Un objeto de 2 cm de altura, situado a la izquierda de una lente delgada, forma una imagen real de 1.5 cm de altura a una distancia de 10 cm de la lente",
    "opciones": {},
@@ -4170,6 +4157,19 @@
    "pct": 20,
    "anios": [
     "2017 Convocatoria anual",
+    "2020 Convocatoria anual"
+   ]
+  },
+  {
+   "tema": "Ondas",
+   "texto": "La longitud de onda umbral para dicho metal",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "anios": [
+    "2019 Convocatoria anual",
     "2020 Convocatoria anual"
    ]
   },

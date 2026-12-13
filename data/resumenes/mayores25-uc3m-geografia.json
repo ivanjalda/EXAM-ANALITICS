@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -38,7 +38,7 @@
     "clima",
     "precipitaciones",
     "temperaturas",
-    "oceanico"
+    "mediterraneo"
    ]
   },
   {
@@ -54,8 +54,8 @@
    "ejemplos_es": [
     "poblacion",
     "densidad",
-    "piramide de poblacion",
-    "crecimiento natural"
+    "crecimiento natural",
+    "piramide de poblacion"
    ]
   },
   {
@@ -70,9 +70,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "ciudad",
-    "ensanche",
     "periferia",
-    "urbanizacion"
+    "ensanche",
+    "casco historico"
    ]
   },
   {
@@ -119,8 +119,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "industria",
-    "reconversion industrial",
     "energia",
+    "reconversion industrial",
     "deslocalizacion"
    ]
   },
@@ -150,8 +150,8 @@
    "ultima": "2025 Convocatoria anual",
    "tendencia": "sube",
    "ejemplos_es": [
-    "pac",
-    "ganaderia"
+    "ganaderia",
+    "pac"
    ]
   },
   {
@@ -642,7 +642,7 @@
    ]
   },
   {
-   "concepto": "precipitaciones",
+   "concepto": "temperaturas",
    "tema": "Clima",
    "salio": 3,
    "de": 8,
@@ -655,7 +655,7 @@
    ]
   },
   {
-   "concepto": "temperaturas",
+   "concepto": "precipitaciones",
    "tema": "Clima",
    "salio": 3,
    "de": 8,
@@ -1057,11 +1057,11 @@
   },
   {
    "dias": "Días 9-14",
-   "tarea": "Poblacion: conceptos que más salen (poblacion, densidad, piramide de poblacion) y sus preguntas repetidas."
+   "tarea": "Poblacion: conceptos que más salen (poblacion, densidad, crecimiento natural) y sus preguntas repetidas."
   },
   {
    "dias": "Días 15-17",
-   "tarea": "Ciudad y urbanismo: conceptos que más salen (ciudad, ensanche, periferia) y sus preguntas repetidas."
+   "tarea": "Ciudad y urbanismo: conceptos que más salen (ciudad, periferia, ensanche) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -1073,7 +1073,7 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Industria y energia: conceptos que más salen (industria, reconversion industrial, energia) y sus preguntas repetidas."
+   "tarea": "Industria y energia: conceptos que más salen (industria, energia, reconversion industrial) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
@@ -1081,7 +1081,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Espacio rural y sector primario: conceptos que más salen (pac, ganaderia) y sus preguntas repetidas."
+   "tarea": "Espacio rural y sector primario: conceptos que más salen (ganaderia, pac) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

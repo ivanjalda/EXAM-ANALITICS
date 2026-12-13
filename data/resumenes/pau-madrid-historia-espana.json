@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "convocatorias": [
   "2020 Julio (ordinaria, día 6)",
   "2020 Julio (ordinaria, día 7)",
@@ -47,8 +47,8 @@
    "ejemplos_es": [
     "granada",
     "al-andalus",
-    "nazari",
-    "taifas"
+    "taifas",
+    "nazari"
    ]
   },
   {
@@ -113,8 +113,8 @@
    "ultima": "2026 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "navarra",
     "castilla",
+    "navarra",
     "cortes",
     "repoblacion"
    ]
@@ -133,7 +133,7 @@
     "utrecht",
     "guerra de sucesion",
     "decretos de nueva planta",
-    "despotismo ilustrado"
+    "ilustracion"
    ]
   },
   {
@@ -200,8 +200,8 @@
    "ejemplos_es": [
     "union europea",
     "transicion",
-    "estado de las autonomias",
-    "constitucion de 1978"
+    "constitucion de 1978",
+    "estado de las autonomias"
    ]
   },
   {
@@ -267,8 +267,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "primo de rivera",
-    "alfonso xiii",
     "marruecos",
+    "alfonso xiii",
     "crisis de 1917"
    ]
   },
@@ -3321,7 +3321,7 @@
    ]
   },
   {
-   "concepto": "castilla",
+   "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3367,7 +3367,7 @@
    ]
   },
   {
-   "concepto": "aragon",
+   "concepto": "castilla",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3492,7 +3492,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
    "de": 18,
@@ -3512,7 +3512,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
    "de": 18,
@@ -3820,6 +3820,23 @@
    ]
   },
   {
+   "concepto": "emirato",
+   "tema": "Al-Andalus",
+   "salio": 7,
+   "de": 18,
+   "pct": 39,
+   "preguntas": 7,
+   "anios": [
+    "2020 Julio (ordinaria, día 6)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio (día 7)",
+    "2021 Junio (día 8)",
+    "2022 Julio",
+    "2022 Junio (día 6)",
+    "2023 Junio (día 5)"
+   ]
+  },
+  {
    "concepto": "cordoba",
    "tema": "Al-Andalus",
    "salio": 7,
@@ -3838,23 +3855,6 @@
   },
   {
    "concepto": "califato",
-   "tema": "Al-Andalus",
-   "salio": 7,
-   "de": 18,
-   "pct": 39,
-   "preguntas": 7,
-   "anios": [
-    "2020 Julio (ordinaria, día 6)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Junio (día 7)",
-    "2021 Junio (día 8)",
-    "2022 Julio",
-    "2022 Junio (día 6)",
-    "2023 Junio (día 5)"
-   ]
-  },
-  {
-   "concepto": "emirato",
    "tema": "Al-Andalus",
    "salio": 7,
    "de": 18,
@@ -3905,7 +3905,7 @@
    ]
   },
   {
-   "concepto": "fenicios",
+   "concepto": "griegos",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -3922,7 +3922,7 @@
    ]
   },
   {
-   "concepto": "griegos",
+   "concepto": "fenicios",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 18,
@@ -6051,7 +6051,7 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Al-Andalus: conceptos que más salen (granada, al-andalus, nazari) y sus preguntas repetidas."
+   "tarea": "Al-Andalus: conceptos que más salen (granada, al-andalus, taifas) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
@@ -6067,7 +6067,7 @@
   },
   {
    "dias": "Días 11-12",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (navarra, castilla, cortes) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, navarra, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Días 13-14",
@@ -6087,7 +6087,7 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, estado de las autonomias) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, constitucion de 1978) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",

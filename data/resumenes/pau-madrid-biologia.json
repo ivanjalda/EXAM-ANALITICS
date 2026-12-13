@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "convocatorias": [
   "2020 Julio (ordinaria)",
   "2020 Septiembre (extraordinaria)",
@@ -161,8 +161,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "antigeno",
-    "linfocitos",
     "anticuerpo",
+    "linfocitos",
     "sistema inmunitario"
    ]
   },
@@ -197,7 +197,7 @@
     "glucosa",
     "glucidos",
     "monosacaridos",
-    "glucogeno"
+    "almidon"
    ]
   },
   {
@@ -247,8 +247,8 @@
    "ejemplos_es": [
     "mutacion",
     "mutaciones",
-    "evolucion",
-    "agentes mutagenicos"
+    "agentes mutagenicos",
+    "evolucion"
    ]
   },
   {
@@ -262,10 +262,10 @@
    "ultima": "2025 Junio (coincidentes)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "adn recombinante",
     "biotecnologia",
-    "clonacion",
-    "ingenieria genetica"
+    "adn recombinante",
+    "ingenieria genetica",
+    "clonacion"
    ]
   },
   {
@@ -280,9 +280,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "agua",
-    "sales minerales",
-    "tampon",
-    "osmosis"
+    "osmosis",
+    "puente de hidrogeno",
+    "tampon"
    ]
   },
   {
@@ -3796,23 +3796,6 @@
    ]
   },
   {
-   "concepto": "transcripcion",
-   "tema": "Genetica molecular",
-   "salio": 7,
-   "de": 14,
-   "pct": 50,
-   "preguntas": 8,
-   "anios": [
-    "2020 Julio (ordinaria)",
-    "2020 Septiembre (extraordinaria)",
-    "2021 Junio",
-    "2023 Junio",
-    "2024 Julio",
-    "2024 Junio",
-    "2025 Julio"
-   ]
-  },
-  {
    "concepto": "traduccion",
    "tema": "Genetica molecular",
    "salio": 7,
@@ -3827,6 +3810,23 @@
     "2024 Junio",
     "2025 Julio",
     "2025 Junio"
+   ]
+  },
+  {
+   "concepto": "transcripcion",
+   "tema": "Genetica molecular",
+   "salio": 7,
+   "de": 14,
+   "pct": 50,
+   "preguntas": 8,
+   "anios": [
+    "2020 Julio (ordinaria)",
+    "2020 Septiembre (extraordinaria)",
+    "2021 Junio",
+    "2023 Junio",
+    "2024 Julio",
+    "2024 Junio",
+    "2025 Julio"
    ]
   },
   {
@@ -4952,7 +4952,7 @@
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Inmunologia: conceptos que más salen (antigeno, linfocitos, anticuerpo) y sus preguntas repetidas."
+   "tarea": "Inmunologia: conceptos que más salen (antigeno, anticuerpo, linfocitos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 20-21",

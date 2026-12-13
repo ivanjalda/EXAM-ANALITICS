@@ -11,7 +11,7 @@
  "fuente": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
  "tipo": "banco",
  "generado": "motor-banco",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "convocatorias": [
   "2008 Civics Test 2008 – 100 preguntas y respuestas",
   "2025 Civics Test 2025 – 128 preguntas y respuestas"
@@ -66,7 +66,7 @@
     "states",
     "powers",
     "federal government",
-    "governor"
+    "checks and balances"
    ]
   },
   {
@@ -100,7 +100,7 @@
     "world war i",
     "world war ii",
     "civil rights",
-    "martin luther king"
+    "korean war"
    ]
   },
   {
@@ -117,7 +117,7 @@
     "civil war",
     "emancipation proclamation",
     "war of 1812",
-    "abraham lincoln"
+    "mexican-american war"
    ]
   },
   {
@@ -131,10 +131,10 @@
    "ultima": "2025 Civics Test 2025 – 128 preguntas y respuestas",
    "tendencia": "estable",
    "ejemplos_es": [
-    "rights",
     "vote",
+    "rights",
     "pledge of allegiance",
-    "freedom of speech"
+    "jury"
    ]
   },
   {
@@ -184,8 +184,8 @@
    "ejemplos_es": [
     "independence",
     "colonists",
-    "native americans",
-    "slaves"
+    "slaves",
+    "native americans"
    ]
   },
   {
@@ -201,8 +201,8 @@
    "ejemplos_es": [
     "federalist papers",
     "george washington",
-    "constitutional convention",
-    "benjamin franklin"
+    "benjamin franklin",
+    "constitutional convention"
    ]
   },
   {
@@ -219,7 +219,7 @@
     "territory",
     "ocean",
     "border",
-    "mississippi"
+    "missouri"
    ]
   }
  ],
@@ -2261,7 +2261,7 @@
    ]
   },
   {
-   "concepto": "checks and balances",
+   "concepto": "separation of powers",
    "tema": "Sistema de gobierno: federalismo y estados",
    "salio": 2,
    "de": 2,
@@ -2273,7 +2273,7 @@
    ]
   },
   {
-   "concepto": "separation of powers",
+   "concepto": "checks and balances",
    "tema": "Sistema de gobierno: federalismo y estados",
    "salio": 2,
    "de": 2,
@@ -2610,6 +2610,19 @@
    ]
   },
   {
+   "tema": "Sistema de gobierno: Congreso",
+   "texto": "What is the name of the Speaker of the House of Representatives now? • Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2008 Civics Test 2008 – 100 preguntas y respuestas",
+    "2025 Civics Test 2025 – 128 preguntas y respuestas"
+   ]
+  },
+  {
    "tema": "Principios de la democracia estadounidense",
    "texto": "What does the judicial branch do? • Reviews laws • Explains laws • Resolves disputes (disagreements) about the law • Decides if a law goes against the (U.S.) Constitution",
    "opciones": {},
@@ -2664,19 +2677,6 @@
   {
    "tema": "Símbolos y fiestas",
    "texto": "Where is the Statue of Liberty? • New York (Harbor) • Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).] 121",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "anios": [
-    "2008 Civics Test 2008 – 100 preguntas y respuestas",
-    "2025 Civics Test 2025 – 128 preguntas y respuestas"
-   ]
-  },
-  {
-   "tema": "Sistema de gobierno: Presidente y poder ejecutivo",
-   "texto": "What is the name of the President of the United States now? • Visit uscis.gov/citizenship/testupdates for the name of the President of the United States",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3275,6 +3275,19 @@
    ]
   },
   {
+   "tema": "Sistema de gobierno: Congreso",
+   "texto": "What is the name of the Speaker of the House of Representatives now? • Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives",
+   "opciones": {},
+   "correcta": null,
+   "salio": 2,
+   "de": 2,
+   "pct": 100,
+   "anios": [
+    "2008 Civics Test 2008 – 100 preguntas y respuestas",
+    "2025 Civics Test 2025 – 128 preguntas y respuestas"
+   ]
+  },
+  {
    "tema": "Principios de la democracia estadounidense",
    "texto": "What does the judicial branch do? • Reviews laws • Explains laws • Resolves disputes (disagreements) about the law • Decides if a law goes against the (U.S.) Constitution",
    "opciones": {},
@@ -3329,19 +3342,6 @@
   {
    "tema": "Símbolos y fiestas",
    "texto": "Where is the Statue of Liberty? • New York (Harbor) • Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).] 121",
-   "opciones": {},
-   "correcta": null,
-   "salio": 2,
-   "de": 2,
-   "pct": 100,
-   "anios": [
-    "2008 Civics Test 2008 – 100 preguntas y respuestas",
-    "2025 Civics Test 2025 – 128 preguntas y respuestas"
-   ]
-  },
-  {
-   "tema": "Sistema de gobierno: Presidente y poder ejecutivo",
-   "texto": "What is the name of the President of the United States now? • Visit uscis.gov/citizenship/testupdates for the name of the President of the United States",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3849,7 +3849,7 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Derechos y responsabilidades: conceptos que más salen (rights, vote, pledge of allegiance) y sus preguntas repetidas."
+   "tarea": "Derechos y responsabilidades: conceptos que más salen (vote, rights, pledge of allegiance) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
@@ -3861,11 +3861,11 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Historia: periodo colonial e independencia: conceptos que más salen (independence, colonists, native americans) y sus preguntas repetidas."
+   "tarea": "Historia: periodo colonial e independencia: conceptos que más salen (independence, colonists, slaves) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, george washington, constitutional convention) y sus preguntas repetidas."
+   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, george washington, benjamin franklin) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
