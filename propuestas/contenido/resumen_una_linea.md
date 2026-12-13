@@ -1,6 +1,6 @@
 # Resumen de una línea
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -14,6 +14,7 @@
 - examenes/pau-galicia.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Galicia) (CiUG – Comisión Interuniversitaria de Galicia): requisitos, cuándo es, formato, temas que más caen y enlace oficial.</p>`
 - examenes/pau-madrid.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid) (Comunidad de Madrid y universidades públicas madrileñas): requisitos, cuándo es, formato, temas que más cae</p>`
 - examenes/us-naturalization-test.html: `<p class="resumen"><strong>En una línea:</strong> Examen de naturalización: cívica e inglés (U.S.</p>`
+- guias/examenes-de-oposiciones-y-empleo-publico-espana-frente-a-ee-uu.html: `<p class="resumen"><strong>En una línea:</strong> 19 exámenes oficiales en España y 3 en EE.</p>`
 - resumenes/uned-m25-biologia.html: `<p class="resumen"><strong>En una línea:</strong> Resumen de Biología (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.</p>`
 - resumenes/uned-m25-lengua-castellana.html: `<p class="resumen"><strong>En una línea:</strong> Resumen de Lengua Castellana (Acceso a la universidad para mayores de 25 años): 16 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.</p>`
 - resumenes/usmle.html: `<p class="resumen"><strong>En una línea:</strong> Resumen de USMLE – Step 1, Step 2 CK y Step 3 (USMLE – Step 1, Step 2 CK y Step 3): 2 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.</p>`

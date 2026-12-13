@@ -1,6 +1,6 @@
 # Precarga de la imagen principal
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
 
@@ -18,6 +18,7 @@
 - resumenes/uned-m25-lengua-castellana.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - resumenes/uned-m25-biologia.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/us-naturalization-test.html: `<link rel="preload" as="image" href="../img/logo.svg">`
+- guias/examenes-de-oposiciones-y-empleo-publico-espana-frente-a-ee-uu.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - resumenes/usmle.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-comunitat-valenciana.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - resumenes/uned-m25-economia-de-empresa.html: `<link rel="preload" as="image" href="../img/logo.svg">`
@@ -33,4 +34,3 @@
 - examenes/mayores-ucm.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - resumenes/uned-m25-portugues.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-asturias.html: `<link rel="preload" as="image" href="../img/logo.svg">`
-- examenes/mayores-us.html: `<link rel="preload" as="image" href="../img/logo.svg">`

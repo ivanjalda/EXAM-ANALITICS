@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -40,7 +40,7 @@ Eje sugerido: es-us/ap-calculus-ab-temas-mas-preguntados.html
 ## tested (17 páginas)
 Eje sugerido: us/index.html
 
-## Páginas huérfanas (81)
+## Páginas huérfanas (77)
 - carreras/arquitectura.html
 - carreras/bellas-artes-diseno.html
 - carreras/biologia.html
@@ -68,8 +68,6 @@ Eje sugerido: us/index.html
 - carreras/tseducacion-infantil-fp.html
 - carreras/turismo.html
 - carreras/veterinaria.html
-- examenes/asvab.html
-- examenes/bomberos.html
 - examenes/br-celpe-bras-naturalizacao.html
 - examenes/cap-conductores.html
 - examenes/cdl.html
@@ -81,10 +79,8 @@ Eje sugerido: us/index.html
 - examenes/duolingo-english-test.html
 - examenes/ee-kodakondsuse-eksam.html
 - examenes/einbuergerungstest.html
-- examenes/ertzaintza.html
 - examenes/examen-civique-naturalisation.html
 - examenes/faa-private-pilot.html
-- examenes/fsot.html
 - examenes/goethe.html
 - examenes/gr-pegp.html
 - examenes/hsk.html
@@ -107,13 +103,13 @@ Eje sugerido: us/index.html
 - examenes/statsborgerproven.html
 - examenes/suiza-naturalizacion.html
 - examenes/trinity-ise.html
-- examenes/usps-vea.html
 - guias/como-ser-medicina-en-espana-y-en-ee-uu.html
 - guias/como-ser-psicologia-en-espana-y-en-ee-uu.html
 - guias/como-ser-psiquiatria-en-espana-y-en-ee-uu.html
 - guias/cursos-gratis-con-certificado-de-psicologia-y-salud-mental-para-llenar.html
 - guias/cursos-gratis-con-certificado-de-sanidad-para-llenar-tu-curriculum.html
 - guias/cursos-gratis-con-certificado-de-tecnologia-e-informatica-para-llenar-.html
+- guias/examenes-de-oposiciones-y-empleo-publico-espana-frente-a-ee-uu.html
 - guias/examenes-de-psicologia-y-psiquiatria-espana-frente-a-ee-uu.html
 - guias/examenes-de-sanidad-y-medicina-espana-frente-a-ee-uu.html
 - guias/guia-bir-qir-y-rfir-biologia-quimica-y-radiofisica-como-prepararlo-pas.html

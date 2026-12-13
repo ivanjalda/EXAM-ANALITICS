@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) selectividad EBAU temas pdf
-- (es) selectividad EBAU temas ejemplos
-- (es) selectividad EBAU temas errores comunes
-- (es) acceso a la universidad mayores de 25 errores comunes
-- (es) examen PIR gratis
-- (es) examen PIR paso a paso
-- (es) examen PIR para principiantes
 - (es) examen PIR precio
 - (es) examen PIR mejor
 - (es) examen PIR pdf
@@ -44,3 +37,10 @@
 - (en) SAT topics breakdown for beginners
 - (en) SAT topics breakdown price
 - (en) SAT topics breakdown best
+- (en) SAT topics breakdown pdf
+- (en) SAT topics breakdown examples
+- (en) SAT topics breakdown common mistakes
+- (en) LSAT preparation free
+- (en) LSAT preparation step by step
+- (en) LSAT preparation for beginners
+- (en) LSAT preparation price

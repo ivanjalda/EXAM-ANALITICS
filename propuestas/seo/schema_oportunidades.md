@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (128)
+## Article (127)
 - carreras/ade.html
 - carreras/derecho.html
 - examenes/abpn.html
@@ -46,11 +46,8 @@
 - examenes/fp-acceso-cataluna.html
 - examenes/fp-acceso-comunitat-valenciana.html
 
-## BreadcrumbList (336)
-- es-us/ap-us-history-temas-mas-preguntados.html
+## BreadcrumbList (334)
 - es-us/index.html
-- es-us/materias-mee-examen-abogacia.html
-- es-us/preguntas-examen-ciudadania-americana.html
 - es-us/sat-que-entra-preguntas-por-tema.html
 - es-us/temas-gre-subject.html
 - es-us/temas-mas-preguntados-act.html
@@ -87,4 +84,7 @@
 - examenes/bomberos.html
 - examenes/br-celpe-bras-naturalizacao.html
 - examenes/cambridge.html
+- examenes/canada-citizenship-test.html
+- examenes/cap-conductores.html
+- examenes/carrera-judicial-fiscal.html
 

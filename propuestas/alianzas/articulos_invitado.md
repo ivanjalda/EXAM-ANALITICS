@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-12
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «COMLEX-USA» → enlazar a https://studyanalytic.com/examenes/comlex.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «BIR – Biología: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/bir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Acceso mayores de 25 (UC3M) – Biología: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/mayores25-uc3m-biologia.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «GMAT» → enlazar a https://studyanalytic.com/examenes/gmat.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «MPJE (legislación farmacéutica por estado)» → enlazar a https://studyanalytic.com/examenes/mpje.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cambridge English (B2 First, C1 Advanced, C2)» → enlazar a https://studyanalytic.com/examenes/cambridge.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PAU Comunidad de Madrid – Inglés (Lengua Extranjera II): temas que más caen y re» → enlazar a https://studyanalytic.com/resumenes/pau-madrid-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Series 63 (agente de valores estatal)» → enlazar a https://studyanalytic.com/examenes/series-63.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «FAFSA – Solicitud gratuita de ayuda federal para estudiantes» → enlazar a https://studyanalytic.com/examenes/us-fafsa.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PAU Galicia – Inglés (Lengua Extranjera II): temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-galicia-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: temas que más caen en el MIR](https://www.google.com/search?q=%22escribe+para+nosotros%22+temas+que+m%C3%A1s+caen+en+el+MIR)
