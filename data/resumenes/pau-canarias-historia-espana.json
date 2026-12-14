@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -122,8 +122,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "reyes catolicos",
-    "union dinastica"
+    "union dinastica",
+    "reyes catolicos"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "desamortizacion",
-    "mendizabal",
     "isabel ii",
+    "mendizabal",
     "sexenio democratico"
    ]
   },
@@ -157,7 +157,7 @@
     "castilla",
     "cortes",
     "repoblacion",
-    "aragon"
+    "fueros"
    ]
   },
   {
@@ -189,8 +189,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "transicion",
-    "pactos de la moncloa",
     "constitucion de 1978",
+    "pactos de la moncloa",
     "estado de las autonomias"
    ]
   },
@@ -221,8 +221,8 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "segunda republica",
     "estatuto de autonomia",
+    "segunda republica",
     "bienio reformista",
     "constitucion de 1931"
    ]
@@ -238,8 +238,8 @@
    "ultima": "2025 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "textil catalan",
     "siderurgia",
+    "textil catalan",
     "psoe",
     "agricultura"
    ]
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "decretos de nueva planta",
     "guerra de sucesion",
-    "ilustracion",
-    "despotismo ilustrado"
+    "decretos de nueva planta",
+    "despotismo ilustrado",
+    "borbones"
    ]
   },
   {
@@ -2278,7 +2278,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2293,7 +2293,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
    "de": 25,
@@ -2396,7 +2396,7 @@
    ]
   },
   {
-   "concepto": "textil catalan",
+   "concepto": "siderurgia",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2410,7 +2410,7 @@
    ]
   },
   {
-   "concepto": "siderurgia",
+   "concepto": "textil catalan",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2560,19 +2560,6 @@
    ]
   },
   {
-   "concepto": "constitucion de 1978",
-   "tema": "Transicion y democracia",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2017 Julio",
-    "2025 Junio (HCCSS y Arte)",
-    "2026 Junio (HCCSS y Arte)"
-   ]
-  },
-  {
    "concepto": "pactos de la moncloa",
    "tema": "Transicion y democracia",
    "salio": 3,
@@ -2583,6 +2570,19 @@
     "2017 Julio",
     "2025 Junio (Ciencias)",
     "2026 Junio (Ciencias)"
+   ]
+  },
+  {
+   "concepto": "constitucion de 1978",
+   "tema": "Transicion y democracia",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2017 Julio",
+    "2025 Junio (HCCSS y Arte)",
+    "2026 Junio (HCCSS y Arte)"
    ]
   },
   {
@@ -2612,7 +2612,7 @@
    ]
   },
   {
-   "concepto": "espartero",
+   "concepto": "bienio progresista",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -2638,7 +2638,7 @@
    ]
   },
   {
-   "concepto": "bienio progresista",
+   "concepto": "espartero",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -2772,18 +2772,6 @@
    ]
   },
   {
-   "concepto": "frente popular",
-   "tema": "Segunda Republica",
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "preguntas": 2,
-   "anios": [
-    "2017 Julio",
-    "2025 Julio"
-   ]
-  },
-  {
    "concepto": "bienio reformista",
    "tema": "Segunda Republica",
    "salio": 2,
@@ -2793,6 +2781,18 @@
    "anios": [
     "2017 Julio",
     "2017 Junio"
+   ]
+  },
+  {
+   "concepto": "frente popular",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2025 Julio"
    ]
   },
   {
@@ -4525,11 +4525,11 @@
   },
   {
    "dias": "Días 15-16",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, mendizabal, isabel ii) y sus preguntas repetidas."
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, isabel ii, mendizabal) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
@@ -4541,7 +4541,7 @@
   },
   {
    "dias": "Día 21",
-   "tarea": "Transicion y democracia: conceptos que más salen (transicion, pactos de la moncloa, constitucion de 1978) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (transicion, constitucion de 1978, pactos de la moncloa) y sus preguntas repetidas."
   },
   {
    "dias": "Día 22",
@@ -4549,11 +4549,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, bienio reformista) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, segunda republica, bienio reformista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (textil catalan, siderurgia, psoe) y sus preguntas repetidas."
+   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (siderurgia, textil catalan, psoe) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

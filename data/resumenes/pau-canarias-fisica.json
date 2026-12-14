@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -151,8 +151,8 @@
    "ejemplos_es": [
     "trabajo de extraccion",
     "foton",
-    "frecuencia umbral",
-    "de broglie"
+    "de broglie",
+    "frecuencia umbral"
    ]
   },
   {
@@ -185,8 +185,8 @@
    "ejemplos_es": [
     "lenz",
     "faraday",
-    "flujo magnetico",
-    "fuerza electromotriz"
+    "fuerza electromotriz",
+    "flujo magnetico"
    ]
   },
   {
@@ -4101,7 +4101,7 @@
    ]
   },
   {
-   "concepto": "campo gravitatorio",
+   "concepto": "gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4123,7 +4123,7 @@
    ]
   },
   {
-   "concepto": "gravitatorio",
+   "concepto": "campo gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4656,8 +4656,8 @@
    ]
   },
   {
-   "tema": "Movimiento armonico simple",
-   "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
+   "tema": "Ondas",
+   "texto": "4.- Una onda armónica transversal se desplaza en el sentido positivo del eje X y tiene una amplitud de 2 cm, una longitud de onda de 4 cm y una frecuencia de 8 Hz",
    "opciones": {},
    "correcta": null,
    "salio": 6,
@@ -4798,6 +4798,21 @@
   },
   {
    "tema": "Optica geometrica",
+   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -4809,21 +4824,6 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
-   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
    ]
   },
   {
@@ -5760,8 +5760,8 @@
    ]
   },
   {
-   "tema": "Movimiento armonico simple",
-   "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
+   "tema": "Ondas",
+   "texto": "4.- Una onda armónica transversal se desplaza en el sentido positivo del eje X y tiene una amplitud de 2 cm, una longitud de onda de 4 cm y una frecuencia de 8 Hz",
    "opciones": {},
    "correcta": null,
    "salio": 6,
@@ -5902,6 +5902,21 @@
   },
   {
    "tema": "Optica geometrica",
+   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -5913,21 +5928,6 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
-   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
    ]
   },
   {
@@ -6991,7 +6991,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Fisica cuantica: conceptos que más salen (trabajo de extraccion, foton, frecuencia umbral) y sus preguntas repetidas."
+   "tarea": "Fisica cuantica: conceptos que más salen (trabajo de extraccion, foton, de broglie) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

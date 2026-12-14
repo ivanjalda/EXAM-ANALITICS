@@ -11,7 +11,7 @@
  "fuente": "https://www.ets.org/gre/test-takers/subject-tests/prepare/practice-books.html",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "convocatorias": [
   "None Física – Practice Book (Form GR1775, 70 preguntas)",
   "None Matemáticas – Practice Book (Form GR3768, 66 preguntas)"
@@ -30,9 +30,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "group",
-    "prime",
+    "ring",
     "modulo",
-    "ring"
+    "prime"
    ]
   },
   {
@@ -95,8 +95,8 @@
    "ultima": "None Física – Practice Book (Form GR1775, 70 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "temperature",
     "heat",
+    "temperature",
     "ideal gas",
     "entropy"
    ]
@@ -113,8 +113,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "orbit",
-    "momentum",
-    "angular momentum"
+    "angular momentum",
+    "momentum"
    ]
   },
   {
@@ -742,7 +742,7 @@
  "plan_es": [
   {
    "dias": "Días 1-2",
-   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, prime, modulo) y sus preguntas repetidas."
+   "tarea": "Matemáticas: álgebra abstracta y teoría de números: conceptos que más salen (group, ring, modulo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 3-4",
@@ -758,11 +758,11 @@
   },
   {
    "dias": "Día 8",
-   "tarea": "Física: termodinámica y mecánica estadística: conceptos que más salen (temperature, heat, ideal gas) y sus preguntas repetidas."
+   "tarea": "Física: termodinámica y mecánica estadística: conceptos que más salen (heat, temperature, ideal gas) y sus preguntas repetidas."
   },
   {
    "dias": "Día 9",
-   "tarea": "Física: mecánica clásica: conceptos que más salen (orbit, momentum, angular momentum) y sus preguntas repetidas."
+   "tarea": "Física: mecánica clásica: conceptos que más salen (orbit, angular momentum, momentum) y sus preguntas repetidas."
   },
   {
    "dias": "Día 10",

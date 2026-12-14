@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -35,8 +35,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "infarto",
-    "electrocardiograma",
     "hipertension arterial",
+    "electrocardiograma",
     "fibrilacion auricular"
    ]
   },
@@ -88,7 +88,7 @@
     "creatinina",
     "filtrado glomerular",
     "hematuria",
-    "proteinuria"
+    "glomerulonefritis"
    ]
   },
   {
@@ -105,7 +105,7 @@
     "endoscopia",
     "cirrosis",
     "colonoscopia",
-    "colangitis"
+    "colitis ulcerosa"
    ]
   },
   {
@@ -122,7 +122,7 @@
     "neumonia",
     "epoc",
     "asma",
-    "cancer de pulmon"
+    "gasometria"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "ejemplos_es": [
     "fractura",
     "cadera",
-    "rodilla",
-    "luxacion"
+    "luxacion",
+    "rodilla"
    ]
   },
   {
@@ -170,8 +170,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "baja",
    "ejemplos_es": [
-    "parkinson",
     "demencia",
+    "parkinson",
     "cefalea",
     "alzheimer"
    ]
@@ -256,9 +256,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "linfoma",
-    "anemia hemolitica",
     "leucemia",
-    "hodgkin"
+    "anemia hemolitica",
+    "purpura"
    ]
   },
   {
@@ -273,8 +273,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "lactante",
-    "sarampion",
     "recien nacido",
+    "sarampion",
     "kawasaki"
    ]
   },
@@ -326,7 +326,7 @@
     "metastasis",
     "radioterapia",
     "quimioterapia",
-    "terapia dirigida"
+    "her2"
    ]
   },
   {
@@ -342,8 +342,8 @@
    "ejemplos_es": [
     "fragilidad",
     "paciente mayor",
-    "caidas",
-    "deterioro cognitivo"
+    "deterioro cognitivo",
+    "caidas"
    ]
   },
   {
@@ -360,7 +360,7 @@
     "biopsia",
     "granuloma",
     "necrosis",
-    "inmunohistoquimica"
+    "cuerpos de"
    ]
   },
   {
@@ -394,7 +394,7 @@
     "hipoacusia",
     "acufenos",
     "vertigo",
-    "otitis"
+    "paralisis facial"
    ]
   },
   {
@@ -410,8 +410,8 @@
    "ejemplos_es": [
     "mutacion",
     "cromosoma",
-    "expansion de tripletes",
-    "cariotipo"
+    "herencia autosomica dominante",
+    "mitocondrial"
    ]
   },
   {
@@ -426,8 +426,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "shock",
-    "ventilacion mecanica",
     "intubacion",
+    "ventilacion mecanica",
     "shock septico"
    ]
   },
@@ -445,7 +445,7 @@
     "sensibilidad",
     "especificidad",
     "valor predictivo",
-    "metaanalisis"
+    "variable"
    ]
   },
   {
@@ -476,8 +476,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "atencion primaria",
     "opioides",
+    "atencion primaria",
     "riesgo cardiovascular",
     "cuidados paliativos"
    ]
@@ -494,9 +494,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "hormona",
-    "filtracion glomerular",
     "potencial de accion",
-    "vitamina"
+    "vitamina",
+    "filtracion glomerular"
    ]
   },
   {
@@ -510,8 +510,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "fondo de ojo",
     "glaucoma",
+    "fondo de ojo",
     "agudeza visual",
     "presion intraocular"
    ]
@@ -545,9 +545,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "carcinoma basocelular",
-    "stevens-johnson",
-    "dermatitis atopica",
-    "liquen plano"
+    "liquen plano",
+    "psoriasis",
+    "stevens-johnson"
    ]
   },
   {
@@ -562,9 +562,9 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "traumatismo craneoencefalico",
+    "hematoma subdural",
     "glasgow",
-    "traumatismo toracico",
-    "hematoma subdural"
+    "traumatismo toracico"
    ]
   },
   {
@@ -579,9 +579,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "eutanasia",
-    "no maleficencia",
     "limitacion del esfuerzo terapeutico",
-    "instrucciones previas"
+    "no maleficencia",
+    "seguridad del paciente"
    ]
   },
   {
@@ -597,8 +597,8 @@
    "ejemplos_es": [
     "trombosis venosa profunda",
     "sindrome de leriche",
-    "embolia arterial",
-    "aneurisma de aorta abdominal"
+    "aneurisma de aorta abdominal",
+    "embolia arterial"
    ]
   },
   {
@@ -10094,7 +10094,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cardiología: conceptos que más salen (infarto, electrocardiograma, hipertension arterial) y sus preguntas repetidas."
+   "tarea": "Cardiología: conceptos que más salen (infarto, hipertension arterial, electrocardiograma) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -10118,7 +10118,7 @@
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, rodilla) y sus preguntas repetidas."
+   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, luxacion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -10126,7 +10126,7 @@
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Neurología: conceptos que más salen (parkinson, demencia, cefalea) y sus preguntas repetidas."
+   "tarea": "Neurología: conceptos que más salen (demencia, parkinson, cefalea) y sus preguntas repetidas."
   },
   {
    "dias": "Días 22-23",
