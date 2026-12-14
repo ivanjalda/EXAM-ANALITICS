@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -40,7 +40,7 @@ Eje sugerido: es-us/ap-calculus-ab-temas-mas-preguntados.html
 ## tested (17 páginas)
 Eje sugerido: us/index.html
 
-## Páginas huérfanas (77)
+## Páginas huérfanas (78)
 - carreras/arquitectura.html
 - carreras/bellas-artes-diseno.html
 - carreras/biologia.html
@@ -117,4 +117,5 @@ Eje sugerido: us/index.html
 - guias/guia-fir-farmaceutico-interno-residente-como-prepararlo-paso-a-paso.html
 - guias/guia-mir-medico-interno-residente-como-prepararlo-paso-a-paso.html
 - guias/guia-pir-psicologo-interno-residente-como-prepararlo-paso-a-paso.html
+- guias/guia-policia-nacional-escala-basica-como-prepararlo-paso-a-paso.html
 - universidades.html

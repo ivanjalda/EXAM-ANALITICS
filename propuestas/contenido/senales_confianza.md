@@ -1,9 +1,10 @@
 # Señales de confianza del contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
+- index.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
 - carreras/ade.html (3/4): sin enlace a fuente oficial
 - carreras/bellas-artes-diseno.html (3/4): sin enlace a fuente oficial
 - carreras/derecho.html (3/4): sin enlace a fuente oficial
@@ -63,4 +64,3 @@
 - examenes/ayudante-penitenciarias.html (3/4): sin enlace a fuente oficial
 - examenes/bcba.html (3/4): sin enlace a fuente oficial
 - examenes/bir-qir.html (3/4): sin enlace a fuente oficial
-- examenes/bomberos.html (3/4): sin enlace a fuente oficial

@@ -1,28 +1,8 @@
 # Bloque «siguiente paso»
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
-
-## examenes/tecnico-hacienda.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/inspector-hacienda.html">Cuerpo Superior de Inspectores de Hacienda del Estado</a></li><li><a href="/examenes/gestion-age.html">Cuerpo de Gestión de la Administración Civil del Estado</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## es-us/tipos-de-preguntas-lsat.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/es-us/tipos-de-preguntas-ielts.html">Tipos de preguntas del IELTS</a></li><li><a href="/es-us/tipos-de-preguntas-toefl.html">Tipos de preguntas del TOEFL iBT</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## examenes/permiso-c.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/dgt-b.html">Permiso de conducir B – examen teórico DGT</a></li><li><a href="/examenes/permiso-a.html">Permiso de conducir A (A1, A2 y A)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## examenes/pruebas-libres-eso.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/pruebas-libres-bachillerato.html">Pruebas libres para el título de Bachiller (mayores de 20)</a></li><li><a href="/examenes/acceso-grado-medio.html">Prueba de acceso a ciclos formativos de Grado Medio</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
 
 ## guias/examenes-de-sanidad-y-medicina-espana-frente-a-ee-uu.html
 ```html
@@ -62,4 +42,24 @@
 ## examenes/eir.html
 ```html
 <aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/fir.html">FIR – Farmacéutico Interno Residente</a></li><li><a href="/examenes/mir.html">MIR – Médico Interno Residente</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/br-celpe-bras-naturalizacao.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/einbuergerungstest.html">Examen de naturalización alemán (Einbürgerungstest)</a></li><li><a href="/examenes/examen-civique-naturalisation.html">Examen cívico para la naturalización francesa</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/canada-citizenship-test.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/einbuergerungstest.html">Examen de naturalización alemán (Einbürgerungstest)</a></li><li><a href="/examenes/examen-civique-naturalisation.html">Examen cívico para la naturalización francesa</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/portugal-ciple-nacionalidade.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/ccse-nacionalidad.html">Prueba CCSE para la nacionalidad española</a></li><li><a href="/examenes/lu-sproochentest.html">Sproochentest (prueba de luxemburgués para la nacionalidad)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/us-florida-sus.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/us-community-college.html">Admisión en community colleges (universidades comunitarias de 2 años)</a></li><li><a href="/examenes/admision-udima.html">Admisión y preinscripción en grados – UDIMA</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```

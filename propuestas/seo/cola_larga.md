@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) examen PIR precio
-- (es) examen PIR mejor
-- (es) examen PIR pdf
-- (es) examen PIR ejemplos
-- (es) examen PIR errores comunes
-- (es) examen EIR gratis
-- (es) examen EIR paso a paso
 - (es) examen EIR para principiantes
 - (es) examen EIR precio
 - (es) examen EIR mejor
@@ -44,3 +37,10 @@
 - (en) LSAT preparation step by step
 - (en) LSAT preparation for beginners
 - (en) LSAT preparation price
+- (en) LSAT preparation best
+- (en) LSAT preparation pdf
+- (en) LSAT preparation examples
+- (en) LSAT preparation common mistakes
+- (en) ACT exam summary free
+- (en) ACT exam summary step by step
+- (en) ACT exam summary for beginners

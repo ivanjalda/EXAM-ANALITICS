@@ -1,33 +1,9 @@
 {
  "aceptadas": [],
- "estado": "8 propuestas",
- "fecha": "2026-12-13",
+ "estado": "15 propuestas",
+ "fecha": "2026-12-14",
  "huecos": [],
  "propuestas": [
-  {
-   "idea": {
-    "area": "cro",
-    "id": "j01_test_de_nivel",
-    "nombre": "Test de nivel como imán",
-    "que": "Cuestionario corto que termina en el correo y recomienda la guía adecuada."
-   },
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q01_enlaces_internos_rotos",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": {
-    "area": "cro",
-    "id": "j02_barra_de_oferta",
-    "nombre": "Barra de oferta con fecha",
-    "que": "Propone una barra superior con la oferta o la novedad real de la semana."
-   },
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q02_imagenes_alt",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
   {
    "idea": {
     "area": "seo",
@@ -36,7 +12,7 @@
     "que": "Publica cada boletín como página para captar búsquedas."
    },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q04_titulos_duplicados",
+   "motor": "a09_examenes_por_carrera",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
@@ -48,7 +24,31 @@
     "que": "Añade HowTo a las guías con pasos numerados."
    },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q09_robots_noindex",
+   "motor": "i01_enlaces_ancla_variados",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "cro",
+    "id": "j01_test_de_nivel",
+    "nombre": "Test de nivel como imán",
+    "que": "Cuestionario corto que termina en el correo y recomienda la guía adecuada."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i06_resumen_tabla_contenido",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "cro",
+    "id": "j02_barra_de_oferta",
+    "nombre": "Barra de oferta con fecha",
+    "que": "Propone una barra superior con la oferta o la novedad real de la semana."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i15_formularios_cortos",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
@@ -60,31 +60,7 @@
     "que": "Tabla gratis frente a Premium con lo que incluye de verdad."
    },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q10_peso_paginas",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": {
-    "area": "cro",
-    "id": "j04_faq_precio_pagos",
-    "nombre": "Preguntas de precio y pago",
-    "que": "Respuestas cortas sobre pago, cancelación y factura junto al botón."
-   },
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q11_imagenes_pesadas",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": {
-    "area": "comunidad",
-    "id": "j05_semana_telegram_personal",
-    "nombre": "Resumen personal en Telegram",
-    "que": "Resumen semanal según los intereses de cada suscriptor."
-   },
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q12_bloqueo_render",
+   "motor": "i16_preguntas_objeciones",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
@@ -96,7 +72,100 @@
     "que": "Lista las páginas con pareja solo en un idioma por orden de visitas."
    },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q13_ancho_completo",
+   "motor": "i28_preguntas_comentarios",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "cro",
+    "id": "j04_faq_precio_pagos",
+    "nombre": "Preguntas de precio y pago",
+    "que": "Respuestas cortas sobre pago, cancelación y factura junto al botón."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i30_imagenes_webp",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "comunidad",
+    "id": "j05_semana_telegram_personal",
+    "nombre": "Resumen personal en Telegram",
+    "que": "Resumen semanal según los intereses de cada suscriptor."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i31_carga_perezosa",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "fiabilidad",
+    "id": "j09_alerta_caida_visitas",
+    "nombre": "Alerta de caída de visitas",
+    "que": "Avisa si las visitas bajan más de un 30 % frente a la media."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i33_pruebas_formularios",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "cro",
+    "id": "j10_banner_visitante_nuevo",
+    "nombre": "Mensaje para visitante nuevo",
+    "que": "Propone un mensaje de bienvenida distinto para quien llega por primera vez."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i34_cookies_consentimiento",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "fiabilidad",
+    "id": "j11_pruebas_enlaces_pago",
+    "nombre": "Prueba del enlace de pago",
+    "que": "Comprueba cada día que el enlace de pago abre sin llamar a Stripe."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i35_contraste_colores",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "contenido",
+    "id": "j12_microcopy_errores",
+    "nombre": "Mensajes de error útiles",
+    "que": "Revisa los textos de error del alta y propone mensajes que ayuden a seguir."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q01_enlaces_internos_rotos",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q02_imagenes_alt",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q04_titulos_duplicados",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q09_robots_noindex",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

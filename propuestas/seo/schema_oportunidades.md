@@ -1,6 +1,6 @@
 # Datos estructurados que faltan
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -46,11 +46,8 @@
 - examenes/fp-acceso-cataluna.html
 - examenes/fp-acceso-comunitat-valenciana.html
 
-## BreadcrumbList (334)
+## BreadcrumbList (332)
 - es-us/index.html
-- es-us/sat-que-entra-preguntas-por-tema.html
-- es-us/temas-gre-subject.html
-- es-us/temas-mas-preguntados-act.html
 - es-us/temas-mas-preguntados-usmle.html
 - es-us/temas-mpre.html
 - es-us/temas-ube-mbe.html
@@ -87,4 +84,7 @@
 - examenes/canada-citizenship-test.html
 - examenes/cap-conductores.html
 - examenes/carrera-judicial-fiscal.html
+- examenes/ccse-nacionalidad.html
+- examenes/ccse.html
+- examenes/cdl.html
 

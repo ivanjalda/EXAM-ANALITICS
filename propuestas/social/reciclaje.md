@@ -1,6 +1,6 @@
 # Reciclaje de contenido (cada 60 días)
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Se publica solo con foto real y logo y pasa por el aviso «🚫 No publicar».
 
@@ -14,5 +14,5 @@
 | es-us/sat-que-entra-preguntas-por-tema.html | 3 errores con Qué entra en el SAT: preguntas por tema según el College Boa que te cuestan tiempo | 2027-02-08 | 1 |
 | us/sat-question-breakdown.html | 3 mistakes with What's on the SAT: questions per topic, from College Board's that cost you time | 2027-02-08 | 1 |
 | examenes/pau-madrid.html | 3 errores con PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid que te cuestan tiempo | 2027-02-08 | 1 |
-| examenes/justicia.html | 3 errores con Justicia – Auxilio, Tramitación y Gestión Procesal que te cuestan tiempo | 2027-02-08 | 1 |
 | examenes/pau-canarias.html | 3 errores con PAU – Prueba de Acceso a la Universidad (Canarias) que te cuestan tiempo | 2027-02-08 | 1 |
+| examenes/justicia.html | 3 errores con Justicia – Auxilio, Tramitación y Gestión Procesal que te cuestan tiempo | 2027-02-08 | 1 |

@@ -1,6 +1,6 @@
 # Mini curso
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Plataformas: Hotmart, Gumroad, Amazon KDP, Udemy
 
@@ -20,15 +20,15 @@
 - Pregunta de repaso: ¿Qué es lo más importante de «PAU – Prueba de Acceso a la Universidad (Comunidad»?
 - Fuente: https://studyanalytic.com/examenes/pau-madrid.html
 
-## Lección 4: Justicia – Auxilio, Tramitación y Gestión Procesal
-- Objetivo: Justicia – Auxilio, Tramitación y Gestión Procesal (Ministerio de Justicia): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Pregunta de repaso: ¿Qué es lo más importante de «Justicia – Auxilio, Tramitación y Gestión Procesal»?
-- Fuente: https://studyanalytic.com/examenes/justicia.html
-
-## Lección 5: PAU – Prueba de Acceso a la Universidad (Canarias)
+## Lección 4: PAU – Prueba de Acceso a la Universidad (Canarias)
 - Objetivo: PAU – Prueba de Acceso a la Universidad (Canarias) (Gobierno de Canarias – Consejería de Educación, con la ULL y la ULPGC): requisitos, cuándo es, formato, tema
 - Pregunta de repaso: ¿Qué es lo más importante de «PAU – Prueba de Acceso a la Universidad (Canarias)»?
 - Fuente: https://studyanalytic.com/examenes/pau-canarias.html
+
+## Lección 5: Justicia – Auxilio, Tramitación y Gestión Procesal
+- Objetivo: Justicia – Auxilio, Tramitación y Gestión Procesal (Ministerio de Justicia): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+- Pregunta de repaso: ¿Qué es lo más importante de «Justicia – Auxilio, Tramitación y Gestión Procesal»?
+- Fuente: https://studyanalytic.com/examenes/justicia.html
 
 ## Lección 6: PAU – Prueba de Acceso a la Universidad (Galicia)
 - Objetivo: PAU – Prueba de Acceso a la Universidad (Galicia) (CiUG – Comisión Interuniversitaria de Galicia): requisitos, cuándo es, formato, temas que más caen y enlace o

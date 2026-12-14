@@ -1,29 +1,8 @@
 # Hilos para X y Threads
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
-
-## examenes/us-applytexas.html
-- ApplyTexas – Solicitud para universidades públicas de Texas (incluye UT Austin) 🧵
-- 1/ 📊 Temas que más se preguntan: Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.
-- 2/ Otros exámenes de Acceso a estudios: PAU – Prueba de Acceso a la Universidad · Acceso a la universidad para mayores de 25 · MCAT – acceso a Medicina · SAT · ACT · GRE General Test
-- 3/ English summary: ApplyTexas – Application to Texas public universities (incl. UT Austin) · Texas Higher Education Coordinating Board · Opens in August; deadlines are set by each university (at UT Austin, usually in late fall). · Free online application to several Texas publi
-- Todo el detalle: https://studyanalytic.com/examenes/us-applytexas.html?utm_source=x&utm_medium=social&utm_campaign=hilo
-
-## examenes/us-cal-state-apply.html
-- Cal State Apply – Admisión en la California State University (CSU) 🧵
-- 1/ 📊 Temas que más se preguntan: Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.
-- 2/ Otros exámenes de Acceso a estudios: PAU – Prueba de Acceso a la Universidad · Acceso a la universidad para mayores de 25 · MCAT – acceso a Medicina · SAT · ACT · GRE General Test
-- 3/ English summary: Cal State Apply – California State University (CSU) admission · The California State University · Application usually opens October 1 with the main deadline in early December for the following fall term. · Single online application for CSU campuses: self-rep
-- Todo el detalle: https://studyanalytic.com/examenes/us-cal-state-apply.html?utm_source=x&utm_medium=social&utm_campaign=hilo
-
-## examenes/us-coalition-scoir.html
-- Coalition Application en Scoir 🧵
-- 1/ 📊 Temas que más se preguntan: Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.
-- 2/ Otros exámenes de Acceso a estudios: PAU – Prueba de Acceso a la Universidad · Acceso a la universidad para mayores de 25 · MCAT – acceso a Medicina · SAT · ACT · GRE General Test
-- 3/ English summary: Coalition Application on Scoir · Coalition for College (con la plataforma Scoir) · Usually opens in August for the next academic year; deadlines set by each member college. · Free online application on Scoir: profile, transcript, essay, recommendations and s
-- Todo el detalle: https://studyanalytic.com/examenes/us-coalition-scoir.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 
 ## examenes/us-common-app.html
 - Common App – solicitud única para universidades de EE. UU. 🧵
@@ -38,4 +17,25 @@
 - 2/ Otros exámenes de Acceso a estudios: PAU – Prueba de Acceso a la Universidad · Acceso a la universidad para mayores de 25 · MCAT – acceso a Medicina · SAT · ACT · GRE General Test
 - 3/ English summary: Community college admission (2-year colleges) · American Association of Community Colleges (AACC) · Rolling admission; most admit students for fall, spring and summer terms. · Apply directly to the chosen college, placement testing in English and math in man
 - Todo el detalle: https://studyanalytic.com/examenes/us-community-college.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## examenes/us-cuny.html
+- Solicitud CUNY – Universidad de la Ciudad de Nueva York 🧵
+- 1/ 📊 Temas que más se preguntan: Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.
+- 2/ Otros exámenes de Acceso a estudios: PAU – Prueba de Acceso a la Universidad · Acceso a la universidad para mayores de 25 · MCAT – acceso a Medicina · SAT · ACT · GRE General Test
+- 3/ English summary: CUNY Application – City University of New York · City University of New York (CUNY) · Opens in the fall; first-year priority deadline usually early in the year (February), with rolling admission afterwards. · One online application for several CUNY colleges 
+- Todo el detalle: https://studyanalytic.com/examenes/us-cuny.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## examenes/us-educationusa.html
+- EducationUSA – Guía oficial para estudiar en EE. UU. (estudiantes internacionales) 🧵
+- 1/ 📊 Temas que más se preguntan: Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.
+- 2/ Otros exámenes de Acceso a estudios: PAU – Prueba de Acceso a la Universidad · Acceso a la universidad para mayores de 25 · MCAT – acceso a Medicina · SAT · ACT · GRE General Test
+- 3/ English summary: EducationUSA – Official guide to studying in the U.S. (international students) · U.S. Department of State · Start 12-18 months before the term begins; free advising year-round at its centres. · 5 official steps: research options, finance your studies, comple
+- Todo el detalle: https://studyanalytic.com/examenes/us-educationusa.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## examenes/us-fafsa.html
+- FAFSA – Solicitud gratuita de ayuda federal para estudiantes 🧵
+- 1/ 📊 Temas que más se preguntan: Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.
+- 2/ Otros exámenes de Acceso a estudios: PAU – Prueba de Acceso a la Universidad · Acceso a la universidad para mayores de 25 · MCAT – acceso a Medicina · SAT · ACT · GRE General Test
+- 3/ English summary: FAFSA – Free Application for Federal Student Aid · U.S. Department of Education · Usually opens in the fall for the following academic year; apply early because many states and colleges have priority deadlines. · Free online form with student and family tax 
+- Todo el detalle: https://studyanalytic.com/examenes/us-fafsa.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 

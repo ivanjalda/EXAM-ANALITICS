@@ -1,6 +1,6 @@
 # Precarga de la imagen principal
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-13
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
 
@@ -12,8 +12,8 @@
 - es-us/sat-que-entra-preguntas-por-tema.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/sat-question-breakdown.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-madrid.html: `<link rel="preload" as="image" href="../img/logo.svg">`
-- examenes/justicia.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-canarias.html: `<link rel="preload" as="image" href="../img/logo.svg">`
+- examenes/justicia.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-galicia.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - resumenes/uned-m25-lengua-castellana.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - resumenes/uned-m25-biologia.html: `<link rel="preload" as="image" href="../img/logo.svg">`
