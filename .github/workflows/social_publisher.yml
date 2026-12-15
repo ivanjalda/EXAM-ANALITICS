@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: social-publisher
@@ -21,6 +22,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Vigía de horarios (relanza motores que GitHub se saltó)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 kit/relanzar_motores.py || true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

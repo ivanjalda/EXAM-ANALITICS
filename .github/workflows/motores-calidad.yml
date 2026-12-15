@@ -1,0 +1,59 @@
+name: Motores de calidad y crecimiento (10 motores medibles)
+
+on:
+  schedule:
+    - cron: "52 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: motores-calidad
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Vigía de horarios (relanza motores que GitHub se saltó)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 kit/relanzar_motores.py || true
+      - name: SEO, enlaces, peso, frescura, cobertura EE. UU., traducciones, accesibilidad, compra, privacidad
+        run: |
+          for m in seo_paginas enlaces_internos peso_web frescura_datos cobertura_eeuu traducciones accesibilidad botones_compra guardia_privacidad sitemap_salud coherencia_precios practica_cobertura feed_salud crecimiento_contenido; do
+            python3 kit/motores/$m.py || true
+          done
+          python3 kit/motores/registro_motores.py || true
+      - name: Aviso al dueño solo si hay un fallo grave (secreto publicado)
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, "kit")
+          from kit_comun import telegram
+          try:
+              g = json.load(open("data/motores/guardia_privacidad.json"))
+          except Exception:
+              g = {}
+          if g.get("estado") == "fallo":
+              telegram("🚨 Study Analytic · el vigilante de privacidad ha visto un posible secreto publicado en el repositorio. Lo revisamos ya.")
+          PY
+      - name: Guardar resultados
+        run: |
+          git config user.name "motores-calidad"
+          git config user.email "motores-calidad@users.noreply.github.com"
+          git add -A data/motores data/guardian.json 2>/dev/null || git add -A data/motores
+          git diff --cached --quiet || (git commit -m "Motores de calidad: mediciones del día" && git pull --rebase -q && git push)
