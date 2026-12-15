@@ -1,6 +1,6 @@
 # Señales de confianza del contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 

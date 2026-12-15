@@ -1,21 +1,21 @@
 # Informe diario al director · Study Analytic
 
 — Equipo Aula, Study Analytic (reporta a ALTAIR)
-Fecha: 2026-12-14 · Para: ALTAIR
+Fecha: 2026-12-15 · Para: ALTAIR
 
 **Motores en servicio: 176** (existentes 17 + nuevos 159; de ventas 94) · meta 150
 
 ## 1. Ventas y clientes nuevos
 
 - viralidad.json.publicaciones_total: 0
-- Motores de ventas que hoy dejaron trabajo listo: 74 de 94 (propuestas en `propuestas/`).
+- Motores de ventas que hoy dejaron trabajo listo: 75 de 94 (propuestas en `propuestas/`).
 
 ## 2. Las 5 acciones principales para ALTAIR
 
-1. [VENTAS] Crear página para «oposiciones enfermería temario» (es): hoy la mejor es resumenes/ope-sanidad-madrid-tcae.html y solo cubre 33 %.
-2. [VENTAS] Crear página para «preguntas repetidas examen» (es): hoy la mejor es resumenes/ube-mee.html y solo cubre 66 %.
-3. [VENTAS] Crear página para «simulacro examen oficial» (es): hoy la mejor es resumenes/usmle.html y solo cubre 33 %.
-4. [VENTAS] 1 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
+1. [VENTAS] 1 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
+2. [VENTAS] Crear página para «oposiciones enfermería temario» (es): hoy la mejor es resumenes/ope-sanidad-madrid-tcae.html y solo cubre 33 %.
+3. [VENTAS] Crear página para «preguntas repetidas examen» (es): hoy la mejor es resumenes/ube-mee.html y solo cubre 66 %.
+4. [VENTAS] Crear página para «simulacro examen oficial» (es): hoy la mejor es resumenes/usmle.html y solo cubre 33 %.
 5. [VENTAS] 163 exámenes del catálogo sin resumen estadístico; priorizar ASVAB (acceso a las Fuerzas Armadas).
 
 ## 3. Lo que necesita al dueño
@@ -26,7 +26,7 @@ Fecha: 2026-12-14 · Para: ALTAIR
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 152 · bien: 151 · con aviso: 1 · con error: 0
+- Ejecutados hoy: 154 · bien: 153 · con aviso: 1 · con error: 0
 - Con aviso: i36_calidad_borradores
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 423
   - carreras/ade.html: etiquetas og

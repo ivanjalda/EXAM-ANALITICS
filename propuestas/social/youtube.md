@@ -1,70 +1,63 @@
 # YouTube
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## What's on the SAT: questions per topic, from College Board
-Digital SAT breakdown from College Board's official specifications: 98 questions, 2 h 14 min, questions per domain in Reading and Writing and Math, and seconds per question.
-
-Capítulos:
-00:00 ⏱️ Structure and timing
-02:00 📖 Reading and Writing: questions per domain
-04:00 📐 Math: questions per domain
-06:00 🎯 What this means for your study plan
-08:00 📚 Free summaries for the same students
-10:00 ❓ Frequently asked questions
-
-Más: https://studyanalytic.com/us/sat-question-breakdown.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## PAU – Prueba de Acceso a la Universidad (Comunidad de Madr
-PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid) (Comunidad de Madrid y universidades públicas madrileñas): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-
-Capítulos:
-00:00 📊 Temas que más se preguntan
-02:00 📑 Resúmenes por asignatura (exámenes de otros años)
-04:00 🔗 Más enlaces oficiales
-06:00 ✅ Cómo prepararlo con eficiencia
-08:00 Otros exámenes de Acceso a estudios
-10:00 English summary
-
-Más: https://studyanalytic.com/examenes/pau-madrid.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## PAU – Prueba de Acceso a la Universidad (Canarias)
-PAU – Prueba de Acceso a la Universidad (Canarias) (Gobierno de Canarias – Consejería de Educación, con la ULL y la ULPGC): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-
-Capítulos:
-00:00 📊 Temas que más se preguntan
-02:00 📑 Resúmenes por asignatura (exámenes de otros años)
-04:00 🔗 Más enlaces oficiales
-06:00 ✅ Cómo prepararlo con eficiencia
-08:00 Otros exámenes de Acceso a estudios
-10:00 English summary
-
-Más: https://studyanalytic.com/examenes/pau-canarias.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Justicia – Auxilio, Tramitación y Gestión Procesal
-Justicia – Auxilio, Tramitación y Gestión Procesal (Ministerio de Justicia): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+## PAU – Prueba de Acceso a la Universidad (Cantabria)
+PAU – Prueba de Acceso a la Universidad (Cantabria) (Universidad de Cantabria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
 
 Capítulos:
 00:00 📊 Temas que más se preguntan
 02:00 🔗 Más enlaces oficiales
-04:00 📰 Convocatorias recientes en el BOE
-06:00 ✅ Cómo prepararlo con eficiencia
-08:00 🧭 Carreras relacionadas
-10:00 Otros exámenes de Oposiciones y empleo público
+04:00 ✅ Cómo prepararlo con eficiencia
+06:00 Otros exámenes de Acceso a estudios
+08:00 English summary
 
-Más: https://studyanalytic.com/examenes/justicia.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://studyanalytic.com/examenes/pau-cantabria.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## PAU – Prueba de Acceso a la Universidad (Galicia)
-PAU – Prueba de Acceso a la Universidad (Galicia) (CiUG – Comisión Interuniversitaria de Galicia): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+## Administrativo del Estado
+Administrativo del Estado (INAP – Instituto Nacional de Administración Pública): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
 
 Capítulos:
 00:00 📊 Temas que más se preguntan
 02:00 📑 Resúmenes por asignatura (exámenes de otros años)
 04:00 🔗 Más enlaces oficiales
-06:00 ✅ Cómo prepararlo con eficiencia
-08:00 Otros exámenes de Acceso a estudios
-10:00 English summary
+06:00 📰 Convocatorias recientes en el BOE
+08:00 ✅ Cómo prepararlo con eficiencia
+10:00 Otros exámenes de Oposiciones y empleo público
 
-Más: https://studyanalytic.com/examenes/pau-galicia.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://studyanalytic.com/examenes/administrativo-estado.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Historia del Arte: temas que más caen y resumen
+Resumen de Historia del Arte (Acceso a la universidad para mayores de 25 años): 13 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
+
+Capítulos:
+00:00 📋 Cómo es el examen
+02:00 📊 Temas que más caen
+04:00 ⚠️ Trampas típicas
+06:00 English summary
+
+Más: https://studyanalytic.com/resumenes/uned-m25-historia-del-arte.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## AP Historia de EE. UU. – preguntas de respuesta libre: tem
+AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen — con 7 fuentes oficiales. Temas por frecuencia, conceptos que se repiten y práctica gratis.
+
+Capítulos:
+00:00 📊 Temas que más salen
+02:00 🎯 Conceptos que se repiten
+04:00 ❓ Preguntas frecuentes
+
+Más: https://studyanalytic.com/es-us/ap-us-history-temas-mas-preguntados.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Pruebas de acceso a ciclos de FP de grado medio y superior
+Pruebas de acceso a ciclos de FP de grado medio y superior – Comunitat Valenciana (Generalitat Valenciana – Conselleria de Educación (FP)): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+
+Capítulos:
+00:00 📊 Temas que más se preguntan
+02:00 🔗 Más enlaces oficiales
+04:00 ✅ Cómo prepararlo con eficiencia
+06:00 Otros exámenes de Acceso a estudios
+08:00 English summary
+
+Más: https://studyanalytic.com/examenes/fp-acceso-comunitat-valenciana.html?utm_source=youtube&utm_medium=social&utm_campaign=video

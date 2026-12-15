@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «Series 63 (agente de valores estatal)» → enlazar a https://studyanalytic.com/examenes/series-63.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «FAFSA – Solicitud gratuita de ayuda federal para estudiantes» → enlazar a https://studyanalytic.com/examenes/us-fafsa.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «PAU Galicia – Inglés (Lengua Extranjera II): temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-galicia-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «GRE Subject Tests: most tested topics» → enlazar a https://studyanalytic.com/us/gre-subject-tests-topics.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «Coalition Application en Scoir» → enlazar a https://studyanalytic.com/examenes/us-coalition-scoir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PAU Comunidad de Madrid – Biología: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-madrid-biologia.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Examen de Dietista Registrado (RD/RDN)» → enlazar a https://studyanalytic.com/examenes/cdr-rd.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: temas que más caen en el MIR](https://www.google.com/search?q=%22escribe+para+nosotros%22+temas+que+m%C3%A1s+caen+en+el+MIR)

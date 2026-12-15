@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) examen EIR para principiantes
-- (es) examen EIR precio
-- (es) examen EIR mejor
-- (es) examen EIR pdf
-- (es) examen EIR ejemplos
-- (es) examen EIR errores comunes
-- (es) cuánto tarda en prepararse una oposición gratis
 - (es) cuánto tarda en prepararse una oposición paso a paso
 - (es) cuánto tarda en prepararse una oposición para principiantes
 - (es) cuánto tarda en prepararse una oposición precio
@@ -44,3 +37,10 @@
 - (en) ACT exam summary free
 - (en) ACT exam summary step by step
 - (en) ACT exam summary for beginners
+- (en) ACT exam summary price
+- (en) ACT exam summary best
+- (en) ACT exam summary pdf
+- (en) ACT exam summary examples
+- (en) ACT exam summary common mistakes
+- (en) most repeated exam questions free
+- (en) most repeated exam questions step by step

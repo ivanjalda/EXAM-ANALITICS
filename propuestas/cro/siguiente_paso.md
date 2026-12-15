@@ -1,28 +1,8 @@
 # Bloque «siguiente paso»
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-14
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
-
-## guias/examenes-de-sanidad-y-medicina-espana-frente-a-ee-uu.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/bir-qir.html">BIR, QIR y RFIR – Biología, Química y Radiofísica</a></li><li><a href="/examenes/cdr-rd.html">Examen de Dietista Registrado (RD/RDN)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## examenes/cz-zkouska-obcanstvi.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/br-celpe-bras-naturalizacao.html">Celpe-Bras para la naturalización brasileña</a></li><li><a href="/examenes/canada-citizenship-test.html">Examen de ciudadanía canadiense</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## resumenes/administrativo-estado.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/auxiliar-estado.html">Auxiliar Administrativo del Estado (INAP) – ingreso libre: temas que más caen y </a></li><li><a href="/resumenes/ap-exams-biology.html">AP Biología – preguntas de respuesta libre: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
-
-## examenes/ccse-nacionalidad.html
-```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/dele-a2-nacionalidad.html">DELE A2 para la nacionalidad española</a></li><li><a href="/examenes/lu-sproochentest.html">Sproochentest (prueba de luxemburgués para la nacionalidad)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
-```
 
 ## resumenes/uned-m25-comentario-de-texto.html
 ```html
@@ -62,4 +42,24 @@
 ## examenes/us-florida-sus.html
 ```html
 <aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/us-community-college.html">Admisión en community colleges (universidades comunitarias de 2 años)</a></li><li><a href="/examenes/admision-udima.html">Admisión y preinscripción en grados – UDIMA</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/admision-unie.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/admision-universidad-europea-online.html">Admisión y preinscripción en grados – Universidad Europea (online)</a></li><li><a href="/examenes/admision-udima.html">Admisión y preinscripción en grados – UDIMA</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/gestor-administrativo.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/abogacia.html">Examen de acceso a la Abogacía y la Procura</a></li><li><a href="/examenes/cfa.html">CFA (analista financiero)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/acceso-grado-superior.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/acceso-grado-medio.html">Prueba de acceso a ciclos formativos de Grado Medio</a></li><li><a href="/examenes/fp-acceso-andalucia.html">Pruebas de acceso a ciclos de FP de grado medio y superior – Andalucía</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+```
+
+## examenes/auxiliar-estado.html
+```html
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/administrativo-estado.html">Administrativo del Estado</a></li><li><a href="/examenes/guardia-civil.html">Guardia Civil – Cabos y Guardias</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
