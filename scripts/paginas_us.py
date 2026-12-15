@@ -160,6 +160,27 @@ def cuerpo(a, d, idioma, tr):
     return c, faq
 
 
+STRIPE_PREMIUM = "https://buy.stripe.com/3cI00kdrubGQ1MadKS1gZ2J"  # enlace que ya existe en la web
+CAJA_PLANES = {
+    "en": ("<div class='panel' id='free-premium' style='margin:14px 0 18px'><h2 style='margin-top:0'>Free or Premium?</h2>"
+           "<p><b>Free:</b> for every exam below, the topics ranked by share of questions in official exams. No card needed.</p>"
+           "<p><b>Premium · €5/month:</b> the full probability list, all repeated questions with their official answers, a PDF mock exam and official past exams to download.</p>"
+           "<div class='cta'><a class='btn pri' href='#exams'>📑 Pick your exam (free)</a><a class='btn gold' href='" + STRIPE_PREMIUM + "' rel='noopener'>⭐ Premium · €5/month</a></div>"
+           "<p><small style='color:var(--mut)'>Billed in euros; your card converts it to dollars automatically. Cancel anytime. Data based only on officially published materials; always check the official website.</small></p></div>"),
+    "es": ("<div class='panel' id='free-premium' style='margin:14px 0 18px'><h2 style='margin-top:0'>¿Gratis o Premium?</h2>"
+           "<p><b>Gratis:</b> en cada examen de abajo, los temas ordenados por el porcentaje de preguntas en los exámenes oficiales. Sin tarjeta.</p>"
+           "<p><b>Premium · 5 €/mes:</b> la lista completa de probabilidades, todas las preguntas repetidas con su respuesta oficial, un simulacro en PDF y exámenes oficiales para descargar.</p>"
+           "<div class='cta'><a class='btn pri' href='#exams'>📑 Elige tu examen (gratis)</a><a class='btn gold' href='" + STRIPE_PREMIUM + "' rel='noopener'>⭐ Premium · 5 €/mes</a></div>"
+           "<p><small style='color:var(--mut)'>Se cobra en euros y tu tarjeta lo convierte a dólares sola. Se cancela cuando quieras. Datos basados solo en material oficial publicado; confirma siempre en la web oficial.</small></p></div>"),
+}
+
+
+def fuentes(n, idioma):
+    if idioma == "en":
+        return "1 official source" if n == 1 else "%d official sources" % n
+    return "1 fuente oficial" if n == 1 else "%d fuentes oficiales" % n
+
+
 def hub(idioma, items):
     EN = idioma == "en"
     ruta = ("us/" if EN else "es-us/") + "index.html"
@@ -168,7 +189,7 @@ def hub(idioma, items):
             if EN else "SAT, USMLE, LSAT, AP, ACT, GRE, TOEFL, examen de abogacía y examen de ciudadanía americana: temas ordenados por lo que más sale en exámenes oficiales.")
     lista = "".join("<a class='card' href='%s' style='text-decoration:none;color:inherit'><h3>%s</h3><p>%s</p></a>" % (
         os.path.basename(r), e(t), e(s)) for r, t, s in items)
-    c = "<div class='kicker'>Study Analytic</div><h1>%s</h1><p class='lead'>%s</p><div class='grid g3'>%s</div>" % (e(tit), e(desc), lista)
+    c = "<div class='kicker'>Study Analytic</div><h1>%s</h1><p class='lead'>%s</p>%s<div class='grid g3' id='exams'>%s</div>" % (e(tit), e(desc), CAJA_PLANES[idioma], lista)
     return ruta, pagina(ruta, idioma, ("es-us/index.html" if EN else "us/index.html"), tit, desc, c, [])
 
 
@@ -199,8 +220,8 @@ def main():
             with open(os.path.join(RAIZ, ruta), "w", encoding="utf-8") as f:
                 f.write(pagina(ruta, idioma, gemela, titulo, desc[:300], c, faq))
             rutas.append(ruta)
-        items_en.append((r_en, t_en, "%d official sources" % len(d.get("convocatorias", []))))
-        items_es.append((r_es, t_es, "%d fuentes oficiales" % len(d.get("convocatorias", []))))
+        items_en.append((r_en, t_en, fuentes(len(d.get("convocatorias", [])), "en")))
+        items_es.append((r_es, t_es, fuentes(len(d.get("convocatorias", [])), "es")))
     # páginas hechas a mano (no salen de los datos): van primero en los índices si existen
     for r_en, t_en, s_en, r_es, t_es, s_es in FIJAS:
         if os.path.exists(os.path.join(RAIZ, r_es)):
