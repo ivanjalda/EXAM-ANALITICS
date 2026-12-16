@@ -3,7 +3,7 @@
  "repo": "EXAM-ANALITICS",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-15T11:58:24+00:00",
+ "actualizado": "2026-12-16T05:53:12+00:00",
  "dominio": "studyanalytic.com",
  "web": {
   "responde": true,
@@ -36,6 +36,9 @@
   "asistente.yml": [
    "37 5 * * *"
   ],
+  "c16-seo-diario.yml": [
+   "27 9 * * *"
+  ],
   "diagnostico.yml": [],
   "director-yarvis.yml": [
    "11 */3 * * *"
@@ -63,6 +66,46 @@
   ]
  },
  "ejecuciones": {
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T01:30:16Z",
+   "fallos_recientes": 0
+  },
+  "exam_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T01:36:27Z",
+   "fallos_recientes": 0
+  },
+  "kit-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T01:13:53Z",
+   "fallos_recientes": 0
+  },
+  "social_publisher.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T00:36:11Z",
+   "fallos_recientes": 0
+  },
+  "kit-guardian.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T15:41:30Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T15:34:18Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento_mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T14:28:28Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T11:58:32Z",
+   "fallos_recientes": 0
+  },
   "motores80.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T10:01:38Z",
@@ -71,41 +114,6 @@
   "kit-predicciones.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T04:04:55Z",
-   "fallos_recientes": 0
-  },
-  "social_publisher.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T03:55:25Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T23:20:12Z",
-   "fallos_recientes": 0
-  },
-  "exam_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T23:08:05Z",
-   "fallos_recientes": 0
-  },
-  "kit-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:42:36Z",
-   "fallos_recientes": 0
-  },
-  "kit-guardian.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T19:59:04Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento_mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T14:57:58Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T13:55:22Z",
    "fallos_recientes": 0
   }
  },
