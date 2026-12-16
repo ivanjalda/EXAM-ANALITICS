@@ -71,7 +71,7 @@ def pagina(ruta, idioma, gemela, titulo, desc, cuerpo, faq):
            "author": {"@type": "Organization", "name": "Study Analytic"},
            "publisher": {"@type": "Organization", "name": "Study Analytic", "logo": {"@type": "ImageObject", "url": WEB + "img/logo-512.png"}}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]}]
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]}][:2 if faq else 1]
     alt = ('<link rel="alternate" hreflang="%s" href="%s%s"><link rel="alternate" hreflang="%s" href="%s%s">' % (
         idioma, WEB, ruta, "es" if idioma == "en" else "en", WEB, gemela)) if gemela else ""
     menu = ('<a href="{n}us/index.html">USA exams</a><a href="{n}#/resumenes">Summaries</a><a href="{n}#/planes">Plans</a>' if idioma == "en"
@@ -233,6 +233,11 @@ def main():
         with open(os.path.join(RAIZ, ruta), "w", encoding="utf-8") as f:
             f.write(contenido)
         rutas.append(ruta)
+    try:  # «Otros exámenes de EE. UU.» al final de cada ficha (lee los índices recién hechos)
+        import relacionados_us
+        relacionados_us.aplicar(RAIZ)
+    except Exception as ex:
+        print("relacionados_us:", ex)
     print(len(rutas), "páginas de EE. UU.")
     return rutas
 
