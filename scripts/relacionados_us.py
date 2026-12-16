@@ -17,7 +17,7 @@ FAMILIAS = [
     ("abogacia", re.compile(r"(ube|mee|mpre)")),
     ("ingles", re.compile(r"(toefl|ielts)")),
     ("posgrado", re.compile(r"(lsat|gre|usmle)")),
-    ("ciudadania", re.compile(r"(citizenship|ciudadania)")),
+    ("ciudadania", re.compile(r"(citizenship|ciudadania|asvab)")),
 ]
 TEXTOS = {
     "en": ("Other U.S. exams", "See the most tested topics of another exam, free.", "See all U.S. exams"),
