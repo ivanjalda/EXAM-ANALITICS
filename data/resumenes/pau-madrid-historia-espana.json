@@ -11,7 +11,7 @@
  "fuente": "https://www.comunidad.madrid/educacion/examenes-pau-estadisticas",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "convocatorias": [
   "2020 Julio (ordinaria, día 6)",
   "2020 Julio (ordinaria, día 7)",
@@ -99,7 +99,7 @@
     "colonizaciones",
     "neolitico",
     "paleolitico",
-    "reino visigodo"
+    "fenicios"
    ]
   },
   {
@@ -200,8 +200,8 @@
    "ejemplos_es": [
     "union europea",
     "transicion",
-    "constitucion de 1978",
-    "estado de las autonomias"
+    "estado de las autonomias",
+    "constitucion de 1978"
    ]
   },
   {
@@ -218,7 +218,7 @@
     "isabel ii",
     "constitucion de 1869",
     "desamortizacion",
-    "guerras carlistas"
+    "regencia"
    ]
   },
   {
@@ -267,9 +267,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "primo de rivera",
-    "marruecos",
     "alfonso xiii",
-    "crisis de 1917"
+    "marruecos",
+    "directorio"
    ]
   },
   {
@@ -3344,7 +3344,7 @@
    ]
   },
   {
-   "concepto": "navarra",
+   "concepto": "castilla",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3367,7 +3367,7 @@
    ]
   },
   {
-   "concepto": "castilla",
+   "concepto": "navarra",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 13,
    "de": 18,
@@ -3492,7 +3492,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
    "de": 18,
@@ -3512,7 +3512,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 10,
    "de": 18,
@@ -4638,6 +4638,21 @@
    ]
   },
   {
+   "tema": "Franquismo",
+   "texto": "Relacione esta imagen con las transformaciones económicas en el franquismo. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
    "tema": "Monarquia hispanica (Austrias)",
    "texto": "Crisis y decadencia de la Monarquía Hispánica: el reinado de Carlos II y el problema sucesorio",
    "opciones": {},
@@ -4650,21 +4665,6 @@
     "2020 Septiembre (extraordinaria)",
     "2022 Julio",
     "2023 Julio"
-   ]
-  },
-  {
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "Relacione esta imagen con la Guerra de la Independencia. (Puntuación máxima:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2022 Julio",
-    "2024 Julio",
-    "2025 Julio",
-    "2025 Junio"
    ]
   },
   {
@@ -4728,6 +4728,21 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "La evolución política tras la muerte de Franco",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -4770,21 +4785,6 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Al-Andalus",
-   "texto": "Al-Ándalus: evolución política",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
    ]
   },
   {
@@ -5441,6 +5441,21 @@
    ]
   },
   {
+   "tema": "Franquismo",
+   "texto": "Relacione esta imagen con las transformaciones económicas en el franquismo. (Puntuación máxima:",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2022 Julio",
+    "2024 Julio",
+    "2025 Julio",
+    "2025 Junio"
+   ]
+  },
+  {
    "tema": "Monarquia hispanica (Austrias)",
    "texto": "Crisis y decadencia de la Monarquía Hispánica: el reinado de Carlos II y el problema sucesorio",
    "opciones": {},
@@ -5453,21 +5468,6 @@
     "2020 Septiembre (extraordinaria)",
     "2022 Julio",
     "2023 Julio"
-   ]
-  },
-  {
-   "tema": "Crisis del Antiguo Regimen (1808-1833)",
-   "texto": "Relacione esta imagen con la Guerra de la Independencia. (Puntuación máxima:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2022 Julio",
-    "2024 Julio",
-    "2025 Julio",
-    "2025 Junio"
    ]
   },
   {
@@ -5531,6 +5531,21 @@
    ]
   },
   {
+   "tema": "Guerra Civil",
+   "texto": "La evolución política tras la muerte de Franco",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 18,
+   "pct": 22,
+   "anios": [
+    "2024 Julio",
+    "2024 Junio (día 3)",
+    "2024 Junio (día 4)",
+    "2026 Junio"
+   ]
+  },
+  {
    "tema": "Crisis del Antiguo Regimen (1808-1833)",
    "texto": "Las Cortes de Cádiz y la Constitución de 1812",
    "opciones": {},
@@ -5573,21 +5588,6 @@
     "2024 Junio (día 3)",
     "2024 Junio (día 4)",
     "2025 Junio"
-   ]
-  },
-  {
-   "tema": "Al-Andalus",
-   "texto": "Al-Ándalus: evolución política",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 18,
-   "pct": 22,
-   "anios": [
-    "2024 Julio",
-    "2024 Junio (día 3)",
-    "2024 Junio (día 4)",
-    "2026 Junio"
    ]
   },
   {
@@ -6087,7 +6087,7 @@
   },
   {
    "dias": "Día 20",
-   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, constitucion de 1978) y sus preguntas repetidas."
+   "tarea": "Transicion y democracia: conceptos que más salen (union europea, transicion, estado de las autonomias) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",

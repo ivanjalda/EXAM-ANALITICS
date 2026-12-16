@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "convocatorias": [
   "2026 Prueba (examen 1)",
   "2026 Prueba (examen 2)"
@@ -29,10 +29,10 @@
    "ultima": "2026 Prueba (examen 2)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "ciclo de krebs",
     "atp",
+    "ciclo de krebs",
     "fermentacion",
-    "fosforilacion oxidativa"
+    "metabolismo"
    ]
   },
   {
@@ -48,8 +48,8 @@
    "ejemplos_es": [
     "celula",
     "eucariota",
-    "procariota",
-    "pared celular"
+    "pared celular",
+    "procariota"
    ]
   },
   {
@@ -83,7 +83,7 @@
     "glucosa",
     "almidon",
     "glucogeno",
-    "celulosa"
+    "polisacaridos"
    ]
   },
   {
@@ -100,7 +100,7 @@
     "antigeno",
     "anticuerpo",
     "inmunidad",
-    "inmunidad humoral"
+    "sistema inmunitario"
    ]
   },
   {
@@ -116,7 +116,7 @@
    "ejemplos_es": [
     "gen",
     "codigo genetico",
-    "traduccion",
+    "codon",
     "transcripcion"
    ]
   },
@@ -151,7 +151,7 @@
     "lipidos",
     "acidos grasos",
     "fosfolipidos",
-    "esteroides"
+    "colesterol"
    ]
   },
   {
@@ -166,9 +166,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "enzima",
-    "centro activo",
+    "proteinas",
     "cofactor",
-    "proteinas"
+    "centro activo"
    ]
   },
   {
@@ -1273,11 +1273,11 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Metabolismo: catabolismo: conceptos que más salen (ciclo de krebs, atp, fermentacion) y sus preguntas repetidas."
+   "tarea": "Metabolismo: catabolismo: conceptos que más salen (atp, ciclo de krebs, fermentacion) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
-   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, procariota) y sus preguntas repetidas."
+   "tarea": "Celula y membrana: conceptos que más salen (celula, eucariota, pared celular) y sus preguntas repetidas."
   },
   {
    "dias": "Días 7-8",
@@ -1293,7 +1293,7 @@
   },
   {
    "dias": "Días 13-14",
-   "tarea": "Genetica molecular: conceptos que más salen (gen, codigo genetico, traduccion) y sus preguntas repetidas."
+   "tarea": "Genetica molecular: conceptos que más salen (gen, codigo genetico, codon) y sus preguntas repetidas."
   },
   {
    "dias": "Días 15-16",
@@ -1305,7 +1305,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Proteinas y enzimas: conceptos que más salen (enzima, centro activo, cofactor) y sus preguntas repetidas."
+   "tarea": "Proteinas y enzimas: conceptos que más salen (enzima, proteinas, cofactor) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",

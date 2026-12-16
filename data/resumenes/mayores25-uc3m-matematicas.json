@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -72,8 +72,8 @@
    "ejemplos_es": [
     "matriz",
     "inversa",
-    "rango",
-    "matrices"
+    "matrices",
+    "rango"
    ]
   },
   {
@@ -90,7 +90,7 @@
     "integral",
     "primitiva",
     "integracion por partes",
-    "barrow"
+    "area encerrada"
    ]
   },
   {
@@ -106,8 +106,8 @@
    "ejemplos_es": [
     "sistema",
     "discutir",
-    "incompatible",
-    "gauss"
+    "gauss",
+    "determinado"
    ]
   },
   {
@@ -123,8 +123,8 @@
    "ejemplos_es": [
     "area",
     "volumen",
-    "angulo",
-    "tetraedro"
+    "tetraedro",
+    "angulo"
    ]
   },
   {
@@ -184,8 +184,8 @@
    "ultima": "2026 Prueba (examen 2)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "normal",
     "distribucion",
+    "normal",
     "binomial"
    ]
   }
@@ -2066,7 +2066,7 @@
    ]
   },
   {
-   "concepto": "compatible",
+   "concepto": "determinado",
    "tema": "Sistemas de ecuaciones lineales",
    "salio": 2,
    "de": 9,
@@ -2078,7 +2078,7 @@
    ]
   },
   {
-   "concepto": "determinado",
+   "concepto": "compatible",
    "tema": "Sistemas de ecuaciones lineales",
    "salio": 2,
    "de": 9,
@@ -2953,7 +2953,7 @@
   },
   {
    "dias": "Días 14-16",
-   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, inversa, rango) y sus preguntas repetidas."
+   "tarea": "Matrices y determinantes: conceptos que más salen (matriz, inversa, matrices) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
@@ -2961,11 +2961,11 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, incompatible) y sus preguntas repetidas."
+   "tarea": "Sistemas de ecuaciones lineales: conceptos que más salen (sistema, discutir, gauss) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Geometria metrica: conceptos que más salen (area, volumen, angulo) y sus preguntas repetidas."
+   "tarea": "Geometria metrica: conceptos que más salen (area, volumen, tetraedro) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -2981,7 +2981,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Distribuciones de probabilidad: conceptos que más salen (normal, distribucion, binomial) y sus preguntas repetidas."
+   "tarea": "Distribuciones de probabilidad: conceptos que más salen (distribucion, normal, binomial) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "convocatorias": [
   "2018 Convocatoria 2018/2019 (examen enero 2019)",
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
@@ -156,8 +156,8 @@
    "ejemplos_es": [
     "soporte vital",
     "via aerea",
-    "hemorragia",
-    "parada cardiorrespiratoria"
+    "parada cardiorrespiratoria",
+    "hemorragia"
    ]
   },
   {
@@ -191,7 +191,7 @@
     "nutricion",
     "dieta",
     "proteinas",
-    "disfagia"
+    "nutricion enteral"
    ]
   },
   {
@@ -205,9 +205,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "ansiedad",
     "depresion",
-    "alucinacion",
+    "ansiedad",
+    "esquizofrenia",
     "trastorno bipolar"
    ]
   },
@@ -222,10 +222,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "caidas",
     "fragilidad",
-    "demencia",
-    "anciano"
+    "caidas",
+    "anciano",
+    "demencia"
    ]
   },
   {
@@ -242,7 +242,7 @@
     "familia",
     "cuidados paliativos",
     "apgar familiar",
-    "sedacion paliativa"
+    "final de la vida"
    ]
   },
   {
@@ -273,9 +273,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "salud laboral",
+    "prevencion de riesgos",
     "vigilancia de la salud",
-    "prevencion de riesgos"
+    "salud laboral"
    ]
   },
   {
@@ -8164,7 +8164,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, hemorragia) y sus preguntas repetidas."
+   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, parada cardiorrespiratoria) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -8176,11 +8176,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Enfermería de salud mental: conceptos que más salen (ansiedad, depresion, alucinacion) y sus preguntas repetidas."
+   "tarea": "Enfermería de salud mental: conceptos que más salen (depresion, ansiedad, esquizofrenia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Enfermería geriátrica: conceptos que más salen (caidas, fragilidad, demencia) y sus preguntas repetidas."
+   "tarea": "Enfermería geriátrica: conceptos que más salen (fragilidad, caidas, anciano) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -4388,7 +4388,7 @@
    ]
   },
   {
-   "concepto": "lenz",
+   "concepto": "faraday",
    "tema": "Induccion electromagnetica",
    "salio": 4,
    "de": 20,
@@ -4402,7 +4402,7 @@
    ]
   },
   {
-   "concepto": "faraday",
+   "concepto": "lenz",
    "tema": "Induccion electromagnetica",
    "salio": 4,
    "de": 20,
@@ -4494,19 +4494,6 @@
    ]
   },
   {
-   "concepto": "fuerza electromotriz",
-   "tema": "Induccion electromagnetica",
-   "salio": 3,
-   "de": 20,
-   "pct": 15,
-   "preguntas": 3,
-   "anios": [
-    "2021 Junio",
-    "2023 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
    "concepto": "flujo magnetico",
    "tema": "Induccion electromagnetica",
    "salio": 3,
@@ -4517,6 +4504,19 @@
     "2021 Junio",
     "2022 Julio",
     "2023 Julio"
+   ]
+  },
+  {
+   "concepto": "fuerza electromotriz",
+   "tema": "Induccion electromagnetica",
+   "salio": 3,
+   "de": 20,
+   "pct": 15,
+   "preguntas": 3,
+   "anios": [
+    "2021 Junio",
+    "2023 Julio",
+    "2024 Junio"
    ]
   },
   {
@@ -4656,8 +4656,8 @@
    ]
   },
   {
-   "tema": "Ondas",
-   "texto": "4.- Una onda armónica transversal se desplaza en el sentido positivo del eje X y tiene una amplitud de 2 cm, una longitud de onda de 4 cm y una frecuencia de 8 Hz",
+   "tema": "Movimiento armonico simple",
+   "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
    "opciones": {},
    "correcta": null,
    "salio": 6,
@@ -4798,21 +4798,6 @@
   },
   {
    "tema": "Optica geometrica",
-   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -4824,6 +4809,21 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
    ]
   },
   {
@@ -5760,8 +5760,8 @@
    ]
   },
   {
-   "tema": "Ondas",
-   "texto": "4.- Una onda armónica transversal se desplaza en el sentido positivo del eje X y tiene una amplitud de 2 cm, una longitud de onda de 4 cm y una frecuencia de 8 Hz",
+   "tema": "Movimiento armonico simple",
+   "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
    "opciones": {},
    "correcta": null,
    "salio": 6,
@@ -5902,21 +5902,6 @@
   },
   {
    "tema": "Optica geometrica",
-   "texto": "Enuncie las leyes de la reflexión y de la refracción de la luz y realice los diagramas de rayos correspondientes",
-   "opciones": {},
-   "correcta": null,
-   "salio": 4,
-   "de": 20,
-   "pct": 20,
-   "anios": [
-    "2018 Junio",
-    "2021 Julio",
-    "2024 Julio",
-    "2024 Junio"
-   ]
-  },
-  {
-   "tema": "Optica geometrica",
    "texto": "La posición a la que debe situarse el objeto respecto de la lente para que su imagen se forme en el infinito",
    "opciones": {},
    "correcta": null,
@@ -5928,6 +5913,21 @@
     "2020 Septiembre",
     "2021 Junio",
     "2023 Julio"
+   ]
+  },
+  {
+   "tema": "Optica geometrica",
+   "texto": "Enuncie, e ilustre mediante diagramas de rayos, las leyes de la refracción de la luz",
+   "opciones": {},
+   "correcta": null,
+   "salio": 4,
+   "de": 20,
+   "pct": 20,
+   "anios": [
+    "2018 Junio",
+    "2021 Julio",
+    "2024 Julio",
+    "2024 Junio"
    ]
   },
   {

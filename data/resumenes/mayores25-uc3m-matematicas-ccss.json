@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -103,10 +103,10 @@
    "ultima": "2026 Prueba (examen 2)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "vertices",
     "restricciones",
-    "region factible",
-    "funcion objetivo"
+    "vertices",
+    "funcion objetivo",
+    "region factible"
    ]
   },
   {
@@ -122,8 +122,8 @@
    "ejemplos_es": [
     "matriz",
     "determinante",
-    "traspuesta",
-    "matrices"
+    "matrices",
+    "traspuesta"
    ]
   },
   {
@@ -140,7 +140,7 @@
     "crecimiento",
     "maximo",
     "decrecimiento",
-    "derivada"
+    "recta tangente"
    ]
   },
   {
@@ -2893,11 +2893,11 @@
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Programacion lineal: conceptos que más salen (vertices, restricciones, region factible) y sus preguntas repetidas."
+   "tarea": "Programacion lineal: conceptos que más salen (restricciones, vertices, funcion objetivo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Matrices: conceptos que más salen (matriz, determinante, traspuesta) y sus preguntas repetidas."
+   "tarea": "Matrices: conceptos que más salen (matriz, determinante, matrices) y sus preguntas repetidas."
   },
   {
    "dias": "Días 21-22",
