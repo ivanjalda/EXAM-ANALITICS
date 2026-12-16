@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-16",
- "calidad_media": 60.7,
+ "calidad_media": 60.6,
  "fichas": [
   {
    "id": "aptis",
@@ -20,6 +20,11 @@
   {
    "id": "us-fafsa",
    "nombre": "FAFSA – Solicitud gratuita de ayuda federal para estudiantes",
+   "nota": 35
+  },
+  {
+   "id": "se-medborgarskapsprov",
+   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
    "nota": 35
   },
   {
@@ -140,11 +145,6 @@
   {
    "id": "staatsbuergerschaftspruefung",
    "nombre": "Examen de ciudadanía austriaca (Staatsbürgerschaftsprüfung)",
-   "nota": 55
-  },
-  {
-   "id": "se-medborgarskapsprov",
-   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
    "nota": 55
   },
   {
@@ -1027,6 +1027,24 @@
    "prioridad": 260
   },
   {
+   "examen": "se-medborgarskapsprov",
+   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 260
+  },
+  {
+   "examen": "se-medborgarskapsprov",
+   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 260
+  },
+  {
+   "examen": "se-medborgarskapsprov",
+   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 260
+  },
+  {
    "examen": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "tarea": "revisar enlace oficial",
@@ -1085,24 +1103,6 @@
    "nombre": "MPJE (legislación farmacéutica por estado)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
    "prioridad": 225
-  },
-  {
-   "examen": "mpje",
-   "nombre": "MPJE (legislación farmacéutica por estado)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "bir-qir",
-   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 200
-  },
-  {
-   "examen": "bir-qir",
-   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 200
   }
  ]
 }
