@@ -35,8 +35,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "infarto",
-    "hipertension arterial",
     "electrocardiograma",
+    "hipertension arterial",
     "fibrilacion auricular"
    ]
   },
@@ -70,8 +70,8 @@
    "ejemplos_es": [
     "embarazo",
     "gestacion",
-    "cancer de mama",
-    "parto"
+    "parto",
+    "cancer de mama"
    ]
   },
   {
@@ -105,7 +105,7 @@
     "endoscopia",
     "cirrosis",
     "colonoscopia",
-    "hepatitis"
+    "colangitis"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "ejemplos_es": [
     "fractura",
     "cadera",
-    "luxacion",
-    "rodilla"
+    "rodilla",
+    "luxacion"
    ]
   },
   {
@@ -170,8 +170,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "baja",
    "ejemplos_es": [
-    "parkinson",
     "demencia",
+    "parkinson",
     "cefalea",
     "alzheimer"
    ]
@@ -204,10 +204,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "antipsicotico",
     "litio",
+    "antipsicotico",
     "esquizofrenia",
-    "depresion"
+    "trastorno bipolar"
    ]
   },
   {
@@ -256,9 +256,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "linfoma",
-    "anemia hemolitica",
     "leucemia",
-    "hodgkin"
+    "anemia hemolitica",
+    "transfusion"
    ]
   },
   {
@@ -326,7 +326,7 @@
     "metastasis",
     "radioterapia",
     "quimioterapia",
-    "sindrome de lisis tumoral"
+    "inmunoterapia"
    ]
   },
   {
@@ -360,7 +360,7 @@
     "biopsia",
     "granuloma",
     "necrosis",
-    "citologia"
+    "neoplasia"
    ]
   },
   {
@@ -376,8 +376,8 @@
    "ejemplos_es": [
     "linfocitos t",
     "linfocitos b",
-    "interleucina",
-    "inmunoglobulina"
+    "inmunoglobulina",
+    "interleucina"
    ]
   },
   {
@@ -394,7 +394,7 @@
     "hipoacusia",
     "vertigo",
     "acufenos",
-    "otitis"
+    "laringe"
    ]
   },
   {
@@ -410,8 +410,8 @@
    "ejemplos_es": [
     "mutacion",
     "cromosoma",
-    "cariotipo",
-    "consejo genetico"
+    "herencia autosomica dominante",
+    "cariotipo"
    ]
   },
   {
@@ -459,9 +459,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "colecistitis",
     "apendicitis",
-    "peritonitis",
+    "colecistitis",
+    "diverticulitis",
     "obstruccion intestinal"
    ]
   },
@@ -495,8 +495,8 @@
    "ejemplos_es": [
     "hormona",
     "filtracion glomerular",
-    "potencial de accion",
-    "vitamina"
+    "vitamina",
+    "potencial de accion"
    ]
   },
   {
@@ -510,8 +510,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "fondo de ojo",
     "glaucoma",
+    "fondo de ojo",
     "agudeza visual",
     "presion intraocular"
    ]
@@ -529,8 +529,8 @@
    "ejemplos_es": [
     "cancer de prostata",
     "psa",
-    "hiperplasia benigna de prostata",
-    "reflujo vesicoureteral"
+    "reflujo vesicoureteral",
+    "hiperplasia benigna de prostata"
    ]
   },
   {
@@ -545,9 +545,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "carcinoma basocelular",
-    "dermatitis atopica",
     "psoriasis",
-    "stevens-johnson"
+    "liquen plano",
+    "dermatitis atopica"
    ]
   },
   {
@@ -562,8 +562,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "traumatismo craneoencefalico",
-    "traumatismo toracico",
     "hematoma subdural",
+    "traumatismo toracico",
     "glasgow"
    ]
   },
@@ -579,9 +579,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "eutanasia",
-    "no maleficencia",
+    "limitacion del esfuerzo terapeutico",
     "beneficencia",
-    "confidencialidad"
+    "secreto profesional"
    ]
   },
   {
@@ -596,9 +596,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "trombosis venosa profunda",
+    "aneurisma de aorta abdominal",
     "embolia arterial",
-    "sindrome de leriche",
-    "aneurisma de aorta abdominal"
+    "sindrome de leriche"
    ]
   },
   {
@@ -8309,7 +8309,7 @@
    ]
   },
   {
-   "concepto": "antipsicotico",
+   "concepto": "litio",
    "tema": "Psiquiatría",
    "salio": 6,
    "de": 7,
@@ -8325,7 +8325,7 @@
    ]
   },
   {
-   "concepto": "litio",
+   "concepto": "antipsicotico",
    "tema": "Psiquiatría",
    "salio": 6,
    "de": 7,
@@ -10094,7 +10094,7 @@
  "plan_es": [
   {
    "dias": "Días 1-4",
-   "tarea": "Cardiología: conceptos que más salen (infarto, hipertension arterial, electrocardiograma) y sus preguntas repetidas."
+   "tarea": "Cardiología: conceptos que más salen (infarto, electrocardiograma, hipertension arterial) y sus preguntas repetidas."
   },
   {
    "dias": "Días 5-7",
@@ -10102,7 +10102,7 @@
   },
   {
    "dias": "Días 8-9",
-   "tarea": "Ginecología y Obstetricia: conceptos que más salen (embarazo, gestacion, cancer de mama) y sus preguntas repetidas."
+   "tarea": "Ginecología y Obstetricia: conceptos que más salen (embarazo, gestacion, parto) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-11",
@@ -10118,7 +10118,7 @@
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, luxacion) y sus preguntas repetidas."
+   "tarea": "Traumatología: conceptos que más salen (fractura, cadera, rodilla) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
@@ -10126,7 +10126,7 @@
   },
   {
    "dias": "Días 20-21",
-   "tarea": "Neurología: conceptos que más salen (parkinson, demencia, cefalea) y sus preguntas repetidas."
+   "tarea": "Neurología: conceptos que más salen (demencia, parkinson, cefalea) y sus preguntas repetidas."
   },
   {
    "dias": "Días 22-23",
@@ -10134,7 +10134,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Psiquiatría: conceptos que más salen (antipsicotico, litio, esquizofrenia) y sus preguntas repetidas."
+   "tarea": "Psiquiatría: conceptos que más salen (litio, antipsicotico, esquizofrenia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

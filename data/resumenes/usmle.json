@@ -47,9 +47,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "abdominal pain",
+    "colon",
     "liver",
-    "diarrhea",
-    "colon"
+    "diarrhea"
    ]
   },
   {
@@ -98,9 +98,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "gestation",
-    "prenatal",
     "pregnancy",
-    "labor"
+    "labor",
+    "prenatal"
    ]
   },
   {
@@ -115,8 +115,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "lung",
-    "pneumonia",
     "asthma",
+    "pneumonia",
     "pleural effusion"
    ]
   },
@@ -133,8 +133,8 @@
    "ejemplos_es": [
     "breast",
     "menstrual",
-    "estrogen",
-    "prostate"
+    "prostate",
+    "estrogen"
    ]
   },
   {
@@ -149,8 +149,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "kidney",
-    "urinary tract infection",
     "creatinine",
+    "urinary tract infection",
     "dialysis"
    ]
   },
@@ -168,7 +168,7 @@
     "rash",
     "fracture",
     "gout",
-    "osteoporosis"
+    "melanoma"
    ]
   },
   {
@@ -199,10 +199,10 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "headache",
     "seizure",
-    "meningitis",
-    "vision"
+    "headache",
+    "parkinson",
+    "meningitis"
    ]
   },
   {
@@ -216,8 +216,8 @@
    "ultima": "2026 Step 1 – Sample Test Questions (119 preguntas)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "dose",
     "inhibitor",
+    "dose",
     "receptor",
     "adverse effect"
    ]
@@ -2008,7 +2008,7 @@
    ]
   },
   {
-   "concepto": "liver",
+   "concepto": "colon",
    "tema": "Sistema gastrointestinal",
    "salio": 2,
    "de": 2,
@@ -2020,7 +2020,7 @@
    ]
   },
   {
-   "concepto": "colon",
+   "concepto": "liver",
    "tema": "Sistema gastrointestinal",
    "salio": 2,
    "de": 2,
@@ -2354,7 +2354,7 @@
   },
   {
    "dias": "Días 5-7",
-   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, liver, diarrhea) y sus preguntas repetidas."
+   "tarea": "Sistema gastrointestinal: conceptos que más salen (abdominal pain, colon, liver) y sus preguntas repetidas."
   },
   {
    "dias": "Días 8-10",
@@ -2366,19 +2366,19 @@
   },
   {
    "dias": "Días 14-15",
-   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, prenatal, pregnancy) y sus preguntas repetidas."
+   "tarea": "Embarazo, parto y puerperio: conceptos que más salen (gestation, pregnancy, labor) y sus preguntas repetidas."
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Sistema respiratorio: conceptos que más salen (lung, pneumonia, asthma) y sus preguntas repetidas."
+   "tarea": "Sistema respiratorio: conceptos que más salen (lung, asthma, pneumonia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
-   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, estrogen) y sus preguntas repetidas."
+   "tarea": "Sistema reproductor: conceptos que más salen (breast, menstrual, prostate) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, urinary tract infection, creatinine) y sus preguntas repetidas."
+   "tarea": "Sistema renal y urinario: conceptos que más salen (kidney, creatinine, urinary tract infection) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -2390,11 +2390,11 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (headache, seizure, meningitis) y sus preguntas repetidas."
+   "tarea": "Sistema nervioso y sentidos: conceptos que más salen (seizure, headache, parkinson) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Farmacología: conceptos que más salen (dose, inhibitor, receptor) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (inhibitor, dose, receptor) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
