@@ -4,22 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Convocatorias de los últimos 7 días (hasta 2026-12-15): 213; se muestran 15 con prioridad estatal y universitaria.
-
-## Resolución 430/38479/2026, de 1 de diciembre, de la Subsecretaría, por la que se publica la relación de aspirantes que han aprobado el proceso selectivo para el
-- Fecha: 2026-12-08 · Tipo: estatal · Departamento: MINISTERIO DE DEFENSA
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25762.pdf
-- Borrador: «Nueva convocatoria oficial: Escala de Científicos Superiores de la Defensa. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución 160/38476/2026, de 30 de noviembre, de la Jefatura de Enseñanza de la Guardia Civil, por la que se modifica la Resolución 160/38417/2026, de 6 de oct
-- Fecha: 2026-12-08 · Tipo: estatal · Departamento: MINISTERIO DE DEFENSA
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25761.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo de la Guardia Civil. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/examenes/guardia-civil.html»
-
-## Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.
-- Fecha: 2026-12-08 · Tipo: estatal · Departamento: MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25760.pdf
-- Borrador: «Nueva convocatoria oficial: Procedimientos de libre designación. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+Convocatorias de los últimos 7 días (hasta 2026-12-16): 188; se muestran 15 con prioridad estatal y universitaria.
 
 ## Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puestos
 - Fecha: 2026-12-09 · Tipo: estatal · Departamento: CONSEJO GENERAL DEL PODER JUDICIAL
@@ -80,3 +65,18 @@ Convocatorias de los últimos 7 días (hasta 2026-12-15): 213; se muestran 15 co
 - Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES
 - Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26053.pdf
 - Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 11 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se corrigen errores en la de 4 de diciembre de 2026, en relació
+- Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26129.pdf
+- Borrador: «Nueva convocatoria oficial: Funcionarios de administración local con habilitación de carácter nacional. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.
+- Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26128.pdf
+- Borrador: «Nueva convocatoria oficial: Procedimientos de libre designación. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición de los procesos selec
+- Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26127.pdf
+- Borrador: «Nueva convocatoria oficial: Cuerpo Superior de Técnicos Comerciales y Economistas del Estado. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»

@@ -4,7 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Enlaces de conversión: 342; sin marca de medición: 342.
+Enlaces de conversión: 343; sin marca de medición: 343.
 
 Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabecera`) y `utm_content` igual en los enlaces de correo.
 

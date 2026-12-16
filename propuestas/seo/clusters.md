@@ -11,7 +11,7 @@ Eje sugerido: es-us/index.html
 Eje sugerido: resumenes/act.html
 
 ## acceso (60 páginas)
-Eje sugerido: examenes/mcat.html
+Eje sugerido: examenes/mayores-25.html
 
 ## llegar (37 páginas)
 Eje sugerido: carreras/derecho.html
@@ -20,12 +20,12 @@ Eje sugerido: carreras/derecho.html
 Eje sugerido: examenes/mayores-25.html
 
 ## examen (31 páginas)
-Eje sugerido: examenes/abogacia.html
+Eje sugerido: examenes/life-in-the-uk-test.html
 
 ## prueba (29 páginas)
-Eje sugerido: examenes/pau.html
+Eje sugerido: examenes/mayores-45.html
 
-## preguntas (27 páginas)
+## preguntas (28 páginas)
 Eje sugerido: es-us/sat-que-entra-preguntas-por-tema.html
 
 ## mayores (25 páginas)

@@ -26,6 +26,8 @@
 | es-us/ap-statistics-temas-mas-preguntados.html | ¿De dónde salen estos datos? | 13 |
 | es-us/ap-us-history-temas-mas-preguntados.html | ¿Qué es lo que más sale en AP Historia de EE. UU. – pregunta | 22 |
 | es-us/ap-us-history-temas-mas-preguntados.html | ¿De dónde salen estos datos? | 13 |
+| es-us/asvab-pruebas-preguntas-afqt.html | ¿Qué pruebas del ASVAB cuentan para el AFQT? | 14 |
+| es-us/asvab-pruebas-preguntas-afqt.html | ¿Se puede usar calculadora en el ASVAB? | 8 |
 | es-us/index.html | ¿Gratis o Premium? | 20 |
 | es-us/materias-mee-examen-abogacia.html | ¿Qué es lo que más sale en Examen de abogacía (UBE) – MEE pr | 23 |
 | es-us/materias-mee-examen-abogacia.html | ¿De dónde salen estos datos? | 17 |
@@ -72,6 +74,8 @@
 | us/ap-statistics-most-tested-topics.html | Where does this data come from? | 15 |
 | us/ap-us-history-most-tested-topics.html | What comes up most on the AP United States History – Free-Re | 24 |
 | us/ap-us-history-most-tested-topics.html | Where does this data come from? | 15 |
+| us/asvab-subtests-afqt.html | Which ASVAB subtests count for the AFQT? | 14 |
+| us/asvab-subtests-afqt.html | Can I use a calculator on the ASVAB? | 8 |
 | us/gre-question-types.html | What comes up most on the GRE General Test? | 22 |
 | us/gre-question-types.html | Where does this data come from? | 14 |
 | us/gre-subject-tests-topics.html | Where does this data come from? | 14 |

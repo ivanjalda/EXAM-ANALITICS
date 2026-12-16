@@ -4,7 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 47; sin x-default: 46
+Páginas con hreflang: 49; sin x-default: 48
 
 - es-us/ap-biology-temas-mas-preguntados.html
 - es-us/ap-calculus-ab-temas-mas-preguntados.html
@@ -16,6 +16,7 @@ Páginas con hreflang: 47; sin x-default: 46
 - es-us/ap-psychology-temas-mas-preguntados.html
 - es-us/ap-statistics-temas-mas-preguntados.html
 - es-us/ap-us-history-temas-mas-preguntados.html
+- es-us/asvab-pruebas-preguntas-afqt.html
 - es-us/index.html
 - es-us/materias-mee-examen-abogacia.html
 - es-us/preguntas-examen-ciudadania-americana.html
@@ -40,6 +41,7 @@ Páginas con hreflang: 47; sin x-default: 46
 - us/ap-psychology-most-tested-topics.html
 - us/ap-statistics-most-tested-topics.html
 - us/ap-us-history-most-tested-topics.html
+- us/asvab-subtests-afqt.html
 - us/gre-question-types.html
 - us/gre-subject-tests-topics.html
 - us/ielts-question-types.html

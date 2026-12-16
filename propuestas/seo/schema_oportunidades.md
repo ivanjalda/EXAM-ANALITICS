@@ -4,7 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (128)
+## Article (130)
 - carreras/ade.html
 - carreras/derecho.html
 - examenes/abpn.html
@@ -19,8 +19,10 @@
 - examenes/admision-uoc.html
 - examenes/admision-viu.html
 - examenes/ap-exams.html
+- examenes/asvab.html
 - examenes/aswb.html
 - examenes/ati-teas.html
+- examenes/australia-citizenship-test.html
 - examenes/auxiliar-estado.html
 - examenes/bcba.html
 - examenes/bir-qir.html
@@ -43,13 +45,9 @@
 - examenes/fir.html
 - examenes/fp-acceso-andalucia.html
 - examenes/fp-acceso-castilla-y-leon.html
-- examenes/fp-acceso-cataluna.html
-- examenes/fp-acceso-comunitat-valenciana.html
 
 ## BreadcrumbList (328)
 - es-us/index.html
-- es-us/tipos-de-preguntas-toefl.html
-- examenes/abogacia.html
 - examenes/abpn.html
 - examenes/acceso-grado-medio.html
 - examenes/acceso-grado-superior.html
@@ -87,4 +85,6 @@
 - examenes/cfa.html
 - examenes/cils.html
 - examenes/civics.html
+- examenes/clep.html
+- examenes/cma.html
 

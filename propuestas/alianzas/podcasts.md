@@ -31,6 +31,6 @@
 - [Apple Podcasts: SAT topics breakdown](https://podcasts.apple.com/search?term=SAT+topics+breakdown)
 
 ## Mensaje
-«Hola, soy del equipo de Study Analytic (studyanalytic.com). Podemos hablar de: Mapa del sitio · Site map; Cómo entrar en la universidad en España y en EE. UU.; Examen de ciudadanía americana: preguntas de cívica por tema. Material gratuito para vuestra audiencia. ¿Os encaja?»
+«Hola, soy del equipo de Study Analytic (studyanalytic.com). Podemos hablar de: Mapa del sitio · Site map; Cómo entrar en la universidad en España y en EE. UU.; ASVAB: las 10 pruebas, cuántas preguntas tiene, el tiempo y . Material gratuito para vuestra audiencia. ¿Os encaja?»
 
 Aviso: nada se envía solo; indicar siempre la relación comercial.

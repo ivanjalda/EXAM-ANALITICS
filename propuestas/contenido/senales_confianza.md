@@ -29,6 +29,7 @@
 - es-us/ap-psychology-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
 - es-us/ap-statistics-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
 - es-us/ap-us-history-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
+- es-us/asvab-pruebas-preguntas-afqt.html (3/4): sin enlace a fuente oficial
 - es-us/index.html (3/4): sin enlace a fuente oficial
 - es-us/materias-mee-examen-abogacia.html (3/4): sin enlace a fuente oficial
 - es-us/preguntas-examen-ciudadania-americana.html (3/4): sin enlace a fuente oficial
@@ -63,4 +64,3 @@
 - examenes/australia-citizenship-test.html (3/4): sin enlace a fuente oficial
 - examenes/auxiliar-estado.html (3/4): sin enlace a fuente oficial
 - examenes/ayudante-penitenciarias.html (3/4): sin enlace a fuente oficial
-- examenes/bcba.html (3/4): sin enlace a fuente oficial

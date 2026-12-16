@@ -100,6 +100,8 @@
 | es-us/ap-statistics-temas-mas-preguntados.html | es-us/ap-calculus-bc-temas-mas-preguntados.html | AP Cálculo BC – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-us-history-temas-mas-preguntados.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/ap-us-history-temas-mas-preguntados.html | es-us/ap-statistics-temas-mas-preguntados.html | AP Estadística – preguntas de respuesta libre: temas que más salen |
+| es-us/asvab-pruebas-preguntas-afqt.html | universidades.html | Cómo entrar en la universidad en España y en EE. UU. |
+| es-us/asvab-pruebas-preguntas-afqt.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
 | es-us/index.html | examenes/siele.html | SIELE (español) |
 | es-us/index.html | examenes/ee-kodakondsuse-eksam.html | Exámenes de ciudadanía estonia (estonio B1 y Constitución) |
 | es-us/materias-mee-examen-abogacia.html | resumenes/ube.html | Examen de abogacía (UBE) – MBE tipo test: temas que más caen y resumen |
@@ -154,5 +156,3 @@
 | examenes/admision-viu.html | examenes/admision-universidad-europea-online.html | Admisión y preinscripción en grados – Universidad Europea (online) |
 | examenes/ap-exams.html | examenes/ee-kodakondsuse-eksam.html | Exámenes de ciudadanía estonia (estonio B1 y Constitución) |
 | examenes/ap-exams.html | examenes/cz-zkouska-obcanstvi.html | Exámenes para la ciudadanía checa (checo B1 y realidades checas) |
-| examenes/aptis.html | examenes/usps-vea.html | Examen de acceso a Correos de EE. UU. (USPS) |
-| examenes/aptis.html | examenes/usmle.html | USMLE – Step 1, Step 2 CK y Step 3 |

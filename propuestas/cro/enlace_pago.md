@@ -5,7 +5,7 @@
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 Enlace en la configuración: sí.
-Enlaces de pago en la web: 1 distintos, 138 apariciones.
+Enlaces de pago en la web: 1 distintos, 144 apariciones.
 
 Sin problemas.
 

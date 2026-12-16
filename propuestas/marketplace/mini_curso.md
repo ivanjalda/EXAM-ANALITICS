@@ -45,13 +45,13 @@
 - Pregunta de repaso: ¿Qué es lo más importante de «PAU – Prueba de Acceso a la Universidad (Comunitat»?
 - Fuente: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html
 
-## Lección 9: Profesores de Enseñanza Secundaria
-- Objetivo: Profesores de Enseñanza Secundaria (Consejerías de Educación de las comunidades autónomas y Ministerio de Educación (Ceuta y Melilla)): requisitos, cuándo es, f
-- Pregunta de repaso: ¿Qué es lo más importante de «Profesores de Enseñanza Secundaria»?
-- Fuente: https://studyanalytic.com/examenes/profesores-secundaria.html
-
-## Lección 10: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU
+## Lección 9: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU
 - Objetivo: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU (Universidad Internacional de Valencia (privada, online)): requisitos, cuándo es, formato, temas 
 - Pregunta de repaso: ¿Qué es lo más importante de «Acceso a la universidad para mayores de 25, 40 y 4»?
 - Fuente: https://studyanalytic.com/examenes/mayores-viu.html
+
+## Lección 10: PAU – Prueba de Acceso a la Universidad (Aragón)
+- Objetivo: PAU – Prueba de Acceso a la Universidad (Aragón) (Universidad de Zaragoza – Comisión Organizadora de la PAU): requisitos, cuándo es, formato, temas que más caen
+- Pregunta de repaso: ¿Qué es lo más importante de «PAU – Prueba de Acceso a la Universidad (Aragón)»?
+- Fuente: https://studyanalytic.com/examenes/pau-aragon.html
 

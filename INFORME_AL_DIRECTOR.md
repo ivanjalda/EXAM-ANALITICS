@@ -12,10 +12,10 @@ Fecha: 2026-12-16 · Para: ALTAIR
 
 ## 2. Las 5 acciones principales para ALTAIR
 
-1. [VENTAS] Crear página para «oposiciones enfermería temario» (es): hoy la mejor es resumenes/ope-sanidad-madrid-tcae.html y solo cubre 33 %.
-2. [VENTAS] Crear página para «preguntas repetidas examen» (es): hoy la mejor es resumenes/ube-mee.html y solo cubre 66 %.
-3. [VENTAS] Crear página para «simulacro examen oficial» (es): hoy la mejor es resumenes/usmle.html y solo cubre 33 %.
-4. [VENTAS] 2 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
+1. [VENTAS] 2 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
+2. [VENTAS] Crear página para «oposiciones enfermería temario» (es): hoy la mejor es resumenes/ope-sanidad-madrid-tcae.html y solo cubre 33 %.
+3. [VENTAS] Crear página para «preguntas repetidas examen» (es): hoy la mejor es resumenes/ube-mee.html y solo cubre 66 %.
+4. [VENTAS] Crear página para «simulacro examen oficial» (es): hoy la mejor es resumenes/usmle.html y solo cubre 33 %.
 5. [VENTAS] 163 exámenes del catálogo sin resumen estadístico; priorizar ASVAB (acceso a las Fuerzas Armadas).
 
 ## 3. Lo que necesita al dueño
@@ -38,7 +38,7 @@ Fecha: 2026-12-16 · Para: ALTAIR
 
 ## 5. Autoaprendizaje
 
-- Nota media de utilidad: 67/100 · peores: v03_faq_schema, v15_embudo_mapa, v18_foros_respuestas
+- Nota media de utilidad: 68/100 · peores: v03_faq_schema, v15_embudo_mapa, v18_foros_respuestas
 - Evolución: 15 propuestas (ver `propuestas/EVOLUCION.md`)
 
 — Equipo Aula, Study Analytic (reporta a ALTAIR)
