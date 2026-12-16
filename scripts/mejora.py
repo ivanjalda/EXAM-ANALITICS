@@ -101,10 +101,40 @@ def bloque_extra(x):
     return h
 
 
+# Fichas con guía propia de EE. UU. ya publicada (es-us/ en español, us/ en inglés): la ficha lleva a ella
+GUIAS_US = {
+    "asvab": ("asvab-pruebas-preguntas-afqt", "asvab-subtests-afqt"),
+    "sat": ("sat-que-entra-preguntas-por-tema", "sat-question-breakdown"),
+    "act": ("temas-mas-preguntados-act", "act-most-tested-topics"),
+    "gre": ("tipos-de-preguntas-gre", "gre-question-types"),
+    "gre-subject": ("temas-gre-subject", "gre-subject-tests-topics"),
+    "ielts": ("tipos-de-preguntas-ielts", "ielts-question-types"),
+    "toefl": ("tipos-de-preguntas-toefl", "toefl-question-types"),
+    "lsat": ("tipos-de-preguntas-lsat", "lsat-question-types-frequency"),
+    "ube": ("temas-ube-mbe", "ube-mbe-topics"),
+    "mpre": ("temas-mpre", "mpre-topics"),
+    "usmle": ("temas-mas-preguntados-usmle", "usmle-most-tested-topics"),
+    "us-naturalization-test": ("preguntas-examen-ciudadania-americana", "us-citizenship-test-questions"),
+}
+
+
+def guia_us(x):
+    g = GUIAS_US.get(x["id"])
+    if not g or not all(os.path.exists(os.path.join(RAIZ, d, f + ".html")) for d, f in (("es-us", g[0]), ("us", g[1]))):
+        return ""
+    return ("<div class='panel' style='margin:18px 0;border-color:var(--gold)'><b>📊 Ya tienes la guía completa de %s</b>"
+            "<p>Qué entra en el examen, cómo se reparte y por dónde empezar a estudiar, con datos de fuentes oficiales. Gratis.</p>"
+            "<div class='cta'><a class='btn gold' href='../es-us/%s.html'>Ver la guía en español</a><a class='btn' href='../us/%s.html'>Read it in English</a>"
+            "<a class='btn' href='../#/mi-espacio'>Crear mi espacio gratis</a></div></div>") % (e(x["nombre"]), g[0], g[1])
+
+
 def ficha_examen(x, enl, fr):
     c = CATS.get(x["cat"], {"es": x["cat"]})
     carr = [k for k in CARRERAS if k["id"] in x.get("carreras", [])]
-    parecidos = [y for y in EX if y["cat"] == x["cat"] and y["id"] != x["id"]][:6]
+    # primero los del mismo país (a quien prepara el ASVAB no le sirve la Policía Nacional de España)
+    misma_cat = [y for y in EX if y["cat"] == x["cat"] and y["id"] != x["id"]]
+    parecidos = ([y for y in misma_cat if y.get("pais") == x.get("pais")] + [y for y in misma_cat if y.get("pais") != x.get("pais")])[:6]
+    guia = guia_us(x)
     lk = enl.get(x["url"], {})
     cuerpo = ["<div class='kicker'>%s · %s</div><h1>%s</h1>" % (pais(x["pais"]), e(c["es"]), e(x["nombre"])),
               "<p class='lead'>%s es un examen oficial convocado por <b>%s</b>. Aquí tienes requisitos, cuándo suele celebrarse, formato y los temas que más se preguntan.</p>" % (e(x["nombre"]), e(x["org"])),
@@ -115,11 +145,13 @@ def ficha_examen(x, enl, fr):
                   "<a class='btn pri' href='%s' target='_blank' rel='noopener'>✍ Inscripción oficial</a>" % e(x["inscripcion"]) if x.get("inscripcion") else "",
                   ("<a class='btn' href='%s' target='_blank' rel='noopener'>📝 Exámenes anteriores y práctica oficial</a>" % e(x["practica"]) if x.get("practica") else "") + ("<a class='btn' href='%s' target='_blank' rel='noopener'>📢 Convocatoria oficial</a>" % e(x["convocatoria"]) if x.get("convocatoria") else ""),
                   "<a class='btn' href='../#/examen/%s'>➕ Guardar en Mi espacio</a>" % x["id"])]
+    if guia:
+        cuerpo.append(guia)
     if fr:
         cuerpo.append("<h2>📊 Temas que más se preguntan</h2><p>Con <b>%d temas</b> se cubre el 80 %% de las %d preguntas analizadas (convocatorias %s).</p><ol>%s</ol>" % (
             fr["pareto_temas"], fr["preguntas"], ", ".join(map(str, fr["convocatorias"])),
             "".join("<li><b>%s</b> · %s%% de las preguntas</li>" % (e(r["tema"]), r["porcentaje"]) for r in fr["ranking"][:fr["pareto_temas"]])))
-    else:
+    elif not guia:
         cuerpo.append("<h2>📊 Temas que más se preguntan</h2><p>Nuestro motor estadístico publicará aquí el ranking de temas en cuanto analice los cuadernillos oficiales de este examen.</p>")
     rs = resumenes_de(x["id"])
     if rs:
@@ -131,7 +163,8 @@ def ficha_examen(x, enl, fr):
     if carr:
         cuerpo.append("<h2>🧭 Carreras relacionadas</h2>" + "".join("<p><a href='../carreras/%s.html'><b>%s</b></a><br>%s</p>" % (k["id"], e(k["es"]), e(k["ruta_es"])) for k in carr))
     if parecidos:
-        cuerpo.append("<h2>Otros exámenes de %s</h2><p>%s</p>" % (e(c["es"]), " · ".join("<a href='%s.html'>%s</a>" % (y["id"], e(y["nombre"])) for y in parecidos)))
+        cuerpo.append("<h2>Otros exámenes de %s</h2><p>%s</p>" % (e(c["es"]), " · ".join("<a href='%s.html'>%s%s</a>" % (
+            y["id"], e(y["nombre"]), "" if y.get("pais") == x.get("pais") else " (%s)" % e(pais(y["pais"]))) for y in parecidos)))
     cuerpo.append("<h2>English summary</h2><p><b>%s</b> · %s · %s · %s</p>" % (e(x["en"]), e(x["org"]), e(x["periodo_en"]), e(x.get("formato_en", ""))))
     titulo = "%s: requisitos, fechas y temas más preguntados" % x["nombre"]
     desc = "%s (%s): requisitos, cuándo es, formato, temas que más caen y enlace oficial. %s." % (x["nombre"], x["org"], pais(x["pais"]))
