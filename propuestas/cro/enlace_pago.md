@@ -1,11 +1,11 @@
 # Integridad del enlace de pago
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 Enlace en la configuración: sí.
-Enlaces de pago en la web: 1 distintos, 136 apariciones.
+Enlaces de pago en la web: 1 distintos, 138 apariciones.
 
 Sin problemas.
 

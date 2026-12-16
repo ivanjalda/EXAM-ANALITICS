@@ -1,6 +1,6 @@
 # Reactivación y recuperación
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Borradores para Brevo; el envío lo aprueba el dueño.
 

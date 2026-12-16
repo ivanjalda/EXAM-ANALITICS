@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (127)
+## Article (128)
 - carreras/ade.html
 - carreras/derecho.html
 - examenes/abpn.html
@@ -46,11 +46,8 @@
 - examenes/fp-acceso-cataluna.html
 - examenes/fp-acceso-comunitat-valenciana.html
 
-## BreadcrumbList (330)
+## BreadcrumbList (328)
 - es-us/index.html
-- es-us/tipos-de-preguntas-gre.html
-- es-us/tipos-de-preguntas-ielts.html
-- es-us/tipos-de-preguntas-lsat.html
 - es-us/tipos-de-preguntas-toefl.html
 - examenes/abogacia.html
 - examenes/abpn.html
@@ -87,4 +84,7 @@
 - examenes/cdr-rd.html
 - examenes/celi.html
 - examenes/certacles.html
+- examenes/cfa.html
+- examenes/cils.html
+- examenes/civics.html
 

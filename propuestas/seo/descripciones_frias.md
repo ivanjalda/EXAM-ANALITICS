@@ -1,10 +1,11 @@
 # Descripciones sin invitación
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 - es-us/sat-que-entra-preguntas-por-tema.html: «El SAT digital explicado en español con datos oficiales del College Board: 98 preguntas, 2 h 14 min, preguntas» → añadir «Gratis · paso a paso»
+- guias/como-ser-enfermeria-en-espana-y-en-ee-uu.html: «España: Grado en Enfermería (4 años) → EIR para especialidad. EE. UU.: ADN o BSN → NCLEX-RN → licencia del est» → añadir «Gratis · paso a paso»
 - guias/como-ser-medicina-en-espana-y-en-ee-uu.html: «España: Grado en Medicina (6 años) → MIR → especialidad. EE. UU.: Bachelor → MCAT → MD/DO → USMLE → residencia» → añadir «Gratis · paso a paso»
 - guias/como-ser-psicologia-en-espana-y-en-ee-uu.html: «España: Grado en Psicología (4 años) → Máster en Psicología General Sanitaria o PIR (residencia de 4 años). EE» → añadir «Gratis · paso a paso»
 - guias/como-ser-psiquiatria-en-espana-y-en-ee-uu.html: «España: Grado en Medicina (6 años) → MIR → residencia de Psiquiatría (4 años). EE. UU.: Bachelor → MCAT → MD/D» → añadir «Gratis · paso a paso»

@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «PAU Galicia – Inglés (Lengua Extranjera II): temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-galicia-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «GRE Subject Tests: most tested topics» → enlazar a https://studyanalytic.com/us/gre-subject-tests-topics.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Coalition Application en Scoir» → enlazar a https://studyanalytic.com/examenes/us-coalition-scoir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «PAU Comunidad de Madrid – Biología: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-madrid-biologia.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Examen de Dietista Registrado (RD/RDN)» → enlazar a https://studyanalytic.com/examenes/cdr-rd.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «FIR – Farmacia: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/fir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «U.S. exam summaries: most tested topics from official exams» → enlazar a https://studyanalytic.com/us/?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PTCE (técnico de farmacia)» → enlazar a https://studyanalytic.com/examenes/ptce.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «ACT (prueba de acceso a la universidad): temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/act.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «ApplyTexas – Solicitud para universidades públicas de Texas (incluye UT Austin)» → enlazar a https://studyanalytic.com/examenes/us-applytexas.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: temas que más caen en el MIR](https://www.google.com/search?q=%22escribe+para+nosotros%22+temas+que+m%C3%A1s+caen+en+el+MIR)

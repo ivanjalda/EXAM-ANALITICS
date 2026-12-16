@@ -1,6 +1,6 @@
 # Podcasts para ser invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -31,6 +31,6 @@
 - [Apple Podcasts: SAT topics breakdown](https://podcasts.apple.com/search?term=SAT+topics+breakdown)
 
 ## Mensaje
-«Hola, soy del equipo de Study Analytic (studyanalytic.com). Podemos hablar de: Cómo entrar en la universidad en España y en EE. UU.; Examen de ciudadanía americana: preguntas de cívica por tema; U.S. citizenship test: civics questions by topic. Material gratuito para vuestra audiencia. ¿Os encaja?»
+«Hola, soy del equipo de Study Analytic (studyanalytic.com). Podemos hablar de: Mapa del sitio · Site map; Cómo entrar en la universidad en España y en EE. UU.; Examen de ciudadanía americana: preguntas de cívica por tema. Material gratuito para vuestra audiencia. ¿Os encaja?»
 
 Aviso: nada se envía solo; indicar siempre la relación comercial.

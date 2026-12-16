@@ -1,26 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) cuánto tarda en prepararse una oposición paso a paso
-- (es) cuánto tarda en prepararse una oposición para principiantes
-- (es) cuánto tarda en prepararse una oposición precio
-- (es) cuánto tarda en prepararse una oposición mejor
-- (es) cuánto tarda en prepararse una oposición pdf
-- (es) cuánto tarda en prepararse una oposición ejemplos
-- (es) cuánto tarda en prepararse una oposición errores comunes
-- (en) USMLE Step 1 high yield topics free
-- (en) USMLE Step 1 high yield topics step by step
-- (en) USMLE Step 1 high yield topics for beginners
-- (en) USMLE Step 1 high yield topics price
-- (en) USMLE Step 1 high yield topics best
-- (en) USMLE Step 1 high yield topics pdf
-- (en) USMLE Step 1 high yield topics examples
-- (en) USMLE Step 1 high yield topics common mistakes
-- (en) SAT topics breakdown step by step
-- (en) SAT topics breakdown for beginners
 - (en) SAT topics breakdown price
 - (en) SAT topics breakdown best
 - (en) SAT topics breakdown pdf
@@ -44,3 +27,20 @@
 - (en) ACT exam summary common mistakes
 - (en) most repeated exam questions free
 - (en) most repeated exam questions step by step
+- (en) most repeated exam questions for beginners
+- (en) most repeated exam questions price
+- (en) most repeated exam questions best
+- (en) most repeated exam questions pdf
+- (en) most repeated exam questions examples
+- (en) most repeated exam questions common mistakes
+- (en) official exam summaries common mistakes
+- (en) free practice exam analysis free
+- (en) free practice exam analysis step by step
+- (en) free practice exam analysis for beginners
+- (en) free practice exam analysis price
+- (en) free practice exam analysis best
+- (en) free practice exam analysis pdf
+- (en) free practice exam analysis examples
+- (en) free practice exam analysis common mistakes
+- (en) how to study for a licensing exam step by step
+- (en) how to study for a licensing exam for beginners

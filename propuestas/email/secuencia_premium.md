@@ -1,12 +1,12 @@
 # Secuencia gratis → Premium
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Remitente contacto@studyanalytic.com. Borrador: lo envía el dueño desde Brevo.
 
 ## Correo 1 (día 0)
 Asunto: Tu primer paso gratis
-Cuerpo: Valor gratis: Cómo entrar en la universidad en España y en EE. UU. → https://studyanalytic.com/universidades.html?utm_source=email&utm_medium=social&utm_campaign=premium
+Cuerpo: Valor gratis: Mapa del sitio · Site map → https://studyanalytic.com/mapa-web.html?utm_source=email&utm_medium=social&utm_campaign=premium
 
 ## Correo 2 (día 3)
 Asunto: Lo que te estás perdiendo

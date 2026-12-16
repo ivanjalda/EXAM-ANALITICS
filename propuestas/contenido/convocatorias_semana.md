@@ -1,50 +1,10 @@
 # Convocatorias de la semana
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Convocatorias de los últimos 7 días (hasta 2026-12-14): 209; se muestran 15 con prioridad estatal y universitaria.
-
-## Resolución de 4 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se corrigen errores en la de 16 de noviembre de 2026, por la que
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25665.pdf
-- Borrador: «Nueva convocatoria oficial: Funcionarios de administración local con habilitación de carácter nacional. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 25 de noviembre de 2026, de la Subsecretaría, por la que se aprueba la relación definitiva de aspirantes admitidos y excluidos y se anuncia fecha,
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25664.pdf
-- Borrador: «Nueva convocatoria oficial: Personal laboral. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 25 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado la fase de oposición del proceso se
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25663.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo Superior de Letrados de la Administración de la Seguridad Social. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado la fase de oposición del proceso se
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25662.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo Superior de Actuarios, Estadísticos y Economistas de la Seguridad Social. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 27 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectiv
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25661.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo de Gestión de la Administración de la Seguridad Social. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en el proceso selectivo para ingreso, por pr
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25660.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo de Gestión de la Administración de la Seguridad Social. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado la fase de oposición del proceso se
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO DE SANIDAD
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25659.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo de Farmacéuticos Titulares. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectivo
-- Fecha: 2026-12-07 · Tipo: estatal · Departamento: MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25658.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo de Diplomados Comerciales del Estado. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+Convocatorias de los últimos 7 días (hasta 2026-12-15): 213; se muestran 15 con prioridad estatal y universitaria.
 
 ## Resolución 430/38479/2026, de 1 de diciembre, de la Subsecretaría, por la que se publica la relación de aspirantes que han aprobado el proceso selectivo para el
 - Fecha: 2026-12-08 · Tipo: estatal · Departamento: MINISTERIO DE DEFENSA
@@ -79,4 +39,44 @@ Convocatorias de los últimos 7 días (hasta 2026-12-14): 209; se muestran 15 co
 ## Resolución de 30 de noviembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca concurso general para la prov
 - Fecha: 2026-12-10 · Tipo: estatal · Departamento: MINISTERIO DE HACIENDA
 - Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25948.pdf
+- Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26060.pdf
+- Borrador: «Nueva convocatoria oficial: Procedimientos de libre designación. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas que han superado las fases de oposición y oposición y c
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26059.pdf
+- Borrador: «Nueva convocatoria oficial: Escala de Técnicos Facultativos Superiores de Organismos Autónomos del Ministerio de Agricultura, Pe. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 19 de octubre de 2026, por la que se convoca concurso para la
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26058.pdf
+- Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoc
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26057.pdf
+- Borrador: «Nueva convocatoria oficial: Cuerpo Especial Facultativo de Marina Civil. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DEL INTERIOR
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26056.pdf
+- Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se aprueba la relación provisional de personas admitidas y excluidas y se anuncia fecha, h
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DEL INTERIOR
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26055.pdf
+- Borrador: «Nueva convocatoria oficial: Cuerpo Facultativo de Sanidad Penitenciaria. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución 430/38484/2026, de 3 de diciembre, de la Subsecretaría, por la que se declara desierta la convocatoria de libre designación, efectuada por Resolución
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DE DEFENSA
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26054.pdf
+- Borrador: «Nueva convocatoria oficial: Procedimientos de libre designación. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.
+- Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26053.pdf
 - Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»

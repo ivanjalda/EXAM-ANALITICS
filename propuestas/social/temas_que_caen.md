@@ -1,65 +1,8 @@
 # Temas que más caen
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Pasa por el aviso «🚫 No publicar».
-
-## PAU Canarias – Química
-ES: Los 5 temas que más caen en PAU Canarias – Química (19 exámenes oficiales analizados):
-1. Acidos y bases (100 %)
-2. Reacciones redox (100 %)
-3. Equilibrio quimico (100 %)
-4. Formulacion y estequiometria (100 %)
-5. Quimica organica (100 %)
-Más en https://studyanalytic.com/resumenes/pau-canarias-quimica.html?utm_source=instagram&utm_medium=social&utm_campaign=temas #examenes #oposiciones
-
-EN: The 5 most tested topics in University Entrance Exam Canary Islands – Chemistry (19 official exams analysed):
-1. Acidos y bases (100%)
-2. Reacciones redox (100%)
-3. Equilibrio quimico (100%)
-4. Formulacion y estequiometria (100%)
-5. Quimica organica (100%)
-More at https://studyanalytic.com/resumenes/pau-canarias-quimica.html?utm_source=instagram&utm_medium=social&utm_campaign=topics #exams #studytips
-
-Imagen: tarjeta con el logo img/logo.svg y las 5 barras; sin renders planos.
-
-## PAU Galicia – Biología
-ES: Los 5 temas que más caen en PAU Galicia – Biología (7 exámenes oficiales analizados):
-1. Celula y membrana (100 %)
-2. Acidos nucleicos (100 %)
-3. Microbiologia (100 %)
-4. Inmunologia (100 %)
-5. Proteinas y enzimas (100 %)
-Más en https://studyanalytic.com/resumenes/pau-galicia-biologia.html?utm_source=instagram&utm_medium=social&utm_campaign=temas #examenes #oposiciones
-
-EN: The 5 most tested topics in University Entrance Exam Galicia – Biology (7 official exams analysed):
-1. Celula y membrana (100%)
-2. Acidos nucleicos (100%)
-3. Microbiologia (100%)
-4. Inmunologia (100%)
-5. Proteinas y enzimas (100%)
-More at https://studyanalytic.com/resumenes/pau-galicia-biologia.html?utm_source=instagram&utm_medium=social&utm_campaign=topics #exams #studytips
-
-Imagen: tarjeta con el logo img/logo.svg y las 5 barras; sin renders planos.
-
-## PAU Galicia – Historia de la Filosofía
-ES: Los 5 temas que más caen en PAU Galicia – Historia de la Filosofía (7 exámenes oficiales analizados):
-1. Empirismo: Hume y Locke (100 %)
-2. Platon (100 %)
-3. Aristoteles (100 %)
-4. Ilustracion y Kant (86 %)
-5. Marx (71 %)
-Más en https://studyanalytic.com/resumenes/pau-galicia-filosofia.html?utm_source=instagram&utm_medium=social&utm_campaign=temas #examenes #oposiciones
-
-EN: The 5 most tested topics in University Entrance Exam Galicia – History of Philosophy (7 official exams analysed):
-1. Empirismo: Hume y Locke (100%)
-2. Platon (100%)
-3. Aristoteles (100%)
-4. Ilustracion y Kant (86%)
-5. Marx (71%)
-More at https://studyanalytic.com/resumenes/pau-galicia-filosofia.html?utm_source=instagram&utm_medium=social&utm_campaign=topics #exams #studytips
-
-Imagen: tarjeta con el logo img/logo.svg y las 5 barras; sin renders planos.
 
 ## PAU Galicia – Física
 ES: Los 5 temas que más caen en PAU Galicia – Física (7 exámenes oficiales analizados):
@@ -96,5 +39,62 @@ EN: The 5 most tested topics in University Entrance Exam Galicia – History of 
 4. Monarquia hispanica (Austrias) (86%)
 5. Guerra Civil (71%)
 More at https://studyanalytic.com/resumenes/pau-galicia-historia-espana.html?utm_source=instagram&utm_medium=social&utm_campaign=topics #exams #studytips
+
+Imagen: tarjeta con el logo img/logo.svg y las 5 barras; sin renders planos.
+
+## PAU Galicia – Inglés (Lengua Extranjera II)
+ES: Los 5 temas que más caen en PAU Galicia – Inglés (Lengua Extranjera II) (7 exámenes oficiales analizados):
+1. Relative clauses (100 %)
+2. Modal verbs (100 %)
+3. Verb tenses (100 %)
+4. Writing: opinion essay (100 %)
+5. Pronunciation and phonetics (100 %)
+Más en https://studyanalytic.com/resumenes/pau-galicia-ingles.html?utm_source=instagram&utm_medium=social&utm_campaign=temas #examenes #oposiciones
+
+EN: The 5 most tested topics in University Entrance Exam Galicia – English (Foreign Language II) (7 official exams analysed):
+1. Relative clauses (100%)
+2. Modal verbs (100%)
+3. Verb tenses (100%)
+4. Writing: opinion essay (100%)
+5. Pronunciation and phonetics (100%)
+More at https://studyanalytic.com/resumenes/pau-galicia-ingles.html?utm_source=instagram&utm_medium=social&utm_campaign=topics #exams #studytips
+
+Imagen: tarjeta con el logo img/logo.svg y las 5 barras; sin renders planos.
+
+## PAU Galicia – Lengua Castellana y Literatura II
+ES: Los 5 temas que más caen en PAU Galicia – Lengua Castellana y Literatura II (7 exámenes oficiales analizados):
+1. Comprension y comentario de texto (100 %)
+2. Literatura: novela del siglo XX (86 %)
+3. Oracion compuesta y subordinacion (86 %)
+4. Literatura: teatro del siglo XX (86 %)
+5. Literatura: poesia del siglo XX (71 %)
+Más en https://studyanalytic.com/resumenes/pau-galicia-lengua.html?utm_source=instagram&utm_medium=social&utm_campaign=temas #examenes #oposiciones
+
+EN: The 5 most tested topics in University Entrance Exam Galicia – Spanish Language and Literature II (7 official exams analysed):
+1. Comprension y comentario de texto (100%)
+2. Literatura: novela del siglo XX (86%)
+3. Oracion compuesta y subordinacion (86%)
+4. Literatura: teatro del siglo XX (86%)
+5. Literatura: poesia del siglo XX (71%)
+More at https://studyanalytic.com/resumenes/pau-galicia-lengua.html?utm_source=instagram&utm_medium=social&utm_campaign=topics #exams #studytips
+
+Imagen: tarjeta con el logo img/logo.svg y las 5 barras; sin renders planos.
+
+## PAU Galicia – Matemáticas Aplicadas a las CCSS II
+ES: Los 5 temas que más caen en PAU Galicia – Matemáticas Aplicadas a las CCSS II (7 exámenes oficiales analizados):
+1. Probabilidad (100 %)
+2. Derivadas y optimizacion (100 %)
+3. Programacion lineal (100 %)
+4. Funciones y limites (100 %)
+5. Matrices (100 %)
+Más en https://studyanalytic.com/resumenes/pau-galicia-matematicas-ccss.html?utm_source=instagram&utm_medium=social&utm_campaign=temas #examenes #oposiciones
+
+EN: The 5 most tested topics in University Entrance Exam Galicia – Mathematics Applied to Social Sciences II (7 official exams analysed):
+1. Probabilidad (100%)
+2. Derivadas y optimizacion (100%)
+3. Programacion lineal (100%)
+4. Funciones y limites (100%)
+5. Matrices (100%)
+More at https://studyanalytic.com/resumenes/pau-galicia-matematicas-ccss.html?utm_source=instagram&utm_medium=social&utm_campaign=topics #exams #studytips
 
 Imagen: tarjeta con el logo img/logo.svg y las 5 barras; sin renders planos.

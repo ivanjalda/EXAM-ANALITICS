@@ -1,6 +1,6 @@
 # Resultados que nadie lee
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -55,7 +55,6 @@ Se cuentan como leídos si el informe, los scripts del director o las automatiza
 - propuestas/fiabilidad/enlaces_oficiales.md
 - propuestas/fiabilidad/formularios_vivos.md
 - propuestas/fiabilidad/redirecciones.md
-- propuestas/geo/llms.md
 - propuestas/legal/afiliados_rel.md
 - propuestas/legal/muestra_pequena.md
 - propuestas/marketplace/gumroad_guia.md
@@ -64,7 +63,6 @@ Se cuentan como leídos si el informe, los scripts del director o las automatiza
 - propuestas/rendimiento/imagenes_sin_tamano.md
 - propuestas/rendimiento/precarga.md
 - propuestas/rendimiento/tipografias.md
-- propuestas/rendimiento/webp.md
 - propuestas/seo/anclas.md
 - propuestas/seo/carreras_examenes.md
 - propuestas/seo/catalogo_cola_larga.md

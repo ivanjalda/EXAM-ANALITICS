@@ -1,34 +1,34 @@
 # Fichas para plataformas externas
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Hotmart · PAU – Prueba de Acceso a la Universidad (Cantabria)
-- Título: PAU – Prueba de Acceso a la Universidad (Cantabria) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Cantabria) (Universidad de Cantabria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Hotmart · PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen
+- Título: PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen — por Study Analytic
+- Descripción: Resumen de PAU Comunidad de Madrid – Matemáticas II (PAU Comunidad de Madrid – Matemáticas II): 14 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
+- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-cantabria.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/pau-madrid-matematicas-ii.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Gumroad · PAU – Prueba de Acceso a la Universidad (Cantabria)
-- Título: PAU – Prueba de Acceso a la Universidad (Cantabria) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Cantabria) (Universidad de Cantabria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Gumroad · PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen
+- Título: PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen — por Study Analytic
+- Descripción: Resumen de PAU Comunidad de Madrid – Matemáticas II (PAU Comunidad de Madrid – Matemáticas II): 14 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
+- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-cantabria.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/pau-madrid-matematicas-ii.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · PAU – Prueba de Acceso a la Universidad (Cantabria)
-- Título: PAU – Prueba de Acceso a la Universidad (Cantabria) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Cantabria) (Universidad de Cantabria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Amazon KDP · PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen
+- Título: PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen — por Study Analytic
+- Descripción: Resumen de PAU Comunidad de Madrid – Matemáticas II (PAU Comunidad de Madrid – Matemáticas II): 14 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
+- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-cantabria.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/pau-madrid-matematicas-ii.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Udemy · PAU – Prueba de Acceso a la Universidad (Cantabria)
-- Título: PAU – Prueba de Acceso a la Universidad (Cantabria) — por Study Analytic
-- Descripción: PAU – Prueba de Acceso a la Universidad (Cantabria) (Universidad de Cantabria): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
-- Capítulos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia; Otros exámenes de Acceso a estudios; English summary
+## Udemy · PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen
+- Título: PAU Comunidad de Madrid – Matemáticas II: temas que más caen y resumen — por Study Analytic
+- Descripción: Resumen de PAU Comunidad de Madrid – Matemáticas II (PAU Comunidad de Madrid – Matemáticas II): 14 exámenes oficiales analizados, porcentaje de cada tema, trampas y plan de estudio.
+- Capítulos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas; English summary
 - Portada: imagen real con el logo de Study Analytic.
-- Enlace de vuelta a la web: https://studyanalytic.com/examenes/pau-cantabria.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://studyanalytic.com/resumenes/pau-madrid-matematicas-ii.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
 

@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -26,6 +26,7 @@
 | es-us/ap-statistics-temas-mas-preguntados.html | ¿De dónde salen estos datos? | 13 |
 | es-us/ap-us-history-temas-mas-preguntados.html | ¿Qué es lo que más sale en AP Historia de EE. UU. – pregunta | 22 |
 | es-us/ap-us-history-temas-mas-preguntados.html | ¿De dónde salen estos datos? | 13 |
+| es-us/index.html | ¿Gratis o Premium? | 20 |
 | es-us/materias-mee-examen-abogacia.html | ¿Qué es lo que más sale en Examen de abogacía (UBE) – MEE pr | 23 |
 | es-us/materias-mee-examen-abogacia.html | ¿De dónde salen estos datos? | 17 |
 | es-us/preguntas-examen-ciudadania-americana.html | ¿Qué es lo que más sale en Examen de naturalización de EE. U | 24 |
@@ -75,6 +76,7 @@
 | us/gre-question-types.html | Where does this data come from? | 14 |
 | us/gre-subject-tests-topics.html | Where does this data come from? | 14 |
 | us/ielts-question-types.html | Where does this data come from? | 22 |
+| us/index.html | Free or Premium? | 18 |
 | us/lsat-question-types-frequency.html | What comes up most on the LSAT – Law School Admission Test? | 24 |
 | us/lsat-question-types-frequency.html | Where does this data come from? | 18 |
 | us/mee-most-tested-subjects.html | Where does this data come from? | 19 |

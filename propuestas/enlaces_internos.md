@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-15
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -29,7 +29,7 @@
 | carreras/educacion-social.html | carreras/tseducacion-infantil-fp.html | Cómo llegar a ser: Técnico Superior en Educación Infantil (FP Grado Superior) |
 | carreras/educacion-social.html | carreras/trabajo-social.html | Cómo llegar a ser: Trabajo Social |
 | carreras/enfermeria.html | carreras/tcae-fp.html | Cómo llegar a ser: Técnico en Cuidados Auxiliares de Enfermería (FP Grado Medio) |
-| carreras/enfermeria.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
+| carreras/enfermeria.html | guias/como-ser-enfermeria-en-espana-y-en-ee-uu.html | Cómo ser Enfermería en España y en EE. UU. |
 | carreras/farmacia.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
 | carreras/farmacia.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
 | carreras/fisica.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
@@ -81,9 +81,9 @@
 | carreras/veterinaria.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
 | carreras/veterinaria.html | carreras/tseducacion-infantil-fp.html | Cómo llegar a ser: Técnico Superior en Educación Infantil (FP Grado Superior) |
 | es-us/ap-biology-temas-mas-preguntados.html | resumenes/ap-exams-biology.html | AP Biología – preguntas de respuesta libre: temas que más caen y resumen |
-| es-us/ap-biology-temas-mas-preguntados.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
-| es-us/ap-calculus-ab-temas-mas-preguntados.html | es-us/ap-calculus-bc-temas-mas-preguntados.html | AP Cálculo BC – preguntas de respuesta libre: temas que más salen |
+| es-us/ap-biology-temas-mas-preguntados.html | es-us/ap-psychology-temas-mas-preguntados.html | AP Psicología – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-calculus-ab-temas-mas-preguntados.html | resumenes/ap-exams-calculus-bc.html | AP Cálculo BC – preguntas de respuesta libre: temas que más caen y resumen |
+| es-us/ap-calculus-ab-temas-mas-preguntados.html | resumenes/ap-exams-calculus-ab.html | AP Cálculo AB – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/ap-calculus-bc-temas-mas-preguntados.html | es-us/ap-calculus-ab-temas-mas-preguntados.html | AP Cálculo AB – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-calculus-bc-temas-mas-preguntados.html | resumenes/ap-exams-calculus-bc.html | AP Cálculo BC – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/ap-chemistry-temas-mas-preguntados.html | resumenes/ap-exams-chemistry.html | AP Química – preguntas de respuesta libre: temas que más caen y resumen |
@@ -93,11 +93,11 @@
 | es-us/ap-macroeconomics-temas-mas-preguntados.html | resumenes/ap-exams-macroeconomics.html | AP Macroeconomía – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/ap-macroeconomics-temas-mas-preguntados.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-physics-1-temas-mas-preguntados.html | resumenes/ap-exams-physics-1.html | AP Física 1 – preguntas de respuesta libre: temas que más caen y resumen |
-| es-us/ap-physics-1-temas-mas-preguntados.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
+| es-us/ap-physics-1-temas-mas-preguntados.html | es-us/ap-statistics-temas-mas-preguntados.html | AP Estadística – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-psychology-temas-mas-preguntados.html | resumenes/ap-exams-psychology.html | AP Psicología – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/ap-psychology-temas-mas-preguntados.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-statistics-temas-mas-preguntados.html | resumenes/ap-exams-statistics.html | AP Estadística – preguntas de respuesta libre: temas que más caen y resumen |
-| es-us/ap-statistics-temas-mas-preguntados.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
+| es-us/ap-statistics-temas-mas-preguntados.html | es-us/ap-calculus-bc-temas-mas-preguntados.html | AP Cálculo BC – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-us-history-temas-mas-preguntados.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/ap-us-history-temas-mas-preguntados.html | es-us/ap-statistics-temas-mas-preguntados.html | AP Estadística – preguntas de respuesta libre: temas que más salen |
 | es-us/index.html | examenes/siele.html | SIELE (español) |
@@ -116,16 +116,16 @@
 | es-us/temas-mas-preguntados-usmle.html | resumenes/usmle.html | USMLE – Step 1, Step 2 CK y Step 3: temas que más caen y resumen |
 | es-us/temas-mpre.html | resumenes/mpre.html | MPRE (ética profesional para abogados): temas que más caen y resumen |
 | es-us/temas-mpre.html | examenes/mpre.html | MPRE (ética profesional para abogados) |
-| es-us/temas-ube-mbe.html | es-us/materias-mee-examen-abogacia.html | MEE (ensayos del examen de abogacía): materias que más salen |
 | es-us/temas-ube-mbe.html | es-us/tipos-de-preguntas-lsat.html | Tipos de preguntas del LSAT y con qué frecuencia salen |
-| es-us/tipos-de-preguntas-gre.html | es-us/tipos-de-preguntas-toefl.html | Tipos de preguntas del TOEFL iBT |
-| es-us/tipos-de-preguntas-gre.html | es-us/tipos-de-preguntas-lsat.html | Tipos de preguntas del LSAT y con qué frecuencia salen |
-| es-us/tipos-de-preguntas-ielts.html | es-us/tipos-de-preguntas-toefl.html | Tipos de preguntas del TOEFL iBT |
-| es-us/tipos-de-preguntas-ielts.html | es-us/tipos-de-preguntas-lsat.html | Tipos de preguntas del LSAT y con qué frecuencia salen |
-| es-us/tipos-de-preguntas-lsat.html | es-us/tipos-de-preguntas-toefl.html | Tipos de preguntas del TOEFL iBT |
+| es-us/temas-ube-mbe.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
+| es-us/tipos-de-preguntas-gre.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/tipos-de-preguntas-gre.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
+| es-us/tipos-de-preguntas-ielts.html | es-us/tipos-de-preguntas-gre.html | Tipos de preguntas del GRE |
+| es-us/tipos-de-preguntas-ielts.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
 | es-us/tipos-de-preguntas-lsat.html | es-us/tipos-de-preguntas-ielts.html | Tipos de preguntas del IELTS |
+| es-us/tipos-de-preguntas-lsat.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
 | es-us/tipos-de-preguntas-toefl.html | es-us/tipos-de-preguntas-lsat.html | Tipos de preguntas del LSAT y con qué frecuencia salen |
-| es-us/tipos-de-preguntas-toefl.html | es-us/tipos-de-preguntas-ielts.html | Tipos de preguntas del IELTS |
+| es-us/tipos-de-preguntas-toefl.html | es-us/tipos-de-preguntas-gre.html | Tipos de preguntas del GRE |
 | examenes/abogacia.html | examenes/usps-vea.html | Examen de acceso a Correos de EE. UU. (USPS) |
 | examenes/abogacia.html | examenes/us-naturalization-test.html | Examen de naturalización: cívica e inglés |
 | examenes/abpn.html | examenes/nremt.html | NREMT (certificación de EMT y paramédico) |
