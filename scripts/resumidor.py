@@ -159,15 +159,28 @@ ESQUEMA = ('{"estructura_es":"","estructura_en":"","convocatorias":["2024 Junio"
            '"tecnica_es":[""],"plan_es":[{"dias":"Días 1-3","tarea":""}],"dificultad":3,"previsibilidad":3,"nota_es":""}')
 
 
+# Modelos de Gemini en orden (Google retira modelos para cuentas nuevas: 404). GEMINI_MODELS (separados por comas) los cambia.
+MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
 def gemini(prompt, clave):
-    modelo = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash")
-    url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (modelo, clave)
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode()
-    req = urllib.request.Request(url, data=cuerpo, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=150) as r:
-        d = json.loads(r.read().decode())
-    return json.loads(d["candidates"][0]["content"]["parts"][0]["text"])
+    ultimo = None
+    for modelo in list(dict.fromkeys([m.strip() for m in [os.environ.get("GEMINI_MODEL", "")] + os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()]
+                         + MODELOS_GEMINI)):
+        url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (modelo, clave)
+        req = urllib.request.Request(url, data=cuerpo, headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=150) as r:
+                d = json.loads(r.read().decode())
+        except urllib.error.HTTPError as ex:
+            if ex.code in (400, 403, 404, 429, 500, 503):
+                ultimo = ex
+                continue  # modelo retirado, sin cuota u ocupado: el siguiente
+            raise
+        return json.loads(d["candidates"][0]["content"]["parts"][0]["text"])
+    raise ultimo or RuntimeError("Gemini sin modelos")
 
 
 def resumir_con_ia(fuentes, nuevos):
