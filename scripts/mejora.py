@@ -114,6 +114,7 @@ GUIAS_US = {
     "ube": ("temas-ube-mbe", "ube-mbe-topics"),
     "mpre": ("temas-mpre", "mpre-topics"),
     "usmle": ("temas-mas-preguntados-usmle", "usmle-most-tested-topics"),
+    "nclex": ("temas-nclex-rn-plan-de-examen", "nclex-rn-test-plan-topics"),
     "us-naturalization-test": ("preguntas-examen-ciudadania-americana", "us-citizenship-test-questions"),
 }
 
