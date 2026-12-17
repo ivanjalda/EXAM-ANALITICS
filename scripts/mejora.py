@@ -128,13 +128,28 @@ def guia_us(x):
             "<a class='btn' href='../#/mi-espacio'>Crear mi espacio gratis</a></div></div>") % (e(x["nombre"]), g[0], g[1])
 
 
+GUIAS_ES = {  # guías de España que escribe otro generador (scripts/oposiciones_enfermeria.py)
+    "ope-sanidad": ("oposiciones/oposiciones-enfermeria-temario.html", "Oposiciones de Enfermería: temario oficial y temas que más caen"),
+    "eir": ("oposiciones/oposiciones-enfermeria-temario.html", "Oposiciones de Enfermería: temario oficial y temas que más caen"),
+}
+
+
+def guia_es(x):
+    g = GUIAS_ES.get(x["id"])
+    if not g or not os.path.exists(os.path.join(RAIZ, g[0])):
+        return ""
+    return ("<div class='panel' style='margin:18px 0;border-color:var(--gold)'><b>🩺 %s</b>"
+            "<p>El temario oficial del BOE, cómo es el examen y lo que más cae según exámenes oficiales. Gratis.</p>"
+            "<div class='cta'><a class='btn gold' href='../%s'>Ver la guía</a><a class='btn' href='../#/mi-espacio'>Crear mi espacio gratis</a></div></div>") % (e(g[1]), g[0])
+
+
 def ficha_examen(x, enl, fr):
     c = CATS.get(x["cat"], {"es": x["cat"]})
     carr = [k for k in CARRERAS if k["id"] in x.get("carreras", [])]
     # primero los del mismo país (a quien prepara el ASVAB no le sirve la Policía Nacional de España)
     misma_cat = [y for y in EX if y["cat"] == x["cat"] and y["id"] != x["id"]]
     parecidos = ([y for y in misma_cat if y.get("pais") == x.get("pais")] + [y for y in misma_cat if y.get("pais") != x.get("pais")])[:6]
-    guia = guia_us(x)
+    guia = guia_us(x) or guia_es(x)
     lk = enl.get(x["url"], {})
     cuerpo = ["<div class='kicker'>%s · %s</div><h1>%s</h1>" % (pais(x["pais"]), e(c["es"]), e(x["nombre"])),
               "<p class='lead'>%s es un examen oficial convocado por <b>%s</b>. Aquí tienes requisitos, cuándo suele celebrarse, formato y los temas que más se preguntan.</p>" % (e(x["nombre"]), e(x["org"])),
@@ -379,8 +394,8 @@ def main():
     guias, nueva = guia_del_dia()
     rutas += [g["url"] for g in guias]
     ee.guardar("paginas.json", rutas)
-    # las páginas de EE. UU. (us/ y es-us/) no salen de este generador: se conservan para que Google y Bing las sigan viendo
-    ee.PAGINAS[:] = ["", "legal.html"] + rutas + [x for x in ee.PAGINAS if x.startswith(("us/", "es-us/"))]
+    # las páginas de EE. UU. (us/ y es-us/) y las de oposiciones/ no salen de este generador: se conservan para que Google y Bing las sigan viendo
+    ee.PAGINAS[:] = ["", "legal.html"] + rutas + [x for x in ee.PAGINAS if x.startswith(("us/", "es-us/", "oposiciones/"))]
     ee.sitemap()
     ee.feed(ee.leer("publicaciones.json", []))
     recien = [r for r in rutas if r not in paginas_antes]

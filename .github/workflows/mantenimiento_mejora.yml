@@ -23,6 +23,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Paginas con datos propios (preguntas repetidas y oposiciones de Enfermeria)
+        continue-on-error: true
+        run: |
+          python3 -u scripts/temas_repetidos.py || echo "temas_repetidos con avisos"
+          python3 -u scripts/oposiciones_enfermeria.py || echo "oposiciones_enfermeria con avisos"
+
       - name: Motor de mejora diaria (paginas para Google, guia del dia, calidad)
         run: python3 -u scripts/mejora.py
 
