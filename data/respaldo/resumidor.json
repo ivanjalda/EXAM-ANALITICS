@@ -1,24 +1,12 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "nuevos": {},
- "ia": [],
- "fallos": [
-  {
-   "id": "ehu-m25-comentario",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "ehu-m25-lengua-castellana",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "ehu-m25-ingles",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "ehu-m25-frances",
-   "error": "HTTP Error 429: Too Many Requests"
-  }
+ "ia": [
+  "ehu-m25-comentario",
+  "ehu-m25-lengua-castellana",
+  "ehu-m25-ingles",
+  "ehu-m25-frances"
  ],
+ "fallos": [],
  "errores": []
 }
