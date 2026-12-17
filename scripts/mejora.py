@@ -379,7 +379,8 @@ def main():
     guias, nueva = guia_del_dia()
     rutas += [g["url"] for g in guias]
     ee.guardar("paginas.json", rutas)
-    ee.PAGINAS[:] = ["", "legal.html"] + rutas
+    # las páginas de EE. UU. (us/ y es-us/) no salen de este generador: se conservan para que Google y Bing las sigan viendo
+    ee.PAGINAS[:] = ["", "legal.html"] + rutas + [x for x in ee.PAGINAS if x.startswith(("us/", "es-us/"))]
     ee.sitemap()
     ee.feed(ee.leer("publicaciones.json", []))
     recien = [r for r in rutas if r not in paginas_antes]
