@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "convocatorias": [
   "2018 Convocatoria 2018/2019 (examen enero 2019)",
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
@@ -38,7 +38,7 @@
     "dolor",
     "diabetes",
     "cateter",
-    "sonda"
+    "insulina"
    ]
   },
   {
@@ -71,8 +71,8 @@
    "ejemplos_es": [
     "farmaco",
     "dosis",
-    "antibiotico",
-    "perfusion"
+    "via intravenosa",
+    "antibiotico"
    ]
   },
   {
@@ -154,10 +154,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "via aerea",
     "soporte vital",
-    "hemorragia",
-    "parada cardiorrespiratoria"
+    "via aerea",
+    "parada cardiorrespiratoria",
+    "hemorragia"
    ]
   },
   {
@@ -191,7 +191,7 @@
     "nutricion",
     "dieta",
     "proteinas",
-    "nutricion enteral"
+    "disfagia"
    ]
   },
   {
@@ -225,7 +225,7 @@
     "caidas",
     "fragilidad",
     "demencia",
-    "anciano"
+    "deterioro cognitivo"
    ]
   },
   {
@@ -242,7 +242,7 @@
     "familia",
     "cuidados paliativos",
     "apgar familiar",
-    "final de la vida"
+    "sedacion paliativa"
    ]
   },
   {
@@ -273,9 +273,9 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "prevencion de riesgos",
+    "salud laboral",
     "vigilancia de la salud",
-    "salud laboral"
+    "prevencion de riesgos"
    ]
   },
   {
@@ -8144,7 +8144,7 @@
   },
   {
    "dias": "Días 7-9",
-   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, antibiotico) y sus preguntas repetidas."
+   "tarea": "Farmacología y administración de medicamentos: conceptos que más salen (farmaco, dosis, via intravenosa) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -8164,7 +8164,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (via aerea, soporte vital, hemorragia) y sus preguntas repetidas."
+   "tarea": "Urgencias y cuidados críticos: conceptos que más salen (soporte vital, via aerea, parada cardiorrespiratoria) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",

@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -86,8 +86,8 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "nacionalismo",
     "cuba",
+    "nacionalismo",
     "alfonso xii",
     "restauracion"
    ]
@@ -122,8 +122,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "union dinastica",
-    "reyes catolicos"
+    "reyes catolicos",
+    "union dinastica"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "desamortizacion",
-    "mendizabal",
     "isabel ii",
+    "mendizabal",
     "sexenio democratico"
    ]
   },
@@ -155,9 +155,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "castilla",
-    "repoblacion",
     "cortes",
-    "aragon"
+    "repoblacion",
+    "fueros"
    ]
   },
   {
@@ -172,8 +172,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "fernando vii",
-    "guerra de la independencia",
     "absolutismo",
+    "guerra de la independencia",
     "constitucion de 1812"
    ]
   },
@@ -205,8 +205,8 @@
    "ultima": "2022 Junio (HCCSS y Arte)",
    "tendencia": "baja",
    "ejemplos_es": [
-    "neolitico",
     "paleolitico",
+    "neolitico",
     "romanizacion"
    ]
   },
@@ -221,10 +221,10 @@
    "ultima": "2026 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "estatuto de autonomia",
     "segunda republica",
-    "constitucion de 1931",
-    "frente popular"
+    "estatuto de autonomia",
+    "frente popular",
+    "constitucion de 1931"
    ]
   },
   {
@@ -238,8 +238,8 @@
    "ultima": "2025 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "textil catalan",
     "siderurgia",
+    "textil catalan",
     "psoe",
     "movimiento obrero"
    ]
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "guerra de sucesion",
     "decretos de nueva planta",
+    "guerra de sucesion",
     "despotismo ilustrado",
-    "borbones"
+    "ilustracion"
    ]
   },
   {
@@ -2152,7 +2152,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2169,7 +2169,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 7,
    "de": 25,
@@ -2278,21 +2278,6 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
-   "tema": "Reyes Catolicos y descubrimiento",
-   "salio": 5,
-   "de": 25,
-   "pct": 20,
-   "preguntas": 5,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio",
-    "2019 Junio",
-    "2020 Julio (HCCSS y Arte)",
-    "2020 Septiembre"
-   ]
-  },
-  {
    "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 5,
@@ -2308,7 +2293,22 @@
    ]
   },
   {
-   "concepto": "mendizabal",
+   "concepto": "reyes catolicos",
+   "tema": "Reyes Catolicos y descubrimiento",
+   "salio": 5,
+   "de": 25,
+   "pct": 20,
+   "preguntas": 5,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio",
+    "2019 Junio",
+    "2020 Julio (HCCSS y Arte)",
+    "2020 Septiembre"
+   ]
+  },
+  {
+   "concepto": "madoz",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2323,7 +2323,7 @@
    ]
   },
   {
-   "concepto": "madoz",
+   "concepto": "mendizabal",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2396,7 +2396,7 @@
    ]
   },
   {
-   "concepto": "textil catalan",
+   "concepto": "siderurgia",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2410,7 +2410,7 @@
    ]
   },
   {
-   "concepto": "siderurgia",
+   "concepto": "textil catalan",
    "tema": "Economia y sociedad del siglo XIX",
    "salio": 4,
    "de": 25,
@@ -2772,18 +2772,6 @@
    ]
   },
   {
-   "concepto": "bienio reformista",
-   "tema": "Segunda Republica",
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "preguntas": 2,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio"
-   ]
-  },
-  {
    "concepto": "frente popular",
    "tema": "Segunda Republica",
    "salio": 2,
@@ -2793,6 +2781,18 @@
    "anios": [
     "2017 Julio",
     "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "bienio reformista",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
@@ -3076,20 +3076,6 @@
    ]
   },
   {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3129,6 +3115,20 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
@@ -3820,20 +3820,6 @@
    ]
   },
   {
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "texto": "Sexenio Democrático/regencia de Espartero / vuelta al moderantismo / reinado de Isabel II / Pronunciamiento de O’Donell [Vicalvarada]:",
-   "opciones": {},
-   "correcta": null,
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
    "tema": "Restauracion (1874-1902)",
    "texto": "Movimiento surgido durante la I República que promovía el retorno a la monarquía borbónica en la figura de Alfonso XII",
    "opciones": {},
@@ -3873,6 +3859,20 @@
     "2017 Julio",
     "2017 Junio",
     "2022 Julio"
+   ]
+  },
+  {
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "texto": "Bienio Progresista / regencia de María Cristina / Década Moderada",
+   "opciones": {},
+   "correcta": null,
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
    ]
   },
   {
@@ -4517,7 +4517,7 @@
   },
   {
    "dias": "Días 9-11",
-   "tarea": "Restauracion (1874-1902): conceptos que más salen (nacionalismo, cuba, alfonso xii) y sus preguntas repetidas."
+   "tarea": "Restauracion (1874-1902): conceptos que más salen (cuba, nacionalismo, alfonso xii) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-14",
@@ -4525,19 +4525,19 @@
   },
   {
    "dias": "Días 15-16",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, mendizabal, isabel ii) y sus preguntas repetidas."
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, isabel ii, mendizabal) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, repoblacion, cortes) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, cortes, repoblacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, guerra de la independencia, absolutismo) y sus preguntas repetidas."
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, absolutismo, guerra de la independencia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -4545,15 +4545,15 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (neolitico, paleolitico, romanizacion) y sus preguntas repetidas."
+   "tarea": "Prehistoria y Hispania romana: conceptos que más salen (paleolitico, neolitico, romanizacion) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Segunda Republica: conceptos que más salen (estatuto de autonomia, segunda republica, constitucion de 1931) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (segunda republica, estatuto de autonomia, frente popular) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (textil catalan, siderurgia, psoe) y sus preguntas repetidas."
+   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (siderurgia, textil catalan, psoe) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-16",
- "total": 94,
- "examenes_analizados": 919,
+ "actualizado": "2026-12-17",
+ "total": 98,
+ "examenes_analizados": 927,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -41,6 +41,94 @@
      "es": "Educación, aprendizaje y desigualdad",
      "en": "Education, learning and inequality",
      "pct": 12
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-comentario",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "general",
+   "asignatura_es": "Comentario de texto",
+   "asignatura_en": "Text commentary",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Redes sociales, viralidad y turismo de masas",
+     "en": "Social media, virality, and mass tourism",
+     "pct": 50
+    },
+    {
+     "es": "Envejecimiento, estereotipos de edad y presión estética",
+     "en": "Aging, age stereotypes, and aesthetic pressure",
+     "pct": 50
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-frances",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "general",
+   "asignatura_es": "Francés",
+   "asignatura_en": "French",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Comprensión lectora",
+     "en": "Reading comprehension",
+     "pct": 100
+    },
+    {
+     "es": "Gramática y uso de la lengua",
+     "en": "Grammar and use of language",
+     "pct": 100
+    },
+    {
+     "es": "Expresión escrita",
+     "en": "Written expression",
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-ingles",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "general",
+   "asignatura_es": "Inglés",
+   "asignatura_en": "English",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Comprensión lectora",
+     "en": "Reading comprehension",
+     "pct": 100
+    },
+    {
+     "es": "Vocabulario (Sinónimos)",
+     "en": "Vocabulary (Synonyms)",
+     "pct": 100
+    },
+    {
+     "es": "Redacción (Writing)",
+     "en": "Writing",
+     "pct": 100
     }
    ]
   },
@@ -122,6 +210,42 @@
     {
      "es": "Semántica y figuras: sinónimos, antónimos, homónimos, parónimos, metáfora y metonimia",
      "en": "Semantics and figures: synonyms, antonyms, homonyms, paronyms, metaphor and metonymy",
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-lengua-castellana",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "general",
+   "asignatura_es": "Lengua castellana",
+   "asignatura_en": "Spanish language",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 2,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Tipología textual y géneros periodísticos",
+     "en": "Text typology and journalistic genres",
+     "pct": 100
+    },
+    {
+     "es": "Comprensión lectora y análisis del tema",
+     "en": "Reading comprehension and thematic analysis",
+     "pct": 100
+    },
+    {
+     "es": "Léxico y semántica",
+     "en": "Lexicon and semantics",
+     "pct": 100
+    },
+    {
+     "es": "Propiedades del texto y análisis lingüístico",
+     "en": "Text properties and linguistic analysis",
      "pct": 100
     }
    ]

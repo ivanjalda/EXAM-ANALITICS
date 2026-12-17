@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -38,9 +38,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "cortes",
-    "repoblacion",
     "castilla",
-    "navarra"
+    "navarra",
+    "repoblacion"
    ]
   },
   {
@@ -140,8 +140,8 @@
    "ejemplos_es": [
     "constitucion de 1931",
     "segunda republica",
-    "azana",
-    "bienio reformista"
+    "bienio reformista",
+    "azana"
    ]
   },
   {
@@ -190,7 +190,7 @@
     "america",
     "colon",
     "conquista",
-    "union dinastica"
+    "reyes catolicos"
    ]
   },
   {
@@ -207,7 +207,7 @@
     "hispania",
     "paleolitico",
     "neolitico",
-    "municipio"
+    "colonizaciones"
    ]
   },
   {
@@ -222,9 +222,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "decretos de nueva planta",
+    "guerra de sucesion",
     "utrecht",
-    "borbones",
-    "guerra de sucesion"
+    "borbones"
    ]
   },
   {
@@ -241,7 +241,7 @@
     "movimiento obrero",
     "industrializacion",
     "psoe",
-    "anarquismo"
+    "ugt"
    ]
   },
   {
@@ -270,8 +270,8 @@
    "ultima": "2026 Prueba (examen 2)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "alfonso xiii",
     "primo de rivera",
+    "alfonso xiii",
     "marruecos"
    ]
   }
@@ -2098,7 +2098,7 @@
    ]
   },
   {
-   "concepto": "neolitico",
+   "concepto": "paleolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 2,
    "de": 10,
@@ -2110,7 +2110,7 @@
    ]
   },
   {
-   "concepto": "paleolitico",
+   "concepto": "neolitico",
    "tema": "Prehistoria y Hispania romana",
    "salio": 2,
    "de": 10,
@@ -2146,18 +2146,6 @@
    ]
   },
   {
-   "concepto": "navarra",
-   "tema": "Reinos cristianos y Reconquista",
-   "salio": 2,
-   "de": 10,
-   "pct": 20,
-   "preguntas": 3,
-   "anios": [
-    "2026 Prueba (examen 1)",
-    "2026 Prueba (examen 2)"
-   ]
-  },
-  {
    "concepto": "aragon",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 2,
@@ -2171,6 +2159,18 @@
   },
   {
    "concepto": "castilla",
+   "tema": "Reinos cristianos y Reconquista",
+   "salio": 2,
+   "de": 10,
+   "pct": 20,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (examen 1)",
+    "2026 Prueba (examen 2)"
+   ]
+  },
+  {
+   "concepto": "navarra",
    "tema": "Reinos cristianos y Reconquista",
    "salio": 2,
    "de": 10,
@@ -2218,7 +2218,7 @@
    ]
   },
   {
-   "concepto": "alfonso xiii",
+   "concepto": "primo de rivera",
    "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 2,
    "de": 10,
@@ -2230,7 +2230,7 @@
    ]
   },
   {
-   "concepto": "primo de rivera",
+   "concepto": "alfonso xiii",
    "tema": "Alfonso XIII y dictadura de Primo de Rivera",
    "salio": 2,
    "de": 10,
@@ -2278,7 +2278,7 @@
    ]
   },
   {
-   "concepto": "reyes catolicos",
+   "concepto": "union dinastica",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 2,
    "de": 10,
@@ -2290,7 +2290,7 @@
    ]
   },
   {
-   "concepto": "union dinastica",
+   "concepto": "reyes catolicos",
    "tema": "Reyes Catolicos y descubrimiento",
    "salio": 2,
    "de": 10,
@@ -3419,7 +3419,7 @@
  "plan_es": [
   {
    "dias": "Días 1-3",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (cortes, repoblacion, castilla) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (cortes, castilla, navarra) y sus preguntas repetidas."
   },
   {
    "dias": "Días 4-6",
@@ -3443,7 +3443,7 @@
   },
   {
    "dias": "Días 15-16",
-   "tarea": "Segunda Republica: conceptos que más salen (constitucion de 1931, segunda republica, azana) y sus preguntas repetidas."
+   "tarea": "Segunda Republica: conceptos que más salen (constitucion de 1931, segunda republica, bienio reformista) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
@@ -3463,7 +3463,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (decretos de nueva planta, utrecht, borbones) y sus preguntas repetidas."
+   "tarea": "Siglo XVIII: Borbones e Ilustracion: conceptos que más salen (decretos de nueva planta, guerra de sucesion, utrecht) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",
