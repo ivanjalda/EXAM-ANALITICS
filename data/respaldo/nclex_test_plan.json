@@ -1,0 +1,24 @@
+{
+  "fuente": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+  "fuente_pagina": "https://www.nclex.com/test-plans.page",
+  "boletin": "https://www.nclex.com/files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+  "comprobado": "2026-12-17",
+  "vigencia": {"en": "April 1, 2026 – March 31, 2029", "es": "1 de abril de 2026 – 31 de marzo de 2029"},
+  "categorias": [
+    {"grupo_en": "Safe and Effective Care Environment", "grupo_es": "Entorno de cuidados seguro y eficaz", "en": "Management of Care", "es": "Gestión de los cuidados", "rango": "15-21", "medio": 18},
+    {"grupo_en": "Safe and Effective Care Environment", "grupo_es": "Entorno de cuidados seguro y eficaz", "en": "Safety and Infection Prevention and Control", "es": "Seguridad y prevención y control de infecciones", "rango": "10-16", "medio": 13},
+    {"grupo_en": "", "grupo_es": "", "en": "Health Promotion and Maintenance", "es": "Promoción y mantenimiento de la salud", "rango": "6-12", "medio": 9},
+    {"grupo_en": "", "grupo_es": "", "en": "Psychosocial Integrity", "es": "Integridad psicosocial", "rango": "6-12", "medio": 9},
+    {"grupo_en": "Physiological Integrity", "grupo_es": "Integridad fisiológica", "en": "Basic Care and Comfort", "es": "Cuidados básicos y confort", "rango": "6-12", "medio": 9},
+    {"grupo_en": "Physiological Integrity", "grupo_es": "Integridad fisiológica", "en": "Pharmacological and Parenteral Therapies", "es": "Terapias farmacológicas y parenterales", "rango": "13-19", "medio": 16},
+    {"grupo_en": "Physiological Integrity", "grupo_es": "Integridad fisiológica", "en": "Reduction of Risk Potential", "es": "Reducción del riesgo potencial", "rango": "9-15", "medio": 12},
+    {"grupo_en": "Physiological Integrity", "grupo_es": "Integridad fisiológica", "en": "Physiological Adaptation", "es": "Adaptación fisiológica", "rango": "11-17", "medio": 14}
+  ],
+  "variacion": "±3%",
+  "juicio_clinico": {
+    "casos": 18, "sets": 3, "items_por_caso": 6, "sueltos_pct": 10,
+    "pasos_en": ["Recognize cues", "Analyze cues", "Prioritize hypotheses", "Generate solutions", "Take action", "Evaluate outcomes"],
+    "pasos_es": ["Reconocer indicios", "Analizar indicios", "Priorizar hipótesis", "Generar soluciones", "Actuar", "Evaluar resultados"]
+  },
+  "examen": {"min": 85, "max": 150, "horas": 5, "tasa_usd": 200, "dias_entre_intentos": 45, "intentos_al_ano": 8, "quick_results_dias": 2, "att_dias_media": 90}
+}
