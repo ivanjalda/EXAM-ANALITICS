@@ -1,15 +1,15 @@
 # Páginas de recursos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Nuestras páginas más enlazables
 - https://studyanalytic.com/universidades.html (Cómo entrar en la universidad en España y en EE. UU.)
+- https://studyanalytic.com/examenes/lsat.html (LSAT – acceso a Derecho)
 - https://studyanalytic.com/examenes/mpre.html (MPRE (ética profesional para abogados))
 - https://studyanalytic.com/examenes/praxis.html (Praxis – Docentes)
 - https://studyanalytic.com/examenes/sat.html (SAT)
-- https://studyanalytic.com/examenes/ube.html (Bar Exam (UBE))
 
 ## Búsquedas
 - [Recursos .edu: temas que más caen en el MIR](https://www.google.com/search?q=site%3A.edu+recursos+temas+que+m%C3%A1s+caen+en+el+MIR)

@@ -1,15 +1,10 @@
 # Convocatorias de la semana
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Convocatorias de los últimos 7 días (hasta 2026-12-16): 188; se muestran 15 con prioridad estatal y universitaria.
-
-## Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puestos
-- Fecha: 2026-12-09 · Tipo: estatal · Departamento: CONSEJO GENERAL DEL PODER JUDICIAL
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25849.pdf
-- Borrador: «Nueva convocatoria oficial: Personal al servicio del Consejo General del Poder Judicial. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+Convocatorias de los últimos 7 días (hasta 2026-12-17): 175; se muestran 15 con prioridad estatal y universitaria.
 
 ## Resolución de 25 de noviembre de 2026, de la Agencia Estatal de Seguridad Aérea, por la que se convoca concurso específico para la provisión de puestos de traba
 - Fecha: 2026-12-10 · Tipo: estatal · Departamento: MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE
@@ -80,3 +75,8 @@ Convocatorias de los últimos 7 días (hasta 2026-12-16): 188; se muestran 15 co
 - Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA
 - Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26127.pdf
 - Borrador: «Nueva convocatoria oficial: Cuerpo Superior de Técnicos Comerciales y Economistas del Estado. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto Nac
+- Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26126.pdf
+- Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»

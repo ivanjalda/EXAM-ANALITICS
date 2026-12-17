@@ -1,6 +1,6 @@
 # Descripciones sin invitación
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -14,6 +14,7 @@
 - guias/cursos-gratis-con-certificado-de-psicologia-y-salud-mental-para-llenar.html: «8 plataformas oficiales con cursos gratuitos y certificado en psicología y salud mental.» → añadir «Gratis · paso a paso»
 - guias/cursos-gratis-con-certificado-de-sanidad-para-llenar-tu-curriculum.html: «8 plataformas oficiales con cursos gratuitos y certificado en sanidad.» → añadir «Gratis · paso a paso»
 - guias/cursos-gratis-con-certificado-de-tecnologia-e-informatica-para-llenar-.html: «8 plataformas oficiales con cursos gratuitos y certificado en tecnología e informática.» → añadir «Gratis · paso a paso»
+- guias/examenes-de-acceso-a-estudios-espana-frente-a-ee-uu.html: «47 exámenes oficiales en España y 25 en EE. UU. de acceso a estudios, con organismo y calendario habitual.» → añadir «Gratis · paso a paso»
 - guias/examenes-de-oposiciones-y-empleo-publico-espana-frente-a-ee-uu.html: «19 exámenes oficiales en España y 3 en EE. UU. de oposiciones y empleo público, con organismo y calendario hab» → añadir «Gratis · paso a paso»
 - guias/examenes-de-psicologia-y-psiquiatria-espana-frente-a-ee-uu.html: «1 exámenes oficiales en España y 6 en EE. UU. de psicología y psiquiatría, con organismo y calendario habitual» → añadir «Gratis · paso a paso»
 - guias/examenes-de-sanidad-y-medicina-espana-frente-a-ee-uu.html: «5 exámenes oficiales en España y 13 en EE. UU. de sanidad y medicina, con organismo y calendario habitual.» → añadir «Gratis · paso a paso»

@@ -1,10 +1,10 @@
 # Hreflang x-default
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 49; sin x-default: 48
+Páginas con hreflang: 53; sin x-default: 52
 
 - es-us/ap-biology-temas-mas-preguntados.html
 - es-us/ap-calculus-ab-temas-mas-preguntados.html
@@ -20,7 +20,9 @@ Páginas con hreflang: 49; sin x-default: 48
 - es-us/index.html
 - es-us/materias-mee-examen-abogacia.html
 - es-us/preguntas-examen-ciudadania-americana.html
+- es-us/preguntas-repetidas-examenes.html
 - es-us/sat-que-entra-preguntas-por-tema.html
+- es-us/simulacros-oficiales-gratis.html
 - es-us/temas-gre-subject.html
 - es-us/temas-mas-preguntados-act.html
 - es-us/temas-mas-preguntados-usmle.html
@@ -42,12 +44,14 @@ Páginas con hreflang: 49; sin x-default: 48
 - us/ap-statistics-most-tested-topics.html
 - us/ap-us-history-most-tested-topics.html
 - us/asvab-subtests-afqt.html
+- us/free-official-practice-tests.html
 - us/gre-question-types.html
 - us/gre-subject-tests-topics.html
 - us/ielts-question-types.html
 - us/index.html
 - us/lsat-question-types-frequency.html
 - us/mee-most-tested-subjects.html
+- us/most-repeated-exam-topics.html
 - us/mpre-topics.html
 - us/sat-question-breakdown.html
 - us/toefl-question-types.html

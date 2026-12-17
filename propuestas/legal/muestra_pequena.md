@@ -1,13 +1,17 @@
 # Muestra pequeña
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Resúmenes con menos de 3 exámenes analizados: 13; sin aviso de muestra pequeña: 9
+Resúmenes con menos de 3 exámenes analizados: 17; sin aviso de muestra pequeña: 13
 
 - act
 - auxiliar-estado
+- ehu-m25-comentario
+- ehu-m25-frances
+- ehu-m25-ingles
+- ehu-m25-lengua-castellana
 - gre-subject
 - gre
 - guardia-civil

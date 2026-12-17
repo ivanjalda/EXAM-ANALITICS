@@ -1,6 +1,6 @@
 # Búsquedas de compra y comparación sin respuesta en la web
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -10,10 +10,7 @@
 - examen MIR resumen: ¿cuál es la mejor opción?
 - examen MIR resumen: errores comunes
 - examen MIR resumen: guía paso a paso
-- oposiciones enfermería temario: ¿cuánto cuesta?
-- oposiciones enfermería temario: ¿cuál es la mejor opción?
 - oposiciones enfermería temario: errores comunes
-- oposiciones enfermería temario: guía paso a paso
 - preguntas repetidas examen: ¿cuánto cuesta?
 - preguntas repetidas examen: ¿cuál es la mejor opción?
 - preguntas repetidas examen: errores comunes
@@ -55,10 +52,7 @@
 - ACT exam summary: what is the best option?
 - ACT exam summary: common mistakes
 - ACT exam summary: step-by-step guide
-- most repeated exam questions: how much does it cost?
 - most repeated exam questions: what is the best option?
-- most repeated exam questions: common mistakes
-- most repeated exam questions: step-by-step guide
 - official exam summaries: how much does it cost?
 - official exam summaries: what is the best option?
 - official exam summaries: common mistakes

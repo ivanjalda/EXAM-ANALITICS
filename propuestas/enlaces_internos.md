@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -108,8 +108,12 @@
 | es-us/materias-mee-examen-abogacia.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
 | es-us/preguntas-examen-ciudadania-americana.html | resumenes/us-naturalization-test.html | Examen de naturalización de EE. UU.: cívica (USCIS): temas que más caen y resumen |
 | es-us/preguntas-examen-ciudadania-americana.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/preguntas-repetidas-examenes.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/preguntas-repetidas-examenes.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/sat-que-entra-preguntas-por-tema.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/sat-que-entra-preguntas-por-tema.html | resumenes/ap-exams-statistics.html | AP Estadística – preguntas de respuesta libre: temas que más caen y resumen |
+| es-us/simulacros-oficiales-gratis.html | examenes/ee-kodakondsuse-eksam.html | Exámenes de ciudadanía estonia (estonio B1 y Constitución) |
+| es-us/simulacros-oficiales-gratis.html | examenes/cz-zkouska-obcanstvi.html | Exámenes para la ciudadanía checa (checo B1 y realidades checas) |
 | es-us/temas-gre-subject.html | resumenes/gre-subject.html | GRE Subject Tests (Matemáticas, Física, Psicología): temas que más caen y resumen |
 | es-us/temas-gre-subject.html | examenes/gre-subject.html | GRE Subject Tests (Matemáticas, Física, Psicología) |
 | es-us/temas-mas-preguntados-act.html | examenes/usps-vea.html | Examen de acceso a Correos de EE. UU. (USPS) |
@@ -152,7 +156,3 @@
 | examenes/admision-universidad-europea-online.html | examenes/admision-viu.html | Admisión y preinscripción en grados – VIU |
 | examenes/admision-uoc.html | examenes/admision-viu.html | Admisión y preinscripción en grados – VIU |
 | examenes/admision-uoc.html | examenes/admision-universidad-europea-online.html | Admisión y preinscripción en grados – Universidad Europea (online) |
-| examenes/admision-viu.html | examenes/admision-uoc.html | Admisión y preinscripción en grados – UOC |
-| examenes/admision-viu.html | examenes/admision-universidad-europea-online.html | Admisión y preinscripción en grados – Universidad Europea (online) |
-| examenes/ap-exams.html | examenes/ee-kodakondsuse-eksam.html | Exámenes de ciudadanía estonia (estonio B1 y Constitución) |
-| examenes/ap-exams.html | examenes/cz-zkouska-obcanstvi.html | Exámenes para la ciudadanía checa (checo B1 y realidades checas) |

@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (130)
+## Article (129)
 - carreras/ade.html
 - carreras/derecho.html
 - examenes/abpn.html
@@ -46,7 +46,7 @@
 - examenes/fp-acceso-andalucia.html
 - examenes/fp-acceso-castilla-y-leon.html
 
-## BreadcrumbList (328)
+## BreadcrumbList (335)
 - es-us/index.html
 - examenes/abpn.html
 - examenes/acceso-grado-medio.html

@@ -1,6 +1,6 @@
 # Mini curso
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Plataformas: Hotmart, Gumroad, Amazon KDP, Udemy
 
@@ -40,18 +40,18 @@
 - Pregunta de repaso: ¿Qué es lo más importante de «Examen de naturalización: cívica e inglés»?
 - Fuente: https://studyanalytic.com/examenes/us-naturalization-test.html
 
-## Lección 8: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
+## Lección 8: Acceso a la universidad para mayores de 25
+- Objetivo: Acceso a la universidad para mayores de 25 (Universidades): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
+- Pregunta de repaso: ¿Qué es lo más importante de «Acceso a la universidad para mayores de 25»?
+- Fuente: https://studyanalytic.com/examenes/mayores-25.html
+
+## Lección 9: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana)
 - Objetivo: PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitar
 - Pregunta de repaso: ¿Qué es lo más importante de «PAU – Prueba de Acceso a la Universidad (Comunitat»?
 - Fuente: https://studyanalytic.com/examenes/pau-comunitat-valenciana.html
 
-## Lección 9: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU
+## Lección 10: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU
 - Objetivo: Acceso a la universidad para mayores de 25, 40 y 45 años – VIU (Universidad Internacional de Valencia (privada, online)): requisitos, cuándo es, formato, temas 
 - Pregunta de repaso: ¿Qué es lo más importante de «Acceso a la universidad para mayores de 25, 40 y 4»?
 - Fuente: https://studyanalytic.com/examenes/mayores-viu.html
-
-## Lección 10: PAU – Prueba de Acceso a la Universidad (Aragón)
-- Objetivo: PAU – Prueba de Acceso a la Universidad (Aragón) (Universidad de Zaragoza – Comisión Organizadora de la PAU): requisitos, cuándo es, formato, temas que más caen
-- Pregunta de repaso: ¿Qué es lo más importante de «PAU – Prueba de Acceso a la Universidad (Aragón)»?
-- Fuente: https://studyanalytic.com/examenes/pau-aragon.html
 

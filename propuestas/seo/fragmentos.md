@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -33,9 +33,15 @@
 | es-us/materias-mee-examen-abogacia.html | ¿De dónde salen estos datos? | 17 |
 | es-us/preguntas-examen-ciudadania-americana.html | ¿Qué es lo que más sale en Examen de naturalización de EE. U | 24 |
 | es-us/preguntas-examen-ciudadania-americana.html | ¿De dónde salen estos datos? | 17 |
+| es-us/preguntas-repetidas-examenes.html | ¿De dónde salen estos datos? | 22 |
+| es-us/preguntas-repetidas-examenes.html | ¿Esto garantiza qué va a caer? | 21 |
 | es-us/sat-que-entra-preguntas-por-tema.html | ¿Qué tema tiene más preguntas en Math del SAT? | 22 |
 | es-us/sat-que-entra-preguntas-por-tema.html | ¿Sobre cuánto se puntúa el SAT? | 15 |
 | es-us/sat-que-entra-preguntas-por-tema.html | ¿Se puede usar calculadora en el SAT? | 18 |
+| es-us/simulacros-oficiales-gratis.html | ¿Dónde hay un simulacro oficial gratis del SAT? | 21 |
+| es-us/simulacros-oficiales-gratis.html | ¿Cuántos simulacros oficiales gratis tiene el ACT? | 16 |
+| es-us/simulacros-oficiales-gratis.html | ¿Cuántos simulacros oficiales gratis hay del LSAT? | 16 |
+| es-us/simulacros-oficiales-gratis.html | ¿ETS tiene simulacros gratis del GRE? | 21 |
 | es-us/temas-gre-subject.html | ¿Qué es lo que más sale en GRE Subject Tests (Matemáticas, F | 24 |
 | es-us/temas-gre-subject.html | ¿De dónde salen estos datos? | 12 |
 | es-us/temas-mas-preguntados-act.html | ¿Qué es lo que más sale en ACT (prueba de acceso a la univer | 24 |
@@ -54,6 +60,7 @@
 | es-us/tipos-de-preguntas-lsat.html | ¿De dónde salen estos datos? | 16 |
 | es-us/tipos-de-preguntas-toefl.html | ¿Qué es lo que más sale en TOEFL iBT? | 19 |
 | es-us/tipos-de-preguntas-toefl.html | ¿De dónde salen estos datos? | 12 |
+| oposiciones/oposiciones-enfermeria-temario.html | ¿Esto garantiza lo que va a caer? | 23 |
 | us/act-most-tested-topics.html | Where does this data come from? | 15 |
 | us/ap-biology-most-tested-topics.html | What comes up most on the AP Biology – Free-Response Questio | 22 |
 | us/ap-biology-most-tested-topics.html | Where does this data come from? | 15 |
@@ -76,6 +83,11 @@
 | us/ap-us-history-most-tested-topics.html | Where does this data come from? | 15 |
 | us/asvab-subtests-afqt.html | Which ASVAB subtests count for the AFQT? | 14 |
 | us/asvab-subtests-afqt.html | Can I use a calculator on the ASVAB? | 8 |
+| us/free-official-practice-tests.html | Where can I find a free official SAT practice test? | 23 |
+| us/free-official-practice-tests.html | How many free official ACT practice tests are there? | 17 |
+| us/free-official-practice-tests.html | How many free official LSAT practice tests are there? | 14 |
+| us/free-official-practice-tests.html | Does ETS offer free GRE practice tests? | 21 |
+| us/free-official-practice-tests.html | Can I buy real ASVAB questions? | 21 |
 | us/gre-question-types.html | What comes up most on the GRE General Test? | 22 |
 | us/gre-question-types.html | Where does this data come from? | 14 |
 | us/gre-subject-tests-topics.html | Where does this data come from? | 14 |
@@ -84,6 +96,7 @@
 | us/lsat-question-types-frequency.html | What comes up most on the LSAT – Law School Admission Test? | 24 |
 | us/lsat-question-types-frequency.html | Where does this data come from? | 18 |
 | us/mee-most-tested-subjects.html | Where does this data come from? | 19 |
+| us/most-repeated-exam-topics.html | Does this guarantee what will be on my exam? | 20 |
 | us/mpre-topics.html | Where does this data come from? | 19 |
 | us/sat-question-breakdown.html | How many questions are on the SAT? | 24 |
 | us/sat-question-breakdown.html | What topic has the most questions on SAT Math? | 18 |

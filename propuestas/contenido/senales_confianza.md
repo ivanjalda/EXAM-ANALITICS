@@ -1,6 +1,6 @@
 # Señales de confianza del contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -33,7 +33,9 @@
 - es-us/index.html (3/4): sin enlace a fuente oficial
 - es-us/materias-mee-examen-abogacia.html (3/4): sin enlace a fuente oficial
 - es-us/preguntas-examen-ciudadania-americana.html (3/4): sin enlace a fuente oficial
+- es-us/preguntas-repetidas-examenes.html (3/4): sin enlace a fuente oficial
 - es-us/sat-que-entra-preguntas-por-tema.html (3/4): sin enlace a fuente oficial
+- es-us/simulacros-oficiales-gratis.html (3/4): sin enlace a fuente oficial
 - es-us/temas-gre-subject.html (3/4): sin enlace a fuente oficial
 - es-us/temas-mas-preguntados-act.html (3/4): sin enlace a fuente oficial
 - es-us/temas-mas-preguntados-usmle.html (3/4): sin enlace a fuente oficial
@@ -62,5 +64,3 @@
 - examenes/aswb.html (3/4): sin enlace a fuente oficial
 - examenes/ati-teas.html (3/4): sin enlace a fuente oficial
 - examenes/australia-citizenship-test.html (3/4): sin enlace a fuente oficial
-- examenes/auxiliar-estado.html (3/4): sin enlace a fuente oficial
-- examenes/ayudante-penitenciarias.html (3/4): sin enlace a fuente oficial

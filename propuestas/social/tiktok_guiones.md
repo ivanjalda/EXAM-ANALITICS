@@ -1,47 +1,47 @@
 # Guiones cortos (TikTok, Reels, Shorts)
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Día 1 · ASVAB: las 10 pruebas, cuántas preguntas tiene, el tiempo y qué cuenta
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre ASVAB: las 10 pruebas, cuántas preguntas tiene, el tiempo y 
-- Puntos: ⏱️ CAT-ASVAB (por ordenador, en un MEPS o centro MET): preguntas y tiempo de cada prueba; 🎯 El AFQT: la nota que decide si puedes alistarte; 📝 Versión en papel (solo en algunos centros MET)
-- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/es-us/asvab-pruebas-preguntas-afqt.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 1 · Pruebas de acceso a ciclos de FP de grado medio y superior – Cataluña
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Pruebas de acceso a ciclos de FP de grado medio y superior –
+- Puntos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia
+- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/examenes/fp-acceso-cataluna.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de Study Analytic.
 
-## Día 2 · Examen de ciudadanía americana: preguntas de cívica por tema
-- Gancho (0-3 s): 3 errores con Examen de ciudadanía americana: preguntas de cívica por tema que te cuestan tiempo
-- Puntos: 📊 Temas que más salen; 🎯 Conceptos que se repiten; Ejemplos de preguntas oficiales (en inglés, como en el examen)
-- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/es-us/preguntas-examen-ciudadania-americana.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
-- Imagen/vídeo: material propio real con logo de Study Analytic.
-
-## Día 3 · U.S. citizenship test: civics questions by topic
-- Gancho (0-3 s): U.S. citizenship test: civics questions by topic: explained in 30 seconds
-- Puntos: 📊 Most frequent topics; 🎯 Concepts that come up again and again; Sample official questions
-- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/us/us-citizenship-test-questions.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
-- Imagen/vídeo: material propio real con logo de Study Analytic.
-
-## Día 4 · ASVAB: the 10 subtests, questions, time limits and what counts for the
-- Gancho (0-3 s): If you do this with ASVAB: the 10 subtests, questions, time limits and what coun, stop now
-- Puntos: ⏱️ CAT-ASVAB (computer, at a MEPS or MET site): questions and time per subtest; 🎯 The AFQT: the score that decides if you can enlist; 📝 Paper-and-pencil version (only a few MET sites)
-- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/us/asvab-subtests-afqt.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
-- Imagen/vídeo: material propio real con logo de Study Analytic.
-
-## Día 5 · Acceso a la universidad para mayores de 25, 40 y 45 años – UNED
-- Gancho (0-3 s): La forma más sencilla de entender Acceso a la universidad para mayores de 25, 40 y 45 años – U
+## Día 2 · Administrativo del Estado
+- Gancho (0-3 s): 3 errores con Administrativo del Estado que te cuestan tiempo
 - Puntos: 📊 Temas que más se preguntan; 📑 Resúmenes por asignatura (exámenes de otros años); 🔗 Más enlaces oficiales
-- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/examenes/mayores-uned.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/examenes/administrativo-estado.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de Study Analytic.
 
-## Día 6 · Qué entra en el SAT: preguntas por tema según el College Board
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Qué entra en el SAT: preguntas por tema según el College Boa
-- Puntos: ⏱️ Partes y tiempo; 📖 Reading and Writing: preguntas por bloque; 📐 Math: preguntas por bloque
-- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/es-us/sat-que-entra-preguntas-por-tema.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 3 · PAU – Prueba de Acceso a la Universidad (Illes Balears)
+- Gancho (0-3 s): PAU – Prueba de Acceso a la Universidad (Illes Balears): explicado en 30 segundos
+- Puntos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia
+- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/examenes/pau-baleares.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de Study Analytic.
 
-## Día 7 · OPE de los servicios de salud (Celador, TCAE, Enfermería)
-- Gancho (0-3 s): 3 errores con OPE de los servicios de salud (Celador, TCAE, Enfermería) que te cuestan tiempo
-- Puntos: 📊 Temas que más se preguntan; 📑 Resúmenes por asignatura (exámenes de otros años); 🔗 Más enlaces oficiales
-- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/examenes/ope-sanidad.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 4 · MEE (ensayos del examen de abogacía): materias que más salen
+- Gancho (0-3 s): Si haces esto con MEE (ensayos del examen de abogacía): materias que más salen, para ya
+- Puntos: 📊 Temas que más salen; 🎯 Conceptos que se repiten; ❓ Preguntas frecuentes
+- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/es-us/materias-mee-examen-abogacia.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+- Imagen/vídeo: material propio real con logo de Study Analytic.
+
+## Día 5 · AP Psicología – preguntas de respuesta libre: temas que más salen
+- Gancho (0-3 s): La forma más sencilla de entender AP Psicología – preguntas de respuesta libre: temas que más 
+- Puntos: 📊 Temas que más salen; 🎯 Conceptos que se repiten; ❓ Preguntas frecuentes
+- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/es-us/ap-psychology-temas-mas-preguntados.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+- Imagen/vídeo: material propio real con logo de Study Analytic.
+
+## Día 6 · Literatura: temas que más caen y resumen
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Literatura: temas que más caen y resumen
+- Puntos: 📋 Cómo es el examen; 📊 Temas que más caen; ⚠️ Trampas típicas
+- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/resumenes/uned-m25-literatura.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+- Imagen/vídeo: material propio real con logo de Study Analytic.
+
+## Día 7 · Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA
+- Gancho (0-3 s): 3 errores con Acceso a la universidad para mayores de 25, 40 y 45 años – U que te cuestan tiempo
+- Puntos: 📊 Temas que más se preguntan; 🔗 Más enlaces oficiales; ✅ Cómo prepararlo con eficiencia
+- Cierre: «Más en studyanalytic.com»  ·  Enlace: https://studyanalytic.com/examenes/mayores-udima.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de Study Analytic.

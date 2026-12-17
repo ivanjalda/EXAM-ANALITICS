@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «MIR – Medicina: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/mir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «AP Macroeconomics free-response (FRQ): most tested topics» → enlazar a https://studyanalytic.com/us/ap-macroeconomics-most-tested-topics.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Química: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/uned-m25-quimica.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «GRE Subject Tests (Matemáticas, Física, Psicología)» → enlazar a https://studyanalytic.com/examenes/gre-subject.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «PAU – Prueba de Acceso a la Universidad (Cataluña)» → enlazar a https://studyanalytic.com/examenes/pau-cataluna.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Policía Local» → enlazar a https://studyanalytic.com/examenes/policia-local.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Examen de ciudadanía austriaca (Staatsbürgerschaftsprüfung)» → enlazar a https://studyanalytic.com/examenes/staatsbuergerschaftspruefung.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PAU – Prueba de Acceso a la Universidad» → enlazar a https://studyanalytic.com/examenes/pau.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Lengua y culturas latinas: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/uned-m25-lengua-y-culturas-latinas.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cómo llegar a ser: Empresa, finanzas y contabilidad» → enlazar a https://studyanalytic.com/carreras/ade.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: temas que más caen en el MIR](https://www.google.com/search?q=%22escribe+para+nosotros%22+temas+que+m%C3%A1s+caen+en+el+MIR)

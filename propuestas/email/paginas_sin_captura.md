@@ -1,15 +1,19 @@
 # Páginas sin captura de correo
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- mapa-web.html (6002 palabras)
+- mapa-web.html (6123 palabras)
+- es-us/preguntas-repetidas-examenes.html (5764 palabras)
+- us/most-repeated-exam-topics.html (1331 palabras)
 - es-us/asvab-pruebas-preguntas-afqt.html (1215 palabras)
 - es-us/preguntas-examen-ciudadania-americana.html (1144 palabras)
 - us/us-citizenship-test-questions.html (1120 palabras)
 - us/asvab-subtests-afqt.html (1104 palabras)
 - es-us/sat-que-entra-preguntas-por-tema.html (891 palabras)
+- es-us/simulacros-oficiales-gratis.html (831 palabras)
+- us/free-official-practice-tests.html (799 palabras)
 - us/sat-question-breakdown.html (796 palabras)
 - es-us/ap-us-history-temas-mas-preguntados.html (601 palabras)
 - es-us/ap-statistics-temas-mas-preguntados.html (582 palabras)
@@ -38,14 +42,14 @@
 - es-us/tipos-de-preguntas-toefl.html (506 palabras)
 - us/ap-english-language-most-tested-topics.html (506 palabras)
 - us/lsat-question-types-frequency.html (506 palabras)
+- es-us/index.html (504 palabras)
 - es-us/tipos-de-preguntas-ielts.html (501 palabras)
 - es-us/temas-mas-preguntados-act.html (496 palabras)
 - us/ielts-question-types.html (490 palabras)
 - us/toefl-question-types.html (488 palabras)
-- es-us/index.html (476 palabras)
 - es-us/temas-gre-subject.html (451 palabras)
 - us/act-most-tested-topics.html (451 palabras)
+- us/index.html (435 palabras)
 - us/gre-subject-tests-topics.html (432 palabras)
-- us/index.html (408 palabras)
 
 Colocar tras el segundo apartado una invitación con el imán gratis.

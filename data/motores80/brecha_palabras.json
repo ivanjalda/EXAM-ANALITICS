@@ -14,6 +14,12 @@
   },
   {
    "idioma": "es",
+   "k": "oposiciones enfermería temario",
+   "mejor": 1.0,
+   "pagina": "oposiciones/oposiciones-enfermeria-temario.html"
+  },
+  {
+   "idioma": "es",
    "k": "acceso a la universidad mayores de 25",
    "mejor": 1.0,
    "pagina": "resumenes/mayores25-uc3m-quimica.html"
@@ -33,8 +39,8 @@
   {
    "idioma": "en",
    "k": "most repeated exam questions",
-   "mejor": 0.75,
-   "pagina": "us/mee-most-tested-subjects.html"
+   "mejor": 1.0,
+   "pagina": "us/most-repeated-exam-topics.html"
   },
   {
    "idioma": "en",
@@ -46,12 +52,6 @@
  "gaps": [
   {
    "idioma": "es",
-   "k": "oposiciones enfermería temario",
-   "mejor": 0.3333333333333333,
-   "pagina": "resumenes/ope-sanidad-madrid-tcae.html"
-  },
-  {
-   "idioma": "es",
    "k": "preguntas repetidas examen",
    "mejor": 0.6666666666666666,
    "pagina": "resumenes/ube-mee.html"
@@ -59,20 +59,20 @@
   {
    "idioma": "es",
    "k": "simulacro examen oficial",
-   "mejor": 0.3333333333333333,
-   "pagina": "resumenes/usmle.html"
+   "mejor": 0.6666666666666666,
+   "pagina": "oposiciones/oposiciones-enfermeria-temario.html"
   },
   {
    "idioma": "es",
    "k": "selectividad EBAU temas",
-   "mejor": 0.3333333333333333,
-   "pagina": "resumenes/usmle.html"
+   "mejor": 0.6666666666666666,
+   "pagina": "es-us/preguntas-repetidas-examenes.html"
   },
   {
    "idioma": "es",
    "k": "cuánto tarda en prepararse una oposición",
-   "mejor": 0.0,
-   "pagina": "us/usmle-most-tested-topics.html"
+   "mejor": 0.25,
+   "pagina": "oposiciones/oposiciones-enfermeria-temario.html"
   },
   {
    "idioma": "en",
@@ -90,7 +90,7 @@
    "idioma": "en",
    "k": "LSAT preparation",
    "mejor": 0.5,
-   "pagina": "us/lsat-question-types-frequency.html"
+   "pagina": "us/most-repeated-exam-topics.html"
   },
   {
    "idioma": "en",
@@ -108,7 +108,7 @@
    "idioma": "en",
    "k": "how to study for a licensing exam",
    "mejor": 0.6666666666666666,
-   "pagina": "us/mee-most-tested-subjects.html"
+   "pagina": "us/most-repeated-exam-topics.html"
   }
  ]
 }

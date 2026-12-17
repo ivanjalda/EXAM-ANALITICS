@@ -1,65 +1,65 @@
 # Bloque «siguiente paso»
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-16
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
 
-## examenes/mx-examen-naturalizacion.html
+## resumenes/pau-canarias-filosofia.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/einbuergerungstest.html">Examen de naturalización alemán (Einbürgerungstest)</a></li><li><a href="/examenes/examen-civique-naturalisation.html">Examen cívico para la naturalización francesa</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/mayores25-uc3m-filosofia.html">Acceso mayores de 25 (UC3M) – Historia de la Filosofía: temas que más caen y res</a></li><li><a href="/resumenes/pau-canarias-historia-espana.html">PAU Canarias – Historia de España: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/lu-vivre-ensemble.html
+## examenes/goethe.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/australia-citizenship-test.html">Examen de ciudadanía australiana</a></li><li><a href="/examenes/canada-citizenship-test.html">Examen de ciudadanía canadiense</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/cambridge.html">Cambridge English (B2 First, C1 Advanced, C2)</a></li><li><a href="/examenes/celi.html">CELI (italiano)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## resumenes/us-naturalization-test.html
+## examenes/celi.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/gr-pegp.html">Certificado de conocimientos para la naturalización griega (ΠΕΓΠ): temas que más</a></li><li><a href="/resumenes/lv-naturalizacija.html">Pruebas de naturalización de Letonia (conocimientos): temas que más caen y resum</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/cils.html">CILS (italiano)</a></li><li><a href="/examenes/cambridge.html">Cambridge English (B2 First, C1 Advanced, C2)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/statsborgerproven.html
+## mapa-web.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/canada-citizenship-test.html">Examen de ciudadanía canadiense</a></li><li><a href="/examenes/einbuergerungstest.html">Examen de naturalización alemán (Einbürgerungstest)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/ayudante-penitenciarias.html">Cuerpo de Ayudantes de Instituciones Penitenciarias</a></li><li><a href="/examenes/carrera-judicial-fiscal.html">Carrera Judicial y Fiscal (jueces y fiscales)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/asvab.html
+## es-us/preguntas-repetidas-examenes.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/usps-vea.html">Examen de acceso a Correos de EE. UU. (USPS)</a></li><li><a href="/examenes/administrativo-estado.html">Administrativo del Estado</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/mayores-25.html">Acceso a la universidad para mayores de 25</a></li><li><a href="/examenes/mayores-40.html">Acceso a la universidad para mayores de 40 años (experiencia profesional)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/ncmhce.html
+## universidades.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/aswb.html">Examen ASWB (licencia de Trabajo Social)</a></li><li><a href="/examenes/eppp.html">EPPP – Licencia de psicólogo</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/es-us/preguntas-repetidas-examenes.html">Preguntas repetidas en exámenes: los temas que más se repiten, con datos de exám</a></li><li><a href="/examenes/admision-unie.html">Admisión y preinscripción en grados – UNIE Universidad</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/us-cal-state-apply.html
+## guias/examenes-de-acceso-a-estudios-espana-frente-a-ee-uu.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/us-university-of-california.html">Admisión en la University of California (UC)</a></li><li><a href="/examenes/admision-udima.html">Admisión y preinscripción en grados – UDIMA</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/act.html">ACT</a></li><li><a href="/examenes/admision-udima.html">Admisión y preinscripción en grados – UDIMA</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## resumenes/lsat.html
+## oposiciones/oposiciones-enfermeria-temario.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/resumenes/act.html">ACT (prueba de acceso a la universidad): temas que más caen y resumen</a></li><li><a href="/resumenes/mayores25-uc3m-biologia.html">Acceso mayores de 25 (UC3M) – Biología: temas que más caen y resumen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/administrativo-estado.html">Administrativo del Estado</a></li><li><a href="/examenes/bomberos.html">Bombero/a</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/ati-teas.html
+## us/most-repeated-exam-topics.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/dat.html">DAT (acceso a Odontología)</a></li><li><a href="/examenes/gmat.html">GMAT</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/us/free-official-practice-tests.html">Free official practice tests for U.S. exams: SAT, ACT, LSAT, GRE, ASVAB and citi</a></li><li><a href="/us/us-citizenship-test-questions.html">U.S. citizenship test: civics questions by topic</a></li></ul><p>Premium includes: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">See plans</a></p></aside>
 ```
 
-## examenes/bcba.html
+## es-us/asvab-pruebas-preguntas-afqt.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/aswb.html">Examen ASWB (licencia de Trabajo Social)</a></li><li><a href="/examenes/abpn.html">Certificación en Psiquiatría (ABPN)</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/es-us/sat-que-entra-preguntas-por-tema.html">Qué entra en el SAT: preguntas por tema según el College Board</a></li><li><a href="/es-us/simulacros-oficiales-gratis.html">Simulacros oficiales gratis de los exámenes de EE. UU.: SAT, ACT, LSAT, GRE, ASV</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/bir-qir.html
+## es-us/preguntas-examen-ciudadania-americana.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/eir.html">EIR – Enfermero Interno Residente</a></li><li><a href="/examenes/fir.html">FIR – Farmacéutico Interno Residente</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/es-us/materias-mee-examen-abogacia.html">MEE (ensayos del examen de abogacía): materias que más salen</a></li><li><a href="/es-us/ap-biology-temas-mas-preguntados.html">AP Biología – preguntas de respuesta libre: temas que más salen</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
 ```
 
-## examenes/uk-english-b1-ciudadania.html
+## us/us-citizenship-test-questions.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/examenes/life-in-the-uk-test.html">Life in the UK Test (examen de ciudadanía británica)</a></li><li><a href="/examenes/us-naturalization-test.html">Examen de naturalización: cívica e inglés</a></li></ul><p>Premium incluye: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/us/act-most-tested-topics.html">ACT most tested topics</a></li><li><a href="/us/ap-biology-most-tested-topics.html">AP Biology free-response (FRQ): most tested topics</a></li></ul><p>Premium includes: Resúmenes completos de exámenes oficiales; Preguntas repetidas con respuesta oficial; Simulacros en PDF <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#/planes">See plans</a></p></aside>
 ```
