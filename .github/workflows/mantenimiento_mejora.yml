@@ -30,6 +30,7 @@ jobs:
           python3 -u scripts/oposiciones_enfermeria.py || echo "oposiciones_enfermeria con avisos"
           python3 -u scripts/nclex_test_plan.py || echo "nclex_test_plan con avisos"
           python3 -u scripts/teas_test_plan.py || echo "teas_test_plan con avisos"
+          python3 -u scripts/hesi_a2.py || echo "hesi_a2 con avisos"
 
       - name: Motor de mejora diaria (paginas para Google, guia del dia, calidad)
         run: python3 -u scripts/mejora.py

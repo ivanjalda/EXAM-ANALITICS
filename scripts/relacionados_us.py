@@ -16,7 +16,7 @@ FAMILIAS = [
     ("escuela", re.compile(r"^(ap-|sat-|act-|temas-mas-preguntados-act)")),
     ("abogacia", re.compile(r"(ube|mee|mpre)")),
     ("ingles", re.compile(r"(toefl|ielts)")),
-    ("posgrado", re.compile(r"(lsat|gre|usmle|nclex|teas)")),
+    ("posgrado", re.compile(r"(lsat|gre|usmle|nclex|teas|hesi)")),
     ("ciudadania", re.compile(r"(citizenship|ciudadania|asvab)")),
 ]
 TEXTOS = {
