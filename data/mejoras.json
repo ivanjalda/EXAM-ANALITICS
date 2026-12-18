@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-18",
- "calidad_media": 60.6,
+ "calidad_media": 60.2,
  "fichas": [
   {
    "id": "aptis",
@@ -28,8 +28,28 @@
    "nota": 35
   },
   {
+   "id": "dgt-b",
+   "nombre": "Permiso de conducir B – examen teórico DGT",
+   "nota": 40
+  },
+  {
    "id": "homologacion",
    "nombre": "Homologación de títulos universitarios extranjeros",
+   "nota": 40
+  },
+  {
+   "id": "certacles",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "nota": 40
+  },
+  {
+   "id": "permiso-a",
+   "nombre": "Permiso de conducir A (A1, A2 y A)",
+   "nota": 40
+  },
+  {
+   "id": "permiso-c",
+   "nombre": "Permiso de conducir C (camión)",
    "nota": 40
   },
   {
@@ -180,11 +200,6 @@
   {
    "id": "hacienda",
    "nombre": "Agente de la Hacienda Pública",
-   "nota": 60
-  },
-  {
-   "id": "dgt-b",
-   "nombre": "Permiso de conducir B – examen teórico DGT",
    "nota": 60
   },
   {
@@ -373,11 +388,6 @@
    "nota": 60
   },
   {
-   "id": "certacles",
-   "nombre": "CertAcles (certificado de idiomas de las universidades)",
-   "nota": 60
-  },
-  {
    "id": "trinity-ise",
    "nombre": "Trinity ISE (Integrated Skills in English)",
    "nota": 60
@@ -400,16 +410,6 @@
   {
    "id": "hsk",
    "nombre": "HSK (chino)",
-   "nota": 60
-  },
-  {
-   "id": "permiso-a",
-   "nombre": "Permiso de conducir A (A1, A2 y A)",
-   "nota": 60
-  },
-  {
-   "id": "permiso-c",
-   "nombre": "Permiso de conducir C (camión)",
    "nota": 60
   },
   {
@@ -1045,6 +1045,24 @@
    "prioridad": 260
   },
   {
+   "examen": "certacles",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "tarea": "revisar enlace oficial",
+   "prioridad": 240
+  },
+  {
+   "examen": "certacles",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 240
+  },
+  {
+   "examen": "certacles",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 240
+  },
+  {
    "examen": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "tarea": "revisar enlace oficial",
@@ -1084,24 +1102,6 @@
    "examen": "naplex",
    "nombre": "NAPLEX – Farmacia",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "ayudante-penitenciarias",
-   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 225
-  },
-  {
-   "examen": "ayudante-penitenciarias",
-   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 225
-  },
-  {
-   "examen": "mpje",
-   "nombre": "MPJE (legislación farmacéutica por estado)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
    "prioridad": 225
   }
  ]

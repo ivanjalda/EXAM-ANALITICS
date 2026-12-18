@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "examenes": {
   "act": {
    "nombre": "ACT (prueba de acceso a la universidad)",
@@ -3511,6 +3511,92 @@
     }
    ]
   },
+  "ehu-m25-biologia": {
+   "nombre": "Biología",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 6,
+   "temas": 4,
+   "pareto_temas": 3,
+   "ranking": [
+    {
+     "tema": "Genética y Biología Molecular",
+     "preguntas": 2,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 33.33,
+     "rango": 1
+    },
+    {
+     "tema": "Fisiología Humana",
+     "preguntas": 2,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      },
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 66.66,
+     "rango": 2
+    },
+    {
+     "tema": "Microbiología e Inmunología",
+     "preguntas": 1,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 83.33,
+     "rango": 3
+    },
+    {
+     "tema": "Citología",
+     "preguntas": 1,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Junio",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 4
+    }
+   ]
+  },
   "ehu-m25-comentario": {
    "nombre": "Comentario de texto",
    "examen": "mayores-25",
@@ -3554,6 +3640,68 @@
      ],
      "acumulado": 100.0,
      "rango": 2
+    }
+   ]
+  },
+  "ehu-m25-fisica": {
+   "nombre": "Física",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 10,
+   "temas": 3,
+   "pareto_temas": 2,
+   "ranking": [
+    {
+     "tema": "Mecánica",
+     "preguntas": 5,
+     "porcentaje": 50.0,
+     "porcentaje_recientes": 50.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 5
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 1
+    },
+    {
+     "tema": "Electromagnetismo",
+     "preguntas": 3,
+     "porcentaje": 30.0,
+     "porcentaje_recientes": 30.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 3
+      }
+     ],
+     "acumulado": 80.0,
+     "rango": 2
+    },
+    {
+     "tema": "Ondas",
+     "preguntas": 2,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 3
     }
    ]
   },
@@ -3616,6 +3764,100 @@
      ],
      "acumulado": 99.99,
      "rango": 3
+    }
+   ]
+  },
+  "ehu-m25-geografia": {
+   "nombre": "Geografía",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 5,
+   "temas": 5,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Geografía Urbana",
+     "preguntas": 1,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 20.0,
+     "rango": 1
+    },
+    {
+     "tema": "Población y Migraciones",
+     "preguntas": 1,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 40.0,
+     "rango": 2
+    },
+    {
+     "tema": "Cartografía",
+     "preguntas": 1,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 60.0,
+     "rango": 3
+    },
+    {
+     "tema": "Geografía Política y Unión Europea",
+     "preguntas": 1,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 80.0,
+     "rango": 4
+    },
+    {
+     "tema": "Organización Territorial",
+     "preguntas": 1,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 5
     }
    ]
   },
@@ -3724,6 +3966,100 @@
      ],
      "acumulado": 100.0,
      "rango": 4
+    }
+   ]
+  },
+  "ehu-m25-quimica": {
+   "nombre": "Química",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 10,
+   "temas": 5,
+   "pareto_temas": 3,
+   "ranking": [
+    {
+     "tema": "Estequiometría",
+     "preguntas": 4,
+     "porcentaje": 40.0,
+     "porcentaje_recientes": 40.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 4
+      }
+     ],
+     "acumulado": 40.0,
+     "rango": 1
+    },
+    {
+     "tema": "Estructura atómica",
+     "preguntas": 2,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 60.0,
+     "rango": 2
+    },
+    {
+     "tema": "Química orgánica",
+     "preguntas": 2,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 80.0,
+     "rango": 3
+    },
+    {
+     "tema": "Ácido-Base",
+     "preguntas": 1,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 90.0,
+     "rango": 4
+    },
+    {
+     "tema": "Gases ideales",
+     "preguntas": 1,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 5
     }
    ]
   },
