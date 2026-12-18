@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -28,6 +28,9 @@
 | es-us/ap-us-history-temas-mas-preguntados.html | ¿De dónde salen estos datos? | 13 |
 | es-us/asvab-pruebas-preguntas-afqt.html | ¿Qué pruebas del ASVAB cuentan para el AFQT? | 14 |
 | es-us/asvab-pruebas-preguntas-afqt.html | ¿Se puede usar calculadora en el ASVAB? | 8 |
+| es-us/ati-teas-temas-y-preguntas.html | ¿Cuántas preguntas tiene el ATI TEAS 7? | 23 |
+| es-us/ati-teas-temas-y-preguntas.html | ¿Qué sección tiene más preguntas? | 17 |
+| es-us/hesi-a2-secciones-y-preguntas.html | ¿Cada cuánto puedo repetir el HESI A2? | 16 |
 | es-us/index.html | ¿Gratis o Premium? | 20 |
 | es-us/materias-mee-examen-abogacia.html | ¿Qué es lo que más sale en Examen de abogacía (UBE) – MEE pr | 23 |
 | es-us/materias-mee-examen-abogacia.html | ¿De dónde salen estos datos? | 17 |
@@ -50,6 +53,8 @@
 | es-us/temas-mas-preguntados-usmle.html | ¿De dónde salen estos datos? | 14 |
 | es-us/temas-mpre.html | ¿Qué es lo que más sale en MPRE (ética profesional para abog | 23 |
 | es-us/temas-mpre.html | ¿De dónde salen estos datos? | 17 |
+| es-us/temas-nclex-pn-plan-de-examen.html | ¿Cuántas preguntas tiene el NCLEX-PN? | 22 |
+| es-us/temas-nclex-rn-plan-de-examen.html | ¿Cuántas preguntas tiene el NCLEX-RN? | 22 |
 | es-us/temas-ube-mbe.html | ¿Qué es lo que más sale en Examen de abogacía (UBE) – MBE ti | 23 |
 | es-us/temas-ube-mbe.html | ¿De dónde salen estos datos? | 17 |
 | es-us/tipos-de-preguntas-gre.html | ¿Qué es lo que más sale en GRE General Test? | 20 |
@@ -83,6 +88,9 @@
 | us/ap-us-history-most-tested-topics.html | Where does this data come from? | 15 |
 | us/asvab-subtests-afqt.html | Which ASVAB subtests count for the AFQT? | 14 |
 | us/asvab-subtests-afqt.html | Can I use a calculator on the ASVAB? | 8 |
+| us/ati-teas-test-breakdown.html | How many questions are on the ATI TEAS 7? | 22 |
+| us/ati-teas-test-breakdown.html | What is tested most on the TEAS? | 24 |
+| us/ati-teas-test-breakdown.html | Which section has the most questions? | 16 |
 | us/free-official-practice-tests.html | Where can I find a free official SAT practice test? | 23 |
 | us/free-official-practice-tests.html | How many free official ACT practice tests are there? | 17 |
 | us/free-official-practice-tests.html | How many free official LSAT practice tests are there? | 14 |
@@ -91,6 +99,9 @@
 | us/gre-question-types.html | What comes up most on the GRE General Test? | 22 |
 | us/gre-question-types.html | Where does this data come from? | 14 |
 | us/gre-subject-tests-topics.html | Where does this data come from? | 14 |
+| us/hesi-a2-exam-sections.html | Is there a passing score on the HESI A2? | 23 |
+| us/hesi-a2-exam-sections.html | How often can I retake the HESI A2? | 17 |
+| us/hesi-a2-exam-sections.html | Where does this data come from? | 23 |
 | us/ielts-question-types.html | Where does this data come from? | 22 |
 | us/index.html | Free or Premium? | 18 |
 | us/lsat-question-types-frequency.html | What comes up most on the LSAT – Law School Admission Test? | 24 |
@@ -98,6 +109,8 @@
 | us/mee-most-tested-subjects.html | Where does this data come from? | 19 |
 | us/most-repeated-exam-topics.html | Does this guarantee what will be on my exam? | 20 |
 | us/mpre-topics.html | Where does this data come from? | 19 |
+| us/nclex-pn-test-plan-topics.html | How many questions are on the NCLEX-PN? | 23 |
+| us/nclex-rn-test-plan-topics.html | How many questions are on the NCLEX-RN? | 23 |
 | us/sat-question-breakdown.html | How many questions are on the SAT? | 24 |
 | us/sat-question-breakdown.html | What topic has the most questions on SAT Math? | 18 |
 | us/sat-question-breakdown.html | What is the SAT score range? | 14 |

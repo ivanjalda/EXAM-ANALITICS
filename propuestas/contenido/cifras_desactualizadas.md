@@ -1,6 +1,6 @@
 # Años desactualizados
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -9,11 +9,15 @@
 - examenes/per-nautica.html (descripción): 2014
 - resumenes/act.html (título): 2025
 - resumenes/bir.html (título): 2025
+- resumenes/ehu-m25-biologia.html (título): 2024
 - resumenes/ehu-m25-comentario.html (título): 2024
+- resumenes/ehu-m25-fisica.html (título): 2024
 - resumenes/ehu-m25-frances.html (título): 2024
+- resumenes/ehu-m25-geografia.html (título): 2024
 - resumenes/ehu-m25-ingles.html (título): 2024
 - resumenes/ehu-m25-lengua-castellana.html (título): 2024
 - resumenes/ehu-m25-lengua-castellana.html (texto): 2023
+- resumenes/ehu-m25-quimica.html (título): 2024
 - resumenes/eir.html (título): 2025
 - resumenes/fir.html (título): 2025
 - resumenes/gre.html (título): 2023

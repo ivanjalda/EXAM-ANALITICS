@@ -1,12 +1,12 @@
 # Índices de contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## es-us/preguntas-repetidas-examenes.html
 ```html
-<nav aria-label="Contenido"><ol><li><a href="#sanidad-mir-eir-fir-pir-bir-qir-y-rfir">Sanidad: MIR, EIR, FIR, PIR, BIR, QIR y RFIR</a></li><li><a href="#oposiciones">Oposiciones</a></li><li><a href="#pau-selectividad">PAU (Selectividad)</a></li><li><a href="#acceso-a-la-universidad-para-mayores-de-25">Acceso a la universidad para mayores de 25</a></li><li><a href="#ex-menes-de-ee-uu">Exámenes de EE. UU.</a></li><li><a href="#otros-ex-menes">Otros exámenes</a></li><li><a href="#c-mo-estudiar-con-las-preguntas-repetidas">🧭 Cómo estudiar con las preguntas repetidas</a></li><li><a href="#preguntas-frecuentes">❓ Preguntas frecuentes</a></li></ol></nav>
+<nav aria-label="Contenido"><ol><li><a href="#sanidad-mir-eir-fir-pir-bir-qir-y-rfir">Sanidad: MIR, EIR, FIR, PIR, BIR, QIR y RFIR</a></li><li><a href="#oposiciones">Oposiciones</a></li><li><a href="#pau-selectividad">PAU (Selectividad)</a></li><li><a href="#acceso-a-la-universidad-para-mayores-de-25">Acceso a la universidad para mayores de 25</a></li><li><a href="#ex-menes-de-ee-uu">Exámenes de EE. UU.</a></li><li><a href="#otros-ex-menes">Otros exámenes</a></li><li><a href="#c-mo-estudiar-con-las-preguntas-repetidas">🧭 Cómo estudiar con las preguntas repetidas</a></li><li><a href="#preguntas-frecuentes">❓ Preguntas frecuentes</a></li><li><a href="#otros-ex-menes-de-ee-uu">📚 Otros exámenes de EE. UU.</a></li></ol></nav>
 ```
 (añadir id a cada h2 con el mismo nombre)
 

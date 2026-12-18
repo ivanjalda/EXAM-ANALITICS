@@ -1,25 +1,10 @@
 # Convocatorias de la semana
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Convocatorias de los últimos 7 días (hasta 2026-12-17): 175; se muestran 15 con prioridad estatal y universitaria.
-
-## Resolución de 25 de noviembre de 2026, de la Agencia Estatal de Seguridad Aérea, por la que se convoca concurso específico para la provisión de puestos de traba
-- Fecha: 2026-12-10 · Tipo: estatal · Departamento: MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25950.pdf
-- Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
-
-## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se aprueba la relación provisional de personas admitidas y excluidas y se anuncia fecha, h
-- Fecha: 2026-12-10 · Tipo: estatal · Departamento: MINISTERIO DEL INTERIOR
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25949.pdf
-- Borrador: «Nueva convocatoria oficial: Cuerpo de Enfermeros de Instituciones Penitenciarias. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/examenes/ope-sanidad.html»
-
-## Resolución de 30 de noviembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca concurso general para la prov
-- Fecha: 2026-12-10 · Tipo: estatal · Departamento: MINISTERIO DE HACIENDA
-- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25948.pdf
-- Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+Convocatorias de los últimos 7 días (hasta 2026-12-18): 182; se muestran 15 con prioridad estatal y universitaria.
 
 ## Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.
 - Fecha: 2026-12-11 · Tipo: estatal · Departamento: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
@@ -80,3 +65,18 @@ Convocatorias de los últimos 7 días (hasta 2026-12-17): 175; se muestran 15 co
 - Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL
 - Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26126.pdf
 - Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 19 de octubre de 2026, por la que se publica la relación def
+- Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DEL INTERIOR
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26125.pdf
+- Borrador: «Nueva convocatoria oficial: Personal laboral. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.
+- Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DEL INTERIOR
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26124.pdf
+- Borrador: «Nueva convocatoria oficial: Personal funcionario. Concursos. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»
+
+## Resolución de 8 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el C
+- Fecha: 2026-12-12 · Tipo: estatal · Departamento: MINISTERIO DEL INTERIOR
+- Fuente oficial (BOE): https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26123.pdf
+- Borrador: «Nueva convocatoria oficial: Cuerpo Superior de Técnicos de Instituciones Penitenciarias. Lee el texto en el BOE y prepárate con los temas que más caen: https://studyanalytic.com/»

@@ -1,6 +1,6 @@
 # Títulos propuestos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
@@ -43,6 +43,8 @@
 | es-us/materias-mee-examen-abogacia.html | largo (77) | MEE (ensayos del examen de abogacía): materias que más | Study An |
 | es-us/preguntas-examen-ciudadania-americana.html | largo (77) | Examen de ciudadanía americana: preguntas de cívica por | Study A |
 | es-us/simulacros-oficiales-gratis.html | largo (85) | Simulacros oficiales gratis (SAT, ACT, LSAT, GRE, ASVAB, | Study  |
+| es-us/temas-nclex-pn-plan-de-examen.html | largo (70) | Temas del NCLEX-PN 2026: plan de examen y porcentajes · | Study A |
+| es-us/temas-nclex-rn-plan-de-examen.html | largo (70) | Temas del NCLEX-RN 2026: plan de examen y porcentajes · | Study A |
 | es-us/tipos-de-preguntas-lsat.html | largo (71) | Tipos de preguntas del LSAT y con qué frecuencia salen · | Study  |
 | examenes/abogacia.html | largo (104) | Examen de acceso a la Abogacía y la Procura: requisitos, | Study  |
 | examenes/abpn.html | largo (96) | Certificación en Psiquiatría (ABPN): requisitos, fechas y | Study |
@@ -124,5 +126,3 @@
 | examenes/homologacion-no-universitaria.html | largo (130) | Homologación y convalidación de títulos extranjeros no | Study An |
 | examenes/homologacion.html | largo (111) | Homologación de títulos universitarios extranjeros: | Study Analy |
 | examenes/hsk.html | largo (72) | HSK (chino): requisitos, fechas y temas más preguntados · | Study |
-| examenes/ielts.html | largo (66) | IELTS: requisitos, fechas y temas más preguntados · Study | Study |
-| examenes/inbde.html | largo (92) | INBDE (licencia de Odontología): requisitos, fechas y | Study Ana |

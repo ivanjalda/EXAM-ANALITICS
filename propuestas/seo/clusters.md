@@ -1,13 +1,13 @@
 # Grupos de contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## temas (115 páginas)
+## temas (119 páginas)
 Eje sugerido: es-us/index.html
 
-## resumen (98 páginas)
+## resumen (102 páginas)
 Eje sugerido: resumenes/administrativo-estado.html
 
 ## acceso (61 páginas)
@@ -22,8 +22,8 @@ Eje sugerido: examenes/mayores-25.html
 ## examen (32 páginas)
 Eje sugerido: examenes/life-in-the-uk-test.html
 
-## preguntas (29 páginas)
-Eje sugerido: es-us/sat-que-entra-preguntas-por-tema.html
+## preguntas (31 páginas)
+Eje sugerido: es-us/ati-teas-temas-y-preguntas.html
 
 ## prueba (29 páginas)
 Eje sugerido: examenes/mayores-45.html
@@ -32,12 +32,12 @@ Eje sugerido: examenes/mayores-45.html
 Eje sugerido: examenes/mayores-25.html
 
 ## libre (22 páginas)
-Eje sugerido: es-us/ap-biology-temas-mas-preguntados.html
+Eje sugerido: es-us/ap-english-language-temas-mas-preguntados.html
 
 ## respuesta (20 páginas)
-Eje sugerido: es-us/ap-biology-temas-mas-preguntados.html
+Eje sugerido: es-us/ap-english-language-temas-mas-preguntados.html
 
-## tested (17 páginas)
+## tested (19 páginas)
 Eje sugerido: us/index.html
 
 ## Páginas huérfanas (0)

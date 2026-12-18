@@ -1,60 +1,60 @@
 # Carruseles listos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo fotos de aspecto real y con el logo.
 
-## Pruebas libres para el título de Bachiller (mayores de 20) (tabla)
-Diapositiva 1: título «Pruebas libres para el título de Bachiller (mayores de 20)» + logo img/logo.svg
-Diapositiva 2: Requisito · Tener 20 años o más
-Diapositiva 3: Cuándo · Habitualmente una convocatoria al año en las comunidades que la ofrecen periodo habitual
-Diapositiva 4: Formato · Exámenes escritos de las materias del Bachillerato
-Diapositiva 5: Web oficial · https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/gestion-titulos/estudios
-Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/pruebas-libres-bachillerato.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## Bar Exam (UBE) (tabla)
+Diapositiva 1: título «Bar Exam (UBE)» + logo img/logo.svg
+Diapositiva 2: Requisito · Juris Doctor (JD)
+Diapositiva 3: Cuándo · Febrero y julio periodo habitual
+Diapositiva 4: Formato · MBE, MEE y MPT
+Diapositiva 5: Web oficial · https://www.ncbex.org/exams/ube ✓ comprobado 2026-12-18
+Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/ube.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## Pruebas libres para el título de Graduado en ESO (mayores de 18) (tabla)
-Diapositiva 1: título «Pruebas libres para el título de Graduado en ESO (mayores de 18)» + logo img/logo.svg
-Diapositiva 2: Requisito · Tener 18 años o más
-Diapositiva 3: Cuándo · Habitualmente una o dos convocatorias al año según comunidad periodo habitual
-Diapositiva 4: Formato · Ejercicios escritos por ámbitos de conocimiento
-Diapositiva 5: Web oficial · https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/catalogo/gestion-titulos/estudios
-Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/pruebas-libres-eso.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## Requisito de inglés B1 para la ciudadanía británica (tabla)
+Diapositiva 1: título «Requisito de inglés B1 para la ciudadanía británica» + logo img/logo.svg
+Diapositiva 2: Requisito · Solicitantes de ciudadanía o settlement de 18 años o más, salvo exenciones
+Diapositiva 3: Cuándo · Según la convocatoria de cada examen aprobado por el Home Office periodo habitual
+Diapositiva 4: Formato · Título aprobado de inglés nivel B1, B2, C1 o C2 (o un grado universitario impartido en inglés). Si e
+Diapositiva 5: Web oficial · https://www.gov.uk/english-language ✓ comprobado 2026-12-18
+Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/uk-english-b1-ciudadania.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## PSAT/NMSQT (tabla)
-Diapositiva 1: título «PSAT/NMSQT» + logo img/logo.svg
-Diapositiva 2: Requisito · Alumnos de secundaria (normalmente 10.º-11.º grado); inscripción a través del instituto
-Diapositiva 3: Cuándo · Normalmente en octubre, en fechas fijadas por cada instituto periodo habitual
-Diapositiva 4: Formato · Examen digital en la app Bluebook: Lectura y Escritura y Matemáticas
-Diapositiva 5: Web oficial · https://satsuite.collegeboard.org/psat-nmsqt ✓ comprobado 2026-12-17
-Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/psat-nmsqt.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## ApplyTexas – Solicitud para universidades públicas de Texas (incluye UT Austin) (tabla)
+Diapositiva 1: título «ApplyTexas – Solicitud para universidades públicas de Texas (incluye UT Austin)» + logo img/logo.svg
+Diapositiva 2: Requisito · Haber terminado o estar terminando la secundaria (high school) o equivalente. En Texas, el ranking
+Diapositiva 3: Cuándo · Se abre en agosto; los plazos los fija cada universidad (en UT Austin, habitualmente a finales de oto
+Diapositiva 4: Formato · Solicitud online gratuita para varias universidades públicas y community colleges de Texas: datos pe
+Diapositiva 5: Web oficial · https://applytexas.org/application-guide ✓ comprobado 2026-12-18
+Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/us-applytexas.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## PTCE (técnico de farmacia) (tabla)
-Diapositiva 1: título «PTCE (técnico de farmacia)» + logo img/logo.svg
-Diapositiva 2: Requisito · Programa de formación reconocido por PTCB o experiencia laboral equivalente
-Diapositiva 3: Cuándo · Todo el año en centros Pearson VUE o en línea periodo habitual
-Diapositiva 4: Formato · Examen por ordenador de opción múltiple sobre medicamentos, seguridad y normativa
-Diapositiva 5: Web oficial · https://www.ptcb.org/ ✓ comprobado 2026-12-17
-Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/ptce.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## Cal State Apply – Admisión en la California State University (CSU) (tabla)
+Diapositiva 1: título «Cal State Apply – Admisión en la California State University (CSU)» + logo img/logo.svg
+Diapositiva 2: Requisito · Haber terminado o estar terminando la secundaria (high school) o equivalente. Completar las materi
+Diapositiva 3: Cuándo · Solicitud que suele abrirse el 1 de octubre con plazo principal hasta principios de diciembre para el
+Diapositiva 4: Formato · Solicitud online única para los campus de la CSU: expediente académico autodeclarado y actividades; 
+Diapositiva 5: Web oficial · https://www.calstate.edu/apply/freshman ✓ comprobado 2026-12-18
+Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/us-cal-state-apply.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## Examen de licencia inmobiliaria (por estado) (tabla)
-Diapositiva 1: título «Examen de licencia inmobiliaria (por estado)» + logo img/logo.svg
-Diapositiva 2: Requisito · Formación previa obligatoria según el estado y edad mínima
-Diapositiva 3: Cuándo · Todo el año; cada estado fija su proveedor y calendario periodo habitual
-Diapositiva 4: Formato · Examen de opción múltiple con parte nacional y parte estatal
-Diapositiva 5: Web oficial · https://www.arello.org/ ✓ comprobado 2026-12-17
-Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/real-estate-license.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## Coalition Application en Scoir (tabla)
+Diapositiva 1: título «Coalition Application en Scoir» + logo img/logo.svg
+Diapositiva 2: Requisito · Haber terminado o estar terminando la secundaria (high school) o equivalente.
+Diapositiva 3: Cuándo · Suele abrirse en agosto para el curso siguiente; plazos fijados por cada universidad miembro. periodo
+Diapositiva 4: Formato · Solicitud online gratuita en Scoir: perfil, expediente, ensayo, recomendaciones y envío a universida
+Diapositiva 5: Web oficial · https://coalitionforcollegeaccess.org/apply-coalition ✓ comprobado 2026-12-18
+Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/us-coalition-scoir.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## Oposiciones a Registros (Registradores de la Propiedad, Mercantiles y de Bienes  (tabla)
-Diapositiva 1: título «Oposiciones a Registros (Registradores de la Propiedad, Mercantiles y de Bienes » + logo img/logo.svg
-Diapositiva 2: Requisito · Grado o licenciatura en Derecho
-Diapositiva 3: Cuándo · Convocatorias periódicas publicadas en el BOE, sin periodicidad fija periodo habitual
-Diapositiva 4: Formato · Ejercicios orales y escritos sobre derecho civil, hipotecario, mercantil y otras materias del progra
-Diapositiva 5: Web oficial · https://www.mjusticia.gob.es/es/entidad/profesionales/registradores-propiedad-mercantiles-profes
-Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/registros.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## Common App – solicitud única para universidades de EE. UU. (tabla)
+Diapositiva 1: título «Common App – solicitud única para universidades de EE. UU.» + logo img/logo.svg
+Diapositiva 2: Requisito · Haber terminado o estar terminando la secundaria (high school) o equivalente.
+Diapositiva 3: Cuándo · Se abre cada año el 1 de agosto; plazos Early Decision/Early Action normalmente en noviembre y Regula
+Diapositiva 4: Formato · Formulario online único: datos personales, expediente, actividades, ensayo personal (650 palabras má
+Diapositiva 5: Web oficial · https://www.commonapp.org/apply/first-year-students ✓ comprobado 2026-12-18
+Diapositiva 6: «Más en studyanalytic.com» + https://studyanalytic.com/examenes/us-common-app.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 

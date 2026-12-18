@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (129)
+## Article (130)
 - carreras/ade.html
 - carreras/derecho.html
 - examenes/abpn.html
@@ -46,8 +46,11 @@
 - examenes/fp-acceso-andalucia.html
 - examenes/fp-acceso-castilla-y-leon.html
 
-## BreadcrumbList (335)
+## BreadcrumbList (347)
 - es-us/index.html
+- es-us/temas-nclex-pn-plan-de-examen.html
+- es-us/temas-nclex-rn-plan-de-examen.html
+- examenes/abogacia.html
 - examenes/abpn.html
 - examenes/acceso-grado-medio.html
 - examenes/acceso-grado-superior.html
@@ -84,7 +87,4 @@
 - examenes/certacles.html
 - examenes/cfa.html
 - examenes/cils.html
-- examenes/civics.html
-- examenes/clep.html
-- examenes/cma.html
 

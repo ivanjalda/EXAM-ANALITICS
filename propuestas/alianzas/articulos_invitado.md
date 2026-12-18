@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «Policía Local» → enlazar a https://studyanalytic.com/examenes/policia-local.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Examen de ciudadanía austriaca (Staatsbürgerschaftsprüfung)» → enlazar a https://studyanalytic.com/examenes/staatsbuergerschaftspruefung.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «PAU – Prueba de Acceso a la Universidad» → enlazar a https://studyanalytic.com/examenes/pau.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Lengua y culturas latinas: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/uned-m25-lengua-y-culturas-latinas.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Cómo llegar a ser: Empresa, finanzas y contabilidad» → enlazar a https://studyanalytic.com/carreras/ade.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PAU Comunidad de Madrid – Lengua Castellana y Literatura II: temas que más caen » → enlazar a https://studyanalytic.com/resumenes/pau-madrid-lengua.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Prueba de acceso a ciclos formativos de Grado Medio» → enlazar a https://studyanalytic.com/examenes/acceso-grado-medio.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PAU Galicia – Biología: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-galicia-biologia.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Tipos de preguntas del GRE» → enlazar a https://studyanalytic.com/es-us/tipos-de-preguntas-gre.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «SIE (fundamentos de la industria de valores)» → enlazar a https://studyanalytic.com/examenes/sie.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: temas que más caen en el MIR](https://www.google.com/search?q=%22escribe+para+nosotros%22+temas+que+m%C3%A1s+caen+en+el+MIR)

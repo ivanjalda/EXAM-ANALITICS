@@ -1,6 +1,6 @@
 # Señales de confianza del contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -30,6 +30,8 @@
 - es-us/ap-statistics-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
 - es-us/ap-us-history-temas-mas-preguntados.html (3/4): sin enlace a fuente oficial
 - es-us/asvab-pruebas-preguntas-afqt.html (3/4): sin enlace a fuente oficial
+- es-us/ati-teas-temas-y-preguntas.html (3/4): sin enlace a fuente oficial
+- es-us/hesi-a2-secciones-y-preguntas.html (3/4): sin enlace a fuente oficial
 - es-us/index.html (3/4): sin enlace a fuente oficial
 - es-us/materias-mee-examen-abogacia.html (3/4): sin enlace a fuente oficial
 - es-us/preguntas-examen-ciudadania-americana.html (3/4): sin enlace a fuente oficial
@@ -40,6 +42,8 @@
 - es-us/temas-mas-preguntados-act.html (3/4): sin enlace a fuente oficial
 - es-us/temas-mas-preguntados-usmle.html (3/4): sin enlace a fuente oficial
 - es-us/temas-mpre.html (3/4): sin enlace a fuente oficial
+- es-us/temas-nclex-pn-plan-de-examen.html (3/4): sin enlace a fuente oficial
+- es-us/temas-nclex-rn-plan-de-examen.html (3/4): sin enlace a fuente oficial
 - es-us/temas-ube-mbe.html (3/4): sin enlace a fuente oficial
 - es-us/tipos-de-preguntas-gre.html (3/4): sin enlace a fuente oficial
 - es-us/tipos-de-preguntas-ielts.html (3/4): sin enlace a fuente oficial
@@ -60,7 +64,3 @@
 - examenes/admision-viu.html (3/4): sin enlace a fuente oficial
 - examenes/ap-exams.html (3/4): sin enlace a fuente oficial
 - examenes/aptis.html (3/4): sin enlace a fuente oficial
-- examenes/asvab.html (3/4): sin enlace a fuente oficial
-- examenes/aswb.html (3/4): sin enlace a fuente oficial
-- examenes/ati-teas.html (3/4): sin enlace a fuente oficial
-- examenes/australia-citizenship-test.html (3/4): sin enlace a fuente oficial

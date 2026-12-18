@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (en) free practice exam analysis best
-- (en) free practice exam analysis pdf
-- (en) free practice exam analysis examples
-- (en) free practice exam analysis common mistakes
-- (en) how to study for a licensing exam step by step
-- (en) how to study for a licensing exam for beginners
-- (en) how to study for a licensing exam price
 - (en) how to study for a licensing exam best
 - (en) how to study for a licensing exam pdf
 - (en) how to study for a licensing exam examples
@@ -44,3 +37,10 @@
 - (es) examen PIR precio
 - (es) examen PIR mejor
 - (es) examen PIR pdf
+- (es) examen PIR ejemplos
+- (es) examen PIR errores comunes
+- (es) examen EIR gratis
+- (es) examen EIR paso a paso
+- (es) examen EIR para principiantes
+- (es) examen EIR precio
+- (es) examen EIR mejor

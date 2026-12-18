@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -100,8 +100,12 @@
 | es-us/ap-statistics-temas-mas-preguntados.html | es-us/ap-calculus-bc-temas-mas-preguntados.html | AP Cálculo BC – preguntas de respuesta libre: temas que más salen |
 | es-us/ap-us-history-temas-mas-preguntados.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
 | es-us/ap-us-history-temas-mas-preguntados.html | es-us/ap-statistics-temas-mas-preguntados.html | AP Estadística – preguntas de respuesta libre: temas que más salen |
+| es-us/asvab-pruebas-preguntas-afqt.html | es-us/ati-teas-temas-y-preguntas.html | ATI TEAS 7: cuántas preguntas hay de cada sección y tema |
 | es-us/asvab-pruebas-preguntas-afqt.html | universidades.html | Cómo entrar en la universidad en España y en EE. UU. |
-| es-us/asvab-pruebas-preguntas-afqt.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/ati-teas-temas-y-preguntas.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/ati-teas-temas-y-preguntas.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
+| es-us/hesi-a2-secciones-y-preguntas.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/hesi-a2-secciones-y-preguntas.html | oposiciones/oposiciones-enfermeria-temario.html | Oposiciones de Enfermería: temario, cómo es el examen y los temas que más caen |
 | es-us/index.html | examenes/siele.html | SIELE (español) |
 | es-us/index.html | examenes/ee-kodakondsuse-eksam.html | Exámenes de ciudadanía estonia (estonio B1 y Constitución) |
 | es-us/materias-mee-examen-abogacia.html | resumenes/ube.html | Examen de abogacía (UBE) – MBE tipo test: temas que más caen y resumen |
@@ -122,14 +126,18 @@
 | es-us/temas-mas-preguntados-usmle.html | resumenes/usmle.html | USMLE – Step 1, Step 2 CK y Step 3: temas que más caen y resumen |
 | es-us/temas-mpre.html | resumenes/mpre.html | MPRE (ética profesional para abogados): temas que más caen y resumen |
 | es-us/temas-mpre.html | examenes/mpre.html | MPRE (ética profesional para abogados) |
+| es-us/temas-nclex-pn-plan-de-examen.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/temas-nclex-pn-plan-de-examen.html | resumenes/indfodsretsproven.html | Examen de ciudadanía danesa (Indfødsretsprøven): temas que más caen y resumen |
+| es-us/temas-nclex-rn-plan-de-examen.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/temas-nclex-rn-plan-de-examen.html | resumenes/indfodsretsproven.html | Examen de ciudadanía danesa (Indfødsretsprøven): temas que más caen y resumen |
 | es-us/temas-ube-mbe.html | es-us/tipos-de-preguntas-lsat.html | Tipos de preguntas del LSAT y con qué frecuencia salen |
-| es-us/temas-ube-mbe.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
-| es-us/tipos-de-preguntas-gre.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
-| es-us/tipos-de-preguntas-gre.html | resumenes/ap-exams-us-history.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más caen y resumen |
+| es-us/temas-ube-mbe.html | es-us/temas-gre-subject.html | GRE Subject Tests: temas que más salen |
+| es-us/tipos-de-preguntas-gre.html | es-us/tipos-de-preguntas-toefl.html | Tipos de preguntas del TOEFL iBT |
+| es-us/tipos-de-preguntas-gre.html | es-us/tipos-de-preguntas-ielts.html | Tipos de preguntas del IELTS |
 | es-us/tipos-de-preguntas-ielts.html | es-us/tipos-de-preguntas-gre.html | Tipos de preguntas del GRE |
 | es-us/tipos-de-preguntas-ielts.html | resumenes/ube-mee.html | Examen de abogacía (UBE) – MEE preguntas de desarrollo: temas que más caen y resumen |
+| es-us/tipos-de-preguntas-lsat.html | es-us/tipos-de-preguntas-toefl.html | Tipos de preguntas del TOEFL iBT |
 | es-us/tipos-de-preguntas-lsat.html | es-us/tipos-de-preguntas-ielts.html | Tipos de preguntas del IELTS |
-| es-us/tipos-de-preguntas-lsat.html | es-us/ap-us-history-temas-mas-preguntados.html | AP Historia de EE. UU. – preguntas de respuesta libre: temas que más salen |
 | es-us/tipos-de-preguntas-toefl.html | es-us/tipos-de-preguntas-lsat.html | Tipos de preguntas del LSAT y con qué frecuencia salen |
 | es-us/tipos-de-preguntas-toefl.html | es-us/tipos-de-preguntas-gre.html | Tipos de preguntas del GRE |
 | examenes/abogacia.html | examenes/usps-vea.html | Examen de acceso a Correos de EE. UU. (USPS) |
@@ -148,11 +156,3 @@
 | examenes/admision-udima.html | examenes/admision-uoc.html | Admisión y preinscripción en grados – UOC |
 | examenes/admision-uned.html | examenes/admision-viu.html | Admisión y preinscripción en grados – VIU |
 | examenes/admision-uned.html | examenes/admision-uoc.html | Admisión y preinscripción en grados – UOC |
-| examenes/admision-unie.html | examenes/admision-universidad-europea-online.html | Admisión y preinscripción en grados – Universidad Europea (online) |
-| examenes/admision-unie.html | examenes/admision-viu.html | Admisión y preinscripción en grados – VIU |
-| examenes/admision-unir.html | examenes/admision-viu.html | Admisión y preinscripción en grados – VIU |
-| examenes/admision-unir.html | examenes/admision-uoc.html | Admisión y preinscripción en grados – UOC |
-| examenes/admision-universidad-europea-online.html | examenes/admision-unie.html | Admisión y preinscripción en grados – UNIE Universidad |
-| examenes/admision-universidad-europea-online.html | examenes/admision-viu.html | Admisión y preinscripción en grados – VIU |
-| examenes/admision-uoc.html | examenes/admision-viu.html | Admisión y preinscripción en grados – VIU |
-| examenes/admision-uoc.html | examenes/admision-universidad-europea-online.html | Admisión y preinscripción en grados – Universidad Europea (online) |

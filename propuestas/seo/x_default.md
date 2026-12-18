@@ -1,10 +1,10 @@
 # Hreflang x-default
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-17
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 53; sin x-default: 52
+Páginas con hreflang: 61; sin x-default: 52
 
 - es-us/ap-biology-temas-mas-preguntados.html
 - es-us/ap-calculus-ab-temas-mas-preguntados.html
