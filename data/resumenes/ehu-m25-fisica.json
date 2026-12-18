@@ -1,0 +1,161 @@
+{
+ "id": "ehu-m25-fisica",
+ "examen": "mayores-25",
+ "institucion": "EHU / UPV",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años (País Vasco)",
+ "prueba_en": "University access for over-25s (Basque Country)",
+ "asignatura_es": "Física",
+ "asignatura_en": "Physics",
+ "fase": "especifica",
+ "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+ "estructura_es": "Examen de 1 hora con 5 ejercicios (contestar 4). Cada ejercicio vale 2,5 puntos (2,0 problemas, 0,5 cuestión teórica).",
+ "estructura_en": "1-hour exam with 5 exercises (answer 4). Each exercise is worth 2.5 points (2.0 problems, 0.5 theoretical question).",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo"
+ ],
+ "temas": [
+  {
+   "tema_es": "Mecánica (Dinámica y Cinemática)",
+   "tema_en": "Mechanics (Dynamics and Kinematics)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 3,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Cuerpo en plano inclinado con rozamiento",
+    "Movimiento circular uniforme de un tiovivo",
+    "Cuerpo cayendo sobre un muelle"
+   ]
+  },
+  {
+   "tema_es": "Ondas",
+   "tema_en": "Waves",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Cálculo de parámetros de una onda armónica",
+    "Velocidad de oscilación y propagación"
+   ]
+  },
+  {
+   "tema_es": "Electromagnetismo",
+   "tema_en": "Electromagnetism",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 3,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Asociación de condensadores",
+    "Potencial y campo eléctrico de cargas puntuales",
+    "Circuitos de resistencias en paralelo"
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Mecánica"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Mecánica"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 3,
+   "tema": "Mecánica"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 4,
+   "tema": "Electromagnetismo"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 5,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Mecánica"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Mecánica"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 3,
+   "tema": "Ondas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 4,
+   "tema": "Electromagnetismo"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 5,
+   "tema": "Electromagnetismo"
+  }
+ ],
+ "claves_es": [
+  "Dominio de la conservación de la energía",
+  "Manejo de unidades del SI",
+  "Comprensión de vectores en fuerzas y campos"
+ ],
+ "claves_en": [
+  "Mastery of energy conservation",
+  "Handling SI units",
+  "Understanding vectors in forces and fields"
+ ],
+ "trampas_es": [
+  "Confundir el sentido de propagación de la onda",
+  "No considerar el rozamiento en planos inclinados",
+  "Equivocar las fórmulas de asociación serie/paralelo"
+ ],
+ "tecnica_es": [
+  "Dibujar siempre un diagrama de cuerpo libre",
+  "Verificar las unidades antes de operar",
+  "Responder primero las cuestiones teóricas para asegurar puntos"
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Repaso de leyes de Newton y conservación de energía mecánica."
+  },
+  {
+   "dias": "Días 4-6",
+   "tarea": "Estudio de ondas armónicas y cálculo de parámetros."
+  },
+  {
+   "dias": "Días 7-9",
+   "tarea": "Práctica de circuitos eléctricos y campos electrostáticos."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "El examen es muy constante en sus temas. La clave es dominar la resolución de problemas tipo y memorizar las definiciones teóricas.",
+ "generado": "ia",
+ "actualizado": "2026-12-18"
+}

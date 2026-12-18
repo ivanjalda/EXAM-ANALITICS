@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -105,7 +105,7 @@
     "endoscopia",
     "cirrosis",
     "colonoscopia",
-    "hepatitis"
+    "colitis ulcerosa"
    ]
   },
   {
@@ -122,7 +122,7 @@
     "neumonia",
     "epoc",
     "asma",
-    "cancer de pulmon"
+    "gasometria"
    ]
   },
   {
@@ -188,8 +188,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "dosis",
-    "agonista",
     "receptor",
+    "agonista",
     "inhibidor"
    ]
   },
@@ -204,8 +204,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "estable",
    "ejemplos_es": [
-    "litio",
     "antipsicotico",
+    "litio",
     "esquizofrenia",
     "trastorno bipolar"
    ]
@@ -256,8 +256,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "linfoma",
-    "anemia hemolitica",
     "leucemia",
+    "anemia hemolitica",
     "hodgkin"
    ]
   },
@@ -326,7 +326,7 @@
     "metastasis",
     "radioterapia",
     "quimioterapia",
-    "sindrome de lisis tumoral"
+    "inmunoterapia"
    ]
   },
   {
@@ -342,8 +342,8 @@
    "ejemplos_es": [
     "fragilidad",
     "paciente mayor",
-    "deterioro cognitivo",
-    "caidas"
+    "caidas",
+    "deterioro cognitivo"
    ]
   },
   {
@@ -360,7 +360,7 @@
     "biopsia",
     "granuloma",
     "necrosis",
-    "inmunohistoquimica"
+    "cuerpos de"
    ]
   },
   {
@@ -376,8 +376,8 @@
    "ejemplos_es": [
     "linfocitos t",
     "linfocitos b",
-    "hla",
-    "inmunoglobulina"
+    "inmunoglobulina",
+    "hla"
    ]
   },
   {
@@ -392,9 +392,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "hipoacusia",
-    "acufenos",
     "vertigo",
-    "laringe"
+    "acufenos",
+    "otitis"
    ]
   },
   {
@@ -410,8 +410,8 @@
    "ejemplos_es": [
     "mutacion",
     "cromosoma",
-    "klinefelter",
-    "mitocondrial"
+    "consejo genetico",
+    "klinefelter"
    ]
   },
   {
@@ -445,7 +445,7 @@
     "sensibilidad",
     "especificidad",
     "valor predictivo",
-    "tamaño muestral"
+    "metaanalisis"
    ]
   },
   {
@@ -459,10 +459,10 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "apendicitis",
     "colecistitis",
+    "apendicitis",
     "obstruccion intestinal",
-    "diverticulitis"
+    "peritonitis"
    ]
   },
   {
@@ -476,8 +476,8 @@
    "ultima": "2025 Convocatoria 2025/2026",
    "tendencia": "sube",
    "ejemplos_es": [
-    "atencion primaria",
     "opioides",
+    "atencion primaria",
     "riesgo cardiovascular",
     "cuidados paliativos"
    ]
@@ -545,7 +545,7 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "carcinoma basocelular",
-    "stevens-johnson",
+    "dermatitis atopica",
     "psoriasis",
     "liquen plano"
    ]
@@ -562,8 +562,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "traumatismo craneoencefalico",
-    "traumatismo toracico",
     "hematoma subdural",
+    "traumatismo toracico",
     "glasgow"
    ]
   },
@@ -579,9 +579,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "eutanasia",
-    "historia clinica",
-    "seguridad del paciente",
-    "beneficencia"
+    "secreto profesional",
+    "no maleficencia",
+    "instrucciones previas"
    ]
   },
   {
@@ -596,9 +596,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "trombosis venosa profunda",
+    "sindrome de leriche",
     "aneurisma de aorta abdominal",
-    "embolia arterial",
-    "sindrome de leriche"
+    "embolia arterial"
    ]
   },
   {
@@ -10130,11 +10130,11 @@
   },
   {
    "dias": "Días 22-23",
-   "tarea": "Farmacología: conceptos que más salen (dosis, agonista, receptor) y sus preguntas repetidas."
+   "tarea": "Farmacología: conceptos que más salen (dosis, receptor, agonista) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
-   "tarea": "Psiquiatría: conceptos que más salen (litio, antipsicotico, esquizofrenia) y sus preguntas repetidas."
+   "tarea": "Psiquiatría: conceptos que más salen (antipsicotico, litio, esquizofrenia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17",
- "total": 98,
- "examenes_analizados": 927,
+ "actualizado": "2026-12-18",
+ "total": 102,
+ "examenes_analizados": 935,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -1384,6 +1384,47 @@
    ]
   },
   {
+   "id": "ehu-m25-biologia",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Biología",
+   "asignatura_en": "Biology",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Biomoléculas y Bioelementos",
+     "en": "Biomolecules and Bioelements",
+     "pct": 100
+    },
+    {
+     "es": "Citología",
+     "en": "Cell Biology",
+     "pct": 100
+    },
+    {
+     "es": "Genética y Biología Molecular",
+     "en": "Genetics and Molecular Biology",
+     "pct": 100
+    },
+    {
+     "es": "Fisiología Humana",
+     "en": "Human Physiology",
+     "pct": 100
+    },
+    {
+     "es": "Microbiología e Inmunología",
+     "en": "Microbiology and Immunology",
+     "pct": 100
+    }
+   ]
+  },
+  {
    "id": "uned-m25-biologia",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -1950,6 +1991,37 @@
    ]
   },
   {
+   "id": "ehu-m25-fisica",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Física",
+   "asignatura_en": "Physics",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Mecánica (Dinámica y Cinemática)",
+     "en": "Mechanics (Dynamics and Kinematics)",
+     "pct": 100
+    },
+    {
+     "es": "Ondas",
+     "en": "Waves",
+     "pct": 100
+    },
+    {
+     "es": "Electromagnetismo",
+     "en": "Electromagnetism",
+     "pct": 100
+    }
+   ]
+  },
+  {
    "id": "uned-m25-fisica",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -2079,6 +2151,47 @@
      "en": "Física: termodinámica y mecánica estadística",
      "pct": 50,
      "peso": 3.7
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-geografia",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Geografía",
+   "asignatura_en": "Geography",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 3,
+   "top": [
+    {
+     "es": "Geografía Política y Unión Europea",
+     "en": "Political Geography and European Union",
+     "pct": 100
+    },
+    {
+     "es": "Geografía Urbana",
+     "en": "Urban Geography",
+     "pct": 50
+    },
+    {
+     "es": "Población y Migraciones",
+     "en": "Population and Migrations",
+     "pct": 50
+    },
+    {
+     "es": "Cartografía",
+     "en": "Cartography",
+     "pct": 50
+    },
+    {
+     "es": "Organización Territorial",
+     "en": "Territorial Organization",
+     "pct": 50
     }
    ]
   },
@@ -4132,6 +4245,47 @@
      "en": "Química orgánica",
      "pct": 100,
      "peso": 6.1
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-quimica",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Química",
+   "asignatura_en": "Chemistry",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Estequiometría y disoluciones",
+     "en": "Stoichiometry and solutions",
+     "pct": 100
+    },
+    {
+     "es": "Estructura atómica y sistema periódico",
+     "en": "Atomic structure and periodic table",
+     "pct": 100
+    },
+    {
+     "es": "Química orgánica",
+     "en": "Organic chemistry",
+     "pct": 100
+    },
+    {
+     "es": "Ácido-Base",
+     "en": "Acid-Base",
+     "pct": 50
+    },
+    {
+     "es": "Gases ideales",
+     "en": "Ideal gases",
+     "pct": 50
     }
    ]
   },

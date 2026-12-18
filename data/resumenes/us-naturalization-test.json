@@ -11,7 +11,7 @@
  "fuente": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
  "tipo": "banco",
  "generado": "motor-banco",
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "convocatorias": [
   "2008 Civics Test 2008 – 100 preguntas y respuestas",
   "2025 Civics Test 2025 – 128 preguntas y respuestas"
@@ -66,7 +66,7 @@
     "states",
     "powers",
     "federal government",
-    "checks and balances"
+    "governor"
    ]
   },
   {
@@ -131,10 +131,10 @@
    "ultima": "2025 Civics Test 2025 – 128 preguntas y respuestas",
    "tendencia": "estable",
    "ejemplos_es": [
-    "vote",
     "rights",
-    "freedom of speech",
-    "jury"
+    "vote",
+    "jury",
+    "freedom of speech"
    ]
   },
   {
@@ -150,8 +150,8 @@
    "ejemplos_es": [
     "independence day",
     "flag",
-    "holidays",
-    "star-spangled banner"
+    "statue of liberty",
+    "stars"
    ]
   },
   {
@@ -200,9 +200,9 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "federalist papers",
-    "constitutional convention",
     "benjamin franklin",
-    "george washington"
+    "george washington",
+    "constitutional convention"
    ]
   },
   {
@@ -219,7 +219,7 @@
     "territory",
     "ocean",
     "border",
-    "mississippi"
+    "pacific"
    ]
   }
  ],
@@ -2393,7 +2393,7 @@
    ]
   },
   {
-   "concepto": "constitutional convention",
+   "concepto": "benjamin franklin",
    "tema": "Historia: Constitución y padres fundadores",
    "salio": 2,
    "de": 2,
@@ -2405,7 +2405,7 @@
    ]
   },
   {
-   "concepto": "benjamin franklin",
+   "concepto": "constitutional convention",
    "tema": "Historia: Constitución y padres fundadores",
    "salio": 2,
    "de": 2,
@@ -3105,7 +3105,7 @@
   },
   {
    "tema": "Principios de la democracia estadounidense",
-   "texto": "There are four amendments to the U.S",
+   "texto": "Constitution about who can vote",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3770,7 +3770,7 @@
   },
   {
    "tema": "Principios de la democracia estadounidense",
-   "texto": "There are four amendments to the U.S",
+   "texto": "Constitution about who can vote",
    "opciones": {},
    "correcta": null,
    "salio": 2,
@@ -3849,11 +3849,11 @@
   },
   {
    "dias": "Día 19",
-   "tarea": "Derechos y responsabilidades: conceptos que más salen (vote, rights, freedom of speech) y sus preguntas repetidas."
+   "tarea": "Derechos y responsabilidades: conceptos que más salen (rights, vote, jury) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Símbolos y fiestas: conceptos que más salen (independence day, flag, holidays) y sus preguntas repetidas."
+   "tarea": "Símbolos y fiestas: conceptos que más salen (independence day, flag, statue of liberty) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -3865,7 +3865,7 @@
   },
   {
    "dias": "Día 23",
-   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, constitutional convention, benjamin franklin) y sus preguntas repetidas."
+   "tarea": "Historia: Constitución y padres fundadores: conceptos que más salen (federalist papers, benjamin franklin, george washington) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",

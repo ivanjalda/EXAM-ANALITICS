@@ -1,0 +1,184 @@
+{
+ "id": "ehu-m25-quimica",
+ "examen": "mayores-25",
+ "institucion": "EHU / UPV",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años (País Vasco)",
+ "prueba_en": "University access for over-25s (Basque Country)",
+ "asignatura_es": "Química",
+ "asignatura_en": "Chemistry",
+ "fase": "especifica",
+ "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+ "estructura_es": "La prueba consta de 5 ejercicios de los cuales se deben elegir 4. Cada ejercicio tiene un valor de 2,5 puntos. Incluye cálculos estequiométricos, configuración electrónica, teoría ácido-base, gases ideales y formulación orgánica.",
+ "estructura_en": "The exam consists of 5 exercises, of which 4 must be chosen. Each exercise is worth 2.5 points. It includes stoichiometric calculations, electronic configuration, acid-base theory, ideal gases, and organic formulation.",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo"
+ ],
+ "temas": [
+  {
+   "tema_es": "Estequiometría y disoluciones",
+   "tema_en": "Stoichiometry and solutions",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 3,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Cálculo de fórmula empírica y composición centesimal.",
+    "Preparación de disoluciones a partir de reactivos comerciales.",
+    "Cálculo de masa de productos y pureza de reactivos."
+   ]
+  },
+  {
+   "tema_es": "Estructura atómica y sistema periódico",
+   "tema_en": "Atomic structure and periodic table",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Justificación de propiedades según configuración electrónica.",
+    "Comparación de radios iónicos de especies isoelectrónicas."
+   ]
+  },
+  {
+   "tema_es": "Química orgánica",
+   "tema_en": "Organic chemistry",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Formulación y nomenclatura de compuestos orgánicos.",
+    "Identificación de isómeros estructurales."
+   ]
+  },
+  {
+   "tema_es": "Ácido-Base",
+   "tema_en": "Acid-Base",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "preguntas": 1,
+   "ultima": "2024 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Clasificación de sustancias según la teoría de Brönsted-Lowry."
+   ]
+  },
+  {
+   "tema_es": "Gases ideales",
+   "tema_en": "Ideal gases",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "preguntas": 1,
+   "ultima": "2024 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Cálculo de volúmenes de gases en reacciones químicas."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Estequiometría"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Estructura atómica"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 3,
+   "tema": "Estequiometría"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 4,
+   "tema": "Estequiometría"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 5,
+   "tema": "Química orgánica"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Estequiometría"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Estructura atómica"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 3,
+   "tema": "Ácido-Base"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 4,
+   "tema": "Gases ideales"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 5,
+   "tema": "Química orgánica"
+  }
+ ],
+ "claves_es": [
+  "Dominar factores de conversión.",
+  "Ajuste estequiométrico preciso.",
+  "Formulación orgánica básica."
+ ],
+ "claves_en": [
+  "Master conversion factors.",
+  "Precise stoichiometric balancing.",
+  "Basic organic formulation."
+ ],
+ "trampas_es": [
+  "Confundir masa atómica con masa molecular.",
+  "No ajustar la reacción química antes de calcular.",
+  "Olvidar el factor de pureza en reactivos."
+ ],
+ "tecnica_es": [
+  "Escribir siempre las unidades en los cálculos.",
+  "Realizar un esquema previo de la reacción.",
+  "Verificar la valencia en la formulación orgánica."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Repaso intensivo de estequiometría y disoluciones."
+  },
+  {
+   "dias": "Días 4-5",
+   "tarea": "Práctica de formulación orgánica y nomenclatura."
+  },
+  {
+   "dias": "Días 6-7",
+   "tarea": "Estudio de teoría atómica y ácido-base."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "El examen es muy procedimental y repetitivo en su estructura.",
+ "generado": "ia",
+ "actualizado": "2026-12-18"
+}

@@ -1,0 +1,162 @@
+{
+ "id": "ehu-m25-biologia",
+ "examen": "mayores-25",
+ "institucion": "EHU / UPV",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años (País Vasco)",
+ "prueba_en": "University access for over-25s (Basque Country)",
+ "asignatura_es": "Biología",
+ "asignatura_en": "Biology",
+ "fase": "especifica",
+ "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+ "estructura_es": "El examen consta de dos partes: una primera parte con dos temas a elegir (A o B) y una segunda parte con tres cuestiones obligatorias.",
+ "estructura_en": "The exam consists of two parts: a first part with two topics to choose from (A or B) and a second part with three mandatory questions.",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Junio"
+ ],
+ "temas": [
+  {
+   "tema_es": "Biomoléculas y Bioelementos",
+   "tema_en": "Biomolecules and Bioelements",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Definición y clasificación de bioelementos y biomoléculas.",
+    "Estructura, composición y funciones de las proteínas."
+   ]
+  },
+  {
+   "tema_es": "Citología",
+   "tema_en": "Cell Biology",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 3,
+   "ultima": "2024",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Diferencias entre células procariotas y eucariotas.",
+    "Función y estructura de la mitocondria.",
+    "Definición y tipos de células madre."
+   ]
+  },
+  {
+   "tema_es": "Genética y Biología Molecular",
+   "tema_en": "Genetics and Molecular Biology",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 3,
+   "ultima": "2024",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Conceptos de gen, alelo, replicación y traducción.",
+    "Diferencias entre genotipo y fenotipo."
+   ]
+  },
+  {
+   "tema_es": "Fisiología Humana",
+   "tema_en": "Human Physiology",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Aparato reproductor y fecundación.",
+    "Respiración a nivel de organismo y celular."
+   ]
+  },
+  {
+   "tema_es": "Microbiología e Inmunología",
+   "tema_en": "Microbiology and Immunology",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Importancia de las vacunas y tipos.",
+    "Aplicaciones biotecnológicas de microorganismos."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Genética y Biología Molecular"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Fisiología Humana"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 3,
+   "tema": "Microbiología e Inmunología"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 1,
+   "tema": "Genética y Biología Molecular"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 2,
+   "tema": "Citología"
+  },
+  {
+   "anio": 2024,
+   "conv": "Junio",
+   "n": 3,
+   "tema": "Fisiología Humana"
+  }
+ ],
+ "claves_es": [
+  "Uso de terminología científica precisa.",
+  "Capacidad de relacionar estructuras con funciones biológicas.",
+  "Claridad en la exposición de procesos metabólicos."
+ ],
+ "claves_en": [
+  "Use of precise scientific terminology.",
+  "Ability to relate structures to biological functions.",
+  "Clarity in explaining metabolic processes."
+ ],
+ "trampas_es": [
+  "Confundir respiración celular con intercambio gaseoso.",
+  "No definir correctamente los niveles de organización proteica.",
+  "Omitir ejemplos prácticos cuando se solicitan."
+ ],
+ "tecnica_es": [
+  "Priorizar esquemas y dibujos en las preguntas de desarrollo.",
+  "Responder de forma concisa en las definiciones (menos de 30 palabras).",
+  "Estructurar las respuestas siguiendo los puntos solicitados en el enunciado."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Repaso de biomoléculas y estructura celular."
+  },
+  {
+   "dias": "Días 4-6",
+   "tarea": "Estudio de genética molecular y metabolismo."
+  },
+  {
+   "dias": "Días 7-9",
+   "tarea": "Fisiología humana y microbiología aplicada."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "El examen es muy constante en sus temas; dominar los conceptos básicos de cada bloque garantiza un buen resultado.",
+ "generado": "ia",
+ "actualizado": "2026-12-18"
+}

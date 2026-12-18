@@ -1,38 +1,40 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "examen": {
-  "id": "delf-dalf",
-  "pais": "ES",
-  "cat": "idiomas",
-  "nombre": "DELF / DALF (francés)",
-  "en": "DELF / DALF (French)",
-  "org": "France Éducation international (Ministerio de Educación de Francia); en España, Institut français y centros autorizados",
-  "url": "https://france-education-international.fr/es/diplome/delf-tout-public",
-  "inscripcion": "https://www.institutfrancais.es/",
-  "nivel": "Abierto; DELF A1 a B2 y DALF C1 y C2",
-  "periodo_es": "Varias convocatorias al año según centro",
-  "periodo_en": "Several sessions a year depending on the centre",
-  "formato_es": "Comprensión oral y escrita, producción escrita y oral",
-  "formato_en": "Listening, reading, writing and speaking",
-  "carreras": [],
+  "id": "series-66",
+  "pais": "US",
+  "cat": "profesional",
+  "nombre": "Series 66 (agente y asesor combinado)",
+  "en": "Series 66 Uniform Combined State Law Exam",
+  "org": "NASAA (administrado por FINRA)",
+  "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series66",
+  "inscripcion": "https://www.finra.org/registration-exams-ce/qualification-exams/series66",
+  "nivel": "Normalmente junto con la Series 7",
+  "periodo_es": "Todo el año en centros Prometric",
+  "periodo_en": "Year-round at Prometric centers",
+  "formato_es": "Examen por ordenador de opción múltiple",
+  "formato_en": "Computer-based multiple-choice exam",
+  "carreras": [
+   "ade"
+  ],
   "enlace_revisar": false
  },
  "curso": {
-  "n": "SEPE – Servicio Público de Empleo Estatal",
-  "url": "https://www.sepe.es/",
-  "gratis": "si",
-  "area": "todas",
-  "idioma": "ES",
+  "n": "Psychological First Aid (Johns Hopkins, Coursera)",
+  "url": "https://www.coursera.org/learn/psychological-first-aid",
+  "gratis": "mixto",
+  "area": "psicologia",
+  "idioma": "EN",
   "cert": true,
-  "es": "Formación para el empleo gratuita para personas desempleadas y ocupadas.",
-  "en": "Free job training for unemployed and employed people in Spain."
+  "es": "Primeros auxilios psicológicos de Johns Hopkins; gratis en modo oyente.",
+  "en": "Johns Hopkins psychological first aid; free to audit."
  },
  "carrera": {
-  "id": "turismo",
-  "es": "Turismo",
-  "en": "Tourism and Hospitality",
-  "area": "ade",
-  "ruta_es": "España: Grado en Turismo (4 años); idiomas muy valorados. EE. UU.: Bachelor's en Hospitality and Tourism Management (4 años); sin licencia.",
-  "ruta_en": "Spain: Bachelor's in Tourism (4 years); languages highly valued. US: bachelor's in Hospitality and Tourism Management (4 years); no licence."
+  "id": "nutricion-dietetica",
+  "es": "Nutrición Humana y Dietética",
+  "en": "Nutrition and Dietetics",
+  "area": "sanidad",
+  "ruta_es": "España: Grado en Nutrición Humana y Dietética (4 años); colegiación según comunidad autónoma. EE. UU.: programa acreditado por ACEND con prácticas supervisadas, máster (obligatorio desde 2024) y examen de la CDR para ser RDN, más licencia en muchos estados.",
+  "ruta_en": "Spain: Bachelor's in Human Nutrition and Dietetics (4 years); professional registration depends on the region. US: ACEND-accredited programme with supervised practice, master's degree (required since 2024) and the CDR exam to become an RDN, plus a licence in many states."
  }
 }

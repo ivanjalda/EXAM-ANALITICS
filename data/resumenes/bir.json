@@ -11,7 +11,7 @@
  "fuente": "https://fse.sanidad.gob.es/fseweb/",
  "tipo": "test",
  "generado": "motor-banco",
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "convocatorias": [
   "2019 Convocatoria 2019/2020 (examen enero 2020)",
   "2020 Convocatoria 2020/2021 (examen marzo 2021)",
@@ -68,8 +68,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "adn",
-    "cromosoma",
     "arn",
+    "cromosoma",
     "mutacion"
    ]
   },
@@ -138,7 +138,7 @@
     "orina",
     "glucosa",
     "urea",
-    "marcador tumoral"
+    "troponina"
    ]
   },
   {
@@ -154,8 +154,8 @@
    "ejemplos_es": [
     "medula osea",
     "hemoglobina",
-    "coagulacion",
-    "anemia"
+    "anemia",
+    "coagulacion"
    ]
   },
   {
@@ -188,7 +188,7 @@
     "intervalo de confianza",
     "sensibilidad",
     "estadistica",
-    "desviacion"
+    "especificidad"
    ]
   },
   {
@@ -6740,7 +6740,7 @@
   },
   {
    "dias": "Días 8-10",
-   "tarea": "Biología molecular y genética: conceptos que más salen (adn, cromosoma, arn) y sus preguntas repetidas."
+   "tarea": "Biología molecular y genética: conceptos que más salen (adn, arn, cromosoma) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-12",
@@ -6760,7 +6760,7 @@
   },
   {
    "dias": "Día 17",
-   "tarea": "Hematología: conceptos que más salen (medula osea, hemoglobina, coagulacion) y sus preguntas repetidas."
+   "tarea": "Hematología: conceptos que más salen (medula osea, hemoglobina, anemia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 18",
