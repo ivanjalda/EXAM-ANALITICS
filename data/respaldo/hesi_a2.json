@@ -1,0 +1,39 @@
+{
+ "nota": "HESI A2 (Elsevier): cada escuela elige qué secciones pide y su nota de corte. Elsevier no publica en abierto una tabla única de preguntas por sección; aquí van solo las secciones que nombra su libro oficial y el ejemplo público de una escuela concreta, con sus enlaces. No añadir cifras que no estén en estas fuentes.",
+ "comprobado": "2026-12-18",
+ "secciones_oficiales": {
+  "fuente": "https://evolve.elsevier.com/cs/product/9780443114090?role=student",
+  "fuente_nombre": "Admission Assessment Exam Review, 6th Edition (HESI / Elsevier, 2025)",
+  "lista": [
+   {"en": "Mathematics", "es": "Matemáticas", "tipo": "academica"},
+   {"en": "Reading Comprehension", "es": "Comprensión lectora", "tipo": "academica"},
+   {"en": "Vocabulary", "es": "Vocabulario", "tipo": "academica"},
+   {"en": "Grammar", "es": "Gramática", "tipo": "academica"},
+   {"en": "Biology", "es": "Biología", "tipo": "ciencias"},
+   {"en": "Chemistry", "es": "Química", "tipo": "ciencias"},
+   {"en": "Anatomy and Physiology", "es": "Anatomía y fisiología", "tipo": "ciencias"},
+   {"en": "Physics", "es": "Física", "tipo": "ciencias", "solo_edicion_anterior": true}
+  ],
+  "fisica_fuente": "https://evolve.elsevier.com/cs/product/9780323640121?role=student"
+ },
+ "resultados": {
+  "texto_en": "Elsevier says HESI A2 results show within 24 hours after you complete the sections.",
+  "texto_es": "Elsevier indica que los resultados del HESI A2 aparecen en las 24 horas siguientes a terminar las secciones.",
+  "fuente": "https://service.elsevier.com/app/answers/detail/a_id/8201/supporthub/evolve/role/student/"
+ },
+ "ejemplo_escuela": {
+  "nombre": "Tarrant County College (Texas) — testing center",
+  "fuente": "https://www.tccd.edu/admission/testing-centers/hesi-a2/hesi-a2-exam-information/",
+  "actualizado": "2026-11-13",
+  "horas": 5,
+  "repetir_dias": 60,
+  "resultados_horas": "48–72",
+  "secciones": [
+   {"en": "Reading Comprehension", "es": "Comprensión lectora", "preguntas": 55},
+   {"en": "Vocabulary", "es": "Vocabulario", "preguntas": 55},
+   {"en": "Grammar", "es": "Gramática", "preguntas": 55},
+   {"en": "Math (on-screen calculator)", "es": "Matemáticas (con calculadora en pantalla)", "preguntas": 55},
+   {"en": "Anatomy and Physiology (only if your program requires it)", "es": "Anatomía y fisiología (solo si tu programa la pide)", "preguntas": 30}
+  ]
+ }
+}
