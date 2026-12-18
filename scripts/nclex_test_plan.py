@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Página «NCLEX-RN 2026 test plan: topics and percentages» (us/) y su versión en español (es-us/).
+"""Páginas del plan oficial NCLEX 2026 (RN y PN) en us/ (inglés) y es-us/ (español).
 
-Sale solo de data/nclex_test_plan.json, copiado del plan oficial de NCSBN (2026 NCLEX-RN Test Plan)
+NCLEX-RN sale de data/nclex_test_plan.json y NCLEX-PN de data/nclex_pn_test_plan.json, copiados de los
+planes oficiales de NCSBN (2026 NCLEX-RN Test Plan y 2026 NCLEX-PN Test Plan)
 y del boletín oficial del candidato (abril de 2026), con sus enlaces y fecha de comprobación.
 No inventa preguntas ni cifras: los porcentajes son los rangos oficiales y el «punto medio» es el que
 publica el propio plan. Al terminar rehace el bloque «Other U.S. exams» con scripts/relacionados_us.py.
@@ -16,17 +17,28 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "scripts"))
 WEB = "https://studyanalytic.com/"
 STRIPE = "https://buy.stripe.com/3cI00kdrubGQ1MadKS1gZ2J"  # enlace Premium que ya usa la web
-EN = "us/nclex-rn-test-plan-topics.html"
-ES = "es-us/temas-nclex-rn-plan-de-examen.html"
 e = html.escape
+
+# Cada examen: su archivo de datos, sus dos páginas y sus textos. Las funciones usan EXAMEN (el que se escribe).
+EXAMENES = {
+    "rn": {"json": "nclex_test_plan.json", "en": "us/nclex-rn-test-plan-topics.html", "es": "es-us/temas-nclex-rn-plan-de-examen.html",
+           "nombre": "NCLEX-RN", "marca": "NCLEX-RN®", "otro": "pn"},
+    "pn": {"json": "nclex_pn_test_plan.json", "en": "us/nclex-pn-test-plan-topics.html", "es": "es-us/temas-nclex-pn-plan-de-examen.html",
+           "nombre": "NCLEX-PN", "marca": "NCLEX-PN®", "otro": "rn"},
+}
+EXAMEN = "rn"
+
+
+def cfg():
+    return EXAMENES[EXAMEN]
 
 
 def datos():
-    with open(os.path.join(RAIZ, "data", "nclex_test_plan.json"), encoding="utf-8") as f:
+    with open(os.path.join(RAIZ, "data", cfg()["json"]), encoding="utf-8") as f:
         return json.load(f)
 
 
-T = {
+T_RN = {
     "en": {
         "title": "NCLEX-RN 2026 test plan: topics and percentages · Study Analytic",
         "h1": "NCLEX-RN 2026 test plan: what is tested and how much",
@@ -42,41 +54,63 @@ T = {
         "nav": "<a href=\"../es-us/index.html\">Exámenes de EE. UU.</a><a href=\"../#/resumenes\">Resúmenes</a><a href=\"../#/planes\">Planes</a>",
     },
 }
+T_PN = {
+    "en": {
+        "title": "NCLEX-PN 2026 test plan: topics and percentages · Study Analytic",
+        "h1": "NCLEX-PN 2026 test plan: what is tested and how much",
+        "desc": "Official 2026 NCLEX-PN test plan (LPN/LVN) in one page: the 8 Client Needs categories with their percentage of questions, study order, clinical judgment case studies, 85–150 questions and 5 hours.",
+        "kicker": "Study Analytic · Official NCSBN data · LPN/LVN",
+        "nav": T_RN["en"]["nav"],
+    },
+    "es": {
+        "title": "Temas del NCLEX-PN 2026: plan de examen y porcentajes · Study Analytic",
+        "h1": "NCLEX-PN 2026: qué entra y cuánto pesa cada tema",
+        "desc": "El plan oficial del NCLEX-PN 2026 (enfermería práctica, LPN/LVN) en una página: las 8 categorías con su porcentaje de preguntas, orden de estudio, casos de juicio clínico, de 85 a 150 preguntas y 5 horas.",
+        "kicker": "Study Analytic · Datos oficiales de NCSBN · LPN/LVN",
+        "nav": T_RN["es"]["nav"],
+    },
+}
+
+
+def textos():
+    return T_RN if EXAMEN == "rn" else T_PN
 
 
 def faq(d, lang):
     c = sorted(d["categorias"], key=lambda x: -x["medio"])
     x = d["examen"]
     j = d["juicio_clinico"]
+    n = cfg()["nombre"]
     if lang == "en":
         return [
-            ("What is tested most on the NCLEX-RN in 2026?",
-             "Management of Care (%s%% of questions) and Pharmacological and Parenteral Therapies (%s%%) are the two largest categories of the official 2026 NCLEX-RN test plan, followed by Physiological Adaptation (%s%%)." % (c[0]["rango"].replace("-", "–"), c[1]["rango"].replace("-", "–"), c[2]["rango"].replace("-", "–"))),
-            ("How many questions are on the NCLEX-RN?",
-             "Between %d and %d items, with a time limit of %d hours regardless of how many items you get (NCSBN candidate bulletin, April 2026)." % (x["min"], x["max"], x["horas"])),
+            ("What is tested most on the %s in 2026?" % n,
+             "%s (%s%% of questions) and %s (%s%%) are the two largest categories of the official 2026 %s test plan, followed by %s (%s%%)." % (c[0]["en"], c[0]["rango"].replace("-", "–"), c[1]["en"], c[1]["rango"].replace("-", "–"), n, c[2]["en"], c[2]["rango"].replace("-", "–"))),
+            ("How many questions are on the %s?" % n,
+             "Between %d and %d items, with a time limit of %d hours regardless of how many items you get (NCSBN candidate bulletin, 2026)." % (x["min"], x["max"], x["horas"])),
             ("How is clinical judgment tested?",
              "With %d case study items (%d case studies of %d items each about the same client) and about %d%% stand-alone items, according to the 2026 test plan." % (j["casos"], j["sets"], j["items_por_caso"], j["sueltos_pct"])),
             ("How much does the NCLEX cost and when can I retake it?",
              "Registration is $%d for U.S. licensure. If you fail, you must wait at least %d test-free days between attempts, with up to %d attempts a year (your board of nursing may set other rules)." % (x["tasa_usd"], x["dias_entre_intentos"], x["intentos_al_ano"])),
             ("Where does this data come from?",
-             "Only from the official 2026 NCLEX-RN Test Plan and the NCLEX candidate bulletin published by NCSBN, checked on %s. Study Analytic is not affiliated with NCSBN." % d["comprobado"]),
+             "Only from the official 2026 %s Test Plan and the 2026 NCLEX candidate bulletin published by NCSBN, checked on %s. Study Analytic is not affiliated with NCSBN." % (n, d["comprobado"])),
         ]
     return [
-        ("¿Qué es lo que más sale en el NCLEX-RN de 2026?",
-         "Gestión de los cuidados (%s %% de las preguntas) y Terapias farmacológicas y parenterales (%s %%) son las dos categorías más grandes del plan oficial del NCLEX-RN 2026, seguidas de Adaptación fisiológica (%s %%)." % (c[0]["rango"].replace("-", "–"), c[1]["rango"].replace("-", "–"), c[2]["rango"].replace("-", "–"))),
-        ("¿Cuántas preguntas tiene el NCLEX-RN?",
-         "Entre %d y %d preguntas, con un límite de %d horas haya las que haya (boletín oficial del candidato de NCSBN, abril de 2026)." % (x["min"], x["max"], x["horas"])),
+        ("¿Qué es lo que más sale en el %s de 2026?" % n,
+         "%s (%s %% de las preguntas) y %s (%s %%) son las dos categorías más grandes del plan oficial del %s 2026, seguidas de %s (%s %%)." % (c[0]["es"], c[0]["rango"].replace("-", "–"), c[1]["es"], c[1]["rango"].replace("-", "–"), n, c[2]["es"], c[2]["rango"].replace("-", "–"))),
+        ("¿Cuántas preguntas tiene el %s?" % n,
+         "Entre %d y %d preguntas, con un límite de %d horas haya las que haya (boletín oficial del candidato de NCSBN, 2026)." % (x["min"], x["max"], x["horas"])),
         ("¿Cómo se evalúa el juicio clínico?",
          "Con %d preguntas de casos clínicos (%d casos de %d preguntas sobre el mismo paciente) y alrededor de un %d %% de preguntas sueltas, según el plan de 2026." % (j["casos"], j["sets"], j["items_por_caso"], j["sueltos_pct"])),
         ("¿Cuánto cuesta el NCLEX y cuándo puedo repetirlo?",
          "La inscripción cuesta %d $ para la licencia en EE. UU. Si suspendes, debes dejar al menos %d días sin examen entre intentos, con un máximo de %d intentos al año (tu junta de enfermería puede poner otras reglas)." % (x["tasa_usd"], x["dias_entre_intentos"], x["intentos_al_ano"])),
         ("¿De dónde salen estos datos?",
-         "Solo del plan oficial NCLEX-RN 2026 (Test Plan) y del boletín del candidato que publica NCSBN, comprobados el %s. Study Analytic no tiene relación con NCSBN." % d["comprobado"]),
+         "Solo del plan oficial %s 2026 (Test Plan) y del boletín del candidato 2026 que publica NCSBN, comprobados el %s. Study Analytic no tiene relación con NCSBN." % (n, d["comprobado"])),
     ]
 
 
 def cabecera(d, lang):
-    t = T[lang]
+    t = textos()[lang]
+    EN, ES = cfg()["en"], cfg()["es"]
     url = EN if lang == "en" else ES
     preguntas = faq(d, lang)
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t["h1"], "description": t["desc"], "inLanguage": lang,
@@ -109,14 +143,17 @@ CTA = {
 }
 
 PIE = {
-    "en": "<footer><div class=\"wrap\">© 2026 Community16 LLC · Study Analytic · <a href=\"../legal.html\">Legal</a> · contacto@studyanalytic.com<br><small style=\"opacity:.75\">Study Analytic is not affiliated with or endorsed by NCSBN or any exam body. NCLEX®, NCLEX-RN® and NCSBN® are registered trademarks of the National Council of State Boards of Nursing, Inc.; we only use officially published material.</small></div></footer><script src=\"/asistente/asistente.js\" defer></script>\n</body></html>\n",
-    "es": "<footer><div class=\"wrap\">© 2026 Community16 LLC · Study Analytic · <a href=\"../legal.html\">Aviso legal</a> · contacto@studyanalytic.com<br><small style=\"opacity:.75\">Study Analytic no está afiliado ni respaldado por NCSBN ni por ningún organismo examinador. NCLEX®, NCLEX-RN® y NCSBN® son marcas registradas del National Council of State Boards of Nursing, Inc.; solo usamos material publicado oficialmente.</small></div></footer><script src=\"/asistente/asistente.js\" defer></script>\n</body></html>\n",
+    "en": "<footer><div class=\"wrap\">© 2026 Community16 LLC · Study Analytic · <a href=\"../legal.html\">Legal</a> · contacto@studyanalytic.com<br><small style=\"opacity:.75\">Study Analytic is not affiliated with or endorsed by NCSBN or any exam body. NCLEX®, %s and NCSBN® are registered trademarks of the National Council of State Boards of Nursing, Inc.; we only use officially published material.</small></div></footer><script src=\"/asistente/asistente.js\" defer></script>\n</body></html>\n",
+    "es": "<footer><div class=\"wrap\">© 2026 Community16 LLC · Study Analytic · <a href=\"../legal.html\">Aviso legal</a> · contacto@studyanalytic.com<br><small style=\"opacity:.75\">Study Analytic no está afiliado ni respaldado por NCSBN ni por ningún organismo examinador. NCLEX®, %s y NCSBN® son marcas registradas del National Council of State Boards of Nursing, Inc.; solo usamos material publicado oficialmente.</small></div></footer><script src=\"/asistente/asistente.js\" defer></script>\n</body></html>\n",
 }
 
 
 def pagina(d, lang):
     en = lang == "en"
-    t = T[lang]
+    t = textos()[lang]
+    EN, ES = cfg()["en"], cfg()["es"]
+    n = cfg()["nombre"]
+    otro = EXAMENES[cfg()["otro"]]
     x = d["examen"]
     j = d["juicio_clinico"]
     cats = sorted(d["categorias"], key=lambda c: -c["medio"])
@@ -124,11 +161,14 @@ def pagina(d, lang):
     s = cabecera(d, lang)
     s += "<main class=\"wrap\"><article class=\"panel art\"><div class='kicker'>%s</div><h1>%s</h1>" % (t["kicker"], e(t["h1"]))
     if en:
-        s += ("<p class='lead'>The <b>2026 NCLEX-RN Test Plan</b> (in force %s) says exactly how many questions come from each area. "
-              "Here it is on one page, ranked from the biggest to the smallest category, so you study what carries the most points first.</p>") % e(d["vigencia"]["en"])
+        s += ("<p class='lead'>The <b>2026 %s Test Plan</b> (in force %s) says exactly how many questions come from each area. "
+              "Here it is on one page, ranked from the biggest to the smallest category, so you study what carries the most points first.</p>") % (n, e(d["vigencia"]["en"]))
     else:
-        s += ("<p class='lead'>El <b>plan oficial del NCLEX-RN 2026</b> (en vigor del %s) dice exactamente cuántas preguntas salen de cada área. "
-              "Aquí lo tienes en una página, ordenado de la categoría que más pesa a la que menos, para que estudies primero lo que más puntúa.</p>") % e(d["vigencia"]["es"])
+        s += ("<p class='lead'>El <b>plan oficial del %s 2026</b> (en vigor del %s) dice exactamente cuántas preguntas salen de cada área. "
+              "Aquí lo tienes en una página, ordenado de la categoría que más pesa a la que menos, para que estudies primero lo que más puntúa.</p>") % (n, e(d["vigencia"]["es"]))
+    s += ("<p><small>%s <a href='../%s'>%s →</a></small></p>" % (
+        ("Taking the %s instead?" % otro["nombre"]) if en else ("¿Te presentas al %s?" % otro["nombre"]),
+        otro["en" if en else "es"], ("See the %s 2026 test plan" % otro["nombre"]) if en else ("Ver el plan del %s 2026" % otro["nombre"])))
     s += CTA[lang]
     # Tabla principal
     s += "<h2>📊 %s</h2>" % ("Share of questions by category (official ranges)" if en else "Porcentaje de preguntas por categoría (rangos oficiales)")
@@ -168,6 +208,11 @@ def pagina(d, lang):
               "(%d casos, cada uno con %d preguntas sobre el mismo paciente) y alrededor de un <b>%d %% de preguntas sueltas</b>. Cada caso recorre estos pasos:</p><ol>%s</ol>") % (
             j["casos"], j["sets"], j["items_por_caso"], j["sueltos_pct"],
             "".join("<li>%s <small style='color:var(--mut)'>(%s)</small></li>" % (e(p), e(q)) for p, q in zip(pasos, j["pasos_en"])))
+    mn = d.get("examen_minimo")
+    if mn:
+        s += (("<p>In the shortest exam (%d items), <b>%d</b> come from the eight categories above, <b>%d</b> are the three case studies and <b>%d</b> are unscored pretest items.</p>" if en else
+               "<p>En el examen más corto (%d preguntas), <b>%d</b> salen de las ocho categorías de arriba, <b>%d</b> son los tres casos clínicos y <b>%d</b> son preguntas de prueba que no puntúan.</p>")
+              % (x["min"], mn["contenido"], mn["casos"], mn["prueba"]))
     # Datos del examen
     filas = ([("Questions", "%d to %d (computer adaptive test)" % (x["min"], x["max"])),
               ("Time limit", "%d hours, whatever the number of questions" % x["horas"]),
@@ -187,23 +232,26 @@ def pagina(d, lang):
     s += "<h2>❓ %s</h2>" % ("Frequently asked questions" if en else "Preguntas frecuentes")
     s += "".join("<h3>%s</h3><p>%s</p>" % (e(q), e(a)) for q, a in faq(d, lang))
     if en:
-        s += ("<p><small style='color:var(--mut)'>Sources: <a href='%s' target='_blank' rel='noopener'>2026 NCLEX-RN Test Plan (NCSBN)</a> · <a href='%s' target='_blank' rel='noopener'>NCLEX Candidate Bulletin, April 2026</a> · "
-              "checked %s. Always confirm with your board of nursing and nclex.com.</small></p>") % (e(d["fuente"]), e(d["boletin"]), d["comprobado"])
+        s += ("<p><small style='color:var(--mut)'>Sources: <a href='%s' target='_blank' rel='noopener'>2026 %s Test Plan (NCSBN)</a> · <a href='%s' target='_blank' rel='noopener'>2026 NCLEX Candidate Bulletin</a> · "
+              "checked %s. Always confirm with your board of nursing and nclex.com.</small></p>") % (e(d["fuente"]), n, e(d["boletin"]), d["comprobado"])
         s += "<p><a href='../%s' hreflang='es'>Léelo en español →</a></p>" % ES
     else:
-        s += ("<p><small style='color:var(--mut)'>Fuentes: <a href='%s' target='_blank' rel='noopener'>2026 NCLEX-RN Test Plan (NCSBN)</a> · <a href='%s' target='_blank' rel='noopener'>boletín del candidato NCLEX, abril de 2026</a> · "
-              "comprobado el %s. Confírmalo siempre con tu junta de enfermería y en nclex.com.</small></p>") % (e(d["fuente"]), e(d["boletin"]), d["comprobado"])
+        s += ("<p><small style='color:var(--mut)'>Fuentes: <a href='%s' target='_blank' rel='noopener'>2026 %s Test Plan (NCSBN)</a> · <a href='%s' target='_blank' rel='noopener'>boletín del candidato NCLEX 2026</a> · "
+              "comprobado el %s. Confírmalo siempre con tu junta de enfermería y en nclex.com.</small></p>") % (e(d["fuente"]), n, e(d["boletin"]), d["comprobado"])
         s += "<p><a href='../%s' hreflang='en'>Read it in English →</a></p>" % EN
-    s += "<!--rel--><!--/rel--></article></main>\n" + PIE[lang]
+    s += "<!--rel--><!--/rel--></article></main>\n" + PIE[lang].replace("%s", cfg()["marca"])
     return s
 
 
 def main():
-    d = datos()
-    for lang, ruta in (("en", EN), ("es", ES)):
-        with open(os.path.join(RAIZ, ruta), "w", encoding="utf-8") as f:
-            f.write(pagina(d, lang))
-        print("escrita", ruta)
+    global EXAMEN
+    for EXAMEN in EXAMENES:
+        d = datos()
+        for lang in ("en", "es"):
+            ruta = cfg()[lang]
+            with open(os.path.join(RAIZ, ruta), "w", encoding="utf-8") as f:
+                f.write(pagina(d, lang))
+            print("escrita", ruta)
     try:
         import relacionados_us
         relacionados_us.aplicar(RAIZ)
