@@ -1,0 +1,25 @@
+{
+ "nota": "Copiado de las páginas oficiales de ATI (ATI TEAS Version 7). Las preguntas por área son las que puntúan; el total de cada sección incluye preguntas de prueba que no puntúan. No añadir cifras que no estén en las fuentes.",
+ "comprobado": "2026-12-18",
+ "fuente": "https://www.atitesting.com/teas/exam-details",
+ "fuente_ayuda": "https://help.atitesting.com/what-are-the-specific-content-and-sub-content-areas-of-the-ati-teas-version-7-exam/",
+ "examen": {"total": 170, "puntuan": 150, "prueba": 20, "minutos": 209, "descanso_min": 10},
+ "secciones": [
+  {"en": "Reading", "es": "Lectura", "total": 45, "minutos": 55, "areas": [
+   {"en": "Key ideas and details", "es": "Ideas clave y detalles", "n": 15},
+   {"en": "Craft and structure", "es": "Estructura y estilo del texto", "n": 9},
+   {"en": "Integration of knowledge and ideas", "es": "Integración de conocimientos e ideas", "n": 15}]},
+  {"en": "Math", "es": "Matemáticas", "total": 38, "minutos": 57, "areas": [
+   {"en": "Numbers and algebra", "es": "Números y álgebra", "n": 18},
+   {"en": "Measurement and data", "es": "Medidas y datos", "n": 16}]},
+  {"en": "Science", "es": "Ciencias", "total": 50, "minutos": 60, "areas": [
+   {"en": "Human anatomy and physiology", "es": "Anatomía y fisiología humana", "n": 18},
+   {"en": "Biology", "es": "Biología", "n": 9},
+   {"en": "Chemistry", "es": "Química", "n": 8},
+   {"en": "Scientific reasoning", "es": "Razonamiento científico", "n": 9}]},
+  {"en": "English and language usage", "es": "Inglés y uso del lenguaje", "total": 37, "minutos": 37, "areas": [
+   {"en": "Conventions of standard English", "es": "Normas del inglés estándar", "n": 12},
+   {"en": "Knowledge of language", "es": "Conocimiento del lenguaje", "n": 11},
+   {"en": "Using language and vocabulary to express ideas in writing", "es": "Uso del lenguaje y vocabulario para expresar ideas por escrito", "n": 10}]}
+ ]
+}

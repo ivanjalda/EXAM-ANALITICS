@@ -115,6 +115,7 @@ GUIAS_US = {
     "mpre": ("temas-mpre", "mpre-topics"),
     "usmle": ("temas-mas-preguntados-usmle", "usmle-most-tested-topics"),
     "nclex": ("temas-nclex-rn-plan-de-examen", "nclex-rn-test-plan-topics"),
+    "ati-teas": ("ati-teas-temas-y-preguntas", "ati-teas-test-breakdown"),
     "us-naturalization-test": ("preguntas-examen-ciudadania-americana", "us-citizenship-test-questions"),
 }
 
