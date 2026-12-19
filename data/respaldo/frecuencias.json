@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "examenes": {
   "act": {
    "nombre": "ACT (prueba de acceso a la universidad)",
@@ -3858,6 +3858,304 @@
      ],
      "acumulado": 100.0,
      "rango": 5
+    }
+   ]
+  },
+  "ehu-m25-historia-arte": {
+   "nombre": "Historia del Arte",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 8,
+   "temas": 5,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Arte del Siglo XX y Vanguardias",
+     "preguntas": 3,
+     "porcentaje": 37.5,
+     "porcentaje_recientes": 37.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 3
+      }
+     ],
+     "acumulado": 37.5,
+     "rango": 1
+    },
+    {
+     "tema": "Arte Románico",
+     "preguntas": 2,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 62.5,
+     "rango": 2
+    },
+    {
+     "tema": "Arte Barroco",
+     "preguntas": 1,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 75.0,
+     "rango": 3
+    },
+    {
+     "tema": "Arte Clásico: Grecia y Roma",
+     "preguntas": 1,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 4
+    },
+    {
+     "tema": "Arte del Renacimiento",
+     "preguntas": 1,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 5
+    }
+   ]
+  },
+  "ehu-m25-historia-filosofia": {
+   "nombre": "Historia de la Filosofía",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 16,
+   "temas": 8,
+   "pareto_temas": 6,
+   "ranking": [
+    {
+     "tema": "Filosofía Medieval: Cristianismo, Agustín y Tomás",
+     "preguntas": 3,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 18.75,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 3
+      }
+     ],
+     "acumulado": 18.75,
+     "rango": 1
+    },
+    {
+     "tema": "Filosofía Moderna: Epistemología y Ética",
+     "preguntas": 3,
+     "porcentaje": 18.75,
+     "porcentaje_recientes": 18.75,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 3
+      }
+     ],
+     "acumulado": 37.5,
+     "rango": 2
+    },
+    {
+     "tema": "Mito, Presocráticos y Orígenes de la Filosofía",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 3
+    },
+    {
+     "tema": "Filosofía Clásica: Aristóteles",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 62.5,
+     "rango": 4
+    },
+    {
+     "tema": "Filosofía Contemporánea: Marxismo",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 75.0,
+     "rango": 5
+    },
+    {
+     "tema": "Filosofía Contemporánea: Nietzsche y Wittgenstein",
+     "preguntas": 2,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 6
+    },
+    {
+     "tema": "Filosofía Clásica: Sofistas y Sócrates",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 93.75,
+     "rango": 7
+    },
+    {
+     "tema": "Filosofía Clásica: Sofistas y Sofistas",
+     "preguntas": 1,
+     "porcentaje": 6.25,
+     "porcentaje_recientes": 6.25,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 8
+    }
+   ]
+  },
+  "ehu-m25-historia": {
+   "nombre": "Historia",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 8,
+   "temas": 3,
+   "pareto_temas": 2,
+   "ranking": [
+    {
+     "tema": "Guerra Fría y Conflictos Internacionales",
+     "preguntas": 5,
+     "porcentaje": 62.5,
+     "porcentaje_recientes": 62.5,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 5
+      }
+     ],
+     "acumulado": 62.5,
+     "rango": 1
+    },
+    {
+     "tema": "Descolonización y Mundo Actual",
+     "preguntas": 2,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 87.5,
+     "rango": 2
+    },
+    {
+     "tema": "Primera Guerra Mundial y Periodo de Entreguerras",
+     "preguntas": 1,
+     "porcentaje": 12.5,
+     "porcentaje_recientes": 12.5,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 3
     }
    ]
   },

@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-19",
- "calidad_media": 60.2,
+ "calidad_media": 60.3,
  "fichas": [
   {
    "id": "aptis",
@@ -28,18 +28,8 @@
    "nota": 35
   },
   {
-   "id": "dgt-b",
-   "nombre": "Permiso de conducir B – examen teórico DGT",
-   "nota": 40
-  },
-  {
    "id": "homologacion",
    "nombre": "Homologación de títulos universitarios extranjeros",
-   "nota": 40
-  },
-  {
-   "id": "certacles",
-   "nombre": "CertAcles (certificado de idiomas de las universidades)",
    "nota": 40
   },
   {
@@ -50,6 +40,11 @@
   {
    "id": "permiso-c",
    "nombre": "Permiso de conducir C (camión)",
+   "nota": 40
+  },
+  {
+   "id": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
    "nota": 40
   },
   {
@@ -200,6 +195,11 @@
   {
    "id": "hacienda",
    "nombre": "Agente de la Hacienda Pública",
+   "nota": 60
+  },
+  {
+   "id": "dgt-b",
+   "nombre": "Permiso de conducir B – examen teórico DGT",
    "nota": 60
   },
   {
@@ -385,6 +385,11 @@
   {
    "id": "homologacion-no-universitaria",
    "nombre": "Homologación y convalidación de títulos extranjeros no universitarios",
+   "nota": 60
+  },
+  {
+   "id": "certacles",
+   "nombre": "CertAcles (certificado de idiomas de las universidades)",
    "nota": 60
   },
   {
@@ -625,11 +630,6 @@
   {
    "id": "pau-navarra",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad Foral de Navarra)",
-   "nota": 60
-  },
-  {
-   "id": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
    "nota": 60
   },
   {
@@ -1045,20 +1045,20 @@
    "prioridad": 260
   },
   {
-   "examen": "certacles",
-   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "examen": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
    "tarea": "revisar enlace oficial",
    "prioridad": 240
   },
   {
-   "examen": "certacles",
-   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "examen": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
    "prioridad": 240
   },
   {
-   "examen": "certacles",
-   "nombre": "CertAcles (certificado de idiomas de las universidades)",
+   "examen": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 240
   },
