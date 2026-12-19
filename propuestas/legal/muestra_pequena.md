@@ -1,10 +1,10 @@
 # Muestra pequeña
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Resúmenes con menos de 3 exámenes analizados: 21; sin aviso de muestra pequeña: 17
+Resúmenes con menos de 3 exámenes analizados: 24; sin aviso de muestra pequeña: 20
 
 - act
 - auxiliar-estado
@@ -13,6 +13,9 @@ Resúmenes con menos de 3 exámenes analizados: 21; sin aviso de muestra pequeñ
 - ehu-m25-fisica
 - ehu-m25-frances
 - ehu-m25-geografia
+- ehu-m25-historia-arte
+- ehu-m25-historia-filosofia
+- ehu-m25-historia
 - ehu-m25-ingles
 - ehu-m25-lengua-castellana
 - ehu-m25-quimica

@@ -1,13 +1,13 @@
 # Grupos de contenido
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## temas (119 páginas)
+## temas (122 páginas)
 Eje sugerido: es-us/index.html
 
-## resumen (102 páginas)
+## resumen (105 páginas)
 Eje sugerido: resumenes/administrativo-estado.html
 
 ## acceso (61 páginas)

@@ -1,10 +1,10 @@
 # Cobertura por intención
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- aprender: 412 páginas
+- aprender: 416 páginas
 - comparar: 0 páginas
 - comprar: 4 páginas
 

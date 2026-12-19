@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «PAU Comunidad de Madrid – Lengua Castellana y Literatura II: temas que más caen » → enlazar a https://studyanalytic.com/resumenes/pau-madrid-lengua.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Prueba de acceso a ciclos formativos de Grado Medio» → enlazar a https://studyanalytic.com/examenes/acceso-grado-medio.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «PAU Galicia – Biología: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-galicia-biologia.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Tipos de preguntas del GRE» → enlazar a https://studyanalytic.com/es-us/tipos-de-preguntas-gre.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «SIE (fundamentos de la industria de valores)» → enlazar a https://studyanalytic.com/examenes/sie.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «AP Psicología – preguntas de respuesta libre: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/ap-exams-psychology.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PANCE – Physician Assistant» → enlazar a https://studyanalytic.com/examenes/pance.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «PAU Canarias – Matemáticas Aplicadas a las CCSS II: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-canarias-matematicas-ccss.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Acceso mayores de 25 (UC3M) – Física: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/mayores25-uc3m-fisica.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «QIR – Química: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/qir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: temas que más caen en el MIR](https://www.google.com/search?q=%22escribe+para+nosotros%22+temas+que+m%C3%A1s+caen+en+el+MIR)

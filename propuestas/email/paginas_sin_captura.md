@@ -1,11 +1,11 @@
 # Páginas sin captura de correo
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- mapa-web.html (6271 palabras)
-- es-us/preguntas-repetidas-examenes.html (6027 palabras)
+- mapa-web.html (6324 palabras)
+- es-us/preguntas-repetidas-examenes.html (6208 palabras)
 - us/most-repeated-exam-topics.html (1387 palabras)
 - es-us/asvab-pruebas-preguntas-afqt.html (1287 palabras)
 - us/asvab-subtests-afqt.html (1165 palabras)

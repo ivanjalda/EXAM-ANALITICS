@@ -1,6 +1,6 @@
 # Precarga de la imagen principal
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
 
@@ -27,10 +27,10 @@
 - examenes/ope-sanidad.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/sat-question-breakdown.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/hesi-a2-exam-sections.html: `<link rel="preload" as="image" href="../img/logo.svg">`
+- examenes/mayores-25.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-madrid.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-canarias.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/ati-teas-test-breakdown.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/justicia.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-galicia.html: `<link rel="preload" as="image" href="../img/logo.svg">`
-- examenes/mayores-25.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/us-naturalization-test.html: `<link rel="preload" as="image" href="../img/logo.svg">`

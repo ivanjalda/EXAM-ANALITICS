@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (en) how to study for a licensing exam best
-- (en) how to study for a licensing exam pdf
-- (en) how to study for a licensing exam examples
-- (en) how to study for a licensing exam common mistakes
-- (es) temas que más caen en el MIR errores comunes
-- (es) examen MIR resumen errores comunes
-- (es) preguntas repetidas examen gratis
 - (es) preguntas repetidas examen para principiantes
 - (es) preguntas repetidas examen precio
 - (es) preguntas repetidas examen mejor
@@ -44,3 +37,10 @@
 - (es) examen EIR para principiantes
 - (es) examen EIR precio
 - (es) examen EIR mejor
+- (es) examen EIR pdf
+- (es) examen EIR ejemplos
+- (es) examen EIR errores comunes
+- (es) cuánto tarda en prepararse una oposición gratis
+- (es) cuánto tarda en prepararse una oposición paso a paso
+- (es) cuánto tarda en prepararse una oposición para principiantes
+- (es) cuánto tarda en prepararse una oposición precio

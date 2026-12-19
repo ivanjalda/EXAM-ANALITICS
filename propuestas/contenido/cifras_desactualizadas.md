@@ -1,6 +1,6 @@
 # Años desactualizados
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-18
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -14,6 +14,9 @@
 - resumenes/ehu-m25-fisica.html (título): 2024
 - resumenes/ehu-m25-frances.html (título): 2024
 - resumenes/ehu-m25-geografia.html (título): 2024
+- resumenes/ehu-m25-historia-arte.html (título): 2024
+- resumenes/ehu-m25-historia-filosofia.html (título): 2024
+- resumenes/ehu-m25-historia.html (título): 2024
 - resumenes/ehu-m25-ingles.html (título): 2024
 - resumenes/ehu-m25-lengua-castellana.html (título): 2024
 - resumenes/ehu-m25-lengua-castellana.html (texto): 2023
