@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -84,7 +84,7 @@
     "maximo",
     "coste",
     "minimo",
-    "crecimiento"
+    "decrecimiento"
    ]
   },
   {
@@ -3212,7 +3212,7 @@
    ]
   },
   {
-   "concepto": "crecimiento",
+   "concepto": "decrecimiento",
    "tema": "Derivadas y optimizacion",
    "salio": 8,
    "de": 20,
@@ -3230,7 +3230,7 @@
    ]
   },
   {
-   "concepto": "decrecimiento",
+   "concepto": "crecimiento",
    "tema": "Derivadas y optimizacion",
    "salio": 8,
    "de": 20,
@@ -3433,7 +3433,7 @@
   },
   {
    "tema": "Programacion lineal",
-   "texto": "Formular el correspondiente problema de programación lineal",
+   "texto": "Representar la región factible y determinar sus vértices",
    "opciones": {},
    "correcta": null,
    "salio": 11,
@@ -3840,7 +3840,7 @@
   },
   {
    "tema": "Programacion lineal",
-   "texto": "Formular el correspondiente problema de programación lineal",
+   "texto": "Representar la región factible y determinar sus vértices",
    "opciones": {},
    "correcta": null,
    "salio": 11,

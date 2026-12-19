@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-18",
- "total": 102,
- "examenes_analizados": 935,
+ "actualizado": "2026-12-19",
+ "total": 105,
+ "examenes_analizados": 941,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -2279,6 +2279,119 @@
      "en": "Derecho penal",
      "pct": 100,
      "peso": 6.0
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-historia",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Historia",
+   "asignatura_en": "History",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Primera Guerra Mundial y Periodo de Entreguerras",
+     "en": "First World War and Interwar Period",
+     "pct": 100
+    },
+    {
+     "es": "Guerra Fría y Conflictos Internacionales",
+     "en": "Cold War and International Conflicts",
+     "pct": 100
+    },
+    {
+     "es": "Descolonización y Mundo Actual",
+     "en": "Decolonization and Contemporary World",
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-historia-filosofia",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Historia de la Filosofía",
+   "asignatura_en": "History of philosophy",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 2,
+   "previsibilidad": 5,
+   "top": [
+    {
+     "es": "Mito, Presocráticos y Orígenes de la Filosofía",
+     "en": "Myth, Presocratics and Origins of Philosophy",
+     "pct": 100
+    },
+    {
+     "es": "Filosofía Clásica: Sofistas y Sócrates",
+     "en": "Classical Philosophy: Sophists and Socrates",
+     "pct": 100
+    },
+    {
+     "es": "Filosofía Clásica: Aristóteles",
+     "en": "Classical Philosophy: Aristotle",
+     "pct": 100
+    },
+    {
+     "es": "Filosofía Medieval: Cristianismo, Agustín y Tomás",
+     "en": "Medieval Philosophy: Christianity, Augustine and Aquinas",
+     "pct": 100
+    },
+    {
+     "es": "Filosofía Moderna: Epistemología y Ética",
+     "en": "Modern Philosophy: Epistemology and Ethics",
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-historia-arte",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Historia del Arte",
+   "asignatura_en": "Art history",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Arte Románico",
+     "en": "Romanesque Art",
+     "pct": 100
+    },
+    {
+     "es": "Arte del Siglo XX y Vanguardias",
+     "en": "20th Century Art and Avant-Garde",
+     "pct": 100
+    },
+    {
+     "es": "Arte del Renacimiento",
+     "en": "Renaissance Art",
+     "pct": 50
+    },
+    {
+     "es": "Arte Barroco",
+     "en": "Baroque Art",
+     "pct": 50
+    },
+    {
+     "es": "Arte Clásico: Grecia y Roma",
+     "en": "Classical Art: Greece and Rome",
+     "pct": 50
     }
    ]
   },

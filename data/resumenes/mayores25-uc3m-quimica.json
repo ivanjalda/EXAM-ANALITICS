@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2018 Convocatoria anual",
@@ -52,8 +52,8 @@
    "ejemplos_es": [
     "mol",
     "estequiometria",
-    "formulacion",
-    "nomenclatura"
+    "nomenclatura",
+    "formulacion"
    ]
   },
   {
@@ -121,7 +121,7 @@
     "enlace",
     "hibridacion",
     "ionico",
-    "fuerzas intermoleculares"
+    "covalente"
    ]
   },
   {
@@ -136,8 +136,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "atomo",
-    "orbital",
     "numeros cuanticos",
+    "orbital",
     "configuracion electronica"
    ]
   },
@@ -170,9 +170,9 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "organica",
-    "grupo funcional",
-    "aldehido",
-    "cetona"
+    "cetona",
+    "ester",
+    "grupo funcional"
    ]
   },
   {
@@ -186,8 +186,8 @@
    "ultima": "2026 Prueba (examen 1)",
    "tendencia": "sube",
    "ejemplos_es": [
-    "exotermica",
     "endotermica",
+    "exotermica",
     "energia libre",
     "entalpia"
    ]
@@ -1649,19 +1649,6 @@
    ]
   },
   {
-   "concepto": "orbital",
-   "tema": "Estructura atomica",
-   "salio": 3,
-   "de": 6,
-   "pct": 50,
-   "preguntas": 3,
-   "anios": [
-    "2017 Convocatoria anual",
-    "2018 Convocatoria anual",
-    "2026 Prueba (examen 1)"
-   ]
-  },
-  {
    "concepto": "numeros cuanticos",
    "tema": "Estructura atomica",
    "salio": 3,
@@ -1672,6 +1659,19 @@
     "2017 Convocatoria anual",
     "2018 Convocatoria anual",
     "2023 Convocatoria anual"
+   ]
+  },
+  {
+   "concepto": "orbital",
+   "tema": "Estructura atomica",
+   "salio": 3,
+   "de": 6,
+   "pct": 50,
+   "preguntas": 3,
+   "anios": [
+    "2017 Convocatoria anual",
+    "2018 Convocatoria anual",
+    "2026 Prueba (examen 1)"
    ]
   },
   {
@@ -1868,7 +1868,7 @@
    ]
   },
   {
-   "concepto": "grupo funcional",
+   "concepto": "cetona",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -1880,7 +1880,7 @@
    ]
   },
   {
-   "concepto": "cetona",
+   "concepto": "grupo funcional",
    "tema": "Quimica organica",
    "salio": 2,
    "de": 6,
@@ -2551,7 +2551,7 @@
   },
   {
    "dias": "Días 6-9",
-   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, formulacion) y sus preguntas repetidas."
+   "tarea": "Formulacion y estequiometria: conceptos que más salen (mol, estequiometria, nomenclatura) y sus preguntas repetidas."
   },
   {
    "dias": "Días 10-12",
@@ -2571,7 +2571,7 @@
   },
   {
    "dias": "Días 19-20",
-   "tarea": "Estructura atomica: conceptos que más salen (atomo, orbital, numeros cuanticos) y sus preguntas repetidas."
+   "tarea": "Estructura atomica: conceptos que más salen (atomo, numeros cuanticos, orbital) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -2579,11 +2579,11 @@
   },
   {
    "dias": "Día 22",
-   "tarea": "Quimica organica: conceptos que más salen (organica, grupo funcional, aldehido) y sus preguntas repetidas."
+   "tarea": "Quimica organica: conceptos que más salen (organica, cetona, ester) y sus preguntas repetidas."
   },
   {
    "dias": "Día 23",
-   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (exotermica, endotermica, energia libre) y sus preguntas repetidas."
+   "tarea": "Termoquimica y espontaneidad: conceptos que más salen (endotermica, exotermica, energia libre) y sus preguntas repetidas."
   },
   {
    "dias": "Día 24",
