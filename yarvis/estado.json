@@ -3,7 +3,7 @@
  "repo": "EXAM-ANALITICS",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T04:59:21+00:00",
+ "actualizado": "2026-12-19T11:54:40+00:00",
  "dominio": "studyanalytic.com",
  "web": {
   "responde": true,
@@ -66,24 +66,39 @@
   ]
  },
  "ejecuciones": {
-  "social_publisher.yml": {
+  "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T02:25:01Z",
+   "fecha": "2026-12-19T10:58:35Z",
+   "fallos_recientes": 0
+  },
+  "exam_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T11:09:03Z",
+   "fallos_recientes": 0
+  },
+  "kit-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T10:47:28Z",
    "fallos_recientes": 0
   },
   "kit-guardian.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T00:52:31Z",
+   "fecha": "2026-12-19T09:37:10Z",
+   "fallos_recientes": 0
+  },
+  "social_publisher.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T08:15:23Z",
    "fallos_recientes": 0
   },
   "mantenimiento_mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T22:29:21Z",
+   "fecha": "2026-12-19T05:46:28Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T21:53:21Z",
+   "fecha": "2026-12-19T04:59:29Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -94,21 +109,6 @@
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T15:53:19Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T11:35:49Z",
-   "fallos_recientes": 0
-  },
-  "exam_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T11:33:46Z",
-   "fallos_recientes": 0
-  },
-  "kit-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T11:21:12Z",
    "fallos_recientes": 0
   }
  },
