@@ -32,7 +32,6 @@ jobs:
       - name: Previsión (solo con datos reales; sin datos suficientes no predice)
         env:
           SECO: ${{ github.event.inputs.seco }}
-          VISAGLOBO_BOT_TOKEN: ${{ secrets.VISAGLOBO_BOT_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
         run: |
