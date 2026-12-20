@@ -205,7 +205,7 @@ V.inicio = () => {
     <p style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0"><a class="btn pri" href="#/resumenes">📑 ${t("hero_cta1")}</a>${D.config.premium_pago ? `<a class="btn gold" href="${esc(pagoURL())}" rel="noopener">⭐ ${t("hero_cta2")}</a>` : `<a class="btn gold" href="#/planes">⭐ ${t("hero_cta2")}</a>`}</p>
     <p><small style="color:var(--mut)">🔒 ${t("hero_conf")}</small></p>
     <form class="search" id="home-s"><input id="home-q" placeholder="${esc(t("buscar"))}" aria-label="${esc(t("buscar"))}"><button class="btn pri">${t("ir")}</button></form>
-    <div class="chips">${(en() || PAIS === "US" ? ["USMLE","SAT","ACT","LSAT","AP","GRE","TOEFL","Citizenship"] : ["MIR","EIR","PIR","USMLE","SAT","LSAT","Selectividad","Oposiciones"]).map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
+    <div class="chips">${(en() || PAIS === "US" ? (FOCO_US && FOCO_US.length ? FOCO_US : ["USMLE","SAT","ACT","LSAT","AP","GRE","TOEFL","Citizenship"]) : ["MIR","EIR","PIR","USMLE","SAT","LSAT","Selectividad","Oposiciones"]).map(x => `<a class="chip" href="#/examenes?q=${encodeURIComponent(x)}">${x}</a>`).join("")}</div></div>
    <div class="panel"><div class="kpis">
     <div class="kpi"><b>${ri.total || "…"}</b><span>${t("hero_n1")}</span></div><div class="kpi"><b>${ri.examenes_analizados || "…"}</b><span>${t("hero_n2")}</span></div>
     ${ri.preguntas_total ? `<div class="kpi"><b>${ri.preguntas_total.toLocaleString(en() ? "en-US" : "es-ES")}</b><span>${t("hero_n3")}</span></div>` : `<div class="kpi"><b>${(D.catalogo.universidades || []).length}</b><span>${t("m_universidades")}</span></div>`}<div class="kpi"><b>${ex.length}</b><span>${t("hero_n4")}</span></div></div>
@@ -302,6 +302,9 @@ V.convocatorias = () => {
    ${lista.length ? `<p class="sub" style="color:var(--mut)">${lista.length} ${t("resultados")}</p><div class="grid g3">${lista.map(convItem).join("")}</div>` : `<div class="empty">${t("cv2_vacio")}</div>`}`;
 };
 const RS = { idx: null, det: {}, est: null };
+// Orden de los exámenes destacados para EE. UU. que decide cada día el motor de competencia (kit/mejora_competencia.py)
+let FOCO_US = null;
+fetch("data/foco_competencia.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.chips_us)) { FOCO_US = j.chips_us.slice(0, 8); if ((location.hash || "#/inicio").startsWith("#/inicio") || location.hash === "" || location.hash === "#/") render(); } }).catch(() => {});
 let TEMAS_EN = {};
 const instT = x => en() ? String(x || "").replace(/ y /g, " and ") : (x || "");
 const estrEN = x => { const m = String(x || "").match(/(\d+) convocatorias?.*?(\d+) puntos/); return m ? `${m[1]} official exams analysed; on average each one covers ${m[2]} points of the syllabus.` : (x || ""); };
