@@ -1,0 +1,220 @@
+{
+ "id": "ehu-m25-matematicas-ccss-salud",
+ "examen": "mayores-25",
+ "institucion": "EHU / UPV",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años (País Vasco)",
+ "prueba_en": "University access for over-25s (Basque Country)",
+ "asignatura_es": "Matemáticas para CC. Sociales y de la Salud",
+ "asignatura_en": "Maths for social & health sciences",
+ "fase": "especifica",
+ "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+ "estructura_es": "El examen consta de 6 ejercicios de los cuales el estudiante debe elegir y responder 5. Cada ejercicio vale 2 puntos para un máximo de 10 puntos.",
+ "estructura_en": "The exam consists of 6 exercises, from which the student must choose and answer 5. Each exercise is worth 2 points for a maximum score of 10 points.",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo"
+ ],
+ "temas": [
+  {
+   "tema_es": "Probabilidad",
+   "tema_en": "Probability",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 3,
+   "ultima": "2024 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Calcular la probabilidad al extraer bolas de urnas tras haber transferido una bola de otra urna.",
+    "Probabilidades en sucesos independientes como la longevidad de los miembros de una pareja.",
+    "Probabilidad al lanzar tres dados obteniendo resultados específicos o sumas concretas."
+   ]
+  },
+  {
+   "tema_es": "Distribuciones de Probabilidad",
+   "tema_en": "Probability Distributions",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 3,
+   "ultima": "2024 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Calcular porcentajes de una población tipificando una distribución normal de media y desviación conocida.",
+    "Estimación de porcentajes de efectividad de una vacuna o experimentos en una muestra."
+   ]
+  },
+  {
+   "tema_es": "Cálculo Integral y Áreas",
+   "tema_en": "Integral Calculus and Areas",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Área delimitada entre una parábola y una recta mediante integral definida.",
+    "Área de una región comprendida entre dos funciones cuadráticas."
+   ]
+  },
+  {
+   "tema_es": "Análisis de Funciones y Derivadas",
+   "tema_en": "Function Analysis and Derivatives",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Estudio de monotonía, extremos relativos y gráfica aproximada de un polinomio de tercer grado.",
+    "Dominio, recorrido, monotonía y extremos de una función racional."
+   ]
+  },
+  {
+   "tema_es": "Geometría Plana",
+   "tema_en": "Plane Geometry",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "preguntas": 1,
+   "ultima": "2023 Mayo",
+   "tendencia": "baja",
+   "ejemplos_es": [
+    "Cálculo del área de un cuadrado inscrito en una circunferencia de radio determinado."
+   ]
+  },
+  {
+   "tema_es": "Álgebra y Planteamiento de Problemas",
+   "tema_en": "Algebra and Problem Solving",
+   "convocatorias_con_tema": 1,
+   "porcentaje": 50,
+   "preguntas": 1,
+   "ultima": "2024 Mayo",
+   "tendencia": "sube",
+   "ejemplos_es": [
+    "Sistema de ecuaciones para determinar la cantidad de piezas válidas para lograr un beneficio objetivo."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Geometría Plana"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 3,
+   "tema": "Cálculo Integral y Áreas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 4,
+   "tema": "Análisis de Funciones y Derivadas"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 5,
+   "tema": "Distribuciones de Probabilidad"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 6,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Álgebra y Planteamiento de Problemas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 3,
+   "tema": "Cálculo Integral y Áreas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 4,
+   "tema": "Análisis de Funciones y Derivadas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 5,
+   "tema": "Distribuciones de Probabilidad"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 6,
+   "tema": "Distribuciones de Probabilidad"
+  }
+ ],
+ "claves_es": [
+  "Dominio de la tipificación en la Distribución Normal: Z = (X - µ) / σ.",
+  "Uso correcto del teorema del valor medio e integrales definidas para el cálculo de áreas entre curvas.",
+  "Interpretación de probabilidades compuestas mediante diagramas de árbol o fórmula de Bayes.",
+  "Derivación para obtener máximos, mínimos e intervalos de crecimiento y decrecimiento."
+ ],
+ "claves_en": [
+  "Mastery of standardization in Normal Distribution: Z = (X - µ) / σ.",
+  "Correct use of definite integrals to calculate areas between curves.",
+  "Interpretation of compound probabilities using tree diagrams or Bayes theorem.",
+  "Differentiation to find local extrema and intervals of growth and decay."
+ ],
+ "trampas_es": [
+  "Olvidar restar el área de la función inferior a la superior al calcular el recinto mediante integrales.",
+  "En problemas de urnas, no actualizar el número total de bolas de la segunda urna tras el traspaso de la primera.",
+  "Confundir la probabilidad P(X > k) con P(X < k) en la tabla N(0,1).",
+  "No dar el valor absoluto o la interpretación numérica del recinto como unidades cuadradas positivas."
+ ],
+ "tecnica_es": [
+  "Al resolver cálculo de áreas, igualar primero las dos funciones para determinar los límites exactos de integración.",
+  "Para problemas de probabilidad condicional, estructurar siempre la información con un diagrama en árbol previo.",
+  "En distribución normal, escribir explícitamente el cambio de variable X -> Z antes de mirar la tabla de probabilidades."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-2",
+   "tarea": "Repasar probabilidad condicional, diagramas de árbol y Teorema de Bayes."
+  },
+  {
+   "dias": "Días 3-4",
+   "tarea": "Practicar tipificación en Distribución Normal y cálculo de probabilidades con tabla N(0,1)."
+  },
+  {
+   "dias": "Días 5-6",
+   "tarea": "Estudiar cálculo diferencial: máximos, mínimos, monotonía y representación gráfica."
+  },
+  {
+   "dias": "Días 7-8",
+   "tarea": "Masterizar cálculo integral: corte entre funciones, regla de Barrow y áreas de recintos."
+  },
+  {
+   "dias": "Días 9-10",
+   "tarea": "Realizar simulacros de examen de los años 2023 y 2024 seleccionando 5 de los 6 ejercicios."
+  }
+ ],
+ "dificultad": 2,
+ "previsibilidad": 4,
+ "nota_es": "El examen presenta una estructura muy predecible. Es indispensable elegir adecuadamente los 5 ejercicios que mejor domines entre las opciones presentadas.",
+ "generado": "ia",
+ "actualizado": "2026-12-20"
+}

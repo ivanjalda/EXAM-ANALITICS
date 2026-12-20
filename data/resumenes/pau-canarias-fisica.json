@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -66,8 +66,8 @@
    "ejemplos_es": [
     "satelite",
     "orbita",
-    "gravitatorio",
-    "campo gravitatorio"
+    "campo gravitatorio",
+    "gravitatorio"
    ]
   },
   {
@@ -183,10 +183,10 @@
    "ultima": "2024 Junio",
    "tendencia": "estable",
    "ejemplos_es": [
-    "lenz",
     "faraday",
-    "flujo magnetico",
-    "fuerza electromotriz"
+    "lenz",
+    "fuerza electromotriz",
+    "flujo magnetico"
    ]
   },
   {
@@ -4101,7 +4101,7 @@
    ]
   },
   {
-   "concepto": "gravitatorio",
+   "concepto": "campo gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4123,7 +4123,7 @@
    ]
   },
   {
-   "concepto": "campo gravitatorio",
+   "concepto": "gravitatorio",
    "tema": "Interaccion gravitatoria",
    "salio": 12,
    "de": 20,
@@ -4388,7 +4388,7 @@
    ]
   },
   {
-   "concepto": "lenz",
+   "concepto": "faraday",
    "tema": "Induccion electromagnetica",
    "salio": 4,
    "de": 20,
@@ -4402,7 +4402,7 @@
    ]
   },
   {
-   "concepto": "faraday",
+   "concepto": "lenz",
    "tema": "Induccion electromagnetica",
    "salio": 4,
    "de": 20,
@@ -4656,8 +4656,8 @@
    ]
   },
   {
-   "tema": "Movimiento armonico simple",
-   "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
+   "tema": "Ondas",
+   "texto": "4.- Una onda armónica transversal se desplaza en el sentido positivo del eje X y tiene una amplitud de 2 cm, una longitud de onda de 4 cm y una frecuencia de 8 Hz",
    "opciones": {},
    "correcta": null,
    "salio": 6,
@@ -5760,8 +5760,8 @@
    ]
   },
   {
-   "tema": "Movimiento armonico simple",
-   "texto": "Una onda armónica, senoidal y transversal se propaga por una cuerda en sentido negativo del eje X con una frecuencia de 10 Hz, una velocidad de propagación de 30 m/s y una fase inicial de /2 rad",
+   "tema": "Ondas",
+   "texto": "4.- Una onda armónica transversal se desplaza en el sentido positivo del eje X y tiene una amplitud de 2 cm, una longitud de onda de 4 cm y una frecuencia de 8 Hz",
    "opciones": {},
    "correcta": null,
    "salio": 6,
@@ -6971,7 +6971,7 @@
   },
   {
    "dias": "Días 6-10",
-   "tarea": "Interaccion gravitatoria: conceptos que más salen (satelite, orbita, gravitatorio) y sus preguntas repetidas."
+   "tarea": "Interaccion gravitatoria: conceptos que más salen (satelite, orbita, campo gravitatorio) y sus preguntas repetidas."
   },
   {
    "dias": "Días 11-15",

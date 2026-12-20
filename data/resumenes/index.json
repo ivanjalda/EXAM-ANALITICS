@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-19",
- "total": 105,
- "examenes_analizados": 941,
+ "actualizado": "2026-12-20",
+ "total": 109,
+ "examenes_analizados": 949,
  "asignaturas": [
   {
    "id": "uned-m25-comentario-de-texto",
@@ -1558,6 +1558,32 @@
    ]
   },
   {
+   "id": "ehu-m25-dibujo-tecnico",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Dibujo Técnico",
+   "asignatura_en": "Technical drawing",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Geometría Plana (Tangencias y Enlaces)",
+     "en": "Plane Geometry (Tangencies and Links)",
+     "pct": 100
+    },
+    {
+     "es": "Sistema Diédrico y Perspectivas",
+     "en": "Dihedral System and Perspectives",
+     "pct": 100
+    }
+   ]
+  },
+  {
    "id": "eir",
    "examen": "eir",
    "institucion": "Ministerio de Sanidad",
@@ -1687,6 +1713,47 @@
      "es": "Programación de la producción: grafo PERT, tiempos early/last y camino crítico",
      "en": "Production scheduling: PERT chart, early/last times and critical path",
      "pct": 67
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-economia-empresa",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Economía de la Empresa",
+   "asignatura_en": "Business economics",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Macroeconomía y Sector Público",
+     "en": "Macroeconomics and Public Sector",
+     "pct": 100
+    },
+    {
+     "es": "Empresa y Clasificación",
+     "en": "Business and Classification",
+     "pct": 100
+    },
+    {
+     "es": "Umbral de Rentabilidad y Costes",
+     "en": "Break-even Point and Costs",
+     "pct": 100
+    },
+    {
+     "es": "Balance y Masas Patrimoniales",
+     "en": "Balance Sheet and Financial Structure",
+     "pct": 100
+    },
+    {
+     "es": "Marketing y Mercado",
+     "en": "Marketing and Market",
+     "pct": 100
     }
    ]
   },
@@ -2726,6 +2793,47 @@
    ]
   },
   {
+   "id": "ehu-m25-matematicas",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Matemáticas",
+   "asignatura_en": "Mathematics",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 3,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Álgebra y Ecuaciones",
+     "en": "Algebra and Equations",
+     "pct": 100
+    },
+    {
+     "es": "Funciones y Gráficas",
+     "en": "Functions and Graphs",
+     "pct": 100
+    },
+    {
+     "es": "Cálculo de Áreas",
+     "en": "Area Calculation",
+     "pct": 100
+    },
+    {
+     "es": "Análisis de Funciones",
+     "en": "Function Analysis",
+     "pct": 100
+    },
+    {
+     "es": "Estadística",
+     "en": "Statistics",
+     "pct": 100
+    }
+   ]
+  },
+  {
    "id": "uned-m25-matematicas-aplicadas",
    "examen": "mayores-uned",
    "institucion": "UNED",
@@ -2804,6 +2912,47 @@
      "es": "Matrices y determinantes: producto, inversa, rango y ecuaciones matriciales",
      "en": "Matrices and determinants: product, inverse, rank and matrix equations",
      "pct": 71
+    }
+   ]
+  },
+  {
+   "id": "ehu-m25-matematicas-ccss-salud",
+   "examen": "mayores-25",
+   "institucion": "EHU / UPV",
+   "pais": "ES",
+   "tipo": "",
+   "fase": "especifica",
+   "asignatura_es": "Matemáticas para CC. Sociales y de la Salud",
+   "asignatura_en": "Maths for social & health sciences",
+   "n_conv": 2,
+   "rango": "2023–2024",
+   "dificultad": 2,
+   "previsibilidad": 4,
+   "top": [
+    {
+     "es": "Probabilidad",
+     "en": "Probability",
+     "pct": 100
+    },
+    {
+     "es": "Distribuciones de Probabilidad",
+     "en": "Probability Distributions",
+     "pct": 100
+    },
+    {
+     "es": "Cálculo Integral y Áreas",
+     "en": "Integral Calculus and Areas",
+     "pct": 100
+    },
+    {
+     "es": "Análisis de Funciones y Derivadas",
+     "en": "Function Analysis and Derivatives",
+     "pct": 100
+    },
+    {
+     "es": "Geometría Plana",
+     "en": "Plane Geometry",
+     "pct": 50
     }
    ]
   },

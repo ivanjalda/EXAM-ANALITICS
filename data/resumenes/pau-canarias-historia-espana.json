@@ -11,7 +11,7 @@
  "fuente": "https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "convocatorias": [
   "2017 Julio",
   "2017 Junio",
@@ -122,8 +122,8 @@
    "ejemplos_es": [
     "america",
     "colon",
-    "union dinastica",
-    "reyes catolicos"
+    "reyes catolicos",
+    "union dinastica"
    ]
   },
   {
@@ -138,8 +138,8 @@
    "tendencia": "baja",
    "ejemplos_es": [
     "desamortizacion",
-    "mendizabal",
     "isabel ii",
+    "mendizabal",
     "sexenio democratico"
    ]
   },
@@ -155,8 +155,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "castilla",
-    "cortes",
     "repoblacion",
+    "cortes",
     "fueros"
    ]
   },
@@ -172,8 +172,8 @@
    "tendencia": "estable",
    "ejemplos_es": [
     "fernando vii",
-    "guerra de la independencia",
     "absolutismo",
+    "guerra de la independencia",
     "constitucion de 1812"
    ]
   },
@@ -238,10 +238,10 @@
    "ultima": "2025 Junio (HCCSS y Arte)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "siderurgia",
     "textil catalan",
+    "siderurgia",
     "psoe",
-    "agricultura"
+    "movimiento obrero"
    ]
   },
   {
@@ -255,10 +255,10 @@
    "ultima": "2026 Julio",
    "tendencia": "baja",
    "ejemplos_es": [
-    "guerra de sucesion",
     "decretos de nueva planta",
+    "guerra de sucesion",
     "despotismo ilustrado",
-    "borbones"
+    "ilustracion"
    ]
   },
   {
@@ -2308,7 +2308,7 @@
    ]
   },
   {
-   "concepto": "madoz",
+   "concepto": "mendizabal",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2323,7 +2323,7 @@
    ]
   },
   {
-   "concepto": "mendizabal",
+   "concepto": "madoz",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 5,
    "de": 25,
@@ -2612,6 +2612,19 @@
    ]
   },
   {
+   "concepto": "maria cristina",
+   "tema": "Construccion del Estado liberal (1833-1874)",
+   "salio": 3,
+   "de": 25,
+   "pct": 12,
+   "preguntas": 3,
+   "anios": [
+    "2018 Julio",
+    "2019 Julio",
+    "2019 Junio"
+   ]
+  },
+  {
    "concepto": "bienio progresista",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
@@ -2626,19 +2639,6 @@
   },
   {
    "concepto": "espartero",
-   "tema": "Construccion del Estado liberal (1833-1874)",
-   "salio": 3,
-   "de": 25,
-   "pct": 12,
-   "preguntas": 3,
-   "anios": [
-    "2018 Julio",
-    "2019 Julio",
-    "2019 Junio"
-   ]
-  },
-  {
-   "concepto": "maria cristina",
    "tema": "Construccion del Estado liberal (1833-1874)",
    "salio": 3,
    "de": 25,
@@ -2772,18 +2772,6 @@
    ]
   },
   {
-   "concepto": "bienio reformista",
-   "tema": "Segunda Republica",
-   "salio": 2,
-   "de": 25,
-   "pct": 8,
-   "preguntas": 2,
-   "anios": [
-    "2017 Julio",
-    "2017 Junio"
-   ]
-  },
-  {
    "concepto": "frente popular",
    "tema": "Segunda Republica",
    "salio": 2,
@@ -2793,6 +2781,18 @@
    "anios": [
     "2017 Julio",
     "2025 Julio"
+   ]
+  },
+  {
+   "concepto": "bienio reformista",
+   "tema": "Segunda Republica",
+   "salio": 2,
+   "de": 25,
+   "pct": 8,
+   "preguntas": 2,
+   "anios": [
+    "2017 Julio",
+    "2017 Junio"
    ]
   },
   {
@@ -4525,19 +4525,19 @@
   },
   {
    "dias": "Días 15-16",
-   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, union dinastica) y sus preguntas repetidas."
+   "tarea": "Reyes Catolicos y descubrimiento: conceptos que más salen (america, colon, reyes catolicos) y sus preguntas repetidas."
   },
   {
    "dias": "Días 17-18",
-   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, mendizabal, isabel ii) y sus preguntas repetidas."
+   "tarea": "Construccion del Estado liberal (1833-1874): conceptos que más salen (desamortizacion, isabel ii, mendizabal) y sus preguntas repetidas."
   },
   {
    "dias": "Día 19",
-   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, cortes, repoblacion) y sus preguntas repetidas."
+   "tarea": "Reinos cristianos y Reconquista: conceptos que más salen (castilla, repoblacion, cortes) y sus preguntas repetidas."
   },
   {
    "dias": "Día 20",
-   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, guerra de la independencia, absolutismo) y sus preguntas repetidas."
+   "tarea": "Crisis del Antiguo Regimen (1808-1833): conceptos que más salen (fernando vii, absolutismo, guerra de la independencia) y sus preguntas repetidas."
   },
   {
    "dias": "Día 21",
@@ -4553,7 +4553,7 @@
   },
   {
    "dias": "Día 24",
-   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (siderurgia, textil catalan, psoe) y sus preguntas repetidas."
+   "tarea": "Economia y sociedad del siglo XIX: conceptos que más salen (textil catalan, siderurgia, psoe) y sus preguntas repetidas."
   },
   {
    "dias": "Días 25-28",

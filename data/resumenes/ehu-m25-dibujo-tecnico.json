@@ -1,0 +1,108 @@
+{
+ "id": "ehu-m25-dibujo-tecnico",
+ "examen": "mayores-25",
+ "institucion": "EHU / UPV",
+ "prueba_es": "Acceso a la universidad para mayores de 25 años (País Vasco)",
+ "prueba_en": "University access for over-25s (Basque Country)",
+ "asignatura_es": "Dibujo Técnico",
+ "asignatura_en": "Technical drawing",
+ "fase": "especifica",
+ "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+ "estructura_es": "Examen con dos opciones (A y B) a elegir una. Opción A centrada en geometría plana (tangencias y arcos). Opción B centrada en sistema diédrico y perspectivas a mano alzada.",
+ "estructura_en": "Exam with two options (A and B) to choose one. Option A focuses on plane geometry (tangencies and arcs). Option B focuses on dihedral system and freehand sketching.",
+ "convocatorias": [
+  "2023 Mayo",
+  "2024 Mayo"
+ ],
+ "temas": [
+  {
+   "tema_es": "Geometría Plana (Tangencias y Enlaces)",
+   "tema_en": "Plane Geometry (Tangencies and Links)",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Dibujar el contorno de una guitarra eléctrica mediante arcos tangentes.",
+    "Completar el contorno de un gancho doble aplicando tangencias y escalas."
+   ]
+  },
+  {
+   "tema_es": "Sistema Diédrico y Perspectivas",
+   "tema_en": "Dihedral System and Perspectives",
+   "convocatorias_con_tema": 2,
+   "porcentaje": 100,
+   "preguntas": 2,
+   "ultima": "2024 Mayo",
+   "tendencia": "estable",
+   "ejemplos_es": [
+    "Completar el alzado y la perspectiva a mano alzada a partir de planta y perfil.",
+    "Completar la planta y la perspectiva a mano alzada a partir de alzado y perfil."
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Geometría Plana (Tangencias y Enlaces)"
+  },
+  {
+   "anio": 2023,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Sistema Diédrico y Perspectivas"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 1,
+   "tema": "Geometría Plana (Tangencias y Enlaces)"
+  },
+  {
+   "anio": 2024,
+   "conv": "Mayo",
+   "n": 2,
+   "tema": "Sistema Diédrico y Perspectivas"
+  }
+ ],
+ "claves_es": [
+  "Dominar las operaciones de tangencia entre rectas y circunferencias.",
+  "Aplicar correctamente escalas de ampliación o reducción.",
+  "Interpretar vistas diédricas para deducir la vista faltante y la perspectiva."
+ ],
+ "claves_en": [
+  "Master tangency operations between lines and circles.",
+  "Apply enlargement or reduction scales correctly.",
+  "Interpret dihedral views to deduce the missing view and perspective."
+ ],
+ "trampas_es": [
+  "Confundir los centros de los arcos en las figuras de enlaces complejos.",
+  "Omitir las construcciones auxiliares y los puntos de tangencia.",
+  "Errores de proyección al completar las vistas diédricas."
+ ],
+ "tecnica_es": [
+  "Utilizar lápices bien afilados para asegurar la precisión en los puntos de tangencia y limpieza general."
+ ],
+ "plan_es": [
+  {
+   "dias": "Días 1-3",
+   "tarea": "Repasar teoría y trazados fundamentales de tangencias y enlaces."
+  },
+  {
+   "dias": "Días 4-6",
+   "tarea": "Practicar la obtención de vistas faltantes en sistema diédrico y dibujo de perspectivas."
+  },
+  {
+   "dias": "Día 7",
+   "tarea": "Realizar exámenes completos anteriores bajo condiciones de tiempo real (60 minutos)."
+  }
+ ],
+ "dificultad": 3,
+ "previsibilidad": 4,
+ "nota_es": "La prueba mantiene un formato constante: una opción de geometría plana aplicada (tangencias) y otra de visión espacial (diédrico y perspectiva).",
+ "generado": "ia",
+ "actualizado": "2026-12-20"
+}

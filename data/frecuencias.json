@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "examenes": {
   "act": {
    "nombre": "ACT (prueba de acceso a la universidad)",
@@ -3643,6 +3643,210 @@
     }
    ]
   },
+  "ehu-m25-dibujo-tecnico": {
+   "nombre": "Dibujo Técnico",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 4,
+   "temas": 2,
+   "pareto_temas": 2,
+   "ranking": [
+    {
+     "tema": "Geometría Plana (Tangencias y Enlaces)",
+     "preguntas": 2,
+     "porcentaje": 50.0,
+     "porcentaje_recientes": 50.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 1
+    },
+    {
+     "tema": "Sistema Diédrico y Perspectivas",
+     "preguntas": 2,
+     "porcentaje": 50.0,
+     "porcentaje_recientes": 50.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 2
+    }
+   ]
+  },
+  "ehu-m25-economia-empresa": {
+   "nombre": "Economía de la Empresa",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 20,
+   "temas": 9,
+   "pareto_temas": 5,
+   "ranking": [
+    {
+     "tema": "Macroeconomía y Sector Público",
+     "preguntas": 5,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 5
+      }
+     ],
+     "acumulado": 25.0,
+     "rango": 1
+    },
+    {
+     "tema": "Empresa y Clasificación",
+     "preguntas": 4,
+     "porcentaje": 20.0,
+     "porcentaje_recientes": 20.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 4
+      }
+     ],
+     "acumulado": 45.0,
+     "rango": 2
+    },
+    {
+     "tema": "Umbral de Rentabilidad y Costes",
+     "preguntas": 3,
+     "porcentaje": 15.0,
+     "porcentaje_recientes": 15.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 3
+      }
+     ],
+     "acumulado": 60.0,
+     "rango": 3
+    },
+    {
+     "tema": "Balance y Masas Patrimoniales",
+     "preguntas": 2,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 70.0,
+     "rango": 4
+    },
+    {
+     "tema": "Mercado de Trabajo y Población",
+     "preguntas": 2,
+     "porcentaje": 10.0,
+     "porcentaje_recientes": 10.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 80.0,
+     "rango": 5
+    },
+    {
+     "tema": "Gestión de Aprovisionamiento",
+     "preguntas": 1,
+     "porcentaje": 5.0,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 85.0,
+     "rango": 6
+    },
+    {
+     "tema": "Marketing y Mercado",
+     "preguntas": 1,
+     "porcentaje": 5.0,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 90.0,
+     "rango": 7
+    },
+    {
+     "tema": "Crecimiento y Concentración Empresarial",
+     "preguntas": 1,
+     "porcentaje": 5.0,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 95.0,
+     "rango": 8
+    },
+    {
+     "tema": "Inversión",
+     "preguntas": 1,
+     "porcentaje": 5.0,
+     "porcentaje_recientes": 5.0,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 9
+    }
+   ]
+  },
   "ehu-m25-fisica": {
    "nombre": "Física",
    "examen": "mayores-25",
@@ -4264,6 +4468,210 @@
      ],
      "acumulado": 100.0,
      "rango": 4
+    }
+   ]
+  },
+  "ehu-m25-matematicas-ccss-salud": {
+   "nombre": "Matemáticas para CC. Sociales y de la Salud",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 12,
+   "temas": 6,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Probabilidad",
+     "preguntas": 3,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 3
+      }
+     ],
+     "acumulado": 25.0,
+     "rango": 1
+    },
+    {
+     "tema": "Distribuciones de Probabilidad",
+     "preguntas": 3,
+     "porcentaje": 25.0,
+     "porcentaje_recientes": 25.0,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 3
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 2
+    },
+    {
+     "tema": "Cálculo Integral y Áreas",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 66.67,
+     "rango": 3
+    },
+    {
+     "tema": "Análisis de Funciones y Derivadas",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 83.34,
+     "rango": 4
+    },
+    {
+     "tema": "Geometría Plana",
+     "preguntas": 1,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 91.67,
+     "rango": 5
+    },
+    {
+     "tema": "Álgebra y Planteamiento de Problemas",
+     "preguntas": 1,
+     "porcentaje": 8.33,
+     "porcentaje_recientes": 8.33,
+     "aparece_en": 1,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 1
+      }
+     ],
+     "acumulado": 100.0,
+     "rango": 6
+    }
+   ]
+  },
+  "ehu-m25-matematicas": {
+   "nombre": "Matemáticas",
+   "examen": "mayores-25",
+   "fuente": "https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/pruebas-de-acceso/examenes-de-cursos-anteriores/mayores-de-25-y-45",
+   "convocatorias": [
+    2023,
+    2024
+   ],
+   "preguntas": 12,
+   "temas": 5,
+   "pareto_temas": 4,
+   "ranking": [
+    {
+     "tema": "Álgebra y Ecuaciones",
+     "preguntas": 4,
+     "porcentaje": 33.33,
+     "porcentaje_recientes": 33.33,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 4
+      }
+     ],
+     "acumulado": 33.33,
+     "rango": 1
+    },
+    {
+     "tema": "Funciones y Gráficas",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 50.0,
+     "rango": 2
+    },
+    {
+     "tema": "Cálculo de Áreas",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 66.67,
+     "rango": 3
+    },
+    {
+     "tema": "Análisis de Funciones",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 83.34,
+     "rango": 4
+    },
+    {
+     "tema": "Estadística",
+     "preguntas": 2,
+     "porcentaje": 16.67,
+     "porcentaje_recientes": 16.67,
+     "aparece_en": 2,
+     "tendencia": "estable",
+     "subtemas": [
+      {
+       "s": "Mayo",
+       "n": 2
+      }
+     ],
+     "acumulado": 100.01,
+     "rango": 5
     }
    ]
   },
