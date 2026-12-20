@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-20",
- "calidad_media": 60.3,
+ "calidad_media": 60.5,
  "fichas": [
   {
    "id": "aptis",
@@ -33,18 +33,8 @@
    "nota": 40
   },
   {
-   "id": "permiso-a",
-   "nombre": "Permiso de conducir A (A1, A2 y A)",
-   "nota": 40
-  },
-  {
-   "id": "permiso-c",
-   "nombre": "Permiso de conducir C (camión)",
-   "nota": 40
-  },
-  {
-   "id": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "id": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
    "nota": 40
   },
   {
@@ -418,6 +408,16 @@
    "nota": 60
   },
   {
+   "id": "permiso-a",
+   "nombre": "Permiso de conducir A (A1, A2 y A)",
+   "nota": 60
+  },
+  {
+   "id": "permiso-c",
+   "nombre": "Permiso de conducir C (camión)",
+   "nota": 60
+  },
+  {
    "id": "cap-conductores",
    "nombre": "CAP - Certificado de Aptitud Profesional para conductores profesionales",
    "nota": 60
@@ -593,11 +593,6 @@
    "nota": 60
   },
   {
-   "id": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "nota": 60
-  },
-  {
    "id": "pau-castilla-y-leon",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla y León)",
    "nota": 60
@@ -630,6 +625,11 @@
   {
    "id": "pau-navarra",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Comunidad Foral de Navarra)",
+   "nota": 60
+  },
+  {
+   "id": "pau-pais-vasco",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
    "nota": 60
   },
   {
@@ -1045,20 +1045,20 @@
    "prioridad": 260
   },
   {
-   "examen": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "examen": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
    "tarea": "revisar enlace oficial",
    "prioridad": 240
   },
   {
-   "examen": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "examen": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
    "tarea": "cargar cuadernillos oficiales para el ranking de temas",
    "prioridad": 240
   },
   {
-   "examen": "pau-pais-vasco",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (País Vasco)",
+   "examen": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 240
   },
