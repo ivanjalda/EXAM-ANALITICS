@@ -1,10 +1,10 @@
 # Texto de los botones
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Botones revisados: 360. Flojos: 3.
+Botones revisados: 365. Flojos: 3.
 Ejemplos de texto mejor: «Empieza gratis», «Ver Premium», «Crear mi cuenta gratis».
 
 - index.html: «💬»

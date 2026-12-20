@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -30,8 +30,8 @@
 | carreras/educacion-social.html | carreras/trabajo-social.html | Cómo llegar a ser: Trabajo Social |
 | carreras/enfermeria.html | carreras/tcae-fp.html | Cómo llegar a ser: Técnico en Cuidados Auxiliares de Enfermería (FP Grado Medio) |
 | carreras/enfermeria.html | guias/como-ser-enfermeria-en-espana-y-en-ee-uu.html | Cómo ser Enfermería en España y en EE. UU. |
+| carreras/farmacia.html | guias/como-ser-farmacia-en-espana-y-en-ee-uu.html | Cómo ser Farmacia en España y en EE. UU. |
 | carreras/farmacia.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
-| carreras/farmacia.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
 | carreras/fisica.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |
 | carreras/fisica.html | carreras/turismo.html | Cómo llegar a ser: Turismo |
 | carreras/fisioterapia.html | carreras/veterinaria.html | Cómo llegar a ser: Veterinaria |

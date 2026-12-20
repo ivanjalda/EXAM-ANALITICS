@@ -1,10 +1,10 @@
 # Botones medibles
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Enlaces de conversión: 357; sin marca de medición: 357.
+Enlaces de conversión: 362; sin marca de medición: 362.
 
 Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabecera`) y `utm_content` igual en los enlaces de correo.
 

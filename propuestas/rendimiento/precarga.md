@@ -1,11 +1,11 @@
 # Precarga de la imagen principal
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
 
-- mapa-web.html: `<link rel="preload" as="image" href="https://studyanalytic.com/img/logo.svg">`
 - es-us/preguntas-repetidas-examenes.html: `<link rel="preload" as="image" href="../img/logo.svg">`
+- mapa-web.html: `<link rel="preload" as="image" href="https://studyanalytic.com/img/logo.svg">`
 - universidades.html: `<link rel="preload" as="image" href="img/logo.svg">`
 - guias/examenes-de-acceso-a-estudios-espana-frente-a-ee-uu.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - oposiciones/oposiciones-enfermeria-temario.html: `<link rel="preload" as="image" href="../img/logo.svg">`
@@ -24,10 +24,10 @@
 - us/nclex-pn-test-plan-topics.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - es-us/hesi-a2-secciones-y-preguntas.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/nclex-rn-test-plan-topics.html: `<link rel="preload" as="image" href="../img/logo.svg">`
+- examenes/mayores-25.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/ope-sanidad.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/sat-question-breakdown.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/hesi-a2-exam-sections.html: `<link rel="preload" as="image" href="../img/logo.svg">`
-- examenes/mayores-25.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-madrid.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - examenes/pau-canarias.html: `<link rel="preload" as="image" href="../img/logo.svg">`
 - us/ati-teas-test-breakdown.html: `<link rel="preload" as="image" href="../img/logo.svg">`

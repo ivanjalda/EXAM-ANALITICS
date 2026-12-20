@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «AP Psicología – preguntas de respuesta libre: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/ap-exams-psychology.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «PANCE – Physician Assistant» → enlazar a https://studyanalytic.com/examenes/pance.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «PAU Canarias – Matemáticas Aplicadas a las CCSS II: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/pau-canarias-matematicas-ccss.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Acceso mayores de 25 (UC3M) – Física: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/mayores25-uc3m-fisica.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «QIR – Química: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/qir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Lengua y culturas latinas: temas que más caen y resumen» → enlazar a https://studyanalytic.com/resumenes/uned-m25-lengua-y-culturas-latinas.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cómo llegar a ser: Empresa, finanzas y contabilidad» → enlazar a https://studyanalytic.com/carreras/ade.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «ATI TEAS (acceso a escuelas de enfermería)» → enlazar a https://studyanalytic.com/examenes/ati-teas.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «FIR – Farmacéutico Interno Residente» → enlazar a https://studyanalytic.com/examenes/fir.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Life in the UK Test (examen de ciudadanía británica)» → enlazar a https://studyanalytic.com/examenes/life-in-the-uk-test.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: temas que más caen en el MIR](https://www.google.com/search?q=%22escribe+para+nosotros%22+temas+que+m%C3%A1s+caen+en+el+MIR)

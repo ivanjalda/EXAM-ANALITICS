@@ -1,6 +1,6 @@
 # Programa de recomendación
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cualquier recompensa económica necesita permiso del dueño.
 

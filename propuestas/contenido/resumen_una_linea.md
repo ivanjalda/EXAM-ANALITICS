@@ -1,6 +1,6 @@
 # Resumen de una línea
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -9,7 +9,7 @@
 - es-us/ati-teas-temas-y-preguntas.html: `<p class="resumen"><strong>En una línea:</strong> El reparto oficial del ATI TEAS 7 en una página: 170 preguntas en 209 minutos, Lectura, Matemáticas, Ciencias e Inglés con sus preguntas, minutos y áreas, y un orden de e</p>`
 - es-us/hesi-a2-secciones-y-preguntas.html: `<p class="resumen"><strong>En una línea:</strong> El examen de acceso a enfermería HESI A2 en una página: las secciones que ofrece Elsevier, el ejemplo oficial de una escuela real (preguntas, horas y repeticiones) y cómo</p>`
 - es-us/preguntas-examen-ciudadania-americana.html: `<p class="resumen"><strong>En una línea:</strong> Examen de ciudadanía americana: preguntas de cívica por tema — con 2 fuentes oficiales.</p>`
-- es-us/preguntas-repetidas-examenes.html: `<p class="resumen"><strong>En una línea:</strong> Los temas que más se repiten en 90 exámenes (MIR, EIR, PIR, PAU, oposiciones, AP, LSAT…), contados en 34.390 preguntas de exámenes oficiales.</p>`
+- es-us/preguntas-repetidas-examenes.html: `<p class="resumen"><strong>En una línea:</strong> Los temas que más se repiten en 94 exámenes (MIR, EIR, PIR, PAU, oposiciones, AP, LSAT…), contados en 34.438 preguntas de exámenes oficiales.</p>`
 - es-us/sat-que-entra-preguntas-por-tema.html: `<p class="resumen"><strong>En una línea:</strong> El SAT digital explicado en español con datos oficiales del College Board: 98 preguntas, 2 h 14 min, preguntas por bloque en Reading and Writing y Math y segundos por pre</p>`
 - es-us/simulacros-oficiales-gratis.html: `<p class="resumen"><strong>En una línea:</strong> Dónde hacer simulacros oficiales gratis, hechos por los propios organismos del examen: SAT en Bluebook, 4 tests del ACT, 4 PrepTests del LSAT en LawHub, 2 tests POWERPREP</p>`
 - es-us/temas-nclex-pn-plan-de-examen.html: `<p class="resumen"><strong>En una línea:</strong> El plan oficial del NCLEX-PN 2026 (enfermería práctica, LPN/LVN) en una página: las 8 categorías con su porcentaje de preguntas, orden de estudio, casos de juicio clínico</p>`
@@ -31,6 +31,6 @@
 - examenes/pau-comunitat-valenciana.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Comunitat Valenciana) (Generalitat Valenciana – Comisión Gestora de los Procesos de Acceso y Preinscripción Universitaria): requi</p>`
 - examenes/pau-galicia.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Galicia) (CiUG – Comisión Interuniversitaria de Galicia): requisitos, cuándo es, formato, temas que más caen y enlace oficial.</p>`
 - examenes/pau-madrid.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid) (Comunidad de Madrid y universidades públicas madrileñas): requisitos, cuándo es, formato, temas que más cae</p>`
+- examenes/pau-pais-vasco.html: `<p class="resumen"><strong>En una línea:</strong> PAU – Prueba de Acceso a la Universidad (País Vasco) (EHU – Universidad del País Vasco): requisitos, cuándo es, formato, temas que más caen y enlace oficial.</p>`
 - examenes/profesores-secundaria.html: `<p class="resumen"><strong>En una línea:</strong> Profesores de Enseñanza Secundaria (Consejerías de Educación de las comunidades autónomas y Ministerio de Educación (Ceuta y Melilla)): requisitos, cuándo es, formato, te</p>`
 - examenes/us-naturalization-test.html: `<p class="resumen"><strong>En una línea:</strong> Examen de naturalización: cívica e inglés (U.S.</p>`
-- guias/examenes-de-acceso-a-estudios-espana-frente-a-ee-uu.html: `<p class="resumen"><strong>En una línea:</strong> 47 exámenes oficiales en España y 25 en EE.</p>`

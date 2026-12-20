@@ -1,6 +1,6 @@
 # Datos estructurados que faltan
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -46,7 +46,7 @@
 - examenes/fp-acceso-andalucia.html
 - examenes/fp-acceso-castilla-y-leon.html
 
-## BreadcrumbList (351)
+## BreadcrumbList (356)
 - es-us/index.html
 - es-us/temas-nclex-pn-plan-de-examen.html
 - es-us/temas-nclex-rn-plan-de-examen.html

@@ -1,21 +1,20 @@
 # Guía PDF para Gumroad
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-# Ficha: PAU – Prueba de Acceso a la Universidad (Canarias)
+# Ficha: ATI TEAS 7: how many questions per section and topic
 - Plataforma: Gumroad (o Hotmart/KDP)
-- Título: PAU – Prueba de Acceso a la Universidad (Canarias)
-- Descripción corta: PAU – Prueba de Acceso a la Universidad (Canarias) (Gobierno de Canarias – Consejería de Educación, con la ULL y la ULPGC): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 Espa
+- Título: ATI TEAS 7: how many questions per section and topic
+- Descripción corta: Official ATI TEAS 7 breakdown on one page: 170 questions in 209 minutes, Reading, Math, Science and English with their questions, minutes and sub-areas, and a study order that follows the points.
 - Contenido del PDF (con el logo en portada y pie, orden de la guía original):
-  - 📊 Temas que más se preguntan
-  - 📑 Resúmenes por asignatura (exámenes de otros años)
-  - 🔗 Más enlaces oficiales
-  - ✅ Cómo prepararlo con eficiencia
-  - Otros exámenes de Acceso a estudios
-  - English summary
+  - 📝 The 4 sections: questions and time
+  - 📊 Every topic ranked by scored questions
+  - 🎯 Study order that follows the points
+  - ❓ Frequently asked questions
+  - 📚 Other U.S. exams
 - Para quién: Estudiantes y profesionales de sanidad, idiomas y oposiciones en España y EE. UU.
-- Gancho gratis: la versión web https://studyanalytic.com/examenes/pau-canarias.html
+- Gancho gratis: la versión web https://studyanalytic.com/us/ati-teas-test-breakdown.html
 - Precio: lo decide el dueño (este motor no fija precios)
 - Aviso: indicar que es material informativo y no oficial.

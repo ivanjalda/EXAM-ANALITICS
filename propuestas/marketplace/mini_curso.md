@@ -1,6 +1,6 @@
 # Mini curso
 
-— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-19
+— Equipo Aula, Study Analytic (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Plataformas: Hotmart, Gumroad, Amazon KDP, Udemy
 
@@ -10,15 +10,15 @@
 - Pregunta de repaso: ¿Qué es lo más importante de «Acceso a la universidad para mayores de 25, 40 y 4»?
 - Fuente: https://studyanalytic.com/examenes/mayores-uned.html
 
-## Lección 2: OPE de los servicios de salud (Celador, TCAE, Enfermería)
-- Objetivo: OPE de los servicios de salud (Celador, TCAE, Enfermería) (Servicios de salud de las comunidades autónomas e INGESA): requisitos, cuándo es, formato, temas que 
-- Pregunta de repaso: ¿Qué es lo más importante de «OPE de los servicios de salud (Celador, TCAE, Enfe»?
-- Fuente: https://studyanalytic.com/examenes/ope-sanidad.html
-
-## Lección 3: Acceso a la universidad para mayores de 25
+## Lección 2: Acceso a la universidad para mayores de 25
 - Objetivo: Acceso a la universidad para mayores de 25 (Universidades): requisitos, cuándo es, formato, temas que más caen y enlace oficial. 🇪🇸 España.
 - Pregunta de repaso: ¿Qué es lo más importante de «Acceso a la universidad para mayores de 25»?
 - Fuente: https://studyanalytic.com/examenes/mayores-25.html
+
+## Lección 3: OPE de los servicios de salud (Celador, TCAE, Enfermería)
+- Objetivo: OPE de los servicios de salud (Celador, TCAE, Enfermería) (Servicios de salud de las comunidades autónomas e INGESA): requisitos, cuándo es, formato, temas que 
+- Pregunta de repaso: ¿Qué es lo más importante de «OPE de los servicios de salud (Celador, TCAE, Enfe»?
+- Fuente: https://studyanalytic.com/examenes/ope-sanidad.html
 
 ## Lección 4: PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid)
 - Objetivo: PAU – Prueba de Acceso a la Universidad (Comunidad de Madrid) (Comunidad de Madrid y universidades públicas madrileñas): requisitos, cuándo es, formato, temas q
