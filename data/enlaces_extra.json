@@ -1546,11 +1546,11 @@
   ]
  },
  "naplex": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": []
  },
  "pance": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Becoming Certified FAQs",
@@ -1596,7 +1596,7 @@
    },
    {
     "t": "Download",
-    "url": "https://www.nccpa.net/wp-content/uploads/2024/02/PANCE-Blueprint-effective-2025.pdf?r=1797438917",
+    "url": "https://www.nccpa.net/wp-content/uploads/2024/02/PANCE-Blueprint-effective-2025.pdf?r=1797693752",
     "tipo": "temario",
     "pdf": true
    },
@@ -1609,8 +1609,14 @@
   ]
  },
  "sat": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
+   {
+    "t": "View your scores.",
+    "url": "https://studentscores.collegeboard.org/home?prid=cbalert:satsc202612",
+    "tipo": "resultados",
+    "pdf": false
+   },
    {
     "t": "Fee Waivers",
     "url": "https://satsuite.collegeboard.org/sat/registration/fee-waivers",
@@ -1666,12 +1672,6 @@
     "pdf": false
    },
    {
-    "t": "Send SAT Scores",
-    "url": "https://satsuite.collegeboard.org/scores/sending-sat-scores",
-    "tipo": "resultados",
-    "pdf": false
-   },
-   {
     "t": "Help Center: Parents",
     "url": "https://satsuite.collegeboard.org/sat-suite-benefits-students-parents/faq",
     "tipo": "preparacion",
@@ -1690,15 +1690,15 @@
     "pdf": false
    },
    {
-    "t": "Register Now",
-    "url": "https://mysat.collegeboard.org/",
-    "tipo": "inscripcion",
-    "pdf": false
-   },
-   {
     "t": "View Approved Devices",
     "url": "https://bluebook.collegeboard.org/students/prepare-your-device",
     "tipo": "preparacion",
+    "pdf": false
+   },
+   {
+    "t": "Online Registration",
+    "url": "https://satsuite.collegeboard.org/sat/registration/online-registration",
+    "tipo": "inscripcion",
     "pdf": false
    },
    {
@@ -1710,7 +1710,7 @@
   ]
  },
  "act": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Accommodations",
@@ -1767,8 +1767,8 @@
     "pdf": false
    },
    {
-    "t": "CAS Calculator FAQ",
-    "url": "https://www.act.org/content/act/en/products-and-services/the-act/test-day/cas-faq.html",
+    "t": "ACT Math Formulas Guide",
+    "url": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/act-math-formulas.html",
     "tipo": "preparacion",
     "pdf": false
    },
@@ -1799,7 +1799,7 @@
   ]
  },
  "gre": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Application Advice",
@@ -1888,7 +1888,7 @@
   ]
  },
  "gmat": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Apply and Get Ready",
@@ -1959,72 +1959,36 @@
   ]
  },
  "lsat": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Preparing for Law School",
-    "url": "https://www.lsac.org/index%2Ephp/discover-law/how-prepare-law-school",
+    "url": "https://www.lsac.org/discover-law/how-prepare-law-school",
     "tipo": "preparacion",
     "pdf": false
    },
    {
     "t": "Find Your Prelaw Advisor",
-    "url": "https://www.lsac.org/index%2Ephp/jd-applicants/steps-apply-jd-programs",
+    "url": "https://www.lsac.org/jd-applicants/steps-apply-jd-programs",
     "tipo": "inscripcion",
     "pdf": false
    },
    {
     "t": "Free Resources for Aspiring Law Students",
-    "url": "https://www.lsac.org/index%2Ephp/discover-law/how-prepare-law-school/free-resources-aspiring-law-students",
+    "url": "https://www.lsac.org/discover-law/how-prepare-law-school/free-resources-aspiring-law-students",
     "tipo": "preparacion",
     "pdf": false
    },
    {
     "t": "Specifications of the LSAT",
-    "url": "https://www.lsac.org/index%2Ephp/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing",
+    "url": "https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing",
     "tipo": "inscripcion",
     "pdf": false
    },
    {
     "t": "Disability-Related Test Accommodations",
-    "url": "https://www.lsac.org/index%2Ephp/lsat/register-lsat/accommodations",
+    "url": "https://www.lsac.org/lsat/register-lsat/accommodations",
     "tipo": "inscripcion",
-    "pdf": false
-   },
-   {
-    "t": "Register for the LSAT",
-    "url": "https://www.lsac.org/index%2Ephp/lsat/register-lsat",
-    "tipo": "inscripcion",
-    "pdf": false
-   },
-   {
-    "t": "Test Dates",
-    "url": "https://www.lsac.org/index%2Ephp/LSATdates",
-    "tipo": "fechas",
-    "pdf": false
-   },
-   {
-    "t": "Prepare for the LSAT",
-    "url": "https://www.lsac.org/index%2Ephp/lsat/prepare",
-    "tipo": "preparacion",
-    "pdf": false
-   },
-   {
-    "t": "LSAT Practice Tests",
-    "url": "https://www.lsac.org/index%2Ephp/lsat/prepare/official-lsat-practice-tests",
-    "tipo": "anteriores",
-    "pdf": false
-   },
-   {
-    "t": "Multiple-Choice LSAT Questions",
-    "url": "https://www.lsac.org/index%2Ephp/lsat/prepare/types-lsat-questions",
-    "tipo": "preparacion",
-    "pdf": false
-   },
-   {
-    "t": "Eligibility",
-    "url": "https://www.lsac.org/index%2Ephp/choosing-law-school/paying-law-school/financial-aid-eligibility",
-    "tipo": "requisitos",
     "pdf": false
    },
    {
@@ -2034,9 +1998,27 @@
     "pdf": false
    },
    {
+    "t": "LSAT Costs",
+    "url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+    "tipo": "inscripcion",
+    "pdf": false
+   },
+   {
+    "t": "Prepare for the LSAT",
+    "url": "https://www.lsac.org/lsat/prepare",
+    "tipo": "preparacion",
+    "pdf": false
+   },
+   {
     "t": "LSAT Practice Tests",
     "url": "https://www.lsac.org/lsat/prepare/official-lsat-practice-tests",
     "tipo": "anteriores",
+    "pdf": false
+   },
+   {
+    "t": "Multiple-Choice LSAT Questions",
+    "url": "https://www.lsac.org/lsat/prepare/types-lsat-questions",
+    "tipo": "preparacion",
     "pdf": false
    },
    {
@@ -2056,11 +2038,23 @@
     "url": "https://www.lsac.org/lsat/lsat-dates-deadlines/february-lsat",
     "tipo": "fechas",
     "pdf": false
+   },
+   {
+    "t": "February 2027: LSAT—Puerto Rico",
+    "url": "https://www.lsac.org/lsat/lsat-dates-deadlines/lsat-puerto-rico",
+    "tipo": "fechas",
+    "pdf": false
+   },
+   {
+    "t": "April 2027",
+    "url": "https://www.lsac.org/lsat/lsat-dates-deadlines/april-lsat",
+    "tipo": "fechas",
+    "pdf": false
    }
   ]
  },
  "ube": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Jurisdiction Information Explore bar admission requirements and agency contact information by jurisdiction.",
@@ -2161,7 +2155,7 @@
   ]
  },
  "cpa": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Candidate Guide",
@@ -2220,7 +2214,7 @@
   ]
  },
  "fe-pe": {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Apply for Funding",
@@ -8391,15 +8385,15 @@
   ]
  },
  "se-medborgarskapsprov": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": []
  },
  "mx-examen-naturalizacion": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": []
  },
  "co-examen-conocimientos-nacionalidad": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Programa de Trasparencia y Ética Publica",
@@ -8440,7 +8434,7 @@
   ]
  },
  "br-celpe-bras-naturalizacao": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Ações e Programas",
@@ -8493,7 +8487,7 @@
   ]
  },
  "ee-kodakondsuse-eksam": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Scholarships for international students, researchers and academic staff",
@@ -8546,7 +8540,7 @@
   ]
  },
  "lv-naturalizacija": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Register of Natural Persons",
@@ -8581,7 +8575,7 @@
   ]
  },
  "gr-pegp": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "National Registry of Administrative Public Services",
@@ -8604,7 +8598,7 @@
   ]
  },
  "lu-sproochentest": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "FAQ",
@@ -8621,11 +8615,11 @@
   ]
  },
  "lu-vivre-ensemble": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": []
  },
  "cz-zkouska-obcanstvi": {
-  "revisado": "2026-12-16",
+  "revisado": "2026-12-20",
   "enlaces": [
    {
     "t": "Manuál pro přípravu k subtestu psaní",
