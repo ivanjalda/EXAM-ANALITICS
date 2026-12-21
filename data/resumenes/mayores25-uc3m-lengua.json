@@ -11,7 +11,7 @@
  "fuente": "https://www.uc3m.es/pruebasacceso/mayores-25/criterios-correccion-examenes-anteriores",
  "tipo": "desarrollo",
  "generado": "motor-banco",
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "convocatorias": [
   "2017 Convocatoria anual",
   "2020 Convocatoria anual",
@@ -34,8 +34,8 @@
    "ultima": "2026 Prueba (viernes)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "antonimia",
     "significado",
+    "antonimia",
     "homonimia",
     "sinonimia"
    ]
@@ -51,10 +51,10 @@
    "ultima": "2026 Prueba (viernes)",
    "tendencia": "estable",
    "ejemplos_es": [
-    "espanol de america",
     "lenguas de espana",
+    "espanol de america",
     "bilinguismo",
-    "dialecto"
+    "voseo"
    ]
   },
   {
@@ -86,8 +86,8 @@
    "tendencia": "sube",
    "ejemplos_es": [
     "final",
-    "subordinada sustantiva",
-    "subordinada adjetiva"
+    "subordinada adjetiva",
+    "subordinada sustantiva"
    ]
   },
   {
@@ -742,6 +742,18 @@
    ]
   },
   {
+   "concepto": "sujeto",
+   "tema": "Sintaxis de la oracion simple",
+   "salio": 2,
+   "de": 7,
+   "pct": 29,
+   "preguntas": 3,
+   "anios": [
+    "2026 Prueba (sábado)",
+    "2026 Prueba (viernes)"
+   ]
+  },
+  {
    "concepto": "complemento directo",
    "tema": "Sintaxis de la oracion simple",
    "salio": 2,
@@ -755,18 +767,6 @@
   },
   {
    "concepto": "predicado",
-   "tema": "Sintaxis de la oracion simple",
-   "salio": 2,
-   "de": 7,
-   "pct": 29,
-   "preguntas": 3,
-   "anios": [
-    "2026 Prueba (sábado)",
-    "2026 Prueba (viernes)"
-   ]
-  },
-  {
-   "concepto": "sujeto",
    "tema": "Sintaxis de la oracion simple",
    "salio": 2,
    "de": 7,
@@ -1129,11 +1129,11 @@
  "plan_es": [
   {
    "dias": "Días 1-6",
-   "tarea": "Lexico y semantica: conceptos que más salen (antonimia, significado, homonimia) y sus preguntas repetidas."
+   "tarea": "Lexico y semantica: conceptos que más salen (significado, antonimia, homonimia) y sus preguntas repetidas."
   },
   {
    "dias": "Días 7-11",
-   "tarea": "Variedades del espanol: conceptos que más salen (espanol de america, lenguas de espana, bilinguismo) y sus preguntas repetidas."
+   "tarea": "Variedades del espanol: conceptos que más salen (lenguas de espana, espanol de america, bilinguismo) y sus preguntas repetidas."
   },
   {
    "dias": "Días 12-15",
@@ -1141,7 +1141,7 @@
   },
   {
    "dias": "Días 16-17",
-   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (final, subordinada sustantiva, subordinada adjetiva) y sus preguntas repetidas."
+   "tarea": "Oracion compuesta y subordinacion: conceptos que más salen (final, subordinada adjetiva, subordinada sustantiva) y sus preguntas repetidas."
   },
   {
    "dias": "Días 18-19",
