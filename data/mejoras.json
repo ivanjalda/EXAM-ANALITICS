@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-21",
- "calidad_media": 60.5,
+ "calidad_media": 60.7,
  "fichas": [
   {
    "id": "aptis",
@@ -23,18 +23,8 @@
    "nota": 35
   },
   {
-   "id": "se-medborgarskapsprov",
-   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
-   "nota": 35
-  },
-  {
    "id": "homologacion",
    "nombre": "Homologación de títulos universitarios extranjeros",
-   "nota": 40
-  },
-  {
-   "id": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
    "nota": 40
   },
   {
@@ -150,6 +140,11 @@
   {
    "id": "staatsbuergerschaftspruefung",
    "nombre": "Examen de ciudadanía austriaca (Staatsbürgerschaftsprüfung)",
+   "nota": 55
+  },
+  {
+   "id": "se-medborgarskapsprov",
+   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
    "nota": 55
   },
   {
@@ -593,6 +588,11 @@
    "nota": 60
   },
   {
+   "id": "pau-cantabria",
+   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
+   "nota": 60
+  },
+  {
    "id": "pau-castilla-y-leon",
    "nombre": "PAU – Prueba de Acceso a la Universidad (Castilla y León)",
    "nota": 60
@@ -1027,42 +1027,6 @@
    "prioridad": 260
   },
   {
-   "examen": "se-medborgarskapsprov",
-   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 260
-  },
-  {
-   "examen": "se-medborgarskapsprov",
-   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 260
-  },
-  {
-   "examen": "se-medborgarskapsprov",
-   "nombre": "Prueba de ciudadanía sueca (medborgarskapsprov)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 260
-  },
-  {
-   "examen": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "tarea": "revisar enlace oficial",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
-   "prioridad": 240
-  },
-  {
-   "examen": "pau-cantabria",
-   "nombre": "PAU – Prueba de Acceso a la Universidad (Cantabria)",
-   "tarea": "añadir la fecha oficial de la próxima convocatoria",
-   "prioridad": 240
-  },
-  {
    "examen": "mayores-udima",
    "nombre": "Acceso a la universidad para mayores de 25, 40 y 45 años – UDIMA",
    "tarea": "revisar enlace oficial",
@@ -1103,6 +1067,42 @@
    "nombre": "NAPLEX – Farmacia",
    "tarea": "añadir la fecha oficial de la próxima convocatoria",
    "prioridad": 225
+  },
+  {
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "ayudante-penitenciarias",
+   "nombre": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 225
+  },
+  {
+   "examen": "mpje",
+   "nombre": "MPJE (legislación farmacéutica por estado)",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 225
+  },
+  {
+   "examen": "bir-qir",
+   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "tarea": "cargar cuadernillos oficiales para el ranking de temas",
+   "prioridad": 200
+  },
+  {
+   "examen": "bir-qir",
+   "nombre": "BIR, QIR y RFIR – Biología, Química y Radiofísica",
+   "tarea": "añadir la fecha oficial de la próxima convocatoria",
+   "prioridad": 200
   }
  ]
 }
